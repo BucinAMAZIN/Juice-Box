@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-28T14:43:15.834Z",
+ "updatedAt": "2026-11-28T16:54:06.880Z",
  "games": [
   {
    "id": "401864545",
@@ -217,7 +217,7 @@
    "date": "2026-11-28",
    "fav": "ND",
    "dog": "SYR",
-   "spread": 25.5,
+   "spread": 24.5,
    "total": 53.5,
    "status": "pre"
   },
@@ -228,7 +228,7 @@
    "fav": "MIA",
    "dog": "BC",
    "spread": 24.5,
-   "total": 55.5,
+   "total": 54.5,
    "status": "pre"
   },
   {
@@ -237,7 +237,7 @@
    "date": "2026-11-28",
    "fav": "UGA",
    "dog": "GT",
-   "spread": 35.5,
+   "spread": 36.5,
    "total": 55.5,
    "status": "pre"
   },
