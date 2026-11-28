@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-28T18:21:42.791Z",
+ "updatedAt": "2026-11-28T21:26:25.384Z",
  "games": [
   {
    "id": "401864545",
@@ -219,7 +219,11 @@
    "dog": "SYR",
    "spread": 24.5,
    "total": 53.5,
-   "status": "in"
+   "status": "post",
+   "favScore": 52,
+   "dogScore": 17,
+   "points": 69,
+   "result": "over"
   },
   {
    "id": "401858311",
@@ -229,7 +233,11 @@
    "dog": "BC",
    "spread": 24.5,
    "total": 54.5,
-   "status": "in"
+   "status": "post",
+   "favScore": 45,
+   "dogScore": 11,
+   "points": 56,
+   "result": "over"
   },
   {
    "id": "401856760",
@@ -239,7 +247,7 @@
    "dog": "GT",
    "spread": 36.5,
    "total": 55.5,
-   "status": "pre"
+   "status": "in"
   },
   {
    "id": "401860926",
@@ -248,7 +256,7 @@
    "fav": "BOIS",
    "dog": "CSU",
    "spread": 21,
-   "total": 76.5,
+   "total": 77.5,
    "status": "pre"
   },
   {
