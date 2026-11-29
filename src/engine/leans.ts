@@ -12,6 +12,8 @@ export interface Call {
   /** Win rate needed to break even on this call. */
   breakEven: number;
   note?: string;
+  /** Buy 3 only: which way the line was moved, and the call as listed before the move. */
+  buy?: { dir: "up" | "down"; was: string };
 }
 
 export interface Lean {
@@ -94,5 +96,7 @@ export const callText = (c: Call, g: LineGame, kind: "total" | "spread"): string
   if (c.note === "puckline") return c.side === "favorite" ? `${g.fav} -1.5` : `${g.dog} +1.5`;
   if (c.note === "moneyline") return c.side === "favorite" ? `${g.fav} to win` : `${g.dog} to win`;
   const pts = g.spread;
-  return c.side === "favorite" ? `${g.fav} ${pts > 0 ? `-${pts}` : "pick'em"}` : `${g.dog} ${pts > 0 ? `+${pts}` : "pick'em"}`;
+  /** A bought spread can cross zero, so the favorite may end up getting points. */
+  const sign = (n: number): string => (n > 0 ? `-${n}` : n < 0 ? `+${-n}` : "pick'em");
+  return c.side === "favorite" ? `${g.fav} ${sign(pts)}` : `${g.dog} ${sign(-pts)}`;
 };

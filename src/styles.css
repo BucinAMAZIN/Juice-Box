@@ -368,3 +368,6 @@ html, body { max-width: 100%; overflow-x: hidden; -webkit-text-size-adjust: 100%
 .rec-big { font-size: 34px; line-height: 1; }
 .rec-rec { font-size: 14px; font-weight: 700; }
 .rec-by { font-size: 12px; }
+
+/* Buy 3: the listed call, crossed out under the bought one */
+.cb-was { font-size: 12px; text-decoration: line-through; opacity: .7; }

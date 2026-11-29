@@ -19,6 +19,7 @@
     "blowouts": "tsx scripts/run-blowouts.ts",
     "team-trends": "tsx scripts/run-team-trends.ts",
     "leans": "tsx scripts/run-leans.ts",
+    "buy3": "tsx scripts/run-buy3.ts",
     "lines": "tsx scripts/run-lines.ts"
   },
   "devDependencies": {

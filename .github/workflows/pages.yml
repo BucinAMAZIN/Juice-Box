@@ -111,6 +111,12 @@ jobs:
         continue-on-error: true
         run: npm run leans
 
+      # Buy 3: the same leans with the line moved 3 points, logged the same way.
+      - name: Log Buy 3
+        if: steps.task.outputs.task == 'picks' || steps.task.outputs.task == 'grade'
+        continue-on-error: true
+        run: npm run buy3
+
       - name: Opening totals and prices for line history
         if: steps.task.outputs.task == 'lines-extras'
         env:
@@ -138,6 +144,7 @@ jobs:
           npm run blowouts -- --dry-run
           npm run lines -- --dry-run
           npm run leans -- --dry-run
+          npm run buy3 -- --dry-run
           npm run team-trends -- --dry-run
 
       # If another run pushed data first and the rebase conflicts, throw our commit away, reset to the
@@ -160,6 +167,7 @@ jobs:
             npm run lines || true
             npm run team-trends || true
             npm run leans || true
+            npm run buy3 || true
           }
 
           commit_if_changed() {

@@ -3,6 +3,7 @@ import { BREAK_EVEN, RULES, RULES_START, ruleRate } from "../engine/rules";
 import { type Cell, type LineGame, type LineRow, cellFor, coverRate, coverResult, fromRow, overRate, slice, totalResult, winRate, withMoneyline } from "../engine/lines";
 import { type LoggedLean, type Rec, recordBoard, sumRec, tallyLeans, tallyRate } from "../engine/leanlog";
 import { type Call, type Lean, callText, leanFor } from "../engine/leans";
+import { BUY, type BuyPlan, type LoggedBuy, buyBoard, buyView, fairOdds, planBuy } from "../engine/buy3";
 import { hardRockUrl } from "../data/hardrock";
 import { heatHue } from "../engine/heat";
 import { type TeamTrend, type TrendMarket, type TrendOutcome, MARKET_TEXT, trendChance } from "../engine/teamtrends";
@@ -20,6 +21,8 @@ export interface LinesSource {
   history(league: string): Promise<LineRow[] | null>;
   tracked(league: string): Promise<LineGame[] | null>;
   leans?(): Promise<Record<string, LoggedLean> | null>;
+  /** Buy 3 calls, logged before or during the game. */
+  buys?(): Promise<Record<string, LoggedBuy> | null>;
   /** Linemate team trends, saved by game day. */
   trends?(): Promise<Array<TeamTrend & { outcome?: TrendOutcome }>>;
 }
@@ -35,6 +38,9 @@ export const linesSource: LinesSource = {
     const dates = (await getJson<{ dates: string[] }>("team-trends/index.json"))?.dates ?? [];
     const days = await Promise.all(dates.map((d) => getJson<{ trends: Array<TeamTrend & { outcome?: TrendOutcome }> }>(`team-trends/${d}.json`).catch(() => null)));
     return days.flatMap((d) => d?.trends ?? []);
+  },
+  async buys() {
+    return (await getJson<{ buys: Record<string, LoggedBuy> }>("lines/buy3.json"))?.buys ?? null;
   },
   async leans() {
     return (await getJson<{ leans: Record<string, LoggedLean> }>("lines/leans.json"))?.leans ?? null;
@@ -61,15 +67,16 @@ const inPick = (league: string, g: LineGame): boolean => gameSelected(matchKey(l
 function callBox(kind: "total" | "spread", c: Call | null, g: LineGame, slot?: HTMLElement): HTMLElement {
   const tone = toneOf(c);
   const name = kind === "total" ? "Total" : c?.note === "moneyline" ? "Moneyline" : c?.note === "puckline" ? "Puck line" : "Spread";
-  const head = h("div", { class: "cb-head" }, h("span", { class: "cb-name" }, name), h("span", { class: "cb-tag" }, TAG[tone]));
+  const head = h("div", { class: "cb-head" }, h("span", { class: "cb-name" }, name), h("span", { class: "cb-tag" }, c?.buy ? `Buy ${c.buy.dir} ${BUY}` : TAG[tone]));
   if (c == null) return h("div", { class: "callbox tone-none" }, head, h("div", { class: "cb-none" }, "Not enough similar games"));
   return h(
     "div",
     { class: `callbox tone-${tone}` },
     head,
     h("div", { class: "cb-call" }, callText(c, g, kind)),
+    ...(c.buy ? [h("div", { class: "cb-was" }, `was ${c.buy.was}`)] : []),
     h("div", { class: "cb-bar", role: "img", "aria-label": `${pct(c.pct, 0)} hit rate, ${pct(c.breakEven, 0)} needed to break even` }, h("div", { class: "cb-fill", style: `width:${barPos(c.pct)}` }), h("div", { class: "cb-tick", style: `left:${barPos(c.breakEven)}` })),
-    h("div", { class: "cb-note" }, h("strong", {}, pct(c.pct, 0)), ` of ${c.n} ${c.note && c.note !== "moneyline" ? `games (${c.note})` : "games"}`),
+    h("div", { class: "cb-note" }, h("strong", {}, pct(c.pct, 0)), c.buy ? ` of ${c.n} games · fair ${fairOdds(c.pct)}` : ` of ${c.n} ${c.note && c.note !== "moneyline" ? `games (${c.note})` : "games"}`),
     ...(slot ? [slot] : []),
   );
 }
@@ -91,8 +98,9 @@ function drawLane(slot: HTMLElement, lane: LaneLive | null): void {
 }
 
 /** One game: who is favored and when, then a box for the spread call and a box for the total call. */
-function gameCard(g: LineGame, lean: Lean, league?: string, extra = "", live?: { league: string; targets: ScoreTarget[]; ml: boolean }): HTMLElement {
-  const fav = `${g.fav} ${g.ml != null ? `-${g.ml}` : g.spread > 0 ? `-${g.spread}` : "pick'em"}`;
+/** `listed` is the game as the book lists it, for the title; the calls and live bars use `g`, which Buy 3 moves to the bought lines. */
+function gameCard(g: LineGame, lean: Lean, league?: string, extra = "", live?: { league: string; targets: ScoreTarget[]; ml: boolean }, listed: LineGame = g): HTMLElement {
+  const fav = `${listed.fav} ${listed.ml != null ? `-${listed.ml}` : listed.spread > 0 ? `-${listed.spread}` : "pick'em"}`;
   const liveBox = h("div", { class: "s-live", hidden: "" });
   const spreadSlot = h("div", { class: "lane-live", hidden: "" });
   const totalSlot = h("div", { class: "lane-live", hidden: "" });
@@ -100,8 +108,8 @@ function gameCard(g: LineGame, lean: Lean, league?: string, extra = "", live?: {
   const card = h(
     "article",
     { class: "gamecard" },
-    h("div", { class: "gc-top" }, h("h4", {}, `${league ? `${league.toUpperCase()} · ` : ""}${fav} vs ${g.dog}`), h("span", { class: "gc-when" }, when(g.start))),
-    h("div", { class: "gc-meta" }, `Total ${g.total}${g.favWin != null && g.dogWin != null ? ` · records ${pct(g.favWin, 0)} vs ${pct(g.dogWin, 0)}` : ""}${extra}`),
+    h("div", { class: "gc-top" }, h("h4", {}, `${league ? `${league.toUpperCase()} · ` : ""}${fav} vs ${listed.dog}`), h("span", { class: "gc-when" }, when(g.start))),
+    h("div", { class: "gc-meta" }, `Total ${listed.total}${g.favWin != null && g.dogWin != null ? ` · records ${pct(g.favWin, 0)} vs ${pct(g.dogWin, 0)}` : ""}${extra}`),
     liveBox,
     h("div", { class: "lanes" }, callBox("spread", lean.spread, g, spreadSlot), callBox("total", lean.total, g, totalSlot), ...(lean.puck ? [callBox("spread", lean.puck, g, puckSlot)] : [])),
   );
@@ -210,6 +218,7 @@ export function renderLeague(box: HTMLElement, id: string, all: LineGame[], trac
 const RULES_TAB = "rules";
 const BOARD_TAB = "board";
 const LEANS_TAB = "leans";
+const BUY3_TAB = "buy3";
 const LINEMATE_TAB = "linemate";
 
 const trendName = (t: TeamTrend): string => {
@@ -324,6 +333,44 @@ async function recordInputs(source: LinesSource, leagues: string[]): Promise<{ l
   return { logged, finals };
 }
 
+const buyRecText = (r: { wins: number; losses: number; pushes: number }): string => `${r.wins}-${r.losses}${r.pushes ? `-${r.pushes}` : ""}`;
+
+/** NFL games with the lean's spread and total moved 3 points toward the safer side, tracked and graded at the bought lines. */
+export function renderBuy3(box: HTMLElement, all: LineGame[], tracked: LineGame[], buys: Record<string, LoggedBuy>, finals: Map<string, LineGame>): void {
+  clear(box);
+  const board = buyBoard(buys, finals);
+  const tile = (name: string, r: ReturnType<typeof buyBoard>["spread"]) => {
+    const n = r.wins + r.losses;
+    const p = n ? r.wins / n : null;
+    const tone = p == null || r.expected == null ? "none" : p >= r.expected ? "win" : p >= r.expected - 0.05 ? "even" : "loss";
+    return h("div", { class: `rec-tile tone-${tone}` }, h("span", { class: "rec-name" }, name), h("strong", { class: "rec-big" }, p == null ? "–" : pct(p, 0)), h("span", { class: "rec-rec" }, p == null ? "no finished games yet" : `${buyRecText(r)} · ${n} graded`), h("span", { class: "rec-by" }, r.expected == null ? "Tracking since the 1 o'clock games, Nov 29" : `History said ${pct(r.expected, 0)}${p == null ? "" : ` · fair price ${fairOdds(r.expected)}`}`));
+  };
+  const rows = tracked.map(withMoneyline).filter((g) => g.status !== "post").sort((a, b) => a.start.localeCompare(b.start));
+  const items = rows.map((g) => {
+    const frozen = buys[g.id];
+    const listed = frozen ? { ...g, spread: frozen.spread, total: frozen.total } : g;
+    const plan: BuyPlan = frozen ? frozen.buy : planBuy(g, leanFor(g, all, "nfl", false), all);
+    return { g: listed, ...buyView(listed, plan, all) };
+  });
+  const list = h("div", {});
+  const targets: ScoreTarget[] = [];
+  const draw = () => {
+    clear(list);
+    targets.length = 0;
+    for (const x of items.filter((y) => inPick("nfl", y.g))) list.append(gameCard(x.game, x.lean, "nfl", "", { league: "nfl", targets, ml: false }, x.g));
+  };
+  box.append(
+    h("p", { class: "note" }, `NFL only. We take our lean on each spread and total, then move the line ${BUY} points toward the safer side: a favorite lays fewer points, an underdog gets more, an over needs less, an under gets more. The win rate and fair price come from the games most like this one, re-graded at the bought line. Beat the fair price at the book and the buy pays.`),
+    h("section", { class: "rec-panel" }, h("h3", {}, "Our record: Buy 3"), h("div", { class: "rec-tiles" }, tile("Spread", board.spread), tile("Over/Under", board.total)), h("p", { class: "note" }, "Graded at the bought line with pushes refunded. The tile compares our win rate with what the history said these calls would win. Calls are logged from the lean and line frozen before kickoff.")),
+  );
+  const sec = h("section", {}, h("h3", {}, `On the board (${items.length})`));
+  if (items.length === 0) sec.append(h("p", { class: "empty" }, "No NFL games with a line on the board right now."));
+  else sec.append(pickerFor(items.map((x) => ({ league: "nfl", g: x.g })), draw), list);
+  draw();
+  box.append(sec);
+  watchScores(box, () => targets);
+}
+
 /** Every game on the board in every league, each with its lean on the total and the spread. */
 export function renderBoard(box: HTMLElement, data: Record<string, { all: LineGame[]; tracked: LineGame[] }>): void {
   clear(box);
@@ -405,6 +452,17 @@ export async function renderLines(view: HTMLElement, _ledger?: unknown, source: 
       if (current === id) renderLeanRecord(body, logged, finals);
       return;
     }
+    if (id === BUY3_TAB) {
+      current = id;
+      for (const b of chips.children) b.setAttribute("aria-selected", String((b as HTMLElement).dataset.tab === id));
+      clear(body);
+      body.append(h("p", { class: "empty" }, "Loading…"));
+      const [hist, tracked, buys] = await Promise.all([source.history("nfl").catch(() => null), source.tracked("nfl").catch(() => null), source.buys?.().catch(() => null)]);
+      const m = merge(hist, tracked);
+      const finals = new Map<string, LineGame>(m.trackedGames.map(withMoneyline).filter((g) => g.status === "post").map((g) => [g.id, g]));
+      if (current === id) renderBuy3(body, m.all, m.trackedGames, buys ?? {}, finals);
+      return;
+    }
     if (id === BOARD_TAB) {
       current = id;
       for (const b of chips.children) b.setAttribute("aria-selected", String((b as HTMLElement).dataset.tab === id));
@@ -447,7 +505,7 @@ export async function renderLines(view: HTMLElement, _ledger?: unknown, source: 
     renderLeague(body, id, m.all, m.trackedGames);
     body.prepend(recordPanel(rec.logged, rec.finals, id));
   };
-  for (const [id, text] of [[BOARD_TAB, "All games"], [LINEMATE_TAB, "Linemate"], [LEANS_TAB, "Lean record"], [RULES_TAB, "Rules"], ...LEAGUES.map((l) => [l.id, l.label])] as Array<[string, string]>) chips.append(h("button", { type: "button", role: "tab", class: "chip", "data-tab": id, onclick: () => void show(id) }, text));
+  for (const [id, text] of [[BOARD_TAB, "All games"], [LINEMATE_TAB, "Linemate"], [LEANS_TAB, "Lean record"], [BUY3_TAB, "Buy 3"], [RULES_TAB, "Rules"], ...LEAGUES.map((l) => [l.id, l.label])] as Array<[string, string]>) chips.append(h("button", { type: "button", role: "tab", class: "chip", "data-tab": id, onclick: () => void show(id) }, text));
   view.append(h("p", { class: "note" }, "Every game with a spread and total, tracked to the final score, to find where the over and the favorite pay."), chips, body);
   await show(current);
 }
