@@ -1,7 +1,7 @@
 import { LEAGUES } from "../data/leagues";
 import { BREAK_EVEN, RULES, RULES_START, ruleRate } from "../engine/rules";
 import { type Cell, type LineGame, type LineRow, cellFor, coverRate, coverResult, fromRow, overRate, slice, totalResult, winRate, withMoneyline } from "../engine/lines";
-import { type LoggedLean, tallyLeans, tallyRate } from "../engine/leanlog";
+import { type LoggedLean, type Rec, recordBoard, sumRec, tallyLeans, tallyRate } from "../engine/leanlog";
 import { type Call, type Lean, callText, leanFor } from "../engine/leans";
 import { hardRockUrl } from "../data/hardrock";
 import { heatHue } from "../engine/heat";
@@ -297,6 +297,33 @@ export function renderLeanRecord(box: HTMLElement, logged: Record<string, Logged
   box.append(h("section", { class: "records" }, h("h3", {}, "Record by grade"), rows.length ? h("div", { class: "scroll" }, h("table", {}, h("thead", {}, h("tr", {}, h("th", {}, "Call"), h("th", {}, "Record"), h("th", {}, "Win"), h("th", {}, "95% range"))), h("tbody", {}, ...rows))) : h("p", { class: "empty" }, "No logged lean has finished yet. Leans are logged on each morning's run and graded after the games end.")));
 }
 
+const recText = (r: Rec): string => `${r.wins}-${r.losses}${r.pushes ? `-${r.pushes}` : ""}`;
+
+/** Our running record on spreads and over/unders, by call strength, against the 52.4% a -110 bet needs. */
+export function recordPanel(logged: Record<string, LoggedLean>, finals: Map<string, LineGame>, league?: string): HTMLElement {
+  const b = recordBoard(logged, finals, league);
+  const tile = (name: string, tiers: typeof b.spread) => {
+    const all = sumRec(tiers);
+    const n = all.wins + all.losses;
+    const p = n ? all.wins / n : null;
+    const tone = p == null ? "none" : p >= BREAK_EVEN ? "win" : p >= BREAK_EVEN - 0.03 ? "even" : "loss";
+    const by = (["sweet spot", "lean", "slight"] as const).map((g) => `${g === "sweet spot" ? "Sweet spot" : g === "lean" ? "Lean" : "Slight"} ${recText(tiers[g])}`).join(" · ");
+    return h("div", { class: `rec-tile tone-${tone}` }, h("span", { class: "rec-name" }, name), h("strong", { class: "rec-big" }, p == null ? "–" : pct(p, 0)), h("span", { class: "rec-rec" }, p == null ? "no finished games yet" : `${recText(all)} · ${n} graded`), h("span", { class: "rec-by" }, by));
+  };
+  const extra = [b.puck.wins + b.puck.losses ? `Puck line ${recText(b.puck)}` : "", b.moneyline.wins + b.moneyline.losses ? `NHL moneyline ${recText(b.moneyline)}` : ""].filter(Boolean).join(" · ");
+  return h("section", { class: "rec-panel" }, h("h3", {}, league ? `Our record: ${league.toUpperCase()}` : "Our record on these calls"), h("div", { class: "rec-tiles" }, tile("Spread", b.spread), tile("Over/Under", b.total)), h("p", { class: "note" }, `A call has to win ${pct(BREAK_EVEN, 1)} to pay at -110. Every lean is saved before the game and graded at its own line.${extra ? ` Priced differently, so kept apart: ${extra}.` : ""}`));
+}
+
+/** Leans and finished games for the record panel. Empty if either is missing. */
+async function recordInputs(source: LinesSource, leagues: string[]): Promise<{ logged: Record<string, LoggedLean>; finals: Map<string, LineGame> }> {
+  const logged = (await source.leans?.().catch(() => null)) ?? {};
+  const finals = new Map<string, LineGame>();
+  await Promise.all(leagues.map(async (l) => {
+    for (const g of ((await source.tracked(l).catch(() => null)) ?? []).map(withMoneyline)) if (g.status === "post") finals.set(g.id, g);
+  }));
+  return { logged, finals };
+}
+
 /** Every game on the board in every league, each with its lean on the total and the spread. */
 export function renderBoard(box: HTMLElement, data: Record<string, { all: LineGame[]; tracked: LineGame[] }>): void {
   clear(box);
@@ -389,7 +416,8 @@ export async function renderLines(view: HTMLElement, _ledger?: unknown, source: 
         const m = merge(hist, tracked);
         data[l.id] = { all: m.all, tracked: m.trackedGames };
       }));
-      if (current === id) renderBoard(body, data);
+      const rec = await recordInputs(source, LEAGUES.map((l) => l.id));
+      if (current === id) { renderBoard(body, data); body.prepend(recordPanel(rec.logged, rec.finals)); }
       return;
     }
     if (id === RULES_TAB) {
@@ -414,7 +442,10 @@ export async function renderLines(view: HTMLElement, _ledger?: unknown, source: 
     const [hist, tracked] = await Promise.all([source.history(id).catch(() => null), source.tracked(id).catch(() => null)]);
     if (current !== id) return;
     const m = merge(hist, tracked);
+    const rec = await recordInputs(source, [id]);
+    if (current !== id) return;
     renderLeague(body, id, m.all, m.trackedGames);
+    body.prepend(recordPanel(rec.logged, rec.finals, id));
   };
   for (const [id, text] of [[BOARD_TAB, "All games"], [LINEMATE_TAB, "Linemate"], [LEANS_TAB, "Lean record"], [RULES_TAB, "Rules"], ...LEAGUES.map((l) => [l.id, l.label])] as Array<[string, string]>) chips.append(h("button", { type: "button", role: "tab", class: "chip", "data-tab": id, onclick: () => void show(id) }, text));
   view.append(h("p", { class: "note" }, "Every game with a spread and total, tracked to the final score, to find where the over and the favorite pay."), chips, body);

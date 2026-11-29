@@ -59,3 +59,37 @@ export function tallyLeans(logged: Record<string, LoggedLean>, finals: Map<strin
   return [...out.values()].sort((a, b) => order.indexOf(a.grade) - order.indexOf(b.grade) || a.kind.localeCompare(b.kind));
 }
 export const tallyRate = (t: Tally) => rate(t.wins, t.losses);
+
+export interface Rec { wins: number; losses: number; pushes: number }
+export interface RecordBoard {
+  /** Point spreads and totals are priced near -110, so they share one break-even. */
+  spread: Record<Grade, Rec>;
+  total: Record<Grade, Rec>;
+  /** Hockey puck line and moneyline leans carry other prices, so they are kept apart. */
+  puck: Rec;
+  moneyline: Rec;
+}
+
+const blank = (): Rec => ({ wins: 0, losses: 0, pushes: 0 });
+const tiers = (): Record<Grade, Rec> => ({ "sweet spot": blank(), lean: blank(), slight: blank() });
+const bump = (r: Rec, res: "win" | "loss" | "push") => { if (res === "win") r.wins++; else if (res === "loss") r.losses++; else r.pushes++; };
+
+/** Our record on every finished logged lean, spreads and totals by tier. Optionally one league. */
+export function recordBoard(logged: Record<string, LoggedLean>, finals: Map<string, LineGame>, league?: string): RecordBoard {
+  const out: RecordBoard = { spread: tiers(), total: tiers(), puck: blank(), moneyline: blank() };
+  for (const [id, l] of Object.entries(logged)) {
+    const f = finals.get(id);
+    if (!f || (league && l.league !== league)) continue;
+    for (const kind of ["total", "spread", "puck"] as const) {
+      const c = l.lean[kind];
+      const r = c && gradeLean(l, kind, f);
+      if (!c || !r) continue;
+      if (kind === "puck") bump(out.puck, r);
+      else if (kind === "spread" && (c as { note?: string }).note === "moneyline") bump(out.moneyline, r);
+      else bump(out[kind][c.grade], r);
+    }
+  }
+  return out;
+}
+
+export const sumRec = (r: Record<Grade, Rec>): Rec => Object.values(r).reduce((a, x) => ({ wins: a.wins + x.wins, losses: a.losses + x.losses, pushes: a.pushes + x.pushes }), blank());

@@ -355,3 +355,16 @@ html, body { max-width: 100%; overflow-x: hidden; -webkit-text-size-adjust: 100%
 .gp-row { display: flex; align-items: center; gap: 12px; padding: 12px; font-size: 16px; border-bottom: 1px solid rgba(0,0,0,.15); cursor: pointer; }
 .gp-row:last-child { border-bottom: 0; }
 .gp-row input { width: 22px; height: 22px; flex: none; accent-color: #6b3fe0; }
+
+/* Our record on spreads and over/unders */
+.rec-panel { margin: 6px 0 12px; }
+.rec-panel h3 { margin: 0 0 8px; }
+.rec-tiles { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+.rec-tile { display: flex; flex-direction: column; gap: 3px; border: 3px solid var(--text); border-radius: 14px; box-shadow: 4px 4px 0 var(--text); padding: 10px 12px; background: #fff; }
+.rec-tile.tone-win { background: #bfefc4; }
+.rec-tile.tone-even { background: #fbf1b0; }
+.rec-tile.tone-loss { background: #f6d3cc; }
+.rec-name { font-size: 12px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; }
+.rec-big { font-size: 34px; line-height: 1; }
+.rec-rec { font-size: 14px; font-weight: 700; }
+.rec-by { font-size: 12px; }
