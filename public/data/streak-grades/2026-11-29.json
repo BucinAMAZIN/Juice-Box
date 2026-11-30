@@ -1,6 +1,6 @@
 {
   "date": "2026-11-29",
-  "gradedAt": "2026-11-30T04:12:42.540Z",
+  "gradedAt": "2026-11-30T08:02:15.103Z",
   "grades": [
     {
       "pickId": "2026-11-29-s-nfl-401873087-d-vele-recYds-9.5",
@@ -2143,6 +2143,294 @@
       "actual": 4,
       "outcome": "win",
       "profitAtLimit": 0.18214936247723124
+    },
+    {
+      "pickId": "2026-11-29-s-nba-401910059-b-lopez-threes-0.5",
+      "actual": 1,
+      "outcome": "win",
+      "profitAtLimit": 0.33333333333333326
+    },
+    {
+      "pickId": "2026-11-29-s-nba-401910059-d-garland-threes-1.5",
+      "actual": 1,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-11-29-s-nba-401910060-d-sabonis-ra-15.5",
+      "actual": 22,
+      "outcome": "win",
+      "profitAtLimit": 0.5291005291005291
+    },
+    {
+      "pickId": "2026-11-29-s-nba-401910060-d-hunter-assists-1.5",
+      "actual": 1,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-11-29-s-nba-401910060-d-sabonis-ra-14.5",
+      "actual": 22,
+      "outcome": "win",
+      "profitAtLimit": 0.3508771929824561
+    },
+    {
+      "pickId": "2026-11-29-s-nba-401910060-t-lyles-rebounds-2.5",
+      "actual": 6,
+      "outcome": "win",
+      "profitAtLimit": 0.2666666666666666
+    },
+    {
+      "pickId": "2026-11-29-s-nba-401910060-d-sabonis-rebounds-9.5",
+      "actual": 19,
+      "outcome": "win",
+      "profitAtLimit": 0.23474178403755874
+    },
+    {
+      "pickId": "2026-11-29-s-nba-401910059-r-hachimura-pra-24.5",
+      "actual": 28,
+      "outcome": "win",
+      "profitAtLimit": 1.85
+    },
+    {
+      "pickId": "2026-11-29-s-nba-401910059-r-hachimura-pr-20.5",
+      "actual": 26,
+      "outcome": "win",
+      "profitAtLimit": 1.35
+    },
+    {
+      "pickId": "2026-11-29-s-nba-401910059-r-hachimura-pra-22.5",
+      "actual": 28,
+      "outcome": "win",
+      "profitAtLimit": 1.25
+    },
+    {
+      "pickId": "2026-11-29-s-nba-401910059-r-hachimura-pr-19.5",
+      "actual": 26,
+      "outcome": "win",
+      "profitAtLimit": 1.15
+    },
+    {
+      "pickId": "2026-11-29-s-nba-401910059-r-hachimura-points-12.5",
+      "actual": 19,
+      "outcome": "win",
+      "profitAtLimit": 0.9090909090909092
+    },
+    {
+      "pickId": "2026-11-29-s-nba-401910059-r-hachimura-points-13.5",
+      "actual": 19,
+      "outcome": "win",
+      "profitAtLimit": 0.9090909090909092
+    },
+    {
+      "pickId": "2026-11-29-s-nba-401910059-r-hachimura-pra-21.5",
+      "actual": 28,
+      "outcome": "win",
+      "profitAtLimit": 0.8695652173913042
+    },
+    {
+      "pickId": "2026-11-29-s-nba-401910059-r-hachimura-pr-18.5",
+      "actual": 26,
+      "outcome": "win",
+      "profitAtLimit": 0.8333333333333335
+    },
+    {
+      "pickId": "2026-11-29-s-nba-401910059-r-hachimura-pra-20.5",
+      "actual": 28,
+      "outcome": "win",
+      "profitAtLimit": 0.819672131147541
+    },
+    {
+      "pickId": "2026-11-29-s-nba-401910059-r-hachimura-pra-22",
+      "actual": 28,
+      "outcome": "win",
+      "profitAtLimit": 0.7299270072992701
+    },
+    {
+      "pickId": "2026-11-29-s-nba-401910059-r-hachimura-pr-17.5",
+      "actual": 26,
+      "outcome": "win",
+      "profitAtLimit": 0.6896551724137931
+    },
+    {
+      "pickId": "2026-11-29-s-nba-401910059-r-hachimura-points-11.5",
+      "actual": 19,
+      "outcome": "win",
+      "profitAtLimit": 0.5714285714285714
+    },
+    {
+      "pickId": "2026-11-29-s-nba-401910059-r-hachimura-pra-19.5",
+      "actual": 28,
+      "outcome": "win",
+      "profitAtLimit": 0.5291005291005291
+    },
+    {
+      "pickId": "2026-11-29-s-nba-401910059-r-hachimura-pra-18.5",
+      "actual": 28,
+      "outcome": "win",
+      "profitAtLimit": 0.5208333333333335
+    },
+    {
+      "pickId": "2026-11-29-s-nba-401910059-r-hachimura-pr-16.5",
+      "actual": 26,
+      "outcome": "win",
+      "profitAtLimit": 0.4878048780487805
+    },
+    {
+      "pickId": "2026-11-29-s-nba-401910059-r-hachimura-pr-15.5",
+      "actual": 26,
+      "outcome": "win",
+      "profitAtLimit": 0.3999999999999999
+    },
+    {
+      "pickId": "2026-11-29-s-nba-401910059-r-hachimura-points-10.5",
+      "actual": 19,
+      "outcome": "win",
+      "profitAtLimit": 0.36363636363636376
+    },
+    {
+      "pickId": "2026-11-29-s-nba-401910059-r-hachimura-pr-14.5",
+      "actual": 26,
+      "outcome": "win",
+      "profitAtLimit": 0.3496503496503496
+    },
+    {
+      "pickId": "2026-11-29-s-nba-401910059-r-hachimura-points-9.5",
+      "actual": 19,
+      "outcome": "win",
+      "profitAtLimit": 0.33333333333333326
+    },
+    {
+      "pickId": "2026-11-29-s-nba-401910059-y-lendeborg-ra-8.5",
+      "actual": 14,
+      "outcome": "win",
+      "profitAtLimit": 0.3003003003003002
+    },
+    {
+      "pickId": "2026-11-29-s-nfl-401873086-q-judkins-receptions-0.5",
+      "actual": 2,
+      "outcome": "win",
+      "profitAtLimit": 0.3246753246753247
+    },
+    {
+      "pickId": "2026-11-29-s-nfl-401873086-a-jeanty-receptions-2.5",
+      "actual": 3,
+      "outcome": "win",
+      "profitAtLimit": 0.40816326530612246
+    },
+    {
+      "pickId": "2026-11-29-s-nfl-401873086-j-nailor-receptions-0.5",
+      "actual": 0,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-11-29-s-nba-401910059-c-bassey-points-9.5",
+      "actual": 17,
+      "outcome": "win",
+      "profitAtLimit": 0.5882352941176472
+    },
+    {
+      "pickId": "2026-11-29-s-nba-401910059-c-bassey-pr-16.5",
+      "actual": 29,
+      "outcome": "win",
+      "profitAtLimit": 0.5882352941176472
+    },
+    {
+      "pickId": "2026-11-29-s-nba-401910059-c-bassey-pra-17.5",
+      "actual": 29,
+      "outcome": "win",
+      "profitAtLimit": 0.5405405405405406
+    },
+    {
+      "pickId": "2026-11-29-s-nba-401910059-c-bassey-points-8.5",
+      "actual": 17,
+      "outcome": "win",
+      "profitAtLimit": 0.4878048780487805
+    },
+    {
+      "pickId": "2026-11-29-s-nba-401910060-k-murray-pr-15.5",
+      "actual": 4,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-11-29-s-nba-401910060-k-murray-points-11.5",
+      "actual": 2,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-11-29-s-nba-401910059-c-bassey-pr-15.5",
+      "actual": 29,
+      "outcome": "win",
+      "profitAtLimit": 0.3597122302158273
+    },
+    {
+      "pickId": "2026-11-29-s-nba-401910059-c-bassey-pr-14.5",
+      "actual": 29,
+      "outcome": "win",
+      "profitAtLimit": 0.3571428571428572
+    },
+    {
+      "pickId": "2026-11-29-s-nba-401910060-d-sabonis-pra-27.5",
+      "actual": 36,
+      "outcome": "win",
+      "profitAtLimit": 0.3571428571428572
+    },
+    {
+      "pickId": "2026-11-29-s-nba-401910059-c-bassey-points-7.5",
+      "actual": 17,
+      "outcome": "win",
+      "profitAtLimit": 0.3389830508474576
+    },
+    {
+      "pickId": "2026-11-29-s-nba-401910059-c-bassey-pra-15.5",
+      "actual": 29,
+      "outcome": "win",
+      "profitAtLimit": 0.33333333333333326
+    },
+    {
+      "pickId": "2026-11-29-s-nba-401910060-k-murray-points-10.5",
+      "actual": 2,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-11-29-s-nba-401910060-r-gobert-points-6.5",
+      "actual": 15,
+      "outcome": "win",
+      "profitAtLimit": 0.3003003003003002
+    },
+    {
+      "pickId": "2026-11-29-s-nba-401910059-c-bassey-ra-6.5",
+      "actual": 12,
+      "outcome": "win",
+      "profitAtLimit": 0.2857142857142856
+    },
+    {
+      "pickId": "2026-11-29-s-nba-401910060-k-murray-pr-14.5",
+      "actual": 4,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-11-29-s-nba-401910060-k-murray-points-9.5",
+      "actual": 2,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-11-29-s-nba-401910060-k-murray-pr-13.5",
+      "actual": 4,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-11-29-s-nba-401910060-j-mcdaniels-pr-20.5",
+      "actual": 9,
+      "outcome": "loss",
+      "profitAtLimit": -1
     }
   ]
 }
