@@ -12883,7 +12883,11 @@
       },
       "avg": 12.2,
       "teamName": "Warriors",
-      "note": "Over 7.5 in 5 straight games."
+      "note": "Over 7.5 in 5 straight games.",
+      "h2h": {
+        "games": 3,
+        "hits": 1
+      }
     },
     {
       "id": "2026-11-29-s-nba-401910053-j-nurkic-ra-10.5",
@@ -13585,6 +13589,35 @@
       "sid": "7944277948111126953",
       "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/7944277948111126953",
       "note": "Over 0.5 in 5 straight games."
+    },
+    {
+      "id": "2026-11-29-s-nba-401910060-j-mcdaniels-pr-20.5",
+      "createdAt": "2026-11-30T00:47:19.042Z",
+      "gameStart": "2026-11-30T02:00Z",
+      "gameId": 401910060,
+      "sport": "nba",
+      "kind": "streak",
+      "player": "Jaden McDaniels",
+      "team": "MIN",
+      "opponent": "SAC",
+      "market": "pr",
+      "line": 20.5,
+      "side": "over",
+      "modelProb": 0.8,
+      "limitOdds": -400,
+      "mean": 20.5,
+      "price": -400,
+      "book": "Onyxodds",
+      "streak": 6,
+      "home": false,
+      "alt": true,
+      "split": {
+        "games": 4,
+        "hits": 4
+      },
+      "avg": 30.83,
+      "teamName": "Timberwolves",
+      "note": "Over 20.5 in 6 straight games."
     }
   ],
   "tickets": [],
