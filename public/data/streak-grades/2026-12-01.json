@@ -1,6 +1,6 @@
 {
   "date": "2026-12-01",
-  "gradedAt": "2026-12-02T06:49:16.194Z",
+  "gradedAt": "2026-12-02T08:09:44.933Z",
   "grades": [
     {
       "pickId": "2026-12-01-s-nba-401910073-b-lopez-threes-0.5",
@@ -1051,6 +1051,48 @@
       "actual": 5,
       "outcome": "win",
       "profitAtLimit": 0.25
+    },
+    {
+      "pickId": "2026-12-01-s-nba-401910074-t-lyles-assists-0.5",
+      "actual": 3,
+      "outcome": "win",
+      "profitAtLimit": 0.28011204481792706
+    },
+    {
+      "pickId": "2026-12-01-s-nba-401910074-t-camara-rebounds-3.5",
+      "actual": 4,
+      "outcome": "win",
+      "profitAtLimit": 0.44052863436123335
+    },
+    {
+      "pickId": "2026-12-01-s-nba-401910074-d-clingan-assists-1.5",
+      "actual": 3,
+      "outcome": "win",
+      "profitAtLimit": 0.3496503496503496
+    },
+    {
+      "pickId": "2026-12-01-s-nba-401910074-t-camara-ra-4.5",
+      "actual": 4,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-01-s-nba-401910074-r-gobert-points-6.5",
+      "actual": 13,
+      "outcome": "win",
+      "profitAtLimit": 0.33003300330033003
+    },
+    {
+      "pickId": "2026-12-01-s-nba-401910074-a-dosunmu-points-15.5",
+      "actual": 6,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-01-s-nba-401910074-a-dosunmu-points-14.5",
+      "actual": 6,
+      "outcome": "loss",
+      "profitAtLimit": -1
     }
   ]
 }
