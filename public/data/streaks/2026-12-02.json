@@ -533,7 +533,11 @@
       },
       "avg": 27.13,
       "teamName": "Kings",
-      "note": "Over 12.5 in 15 straight games."
+      "note": "Over 12.5 in 15 straight games.",
+      "h2h": {
+        "games": 4,
+        "hits": 1
+      }
     },
     {
       "id": "2026-12-02-s-nba-401910083-m-raynaud-pr-11.5",
@@ -1160,7 +1164,11 @@
       },
       "avg": 29.07,
       "teamName": "Hornets",
-      "note": "Over 20.5 in 14 straight games."
+      "note": "Over 20.5 in 14 straight games.",
+      "h2h": {
+        "games": 5,
+        "hits": 2
+      }
     },
     {
       "id": "2026-12-02-s-nba-401910078-n-reid-points-11.5",
@@ -1189,7 +1197,11 @@
       },
       "avg": 18.5,
       "teamName": "Hornets",
-      "note": "Over 11.5 in 14 straight games."
+      "note": "Over 11.5 in 14 straight games.",
+      "h2h": {
+        "games": 5,
+        "hits": 2
+      }
     },
     {
       "id": "2026-12-02-s-nba-401910078-n-reid-pr-17.5",
@@ -2676,7 +2688,11 @@
       },
       "avg": 28.09,
       "teamName": "Hornets",
-      "note": "Over 19.5 in 11 straight games."
+      "note": "Over 19.5 in 11 straight games.",
+      "h2h": {
+        "games": 5,
+        "hits": 2
+      }
     },
     {
       "id": "2026-12-02-s-nba-401910078-n-reid-pra-21.5",
@@ -3623,7 +3639,11 @@
       },
       "avg": 31.11,
       "teamName": "Hornets",
-      "note": "Over 23.5 in 9 straight games."
+      "note": "Over 23.5 in 9 straight games.",
+      "h2h": {
+        "games": 5,
+        "hits": 1
+      }
     },
     {
       "id": "2026-12-02-s-nba-401910082-s-gilgeousalexander-points-28.5",
@@ -3710,7 +3730,11 @@
       },
       "avg": 31.11,
       "teamName": "Hornets",
-      "note": "Over 22.5 in 9 straight games."
+      "note": "Over 22.5 in 9 straight games.",
+      "h2h": {
+        "games": 5,
+        "hits": 1
+      }
     },
     {
       "id": "2026-12-02-s-nba-401910077-c-braun-points-9.5",
@@ -3869,7 +3893,11 @@
       },
       "avg": 24,
       "teamName": "Celtics",
-      "note": "Over 15.5 in 9 straight games."
+      "note": "Over 15.5 in 9 straight games.",
+      "h2h": {
+        "games": 8,
+        "hits": 3
+      }
     },
     {
       "id": "2026-12-02-s-nba-401910082-s-gilgeousalexander-points-27.5",
@@ -4527,7 +4555,11 @@
       },
       "avg": 24,
       "teamName": "Celtics",
-      "note": "Over 13.5 in 9 straight games."
+      "note": "Over 13.5 in 9 straight games.",
+      "h2h": {
+        "games": 8,
+        "hits": 3
+      }
     },
     {
       "id": "2026-12-02-s-nba-401910081-q-grimes-points-5.5",
@@ -4888,7 +4920,11 @@
       "teamName": "Clippers",
       "sid": "1967384265438134685",
       "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/1967384265438134685",
-      "note": "Over 13.5 in 8 straight games."
+      "note": "Over 13.5 in 8 straight games.",
+      "h2h": {
+        "games": 13,
+        "hits": 5
+      }
     },
     {
       "id": "2026-12-02-s-nba-401910084-r-hachimura-pr-18.5",
@@ -5157,7 +5193,11 @@
       },
       "avg": 28.38,
       "teamName": "Hornets",
-      "note": "Over 21.5 in 8 straight games."
+      "note": "Over 21.5 in 8 straight games.",
+      "h2h": {
+        "games": 9,
+        "hits": 2
+      }
     },
     {
       "id": "2026-12-02-s-nba-401910080-k-kuzma-points-10.5",
@@ -6674,6 +6714,340 @@
       "sid": "2592683329235059104",
       "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/2592683329235059104",
       "note": "Over 1.5 in 5 straight games."
+    },
+    {
+      "id": "2026-12-02-s-nba-401910081-w-kessler-pra-21.5",
+      "createdAt": "2026-12-02T15:18:55.280Z",
+      "gameStart": "2026-12-03T01:00Z",
+      "gameId": 401910081,
+      "sport": "nba",
+      "kind": "streak",
+      "player": "Walker Kessler",
+      "team": "LAL",
+      "opponent": "NOP",
+      "market": "pra",
+      "line": 21.5,
+      "side": "over",
+      "modelProb": 0.7727272727272727,
+      "limitOdds": -340,
+      "mean": 21.5,
+      "price": -340,
+      "book": "Fanatics",
+      "streak": 15,
+      "home": false,
+      "alt": true,
+      "h2h": {
+        "games": 1,
+        "hits": 1
+      },
+      "split": {
+        "games": 9,
+        "hits": 9
+      },
+      "avg": 27.27,
+      "teamName": "Lakers",
+      "note": "Over 21.5 in 15 straight games."
+    },
+    {
+      "id": "2026-12-02-s-nba-401910085-n-alexanderwalker-points-15.5",
+      "createdAt": "2026-12-02T15:18:55.280Z",
+      "gameStart": "2026-12-03T01:00Z",
+      "gameId": 401910085,
+      "sport": "nba",
+      "kind": "streak",
+      "player": "Nickeil Alexander-Walker",
+      "team": "ATL",
+      "opponent": "IND",
+      "market": "points",
+      "line": 15.5,
+      "side": "over",
+      "modelProb": 0.7695852534562212,
+      "limitOdds": -334,
+      "mean": 15.5,
+      "price": -334,
+      "book": "Unibet",
+      "streak": 13,
+      "home": true,
+      "alt": true,
+      "h2h": {
+        "games": 4,
+        "hits": 4
+      },
+      "split": {
+        "games": 8,
+        "hits": 8
+      },
+      "avg": 21.92,
+      "teamName": "Hawks",
+      "note": "Over 15.5 in 13 straight games."
+    },
+    {
+      "id": "2026-12-02-s-nba-401910085-n-alexanderwalker-points-14.5",
+      "createdAt": "2026-12-02T15:18:55.280Z",
+      "gameStart": "2026-12-03T01:00Z",
+      "gameId": 401910085,
+      "sport": "nba",
+      "kind": "streak",
+      "player": "Nickeil Alexander-Walker",
+      "team": "ATL",
+      "opponent": "IND",
+      "market": "points",
+      "line": 14.5,
+      "side": "over",
+      "modelProb": 0.8181818181818181,
+      "limitOdds": -450,
+      "mean": 14.5,
+      "price": -450,
+      "book": "Hard Rock",
+      "streak": 13,
+      "home": true,
+      "alt": true,
+      "h2h": {
+        "games": 4,
+        "hits": 4
+      },
+      "split": {
+        "games": 8,
+        "hits": 8
+      },
+      "avg": 21.92,
+      "teamName": "Hawks",
+      "sid": "4023568730622656929",
+      "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/4023568730622656929",
+      "note": "Over 14.5 in 13 straight games."
+    },
+    {
+      "id": "2026-12-02-s-nba-401910080-k-kuzma-threes-0.5",
+      "createdAt": "2026-12-02T15:18:55.280Z",
+      "gameStart": "2026-12-03T01:00Z",
+      "gameId": 401910080,
+      "sport": "nba",
+      "kind": "streak",
+      "player": "Kyle Kuzma",
+      "team": "MIL",
+      "opponent": "NYK",
+      "market": "threes",
+      "line": 0.5,
+      "side": "over",
+      "modelProb": 0.8181818181818181,
+      "limitOdds": -450,
+      "mean": 0.5,
+      "price": -450,
+      "book": "Hard Rock",
+      "streak": 13,
+      "home": true,
+      "alt": true,
+      "h2h": {
+        "games": 5,
+        "hits": 4
+      },
+      "split": {
+        "games": 7,
+        "hits": 7
+      },
+      "avg": 2.15,
+      "teamName": "Bucks",
+      "sid": "7176255166052696461",
+      "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/7176255166052696461",
+      "note": "Over 0.5 in 13 straight games."
+    },
+    {
+      "id": "2026-12-02-s-nba-401910081-j-laravia-pra-8.5",
+      "createdAt": "2026-12-02T15:18:55.280Z",
+      "gameStart": "2026-12-03T01:00Z",
+      "gameId": 401910081,
+      "sport": "nba",
+      "kind": "streak",
+      "player": "Jake LaRavia",
+      "team": "LAL",
+      "opponent": "NOP",
+      "market": "pra",
+      "line": 8.5,
+      "side": "over",
+      "modelProb": 0.7894736842105263,
+      "limitOdds": -375,
+      "mean": 8.5,
+      "price": -375,
+      "book": "Onyxodds",
+      "streak": 10,
+      "home": false,
+      "alt": true,
+      "h2h": {
+        "games": 4,
+        "hits": 4
+      },
+      "split": {
+        "games": 6,
+        "hits": 6
+      },
+      "avg": 14.1,
+      "teamName": "Lakers",
+      "note": "Over 8.5 in 10 straight games."
+    },
+    {
+      "id": "2026-12-02-s-nba-401910082-s-gilgeousalexander-pa-36.5",
+      "createdAt": "2026-12-02T15:18:55.280Z",
+      "gameStart": "2026-12-03T01:00Z",
+      "gameId": 401910082,
+      "sport": "nba",
+      "kind": "streak",
+      "player": "Shai Gilgeous-Alexander",
+      "team": "OKC",
+      "opponent": "BKN",
+      "market": "pa",
+      "line": 36.5,
+      "side": "over",
+      "modelProb": 0.5780590717299579,
+      "limitOdds": -137,
+      "mean": 36.5,
+      "price": -137,
+      "book": "Sleeper",
+      "streak": 8,
+      "home": true,
+      "alt": false,
+      "h2h": {
+        "games": 4,
+        "hits": 2
+      },
+      "split": {
+        "games": 5,
+        "hits": 5
+      },
+      "avg": 40.88,
+      "teamName": "Thunder",
+      "note": "Over 36.5 in 8 straight games."
+    },
+    {
+      "id": "2026-12-02-s-nba-401910080-k-kuzma-pra-14.5",
+      "createdAt": "2026-12-02T15:18:55.280Z",
+      "gameStart": "2026-12-03T01:00Z",
+      "gameId": 401910080,
+      "sport": "nba",
+      "kind": "streak",
+      "player": "Kyle Kuzma",
+      "team": "MIL",
+      "opponent": "NYK",
+      "market": "pra",
+      "line": 14.5,
+      "side": "over",
+      "modelProb": 0.7245179063360881,
+      "limitOdds": -263,
+      "mean": 14.5,
+      "price": -263,
+      "book": "Kalshi",
+      "streak": 8,
+      "home": true,
+      "alt": true,
+      "h2h": {
+        "games": 7,
+        "hits": 4
+      },
+      "split": {
+        "games": 7,
+        "hits": 6
+      },
+      "avg": 22.75,
+      "teamName": "Bucks",
+      "note": "Over 14.5 in 8 straight games."
+    },
+    {
+      "id": "2026-12-02-s-nba-401910080-k-kuzma-pr-12.5",
+      "createdAt": "2026-12-02T15:18:55.280Z",
+      "gameStart": "2026-12-03T01:00Z",
+      "gameId": 401910080,
+      "sport": "nba",
+      "kind": "streak",
+      "player": "Kyle Kuzma",
+      "team": "MIL",
+      "opponent": "NYK",
+      "market": "pr",
+      "line": 12.5,
+      "side": "over",
+      "modelProb": 0.8,
+      "limitOdds": -400,
+      "mean": 12.5,
+      "price": -400,
+      "book": "Fanatics",
+      "streak": 8,
+      "home": true,
+      "alt": true,
+      "h2h": {
+        "games": 7,
+        "hits": 4
+      },
+      "split": {
+        "games": 7,
+        "hits": 6
+      },
+      "avg": 20.75,
+      "teamName": "Bucks",
+      "note": "Over 12.5 in 8 straight games."
+    },
+    {
+      "id": "2026-12-02-s-nba-401910078-n-queta-pr-15.5",
+      "createdAt": "2026-12-02T15:18:55.280Z",
+      "gameStart": "2026-12-03T00:30Z",
+      "gameId": 401910078,
+      "sport": "nba",
+      "kind": "streak",
+      "player": "Neemias Queta",
+      "team": "BOS",
+      "opponent": "CHA",
+      "market": "pr",
+      "line": 15.5,
+      "side": "over",
+      "modelProb": 0.5454545454545454,
+      "limitOdds": -120,
+      "mean": 15.5,
+      "price": -120,
+      "book": "Fanatics",
+      "streak": 7,
+      "home": true,
+      "alt": false,
+      "h2h": {
+        "games": 8,
+        "hits": 3
+      },
+      "split": {
+        "games": 4,
+        "hits": 3
+      },
+      "avg": 22.57,
+      "teamName": "Celtics",
+      "note": "Over 15.5 in 7 straight games."
+    },
+    {
+      "id": "2026-12-02-s-nba-401910078-m-diabate-ra-10.5",
+      "createdAt": "2026-12-02T15:18:55.280Z",
+      "gameStart": "2026-12-03T00:30Z",
+      "gameId": 401910078,
+      "sport": "nba",
+      "kind": "streak",
+      "player": "Moussa Diabate",
+      "team": "CHA",
+      "opponent": "BOS",
+      "market": "ra",
+      "line": 10.5,
+      "side": "over",
+      "modelProb": 0.5454545454545454,
+      "limitOdds": -120,
+      "mean": 10.5,
+      "price": -120,
+      "book": "888sport",
+      "streak": 7,
+      "home": false,
+      "alt": false,
+      "h2h": {
+        "games": 6,
+        "hits": 1
+      },
+      "split": {
+        "games": 4,
+        "hits": 4
+      },
+      "avg": 15.14,
+      "teamName": "Hornets",
+      "note": "Over 10.5 in 7 straight games."
     }
   ],
   "tickets": [],
