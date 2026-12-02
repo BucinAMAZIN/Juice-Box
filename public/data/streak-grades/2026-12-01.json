@@ -1,6 +1,6 @@
 {
   "date": "2026-12-01",
-  "gradedAt": "2026-12-02T05:48:46.398Z",
+  "gradedAt": "2026-12-02T06:49:16.194Z",
   "grades": [
     {
       "pickId": "2026-12-01-s-nba-401910073-b-lopez-threes-0.5",
@@ -937,6 +937,120 @@
       "actual": 0,
       "outcome": "loss",
       "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-01-s-nba-401910075-j-nurkic-pra-20.5",
+      "actual": 25,
+      "outcome": "win",
+      "profitAtLimit": 0.5
+    },
+    {
+      "pickId": "2026-12-01-s-nba-401910075-j-nurkic-pra-19.5",
+      "actual": 25,
+      "outcome": "win",
+      "profitAtLimit": 0.3802281368821292
+    },
+    {
+      "pickId": "2026-12-01-s-nba-401910075-y-lendeborg-ra-8.5",
+      "actual": 11,
+      "outcome": "win",
+      "profitAtLimit": 0.2702702702702702
+    },
+    {
+      "pickId": "2026-12-01-s-nba-401910075-c-bassey-points-9.5",
+      "actual": 7,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-01-s-nba-401910075-c-bassey-pr-16.5",
+      "actual": 13,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-01-s-nba-401910075-j-nurkic-ra-11.5",
+      "actual": 16,
+      "outcome": "win",
+      "profitAtLimit": 0.37037037037037024
+    },
+    {
+      "pickId": "2026-12-01-s-nba-401910075-c-bassey-points-8.5",
+      "actual": 7,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-01-s-nba-401910075-c-bassey-pr-14.5",
+      "actual": 13,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-01-s-nba-401910075-c-bassey-points-7.5",
+      "actual": 7,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-01-s-nba-401910075-y-lendeborg-rebounds-6.5",
+      "actual": 8,
+      "outcome": "win",
+      "profitAtLimit": 0.8
+    },
+    {
+      "pickId": "2026-12-01-s-nba-401910075-y-lendeborg-rebounds-5.5",
+      "actual": 8,
+      "outcome": "win",
+      "profitAtLimit": 0.4761904761904763
+    },
+    {
+      "pickId": "2026-12-01-s-nba-401910075-k-george-rebounds-2.5",
+      "actual": 4,
+      "outcome": "win",
+      "profitAtLimit": 0.33003300330033003
+    },
+    {
+      "pickId": "2026-12-01-s-nhl-2026020443-b-coleman-sog-1.5",
+      "actual": 3,
+      "outcome": "win",
+      "profitAtLimit": 0.5263157894736841
+    },
+    {
+      "pickId": "2026-12-01-s-nhl-2026020444-j-eichel-points-0.5",
+      "actual": 0,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-01-s-nhl-2026020443-j-erikssonek-sog-1.5",
+      "actual": 3,
+      "outcome": "win",
+      "profitAtLimit": 0.1901140684410647
+    },
+    {
+      "pickId": "2026-12-01-s-nhl-2026020443-j-erikssonek-sog-2.5",
+      "actual": 3,
+      "outcome": "win",
+      "profitAtLimit": 0.5714285714285714
+    },
+    {
+      "pickId": "2026-12-01-s-nba-401910075-j-nurkic-ra-12.5",
+      "actual": 16,
+      "outcome": "win",
+      "profitAtLimit": 0.25
+    },
+    {
+      "pickId": "2026-12-01-s-nba-401910075-d-melton-assists-2.5",
+      "actual": 3,
+      "outcome": "win",
+      "profitAtLimit": 0.2666666666666666
+    },
+    {
+      "pickId": "2026-12-01-s-nba-401910075-d-peterson-rebounds-2.5",
+      "actual": 5,
+      "outcome": "win",
+      "profitAtLimit": 0.25
     }
   ]
 }
