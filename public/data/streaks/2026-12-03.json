@@ -4110,7 +4110,11 @@
       "teamName": "Mammoth",
       "sid": "5966989811387597229",
       "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/5966989811387597229",
-      "note": "Over 1.5 in 6 straight games."
+      "note": "Over 1.5 in 6 straight games.",
+      "h2h": {
+        "games": 4,
+        "hits": 1
+      }
     },
     {
       "id": "2026-12-03-s-nhl-2026020449-d-hamilton-sog-1.5",
@@ -4978,6 +4982,212 @@
       "sid": "2342772064498352521",
       "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/2342772064498352521",
       "note": "Over 1.5 in 5 straight games."
+    },
+    {
+      "id": "2026-12-03-s-nba-401910087-j-smith-pra-19.5",
+      "createdAt": "2026-12-03T19:58:41.548Z",
+      "gameStart": "2026-12-04T01:00Z",
+      "gameId": 401910087,
+      "sport": "nba",
+      "kind": "streak",
+      "player": "Jalen Smith",
+      "team": "CHI",
+      "opponent": "CLE",
+      "market": "pra",
+      "line": 19.5,
+      "side": "over",
+      "modelProb": 0.7925311203319503,
+      "limitOdds": -382,
+      "mean": 19.5,
+      "price": -382,
+      "book": "Kalshi",
+      "streak": 9,
+      "home": true,
+      "alt": true,
+      "h2h": {
+        "games": 8,
+        "hits": 5
+      },
+      "split": {
+        "games": 8,
+        "hits": 8
+      },
+      "avg": 27.56,
+      "teamName": "Bulls",
+      "note": "Over 19.5 in 9 straight games."
+    },
+    {
+      "id": "2026-12-03-s-nba-401910087-m-buzelis-rebounds-3.5",
+      "createdAt": "2026-12-03T19:58:41.548Z",
+      "gameStart": "2026-12-04T01:00Z",
+      "gameId": 401910087,
+      "sport": "nba",
+      "kind": "streak",
+      "player": "Matas Buzelis",
+      "team": "CHI",
+      "opponent": "CLE",
+      "market": "rebounds",
+      "line": 3.5,
+      "side": "over",
+      "modelProb": 0.7777777777777779,
+      "limitOdds": -350,
+      "mean": 3.5,
+      "price": -350,
+      "book": "Hard Rock",
+      "streak": 7,
+      "home": true,
+      "alt": true,
+      "h2h": {
+        "games": 8,
+        "hits": 6
+      },
+      "split": {
+        "games": 6,
+        "hits": 6
+      },
+      "avg": 5.43,
+      "teamName": "Bulls",
+      "sid": "6838944279296082315",
+      "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/6838944279296082315",
+      "note": "Over 3.5 in 7 straight games."
+    },
+    {
+      "id": "2026-12-03-s-nba-401910086-g-antetokounmpo-pra-39.5",
+      "createdAt": "2026-12-03T19:58:41.548Z",
+      "gameStart": "2026-12-04T00:30Z",
+      "gameId": 401910086,
+      "sport": "nba",
+      "kind": "streak",
+      "player": "Giannis Antetokounmpo",
+      "team": "MIA",
+      "opponent": "WAS",
+      "market": "pra",
+      "line": 39.5,
+      "side": "over",
+      "modelProb": 0.7802197802197802,
+      "limitOdds": -355,
+      "mean": 39.5,
+      "price": -355,
+      "book": "Novig",
+      "streak": 5,
+      "home": true,
+      "alt": true,
+      "h2h": {
+        "games": 5,
+        "hits": 3
+      },
+      "split": {
+        "games": 10,
+        "hits": 9
+      },
+      "avg": 47.6,
+      "teamName": "Heat",
+      "note": "Over 39.5 in 5 straight games."
+    },
+    {
+      "id": "2026-12-03-s-nhl-2026020455-j-quinn-sog-1.5",
+      "createdAt": "2026-12-03T19:58:41.548Z",
+      "gameStart": "2026-12-04T01:00:00Z",
+      "gameId": 2026020455,
+      "sport": "nhl",
+      "kind": "streak",
+      "player": "Jack Quinn",
+      "team": "BUF",
+      "opponent": "CGY",
+      "market": "sog",
+      "line": 1.5,
+      "side": "over",
+      "modelProb": 0.7647058823529411,
+      "limitOdds": -325,
+      "mean": 1.5,
+      "price": -325,
+      "book": "Hard Rock",
+      "streak": 8,
+      "home": false,
+      "alt": true,
+      "h2h": {
+        "games": 4,
+        "hits": 2
+      },
+      "split": {
+        "games": 6,
+        "hits": 6
+      },
+      "avg": 3.75,
+      "teamName": "Sabres",
+      "sid": "7128500709420564895",
+      "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/7128500709420564895",
+      "note": "Over 1.5 in 8 straight games."
+    },
+    {
+      "id": "2026-12-03-s-nhl-2026020459-j-erikssonek-sog-1.5",
+      "createdAt": "2026-12-03T19:58:41.548Z",
+      "gameStart": "2026-12-04T03:00:00Z",
+      "gameId": 2026020459,
+      "sport": "nhl",
+      "kind": "streak",
+      "player": "Joel Eriksson Ek",
+      "team": "MIN",
+      "opponent": "LAK",
+      "market": "sog",
+      "line": 1.5,
+      "side": "over",
+      "modelProb": 0.8333333333333334,
+      "limitOdds": -500,
+      "mean": 1.5,
+      "price": -500,
+      "book": "Hard Rock",
+      "streak": 8,
+      "home": false,
+      "alt": true,
+      "h2h": {
+        "games": 4,
+        "hits": 3
+      },
+      "split": {
+        "games": 5,
+        "hits": 5
+      },
+      "avg": 3.75,
+      "teamName": "Wild",
+      "sid": "2959029437231923593",
+      "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/2959029437231923593",
+      "note": "Over 1.5 in 8 straight games."
+    },
+    {
+      "id": "2026-12-03-s-nhl-2026020455-m-frost-sog-0.5",
+      "createdAt": "2026-12-03T19:58:41.548Z",
+      "gameStart": "2026-12-04T01:00:00Z",
+      "gameId": 2026020455,
+      "sport": "nhl",
+      "kind": "streak",
+      "player": "Morgan Frost",
+      "team": "CGY",
+      "opponent": "BUF",
+      "market": "sog",
+      "line": 0.5,
+      "side": "over",
+      "modelProb": 0.8257839721254355,
+      "limitOdds": -474,
+      "mean": 0.5,
+      "price": -474,
+      "book": "Hard Rock",
+      "streak": 6,
+      "home": true,
+      "alt": true,
+      "h2h": {
+        "games": 2,
+        "hits": 1
+      },
+      "split": {
+        "games": 18,
+        "hits": 16
+      },
+      "avg": 1.5,
+      "teamName": "Flames",
+      "sid": "8069964137773531538",
+      "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/8069964137773531538",
+      "note": "Over 0.5 in 6 straight games."
     }
   ],
   "tickets": [],
