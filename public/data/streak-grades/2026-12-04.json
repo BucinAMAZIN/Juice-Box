@@ -1,6 +1,6 @@
 {
   "date": "2026-12-04",
-  "gradedAt": "2026-12-05T05:59:33.287Z",
+  "gradedAt": "2026-12-05T07:33:47.514Z",
   "grades": [
     {
       "pickId": "2026-12-04-s-nba-401909450-a-wiggins-pra-11.5",
@@ -667,6 +667,18 @@
       "actual": 14,
       "outcome": "win",
       "profitAtLimit": 0.25
+    },
+    {
+      "pickId": "2026-12-04-s-nhl-2026020463-i-moore-sog-1.5",
+      "actual": 0,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-04-s-nhl-2026020463-k-kakko-sog-0.5",
+      "actual": 0,
+      "outcome": "loss",
+      "profitAtLimit": -1
     }
   ]
 }
