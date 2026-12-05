@@ -937,7 +937,11 @@
       },
       "avg": 50,
       "teamName": "Spurs",
-      "note": "Over 40.5 in 7 straight games."
+      "note": "Over 40.5 in 7 straight games.",
+      "h2h": {
+        "games": 7,
+        "hits": 3
+      }
     },
     {
       "id": "2026-12-04-s-nba-401909451-v-wembanyama-pr-39.5",
@@ -3826,6 +3830,39 @@
       "sid": "118167531014979978",
       "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/118167531014979978",
       "note": "Over 0.5 in 5 straight games."
+    },
+    {
+      "id": "2026-12-04-s-nba-401909451-s-castle-points-11.5",
+      "createdAt": "2026-12-05T01:21:52.043Z",
+      "gameStart": "2026-12-05T02:30Z",
+      "gameId": 401909451,
+      "sport": "nba",
+      "kind": "streak",
+      "player": "Stephon Castle",
+      "team": "SAS",
+      "opponent": "DAL",
+      "market": "points",
+      "line": 11.5,
+      "side": "over",
+      "modelProb": 0.8,
+      "limitOdds": -400,
+      "mean": 11.5,
+      "price": -400,
+      "book": "Unibet",
+      "streak": 7,
+      "home": false,
+      "alt": true,
+      "h2h": {
+        "games": 5,
+        "hits": 5
+      },
+      "split": {
+        "games": 4,
+        "hits": 4
+      },
+      "avg": 22.57,
+      "teamName": "Spurs",
+      "note": "Over 11.5 in 7 straight games."
     }
   ],
   "tickets": [],
