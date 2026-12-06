@@ -373,5 +373,7 @@ html, body { max-width: 100%; overflow-x: hidden; -webkit-text-size-adjust: 100%
 .cb-was { font-size: 12px; text-decoration: line-through; opacity: .7; }
 
 /* Buy 3: bet the bought line at Hard Rock */
-.cb-bet { display: block; margin-top: 8px; text-align: center; font-size: 13px; }
+.cb-bet { display: flex; flex-direction: column; gap: 6px; margin-top: 8px; font-size: 13px; }
+.cb-bet .add { display: flex; align-items: center; gap: 6px; font-weight: 700; }
+.cb-bet .hr { margin-top: 0; text-align: center; }
 .cb-nobet { margin-top: 8px; font-size: 12px; opacity: .7; }

@@ -342,12 +342,14 @@ async function recordInputs(source: LinesSource, leagues: string[]): Promise<{ l
 
 const buyRecText = (r: { wins: number; losses: number; pushes: number }): string => `${r.wins}-${r.losses}${r.pushes ? `-${r.pushes}` : ""}`;
 
-/** The Hard Rock bet for a bought line: a link to that exact line, or a note when Hard Rock does not list it. Nothing when there is no Hard Rock data for the game. */
-function betLink(hg: HrGame | null, g: LineGame, kind: "spread" | "total", call: BuyPlan["spread"]): HTMLElement | null {
-  if (!call || !hg) return null;
-  const bet = betFor(hg, g, kind, call);
-  if (bet) return h("a", { class: "hr cb-bet", href: hardRockUrl([bet.sid]), target: "_blank", rel: "noopener" }, `Bet ${bet.text} ${odds(bet.american)} at Hard Rock`);
-  return h("div", { class: "cb-nobet" }, "Hard Rock does not list this exact line: check the Hard Rock app.");
+/** The Hard Rock bet for a bought line: a box to add it to the slip beside a link to that exact line, or a note saying why there is no bet. */
+function betLink(hg: HrGame | null, g: LineGame, kind: "spread" | "total", call: BuyPlan["spread"], slip: { chosen: Map<string, string>; refresh: () => void }): HTMLElement | null {
+  if (!call) return null;
+  const bet = hg ? betFor(hg, g, kind, call) : null;
+  if (!bet) return h("div", { class: "cb-nobet" }, g.status !== "pre" ? "Game has started: no Hard Rock bet." : hg ? "Hard Rock does not list this exact line: check the Hard Rock app." : "Hard Rock lines are not loaded for this game yet.");
+  const label = `${bet.text} (${odds(bet.american)})`;
+  const box = h("input", { type: "checkbox", checked: slip.chosen.has(bet.sid), onchange: () => { if (slip.chosen.has(bet.sid)) slip.chosen.delete(bet.sid); else slip.chosen.set(bet.sid, label); slip.refresh(); } });
+  return h("div", { class: "cb-bet" }, h("label", { class: "add" }, box, " Add to slip"), h("a", { class: "hr", href: hardRockUrl([bet.sid]), target: "_blank", rel: "noopener" }, `Bet ${label}`));
 }
 
 /** NFL games with the lean's spread and total moved 3 points toward the safer side, tracked and graded at the bought lines. */
@@ -369,12 +371,26 @@ export function renderBuy3(box: HTMLElement, all: LineGame[], tracked: LineGame[
   });
   const list = h("div", {});
   const targets: ScoreTarget[] = [];
+  const chosen = new Map<string, string>();
+  const bar = h("div", { class: "slipbar", hidden: "" });
+  const refresh = () => {
+    clear(bar);
+    bar.hidden = chosen.size === 0;
+    if (chosen.size === 0) return;
+    bar.append(
+      h("div", { class: "slip-title" }, `Your slip: ${chosen.size} ${chosen.size === 1 ? "bet" : "bets"}${chosen.size > 1 ? " (one ticket, all must win)" : ""}`),
+      h("ul", {}, ...[...chosen.values()].map((l) => h("li", {}, l))),
+      h("a", { class: "hr", href: hardRockUrl([...chosen.keys()]), target: "_blank", rel: "noopener" }, chosen.size > 1 ? `Send ${chosen.size}-leg ticket to Hard Rock` : "Send to Hard Rock"),
+      h("button", { type: "button", class: "clear", onclick: () => { chosen.clear(); list.querySelectorAll<HTMLInputElement>(".add input").forEach((i) => (i.checked = false)); refresh(); } }, "Clear"),
+    );
+  };
+  const slip = { chosen, refresh };
   const draw = () => {
     clear(list);
     targets.length = 0;
     for (const x of items.filter((y) => inPick("nfl", y.g))) {
       const hg = findHrGame(hr, x.g, "nfl");
-      const bets = { spread: betLink(hg, x.g, "spread", x.plan.spread), total: betLink(hg, x.g, "total", x.plan.total) };
+      const bets = { spread: betLink(hg, x.g, "spread", x.plan.spread, slip), total: betLink(hg, x.g, "total", x.plan.total, slip) };
       list.append(gameCard(x.game, x.lean, "nfl", "", { league: "nfl", targets, ml: false }, x.g, bets));
     }
   };
@@ -386,7 +402,7 @@ export function renderBuy3(box: HTMLElement, all: LineGame[], tracked: LineGame[
   if (items.length === 0) sec.append(h("p", { class: "empty" }, "No NFL games with a line on the board right now."));
   else sec.append(pickerFor(items.map((x) => ({ league: "nfl", g: x.g })), draw), list);
   draw();
-  box.append(sec);
+  box.append(bar, sec);
   watchScores(box, () => targets);
 }
 

@@ -35,10 +35,19 @@ describe("Hard Rock lines for Buy 3", () => {
   });
   it("puts a Hard Rock link on the Buy 3 card", () => {
     const g = game(), box = document.createElement("div");
+    document.body.append(box);
     const buys = { g1: { league: "nfl", date: "d", fav: "KC", dog: "LV", spread: 7.5, total: 45.5, buy: { spread: { side: "favorite" as const, to: 4.5, pct: 0.6, n: 100 }, total: { side: "under" as const, to: 48.5, pct: 0.6, n: 100 } } } };
     renderBuy3(box, [], [g], buys, new Map(), hr);
-    const links = [...box.querySelectorAll<HTMLAnchorElement>("a.cb-bet")];
-    expect(links.map((a) => a.textContent)).toEqual(["Bet KC -4.5 +140 at Hard Rock", "Bet Under 48.5 -140 at Hard Rock"]);
+    const links = [...box.querySelectorAll<HTMLAnchorElement>(".cb-bet a.hr")];
+    expect(links.map((a) => a.textContent)).toEqual(["Bet KC -4.5 (+140)", "Bet Under 48.5 (-140)"]);
     expect(links[0]!.href).toContain("betslip/2");
+    const boxes = [...box.querySelectorAll<HTMLInputElement>(".cb-bet input")];
+    boxes[0]!.click();
+    boxes[1]!.click();
+    const slip = box.querySelector<HTMLElement>(".slipbar")!;
+    expect(slip.hidden).toBe(false);
+    expect(slip.textContent).toContain("2-leg ticket");
+    expect(slip.querySelector<HTMLAnchorElement>("a.hr")!.href).toContain("betslip/2,8");
+    expect(box.querySelectorAll(".cb-nobet")).toHaveLength(0);
   });
 });
