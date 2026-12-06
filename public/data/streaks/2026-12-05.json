@@ -3842,6 +3842,68 @@
       "sid": "2818765342990533010",
       "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/2818765342990533010",
       "note": "Over 0.5 in 5 straight games."
+    },
+    {
+      "id": "2026-12-05-s-nba-401909453-k-murray-pra-9.5",
+      "createdAt": "2026-12-06T00:33:45.973Z",
+      "gameStart": "2026-12-06T03:00Z",
+      "gameId": 401909453,
+      "sport": "nba",
+      "kind": "streak",
+      "player": "Kris Murray",
+      "team": "MEM",
+      "opponent": "POR",
+      "market": "pra",
+      "line": 9.5,
+      "side": "over",
+      "modelProb": 0.7518610421836228,
+      "limitOdds": -303,
+      "mean": 9.5,
+      "price": -303,
+      "book": "Betano",
+      "streak": 6,
+      "home": false,
+      "alt": true,
+      "split": {
+        "games": 4,
+        "hits": 4
+      },
+      "avg": 14.67,
+      "teamName": "Grizzlies",
+      "note": "Over 9.5 in 6 straight games."
+    },
+    {
+      "id": "2026-12-05-s-nhl-2026020473-b-brink-sog-0.5",
+      "createdAt": "2026-12-06T00:33:45.973Z",
+      "gameStart": "2026-12-06T01:00:00Z",
+      "gameId": 2026020473,
+      "sport": "nhl",
+      "kind": "streak",
+      "player": "Bobby Brink",
+      "team": "MIN",
+      "opponent": "PHI",
+      "market": "sog",
+      "line": 0.5,
+      "side": "over",
+      "modelProb": 0.7727272727272727,
+      "limitOdds": -340,
+      "mean": 0.5,
+      "price": -340,
+      "book": "Onyxodds",
+      "streak": 6,
+      "home": true,
+      "alt": true,
+      "h2h": {
+        "games": 1,
+        "hits": 1
+      },
+      "split": {
+        "games": 6,
+        "hits": 6
+      },
+      "avg": 1.67,
+      "teamName": "Wild",
+      "note": "Over 0.5 in 6 straight games."
     }
   ],
   "tickets": [],
