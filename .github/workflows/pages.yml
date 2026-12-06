@@ -29,6 +29,7 @@ on:
           - backfill
           - lines-backfill
           - lines-extras
+          - probe
           - none
       league:
         description: "League for lines-backfill (nba, nfl, nhl, ncaaf, ncaab, mlb)"
@@ -122,6 +123,17 @@ jobs:
         if: steps.task.outputs.task == 'picks' || steps.task.outputs.task == 'grade'
         continue-on-error: true
         run: npm run hr-lines
+
+      - name: Probe Linemate feed
+        if: steps.task.outputs.task == 'probe'
+        run: |
+          npx tsx scripts/probe-linemate.ts
+          git config user.name "juice-box-bot"
+          git config user.email "juice-box-bot@users.noreply.github.com"
+          git checkout -q -b probe-output
+          git add -f probe
+          git commit -q -m "probe output"
+          git push -q -f origin probe-output
 
       - name: Opening totals and prices for line history
         if: steps.task.outputs.task == 'lines-extras'
