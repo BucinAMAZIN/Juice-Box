@@ -24,6 +24,12 @@ describe("Hard Rock lines for Buy 3", () => {
     expect(hr[0]!.spread.KC!.map((r) => r.line)).toEqual([-7.5, -4.5]);
     expect(hr[0]!.total.under.map((r) => r.sid)).toEqual(["7", "8"]);
   });
+  it("fills both total sides from one row", () => {
+    const both = { hardrock: { over: { current: { value: 44.5, odds: { american: -110 }, operatorData: { selectionId: "9" } } }, under: { current: { value: 44.5, odds: { american: -110 }, operatorData: { selectionId: "10" } } } } };
+    const g = buildHrGames([row("KC", "GAME_TOTAL", "over", both)])[0]!;
+    expect(g.total.under[0]!.sid).toBe("10");
+    expect(g.total.over[0]!.sid).toBe("9");
+  });
   it("finds the exact bought line for each side", () => {
     const g = game(), h = findHrGame(hr, g, "nfl");
     expect(h).not.toBeNull();

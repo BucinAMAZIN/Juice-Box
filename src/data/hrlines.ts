@@ -38,11 +38,10 @@ export function buildHrGames(rows: unknown[]): HrGame[] {
     if (!awayCode || !homeCode) continue;
     const g = games.get(raw.gameId) ?? { gameId: raw.gameId, start: raw.timestamp, away: normalizeTeam(awayCode), home: normalizeTeam(homeCode), spread: {}, total: { over: [], under: [] } };
     games.set(raw.gameId, g);
-    const rungs = hrRungs(raw.market.books, outcome as string);
-    if (rungs.length === 0) continue;
-    const merge = (into: HrRung[]) => [...new Map([...into, ...rungs].map((r) => [r.line, r])).values()].sort((x, y) => x.line - y.line);
-    if (name === "SPREAD") g.spread[team] = merge(g.spread[team] ?? []);
-    else g.total[outcome as "over" | "under"] = merge(g.total[outcome as "over" | "under"]);
+    const merge = (into: HrRung[], rungs: HrRung[]) => [...new Map([...into, ...rungs].map((r) => [r.line, r])).values()].sort((x, y) => x.line - y.line);
+    if (name === "SPREAD") g.spread[team] = merge(g.spread[team] ?? [], hrRungs(raw.market.books, "cover"));
+    // A total row carries Hard Rock's prices for both sides, so an over row also fills in the under ladder.
+    else for (const side of ["over", "under"] as const) g.total[side] = merge(g.total[side], hrRungs(raw.market.books, side));
   }
   return [...games.values()].filter((g) => Object.keys(g.spread).length > 0 || g.total.over.length > 0 || g.total.under.length > 0);
 }
