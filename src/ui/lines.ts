@@ -5,6 +5,7 @@ import { type LoggedLean, type Rec, recordBoard, sumRec, tallyLeans, tallyRate }
 import { type Call, type Lean, callText, leanFor } from "../engine/leans";
 import { BUY, type BuyPlan, type LoggedBuy, buyBoard, buyView, fairOdds, planBuy } from "../engine/buy3";
 import { hardRockUrl } from "../data/hardrock";
+import { type HrGame, betFor, findHrGame } from "../engine/hrlines";
 import { heatHue } from "../engine/heat";
 import { type TeamTrend, type TrendMarket, type TrendOutcome, MARKET_TEXT, trendChance } from "../engine/teamtrends";
 import { letter } from "./grading";
@@ -23,6 +24,8 @@ export interface LinesSource {
   leans?(): Promise<Record<string, LoggedLean> | null>;
   /** Buy 3 calls, logged before or during the game. */
   buys?(): Promise<Record<string, LoggedBuy> | null>;
+  /** Hard Rock spread and total ladders with bet-link ids, for Buy 3. */
+  hr?(): Promise<HrGame[] | null>;
   /** Linemate team trends, saved by game day. */
   trends?(): Promise<Array<TeamTrend & { outcome?: TrendOutcome }>>;
 }
@@ -41,6 +44,9 @@ export const linesSource: LinesSource = {
   },
   async buys() {
     return (await getJson<{ buys: Record<string, LoggedBuy> }>("lines/buy3.json"))?.buys ?? null;
+  },
+  async hr() {
+    return (await getJson<{ games: HrGame[] }>("lines/nfl/hr.json"))?.games ?? null;
   },
   async leans() {
     return (await getJson<{ leans: Record<string, LoggedLean> }>("lines/leans.json"))?.leans ?? null;
@@ -64,7 +70,7 @@ const pickerFor = (games: Array<{ league: string; g: LineGame }>, redraw: () => 
   gamePicker([...games].sort((a, b) => a.g.start.localeCompare(b.g.start)).map(({ league, g }) => [matchKey(league, g.fav, g.dog), gameLabel(g.favHome ? g.dog : g.fav, g.favHome ? g.fav : g.dog, g.start)] as [string, string]), redraw);
 const inPick = (league: string, g: LineGame): boolean => gameSelected(matchKey(league, g.fav, g.dog));
 
-function callBox(kind: "total" | "spread", c: Call | null, g: LineGame, slot?: HTMLElement): HTMLElement {
+function callBox(kind: "total" | "spread", c: Call | null, g: LineGame, slot?: HTMLElement, bet?: HTMLElement | null): HTMLElement {
   const tone = toneOf(c);
   const name = kind === "total" ? "Total" : c?.note === "moneyline" ? "Moneyline" : c?.note === "puckline" ? "Puck line" : "Spread";
   const head = h("div", { class: "cb-head" }, h("span", { class: "cb-name" }, name), h("span", { class: "cb-tag" }, c?.buy ? `Buy ${c.buy.dir} ${BUY}` : TAG[tone]));
@@ -77,6 +83,7 @@ function callBox(kind: "total" | "spread", c: Call | null, g: LineGame, slot?: H
     ...(c.buy ? [h("div", { class: "cb-was" }, `was ${c.buy.was}`)] : []),
     h("div", { class: "cb-bar", role: "img", "aria-label": `${pct(c.pct, 0)} hit rate, ${pct(c.breakEven, 0)} needed to break even` }, h("div", { class: "cb-fill", style: `width:${barPos(c.pct)}` }), h("div", { class: "cb-tick", style: `left:${barPos(c.breakEven)}` })),
     h("div", { class: "cb-note" }, h("strong", {}, pct(c.pct, 0)), c.buy ? ` of ${c.n} games · fair ${fairOdds(c.pct)}` : ` of ${c.n} ${c.note && c.note !== "moneyline" ? `games (${c.note})` : "games"}`),
+    ...(bet ? [bet] : []),
     ...(slot ? [slot] : []),
   );
 }
@@ -99,7 +106,7 @@ function drawLane(slot: HTMLElement, lane: LaneLive | null): void {
 
 /** One game: who is favored and when, then a box for the spread call and a box for the total call. */
 /** `listed` is the game as the book lists it, for the title; the calls and live bars use `g`, which Buy 3 moves to the bought lines. */
-function gameCard(g: LineGame, lean: Lean, league?: string, extra = "", live?: { league: string; targets: ScoreTarget[]; ml: boolean }, listed: LineGame = g): HTMLElement {
+function gameCard(g: LineGame, lean: Lean, league?: string, extra = "", live?: { league: string; targets: ScoreTarget[]; ml: boolean }, listed: LineGame = g, bets: { spread?: HTMLElement | null; total?: HTMLElement | null } = {}): HTMLElement {
   const fav = `${listed.fav} ${listed.ml != null ? `-${listed.ml}` : listed.spread > 0 ? `-${listed.spread}` : "pick'em"}`;
   const liveBox = h("div", { class: "s-live", hidden: "" });
   const spreadSlot = h("div", { class: "lane-live", hidden: "" });
@@ -111,7 +118,7 @@ function gameCard(g: LineGame, lean: Lean, league?: string, extra = "", live?: {
     h("div", { class: "gc-top" }, h("h4", {}, `${league ? `${league.toUpperCase()} · ` : ""}${fav} vs ${listed.dog}`), h("span", { class: "gc-when" }, when(g.start))),
     h("div", { class: "gc-meta" }, `Total ${listed.total}${g.favWin != null && g.dogWin != null ? ` · records ${pct(g.favWin, 0)} vs ${pct(g.dogWin, 0)}` : ""}${extra}`),
     liveBox,
-    h("div", { class: "lanes" }, callBox("spread", lean.spread, g, spreadSlot), callBox("total", lean.total, g, totalSlot), ...(lean.puck ? [callBox("spread", lean.puck, g, puckSlot)] : [])),
+    h("div", { class: "lanes" }, callBox("spread", lean.spread, g, spreadSlot, bets.spread), callBox("total", lean.total, g, totalSlot, bets.total), ...(lean.puck ? [callBox("spread", lean.puck, g, puckSlot)] : [])),
   );
   if (live) {
     live.targets.push({
@@ -335,8 +342,16 @@ async function recordInputs(source: LinesSource, leagues: string[]): Promise<{ l
 
 const buyRecText = (r: { wins: number; losses: number; pushes: number }): string => `${r.wins}-${r.losses}${r.pushes ? `-${r.pushes}` : ""}`;
 
+/** The Hard Rock bet for a bought line: a link to that exact line, or a note when Hard Rock does not list it. Nothing when there is no Hard Rock data for the game. */
+function betLink(hg: HrGame | null, g: LineGame, kind: "spread" | "total", call: BuyPlan["spread"]): HTMLElement | null {
+  if (!call || !hg) return null;
+  const bet = betFor(hg, g, kind, call);
+  if (bet) return h("a", { class: "hr cb-bet", href: hardRockUrl([bet.sid]), target: "_blank", rel: "noopener" }, `Bet ${bet.text} ${odds(bet.american)} at Hard Rock`);
+  return h("div", { class: "cb-nobet" }, "Hard Rock does not list this exact line: check the Hard Rock app.");
+}
+
 /** NFL games with the lean's spread and total moved 3 points toward the safer side, tracked and graded at the bought lines. */
-export function renderBuy3(box: HTMLElement, all: LineGame[], tracked: LineGame[], buys: Record<string, LoggedBuy>, finals: Map<string, LineGame>): void {
+export function renderBuy3(box: HTMLElement, all: LineGame[], tracked: LineGame[], buys: Record<string, LoggedBuy>, finals: Map<string, LineGame>, hr: HrGame[] = []): void {
   clear(box);
   const board = buyBoard(buys, finals);
   const tile = (name: string, r: ReturnType<typeof buyBoard>["spread"]) => {
@@ -350,14 +365,18 @@ export function renderBuy3(box: HTMLElement, all: LineGame[], tracked: LineGame[
     const frozen = buys[g.id];
     const listed = frozen ? { ...g, spread: frozen.spread, total: frozen.total } : g;
     const plan: BuyPlan = frozen ? frozen.buy : planBuy(g, leanFor(g, all, "nfl", false), all);
-    return { g: listed, ...buyView(listed, plan, all) };
+    return { g: listed, plan, ...buyView(listed, plan, all) };
   });
   const list = h("div", {});
   const targets: ScoreTarget[] = [];
   const draw = () => {
     clear(list);
     targets.length = 0;
-    for (const x of items.filter((y) => inPick("nfl", y.g))) list.append(gameCard(x.game, x.lean, "nfl", "", { league: "nfl", targets, ml: false }, x.g));
+    for (const x of items.filter((y) => inPick("nfl", y.g))) {
+      const hg = findHrGame(hr, x.g, "nfl");
+      const bets = { spread: betLink(hg, x.g, "spread", x.plan.spread), total: betLink(hg, x.g, "total", x.plan.total) };
+      list.append(gameCard(x.game, x.lean, "nfl", "", { league: "nfl", targets, ml: false }, x.g, bets));
+    }
   };
   box.append(
     h("p", { class: "note" }, `NFL only. We take our lean on each spread and total, then move the line ${BUY} points toward the safer side: a favorite lays fewer points, an underdog gets more, an over needs less, an under gets more. The win rate and fair price come from the games most like this one, re-graded at the bought line. Beat the fair price at the book and the buy pays.`),
@@ -457,10 +476,10 @@ export async function renderLines(view: HTMLElement, _ledger?: unknown, source: 
       for (const b of chips.children) b.setAttribute("aria-selected", String((b as HTMLElement).dataset.tab === id));
       clear(body);
       body.append(h("p", { class: "empty" }, "Loading…"));
-      const [hist, tracked, buys] = await Promise.all([source.history("nfl").catch(() => null), source.tracked("nfl").catch(() => null), source.buys?.().catch(() => null)]);
+      const [hist, tracked, buys, hr] = await Promise.all([source.history("nfl").catch(() => null), source.tracked("nfl").catch(() => null), source.buys?.().catch(() => null), source.hr?.().catch(() => null)]);
       const m = merge(hist, tracked);
       const finals = new Map<string, LineGame>(m.trackedGames.map(withMoneyline).filter((g) => g.status === "post").map((g) => [g.id, g]));
-      if (current === id) renderBuy3(body, m.all, m.trackedGames, buys ?? {}, finals);
+      if (current === id) renderBuy3(body, m.all, m.trackedGames, buys ?? {}, finals, hr ?? []);
       return;
     }
     if (id === BOARD_TAB) {

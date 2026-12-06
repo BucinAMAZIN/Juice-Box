@@ -20,6 +20,7 @@
     "team-trends": "tsx scripts/run-team-trends.ts",
     "leans": "tsx scripts/run-leans.ts",
     "buy3": "tsx scripts/run-buy3.ts",
+    "hr-lines": "tsx scripts/run-hr-lines.ts",
     "lines": "tsx scripts/run-lines.ts"
   },
   "devDependencies": {
