@@ -3,7 +3,7 @@ import type { HrGame, HrRung } from "../engine/hrlines";
 
 const BASE = "https://api.linemate.io/api";
 const PAGE = 50;
-const MAX_PAGES = 20;
+const MAX_PAGES = 80;
 
 type Obj = Record<string, unknown>;
 const isObj = (v: unknown): v is Obj => typeof v === "object" && v !== null && !Array.isArray(v);

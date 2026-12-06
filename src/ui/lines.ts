@@ -346,7 +346,10 @@ const buyRecText = (r: { wins: number; losses: number; pushes: number }): string
 function betLink(hg: HrGame | null, g: LineGame, kind: "spread" | "total", call: BuyPlan["spread"], slip: { chosen: Map<string, string>; refresh: () => void }): HTMLElement | null {
   if (!call) return null;
   const bet = hg ? betFor(hg, g, kind, call) : null;
-  if (!bet) return h("div", { class: "cb-nobet" }, g.status !== "pre" ? "Game has started: no Hard Rock bet." : hg ? "Hard Rock does not list this exact line: check the Hard Rock app." : "Hard Rock lines are not loaded for this game yet.");
+  if (!bet) {
+    const ladder = hg && (kind === "total" ? (call.side === "over" ? hg.total.over : hg.total.under).length > 0 : Object.values(hg.spread).some((l) => l.length > 0));
+    return h("div", { class: "cb-nobet" }, g.status !== "pre" ? "Game has started: no Hard Rock bet." : ladder ? "No link for this exact line: find it in the Hard Rock app." : "No Hard Rock link for this line yet: find it in the Hard Rock app.");
+  }
   const label = `${bet.text} (${odds(bet.american)})`;
   const box = h("input", { type: "checkbox", checked: slip.chosen.has(bet.sid), onchange: () => { if (slip.chosen.has(bet.sid)) slip.chosen.delete(bet.sid); else slip.chosen.set(bet.sid, label); slip.refresh(); } });
   return h("div", { class: "cb-bet" }, h("label", { class: "add" }, box, " Add to slip"), h("a", { class: "hr", href: hardRockUrl([bet.sid]), target: "_blank", rel: "noopener" }, `Bet ${label}`));
