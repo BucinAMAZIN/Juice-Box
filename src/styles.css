@@ -371,3 +371,7 @@ html, body { max-width: 100%; overflow-x: hidden; -webkit-text-size-adjust: 100%
 
 /* Buy 3: the listed call, crossed out under the bought one */
 .cb-was { font-size: 12px; text-decoration: line-through; opacity: .7; }
+
+/* Buy 3: bet the bought line at Hard Rock */
+.cb-bet { display: block; margin-top: 8px; text-align: center; font-size: 13px; }
+.cb-nobet { margin-top: 8px; font-size: 12px; opacity: .7; }
