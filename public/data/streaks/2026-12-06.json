@@ -15349,6 +15349,72 @@
       "avg": 7.8,
       "teamName": "Clippers",
       "note": "Over 4.5 in 5 straight games."
+    },
+    {
+      "id": "2026-12-06-s-nba-401937102-m-raynaud-points-4.5",
+      "createdAt": "2026-12-07T00:38:37.384Z",
+      "gameStart": "2026-12-07T02:00Z",
+      "gameId": 401937102,
+      "sport": "nba",
+      "kind": "streak",
+      "player": "Maxime Raynaud",
+      "team": "SAC",
+      "opponent": "DEN",
+      "market": "points",
+      "line": 4.5,
+      "side": "over",
+      "modelProb": 0.7041420118343195,
+      "limitOdds": -238,
+      "mean": 4.5,
+      "price": -238,
+      "book": "Fanduel",
+      "streak": 16,
+      "home": false,
+      "alt": true,
+      "h2h": {
+        "games": 2,
+        "hits": 2
+      },
+      "split": {
+        "games": 19,
+        "hits": 19
+      },
+      "avg": 17.75,
+      "teamName": "Kings",
+      "note": "Over 4.5 in 16 straight games."
+    },
+    {
+      "id": "2026-12-06-s-nfl-401873107-w-marks-rushRecYds-35.5",
+      "createdAt": "2026-12-07T00:38:37.384Z",
+      "gameStart": "2026-12-07T01:20Z",
+      "gameId": 401873107,
+      "sport": "nfl",
+      "kind": "streak",
+      "player": "Woody Marks",
+      "team": "HOU",
+      "opponent": "PIT",
+      "market": "rushRecYds",
+      "line": 35.5,
+      "side": "over",
+      "modelProb": 0.8109640831758034,
+      "limitOdds": -429,
+      "mean": 35.5,
+      "price": -429,
+      "book": "Prophetx",
+      "streak": 6,
+      "home": false,
+      "alt": true,
+      "h2h": {
+        "games": 1,
+        "hits": 1
+      },
+      "split": {
+        "games": 4,
+        "hits": 4
+      },
+      "avg": 72.33,
+      "teamName": "Texans",
+      "note": "Over 35.5 in 6 straight games."
     }
   ],
   "tickets": [],
