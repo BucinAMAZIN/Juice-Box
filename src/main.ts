@@ -1,5 +1,6 @@
 import "./styles.css";
 import { Ledger } from "./data/ledger";
+import { renderDaily3 } from "./ui/daily3";
 import { h } from "./ui/dom";
 import { renderLines } from "./ui/lines";
 import { renderRecords } from "./ui/records";
@@ -11,6 +12,7 @@ const root = document.getElementById("app")!;
 
 const TABS = [
   ["streaks", "Streaks", renderStreaks],
+  ["daily3", "Daily 3", renderDaily3],
   ["results", "Results", renderResults],
   ["records", "Records", renderRecords],
   ["lines", "Lines", renderLines],

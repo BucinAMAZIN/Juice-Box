@@ -20,7 +20,8 @@ export function parseInjuries(json: unknown): Map<string, Injury> {
       const d = isObj(e.details) ? e.details : {};
       const parts = [text(d.type), text(d.detail)].filter((x, i, a) => x && a.indexOf(x) === i && x.toLowerCase() !== "not injury related");
       const reason = parts.length ? parts.join(", ") : text(e.shortComment).slice(0, 60);
-      out.set(fullNameKey(name), { status, reason });
+      const team = isObj(t) && isObj(t.team) ? text(t.team.abbreviation) : "";
+      out.set(fullNameKey(name), { status, reason, ...(team ? { team } : {}) });
     }
   }
   return out;

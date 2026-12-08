@@ -377,3 +377,6 @@ html, body { max-width: 100%; overflow-x: hidden; -webkit-text-size-adjust: 100%
 .cb-bet .add { display: flex; align-items: center; gap: 6px; font-weight: 700; }
 .cb-bet .hr { margin-top: 0; text-align: center; }
 .cb-nobet { margin-top: 8px; font-size: 12px; opacity: .7; }
+
+/* Five tabs need smaller labels to fit a phone. */
+.tab { font-size: 12px; white-space: nowrap; }

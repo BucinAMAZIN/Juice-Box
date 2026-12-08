@@ -4,6 +4,8 @@ export interface Injury {
   status: string;
   /** Why, in a few words: "Knee", "Illness". Empty when the feed gives none. */
   reason: string;
+  /** Team code, when the feed gives it. */
+  team?: string;
 }
 
 export type InjuryLevel = "out" | "flag" | null;

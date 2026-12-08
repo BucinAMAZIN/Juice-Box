@@ -1,0 +1,37 @@
+// @vitest-environment jsdom
+import { describe, expect, it } from "vitest";
+import { parlayOdds, selectDaily3, settleDaily3, type Daily3Inputs } from "../src/engine/daily3";
+import { renderDaily3 } from "../src/ui/daily3";
+import type { HandedPick } from "../src/engine/types";
+
+const now = new Date("2026-12-09T14:00:00Z");
+const leg = (id: string, gameId: number, over: Partial<HandedPick> = {}): HandedPick => ({ id, createdAt: "", gameStart: "2026-12-10T00:00Z", gameId, sport: "nba", kind: "streak", player: `Player ${id}`, team: "BOS", opponent: "ATL", market: "points", line: 9.5, side: "over", modelProb: 0.75, limitOdds: -300, mean: 9.5, price: -300, sid: "1", streak: 8, note: "", ...over });
+const inputs: Daily3Inputs = { minutes: new Map([["player mid", 26]]), spreads: new Map([[3, 2.5]]), listed: (p) => p.id === "hurt", now };
+
+describe("daily 3", () => {
+  it("takes one leg per game, preferring assists and close games, then streak", () => {
+    const legs = selectDaily3([leg("a", 1), leg("long", 1, { streak: 12 }), leg("b", 2), leg("ast", 2, { market: "assists", streak: 5 }), leg("close", 3, { streak: 5 })], inputs)!;
+    expect(legs.map((p) => p.id).sort()).toEqual(["ast", "close", "long"]);
+  });
+  it("gives no parlay when only two games qualify", () => {
+    const bad = [leg("mid", 3), leg("hurt", 3), leg("short", 3, { price: -600 }), leg("nohr", 3, { sid: undefined }), leg("old", 3, { gameStart: "2026-12-09T13:00Z" }), leg("nhl", 3, { sport: "nhl" })];
+    expect(selectDaily3([leg("a", 1), leg("b", 2), ...bad], inputs)).toBeNull();
+  });
+  it("settles wins, losses, voids and waiting", () => {
+    const day = { date: "2026-12-09", lockedAt: "", legs: [leg("a", 1), leg("b", 2), leg("c", 3)] };
+    const g = (pickId: string, outcome: "win" | "loss") => ({ pickId, outcome, actual: 1, profitAtLimit: 0 });
+    expect(settleDaily3(day, [g("a", "win")], now).state).toBe("pending");
+    expect(settleDaily3(day, [g("b", "loss")], now)).toEqual({ state: "loss", units: -1 });
+    expect(settleDaily3(day, [g("a", "win"), g("b", "win"), g("c", "win")], now).units).toBeCloseTo((4 / 3) ** 3 - 1);
+    expect(settleDaily3(day, [g("a", "win"), g("b", "win")], new Date("2026-12-13T00:00Z")).units).toBeCloseTo((4 / 3) ** 2 - 1);
+    expect(parlayOdds(day.legs)).toBe(137);
+  });
+  it("draws the locked parlay and an empty state", async () => {
+    const view = document.createElement("div");
+    await renderDaily3(view, null, { load: async () => null, grades: async () => null }, now);
+    expect(view.textContent).toContain("No Daily 3 for today yet");
+    await renderDaily3(view, null, { load: async () => ({ days: [{ date: "2026-12-08", lockedAt: "", legs: [leg("a", 1), leg("b", 2), leg("c", 3)] }] }), grades: async () => null }, now);
+    expect(view.querySelectorAll("article").length).toBe(3);
+    expect(view.textContent).toContain("Record 0-0");
+  });
+});

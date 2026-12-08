@@ -32,6 +32,7 @@ export interface NbaLine {
   key: string;
   team: string;
   opponent: string;
+  starter?: boolean;
   minutes: number;
   points: number;
   rebounds: number;
@@ -94,6 +95,7 @@ export function parseNbaBox(json: unknown, gameId: number): NbaBox | null {
         key: boxNameKey(name),
         team: codes[i] ?? "",
         opponent: codes[1 - i] ?? "",
+        starter: a.starter === true,
         minutes,
         points: toNum(s[iPts]),
         rebounds: toNum(s[iReb]),

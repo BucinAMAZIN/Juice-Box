@@ -124,6 +124,18 @@ jobs:
         continue-on-error: true
         run: npm run hr-lines
 
+      # Starters and minutes for finished games, kept for later study.
+      - name: NBA game logs
+        if: steps.task.outputs.task == 'picks' || steps.task.outputs.task == 'grade'
+        continue-on-error: true
+        run: npm run nba-logs
+
+      # One three-leg parlay a day, locked before the games. Runs after the lines so it has today's spreads.
+      - name: Daily 3
+        if: steps.task.outputs.task == 'picks'
+        continue-on-error: true
+        run: npm run daily3
+
       - name: Probe Linemate feed
         if: steps.task.outputs.task == 'probe'
         run: |
@@ -165,6 +177,8 @@ jobs:
           npm run buy3 -- --dry-run
           npm run hr-lines -- --dry-run
           npm run team-trends -- --dry-run
+          npm run nba-logs -- --dry-run
+          npm run daily3 -- --dry-run
 
       # If another run pushed data first and the rebase conflicts, throw our commit away, reset to the
       # latest main and redo the (repeat-safe) picks/grade steps on top of it, then push again.
@@ -188,6 +202,8 @@ jobs:
             npm run leans || true
             npm run buy3 || true
             npm run hr-lines || true
+            npm run nba-logs || true
+            if [ "$TASK" = picks ]; then npm run daily3 || true; fi
           }
 
           commit_if_changed() {
