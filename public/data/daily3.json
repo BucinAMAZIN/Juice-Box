@@ -1,0 +1,115 @@
+{
+  "days": [
+    {
+      "date": "2026-12-08",
+      "lockedAt": "2026-12-08T23:11:00.994Z",
+      "legs": [
+        {
+          "id": "2026-12-08-s-nba-401937079-z-ejiofor-assists-0.5",
+          "createdAt": "2026-12-08T06:16:02.646Z",
+          "gameStart": "2026-12-09T00:00Z",
+          "gameId": 401937079,
+          "sport": "nba",
+          "kind": "streak",
+          "player": "Zuby Ejiofor",
+          "team": "ATL",
+          "opponent": "BOS",
+          "market": "assists",
+          "line": 0.5,
+          "side": "over",
+          "modelProb": 0.7811816192560176,
+          "limitOdds": -357,
+          "mean": 0.5,
+          "price": -300,
+          "book": "Hard Rock",
+          "streak": 7,
+          "home": true,
+          "alt": true,
+          "h2h": {
+            "games": 1,
+            "hits": 1
+          },
+          "split": {
+            "games": 4,
+            "hits": 4
+          },
+          "avg": 2,
+          "teamName": "Hawks",
+          "note": "Over 0.5 in 7 straight games.",
+          "sid": "4962620289673462151",
+          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/4962620289673462151"
+        },
+        {
+          "id": "2026-12-08-s-nba-401937080-d-vassell-assists-1.5",
+          "createdAt": "2026-12-08T06:16:02.646Z",
+          "gameStart": "2026-12-09T02:30Z",
+          "gameId": 401937080,
+          "sport": "nba",
+          "kind": "streak",
+          "player": "Devin Vassell",
+          "team": "SAS",
+          "opponent": "MEM",
+          "market": "assists",
+          "line": 1.5,
+          "side": "over",
+          "modelProb": 0.7777777777777779,
+          "limitOdds": -350,
+          "mean": 1.5,
+          "price": -325,
+          "book": "Hard Rock",
+          "streak": 5,
+          "home": false,
+          "alt": false,
+          "h2h": {
+            "games": 7,
+            "hits": 7
+          },
+          "split": {
+            "games": 20,
+            "hits": 16
+          },
+          "avg": 4,
+          "teamName": "Spurs",
+          "sid": "2780306679498146183",
+          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/2780306679498146183",
+          "note": "Over 1.5 in 5 straight games."
+        },
+        {
+          "id": "2026-12-08-s-nba-401937080-i-stewart-rebounds-2.5",
+          "createdAt": "2026-12-08T06:16:02.646Z",
+          "gameStart": "2026-12-09T02:30Z",
+          "gameId": 401937080,
+          "sport": "nba",
+          "kind": "streak",
+          "player": "Isaiah Stewart",
+          "team": "MEM",
+          "opponent": "SAS",
+          "market": "rebounds",
+          "line": 2.5,
+          "side": "over",
+          "modelProb": 0.7777777777777779,
+          "limitOdds": -350,
+          "mean": 2.5,
+          "price": -400,
+          "book": "Hard Rock",
+          "streak": 6,
+          "home": true,
+          "alt": true,
+          "h2h": {
+            "games": 3,
+            "hits": 3
+          },
+          "split": {
+            "games": 4,
+            "hits": 4
+          },
+          "avg": 5.5,
+          "teamName": "Grizzlies",
+          "sid": "1547110681350898057",
+          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/1547110681350898057",
+          "note": "Over 2.5 in 6 straight games."
+        }
+      ]
+    }
+  ]
+}
