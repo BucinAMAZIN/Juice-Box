@@ -1,5 +1,5 @@
 import type { HandedPick } from "../engine/types";
-import { boxNameKey } from "../data/linemate";
+import { lookupByName } from "../data/names";
 import { gameSelected, matchKey, selectedCount } from "./gamepick";
 
 /** Filters for the streak list, modeled on Linemate's: bet type, line type, game, and signals. */
@@ -30,7 +30,7 @@ export function setMinutes(m: Map<string, number>, toi: Map<string, number> = ne
 export const PLAYING_TIME: Partial<Record<string, number[]>> = { nba: [20, 28, 32], nhl: [14, 17, 20] };
 
 /** Playing time in each sport's own measure: NBA minutes per game, NHL time on ice per game. Null where we have no such number. */
-export const minutesOf = (p: HandedPick): number | null => (p.sport === "nba" ? minutesByKey.get(boxNameKey(p.player)) ?? 0 : p.sport === "nhl" && toiByKey.size > 0 ? toiByKey.get(boxNameKey(p.player)) ?? 0 : null);
+export const minutesOf = (p: HandedPick): number | null => (p.sport === "nba" ? lookupByName(minutesByKey, p.player) ?? 0 : p.sport === "nhl" && toiByKey.size > 0 ? lookupByName(toiByKey, p.player) ?? 0 : null);
 
 export const defaultFilters = (): Filters => ({ off: new Set(), line: "all", minStreak: 0, maxJuice: 0, h2h: 0, split: 0, cushion: 0, hrOnly: false, minutes: 0 });
 

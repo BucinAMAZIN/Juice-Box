@@ -1,7 +1,7 @@
 import { describe, expect, it } from "vitest";
 import { parseInjuries } from "../src/data/injuries";
 import { injuryLevel, injuryText } from "../src/engine/injury";
-import { boxNameKey } from "../src/data/linemate";
+import { fullNameKey } from "../src/data/names";
 
 describe("injuries", () => {
   it("classifies statuses", () => {
@@ -16,8 +16,8 @@ describe("injuries", () => {
       { status: "Out", athlete: { displayName: "Giannis Antetokounmpo" }, details: { type: "Knee", detail: "Soreness" } },
     ] }] };
     const m = parseInjuries(json);
-    expect(injuryText(m.get(boxNameKey("Shai Gilgeous-Alexander"))!)).toBe("! Day-To-Day · Illness");
-    expect(injuryText(m.get(boxNameKey("Giannis Antetokounmpo"))!)).toBe("OUT · Knee, Soreness");
+    expect(injuryText(m.get(fullNameKey("Shai Gilgeous-Alexander"))!)).toBe("! Day-To-Day · Illness");
+    expect(injuryText(m.get(fullNameKey("Giannis Antetokounmpo"))!)).toBe("OUT · Knee, Soreness");
     expect(parseInjuries({}).size).toBe(0);
   });
 });
@@ -50,6 +50,6 @@ import { parseEspnNhlBox } from "../src/data/live";
 describe("ESPN hockey box", () => {
   it("reads goals, assists, shots and sums points", () => {
     const json = { boxscore: { players: [{ statistics: [{ name: "forwards", keys: ["goals", "assists", "shotsTotal"], athletes: [{ athlete: { displayName: "Brock Boeser" }, stats: ["1", "1", "4"] }] }, { name: "goalies", keys: ["saves"], athletes: [{ athlete: { displayName: "G Tender" }, stats: ["20"] }] }] }] } };
-    expect(parseEspnNhlBox(json)).toEqual([{ key: "b boeser", goals: 1, assists: 1, points: 2, sog: 4 }]);
+    expect(parseEspnNhlBox(json)).toEqual([{ name: "Brock Boeser", goals: 1, assists: 1, points: 2, sog: 4 }]);
   });
 });

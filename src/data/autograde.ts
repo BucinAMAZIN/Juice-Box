@@ -79,7 +79,7 @@ export async function autoGrade(ledger: Ledger, deps: GradeDeps = liveDeps, now 
         skip(pick, "Game is not final yet");
         continue;
       }
-      const line = findPlayer(box, pick.player);
+      const line = findPlayer(box, pick.player, pick.team);
       if (!line) {
         skip(pick, "Player not found in boxscore (check the name)");
         continue;

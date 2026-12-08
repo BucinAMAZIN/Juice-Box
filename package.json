@@ -16,6 +16,7 @@
     "streaks": "tsx scripts/run-streaks.ts",
     "minutes": "tsx scripts/run-minutes.ts",
     "grade-streaks": "tsx scripts/run-grade-streaks.ts",
+    "break-watch": "tsx scripts/run-break-watch.ts",
     "blowouts": "tsx scripts/run-blowouts.ts",
     "team-trends": "tsx scripts/run-team-trends.ts",
     "leans": "tsx scripts/run-leans.ts",

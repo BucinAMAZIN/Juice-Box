@@ -1,6 +1,6 @@
 import { NFL_SITE, SITE, parseNbaBox, parseNflBox } from "./espn";
-import { NHL_BASE, nameKey, parseBoxscore } from "./nhl";
-import { boxNameKey } from "./linemate";
+import { NHL_BASE, findPlayer, nameKey, parseBoxscore } from "./nhl";
+import { matchPlayer } from "./names";
 import { type GameStatus, clockMinutes, elapsedFraction } from "../engine/live";
 import { statOf as nbaStat } from "../engine/nba";
 import { statOf as nflStat } from "../engine/nfl";
@@ -76,7 +76,7 @@ async function findEspnNhl(gameId: number, hint: GameHint): Promise<string | nul
   return null;
 }
 
-export interface EspnNhlLine { key: string; goals: number; assists: number; points: number; sog: number }
+export interface EspnNhlLine { name: string; goals: number; assists: number; points: number; sog: number }
 /** Skater lines in an ESPN hockey summary. ESPN gives goals, assists and shots; points are goals plus assists. */
 export function parseEspnNhlBox(json: unknown): EspnNhlLine[] {
   const out: EspnNhlLine[] = [];
@@ -92,7 +92,8 @@ export function parseEspnNhlBox(json: unknown): EspnNhlLine[] {
         const n = (k: string): number => { const v = Number(stats[at(k)]); return Number.isFinite(v) ? v : 0; };
         const goals = n("goals");
         const assists = n("assists");
-        out.push({ key: boxNameKey(String(a.athlete.displayName ?? "")), goals, assists, points: goals + assists, sog: n("shotsTotal") });
+        const name = String(a.athlete.displayName ?? "");
+        out.push({ name, goals, assists, points: goals + assists, sog: n("shotsTotal") });
       }
     }
   }
@@ -111,8 +112,8 @@ export async function loadGameLive(sport: "nba" | "nfl" | "nhl", gameId: number,
       return {
         status: espnStatus(json, "nhl"),
         stat: (p) => {
-          const l = lines.find((x) => x.key === boxNameKey(p.player));
-          if (!l) return null;
+          const l = matchPlayer(lines, p.player);
+          if (typeof l === "string") return null;
           return p.market === "sog" ? l.sog : p.market === "goals" ? l.goals : p.market === "assists" ? l.assists : p.market === "points" ? l.points : null;
         },
       };
@@ -123,8 +124,7 @@ export async function loadGameLive(sport: "nba" | "nfl" | "nhl", gameId: number,
       return {
         status: nhlStatus(json),
         stat: (p) => {
-          const key = boxNameKey(p.player);
-          const line = box?.players.find((x) => boxNameKey(x.name) === key);
+          const line = box ? findPlayer(box, p.player, p.team) : undefined;
           return line ? statFor(line, p.market as Market) : null;
         },
       };
@@ -133,11 +133,11 @@ export async function loadGameLive(sport: "nba" | "nfl" | "nhl", gameId: number,
     const status = espnStatus(json, sport);
     if (sport === "nba") {
       const box = parseNbaBox(json, gameId);
-      return { status, stat: (p) => { const l = box?.players.find((x) => x.key === boxNameKey(p.player)); return l ? nbaStat(l, p.market as NbaMarket) : null; } };
+      return { status, stat: (p) => { const l = matchPlayer(box?.players ?? [], p.player, p.team); return typeof l === "string" ? null : nbaStat(l, p.market as NbaMarket); } };
     }
     const box = parseNflBox(json, gameId);
     // A player with no line in an NFL box score has no stats in that category yet, which counts as zero.
-    return { status, stat: (p) => { const l = box?.players.find((x) => x.key === boxNameKey(p.player)); return l ? nflStat(l, p.market as NflMarket) : 0; } };
+    return { status, stat: (p) => { const l = matchPlayer(box?.players ?? [], p.player, p.team); return l === "unsure" ? null : l === "none" ? 0 : nflStat(l, p.market as NflMarket); } };
   } catch {
     return null;
   }

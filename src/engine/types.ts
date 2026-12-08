@@ -46,6 +46,9 @@ export interface HandedPick {
   h2h?: { games: number; hits: number };
   split?: { games: number; hits: number };
   avg?: number;
+  /** Streak picks: season average for this stat when saved, and why the row is being watched for a break. Record only. */
+  seasonAvg?: number;
+  watch?: "nhl" | "hot";
   note: string;
 }
 

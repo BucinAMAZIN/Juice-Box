@@ -1,12 +1,12 @@
 import { NFL_SITE, SITE } from "./espn";
-import { boxNameKey } from "./linemate";
+import { fullNameKey } from "./names";
 import type { Injury } from "../engine/injury";
 
 type Obj = Record<string, unknown>;
 const isObj = (v: unknown): v is Obj => typeof v === "object" && v !== null && !Array.isArray(v);
 const text = (v: unknown): string => (typeof v === "string" ? v.trim() : "");
 
-/** Every listed injury in an ESPN game summary, by player key (the same key box scores use). */
+/** Every listed injury in an ESPN game summary, by full name. */
 export function parseInjuries(json: unknown): Map<string, Injury> {
   const out = new Map<string, Injury>();
   const teams = isObj(json) && Array.isArray(json.injuries) ? json.injuries : [];
@@ -20,7 +20,7 @@ export function parseInjuries(json: unknown): Map<string, Injury> {
       const d = isObj(e.details) ? e.details : {};
       const parts = [text(d.type), text(d.detail)].filter((x, i, a) => x && a.indexOf(x) === i && x.toLowerCase() !== "not injury related");
       const reason = parts.length ? parts.join(", ") : text(e.shortComment).slice(0, 60);
-      out.set(boxNameKey(name), { status, reason });
+      out.set(fullNameKey(name), { status, reason });
     }
   }
   return out;

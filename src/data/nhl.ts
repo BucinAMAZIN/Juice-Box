@@ -1,4 +1,4 @@
-import { boxNameKey } from "./linemate";
+import { fullNameKey, matchPlayer } from "./names";
 /**
  * NHL public API adapter (api-web.nhle.com). Parsers are pure and tolerant: a missing or oddly shaped
  * field yields a skipped row, never a crash. Response shapes follow the public API as documented by the
@@ -131,10 +131,10 @@ export function nameKey(name: string): string {
     .trim();
 }
 
-export function findPlayer(box: Boxscore, name: string): PlayerLine | undefined {
-  // The box score writes "S. Rinzel" where the books write "Sam Rinzel", so compare first initial plus last name.
-  const key = boxNameKey(name);
-  return box.players.find((p) => boxNameKey(p.name) === key);
+export function findPlayer(box: Boxscore, name: string, team?: string): PlayerLine | undefined {
+  // The box score writes "S. Rinzel" where the books write "Sam Rinzel"; matchPlayer allows that when only one fits.
+  const hit = matchPlayer(box.players, name, team);
+  return typeof hit === "string" ? undefined : hit;
 }
 
 export interface ClubGame {
@@ -267,7 +267,7 @@ export function parseToi(json: unknown): Map<string, number> {
     const o = r as Record<string, unknown>;
     const name = typeof o.skaterFullName === "string" ? o.skaterFullName : "";
     const secs = typeof o.timeOnIcePerGame === "number" ? o.timeOnIcePerGame : 0;
-    if (name && secs > 0) out.set(boxNameKey(name), Math.round((secs / 60) * 10) / 10);
+    if (name && secs > 0) out.set(fullNameKey(name), Math.round((secs / 60) * 10) / 10);
   }
   return out;
 }
@@ -307,7 +307,7 @@ export async function loadNhlSeasonAverages(date: string): Promise<NhlAvg[]> {
       const gp = n("gamesPlayed");
       const name = typeof r.skaterFullName === "string" ? r.skaterFullName : "";
       if (!name || gp <= 0) continue;
-      out.push({ key: boxNameKey(name), games: gp, sog: n("shots") / gp, points: n("points") / gp, goals: n("goals") / gp, assists: n("assists") / gp });
+      out.push({ key: fullNameKey(name), games: gp, sog: n("shots") / gp, points: n("points") / gp, goals: n("goals") / gp, assists: n("assists") / gp });
     }
     if (rows.length < 100) break;
   }

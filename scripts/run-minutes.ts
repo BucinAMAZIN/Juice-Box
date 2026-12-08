@@ -1,5 +1,6 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 import { loadNbaMinutes, loadNbaSeasonAverages, loadNflSeasonAverages } from "../src/data/espn";
+import { fullNameKey } from "../src/data/names";
 import { loadNhlSeasonAverages, loadNhlToi } from "../src/data/nhl";
 
 const date = new Date().toLocaleDateString("en-CA", { timeZone: "America/New_York" });
@@ -20,9 +21,9 @@ try {
     mkdirSync("public/data", { recursive: true });
     writeFileSync("public/data/season-avgs.json", JSON.stringify({
       date,
-      nba: Object.fromEntries(nbaAvg.map((a) => [a.key, { points: r1(a.points), rebounds: r1(a.rebounds), assists: r1(a.assists), threes: r1(a.threes) }])),
+      nba: Object.fromEntries(nbaAvg.map((a) => [fullNameKey(a.name), { points: r1(a.points), rebounds: r1(a.rebounds), assists: r1(a.assists), threes: r1(a.threes) }])),
       nhl: Object.fromEntries(nhlAvg.map((a) => [a.key, { sog: r2(a.sog), points: r2(a.points), goals: r2(a.goals), assists: r2(a.assists) }])),
-      nfl: Object.fromEntries(nflAvg.map((a) => [a.key, { passYds: r1(a.passYds), rushYds: r1(a.rushYds), recYds: r1(a.recYds), receptions: r1(a.receptions) }])),
+      nfl: Object.fromEntries(nflAvg.map((a) => [fullNameKey(a.name), { passYds: r1(a.passYds), rushYds: r1(a.rushYds), recYds: r1(a.recYds), receptions: r1(a.receptions) }])),
     }) + "\n");
   }
 } catch (e) { console.log("Season averages failed:", String(e)); }

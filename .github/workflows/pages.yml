@@ -74,15 +74,15 @@ jobs:
 
       - run: npm test
 
-      - name: List today's streaks
-        if: steps.task.outputs.task == 'picks'
-        run: npm run streaks
-
       # Average minutes per game for the Playing time filter. Not critical, so a failure never stops the run.
       - name: NBA minutes
         if: steps.task.outputs.task == 'picks' || steps.task.outputs.task == 'grade'
         continue-on-error: true
         run: npm run minutes
+
+      - name: List today's streaks
+        if: steps.task.outputs.task == 'picks'
+        run: npm run streaks
 
       - name: Grade streaks
         if: steps.task.outputs.task == 'grade'
@@ -178,7 +178,7 @@ jobs:
 
           regenerate() {
             case "$TASK" in
-              picks) npm run streaks || return 1; npm run minutes || true ;;
+              picks) npm run minutes || true; npm run streaks || return 1 ;;
               grade) npm run minutes || true; npm run grade-streaks || return 1 ;;
               *) return 1 ;;
             esac

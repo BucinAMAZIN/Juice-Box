@@ -3,6 +3,7 @@
  * Parsers are pure and tolerant: an odd row is skipped, never a crash.
  */
 import { boxNameKey } from "./linemate";
+import { fullNameKey } from "./names";
 
 export const SITE = "https://site.api.espn.com/apis/site/v2/sports/basketball/nba";
 export const COMMON = "https://site.api.espn.com/apis/common/v3/sports/basketball/nba";
@@ -200,7 +201,7 @@ export function parseMinutes(json: unknown): Map<string, number> {
     if (!isObj(row) || !isObj(row.athlete)) continue;
     const cat = arr(row.categories).filter(isObj).find((c) => str(c.name) === where.name);
     const v = cat ? arr(cat.values)[where.i] : undefined;
-    if (typeof v === "number" && v > 0) out.set(boxNameKey(str(row.athlete.displayName)), Math.round(v * 10) / 10);
+    if (typeof v === "number" && v > 0) out.set(fullNameKey(str(row.athlete.displayName)), Math.round(v * 10) / 10);
   }
   return out;
 }

@@ -3,6 +3,7 @@ import { easternDate } from "../src/data/autograde";
 import { loadNbaScoreboard, loadNflWeek } from "../src/data/espn";
 import { loadRowOffers } from "../src/data/linemate";
 import { loadSchedule } from "../src/data/nhl";
+import { tagBreakWatch } from "../src/engine/breakwatch";
 import { STREAK_MARKETS_LM, appendStreaks, buildStreakPicks, type GameRef } from "../src/engine/streaks";
 import type { DayFile, HandedPick } from "../src/engine/types";
 
@@ -43,7 +44,10 @@ if (picks.length === 0) {
 mkdirSync(`${DATA}/streaks`, { recursive: true });
 const file = `${DATA}/streaks/${date}.json`;
 const saved = existsSync(file) ? (JSON.parse(readFileSync(file, "utf8")) as DayFile) : null;
-const { day, added } = appendStreaks(saved, date, picks, notes, now);
+// Season averages saved before these games, used only to tag break-watch rows.
+const avgFile = `${DATA}/season-avgs.json`;
+const nbaSeason = existsSync(avgFile) ? ((JSON.parse(readFileSync(avgFile, "utf8")) as { nba?: Parameters<typeof tagBreakWatch>[1] }).nba ?? {}) : {};
+const { day, added } = appendStreaks(saved, date, tagBreakWatch(picks, nbaSeason), notes, now);
 if (added > 0 || !saved || JSON.stringify(saved) !== JSON.stringify(day)) writeFileSync(file, JSON.stringify(day, null, 2) + "\n");
 console.log(`${file}: ${added} new streak(s) added.`);
 const dates = readdirSync(`${DATA}/streaks`).filter((f) => /^\d{4}-\d{2}-\d{2}\.json$/.test(f)).map((f) => f.replace(".json", "")).sort();

@@ -1,13 +1,14 @@
 import { loadInjuries } from "../data/injuries";
 import { type Injury, injuryLevel, injuryText } from "../engine/injury";
-import { boxNameKey } from "../data/linemate";
+import { lookupByName } from "../data/names";
 import type { HandedPick } from "../engine/types";
 
 /** The last injury list per game, so rows rebuilt by a filter change keep their tag. */
 const byGame = new Map<string, Map<string, Injury>>();
 
 function injuryFor(p: HandedPick): Injury | undefined {
-  return byGame.get(`${p.sport}|${p.gameId}`)?.get(boxNameKey(p.player));
+  const list = byGame.get(`${p.sport}|${p.gameId}`);
+  return list ? lookupByName(list, p.player) : undefined;
 }
 
 /** Tag a prop row if its player is listed hurt: red OUT, or a ! with the status and reason. */

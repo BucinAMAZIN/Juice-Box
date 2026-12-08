@@ -3,7 +3,7 @@ import { statFor } from "../data/autograde";
 import { findPlayer, type Boxscore } from "../data/nhl";
 import type { Market } from "../core/types";
 import type { NbaBox } from "../data/espn";
-import { boxNameKey } from "../data/linemate";
+import { matchPlayer } from "../data/names";
 import type { NflBox } from "../data/espn";
 import { statOf } from "./nba";
 import { statOf as nflStat } from "./nfl";
@@ -32,12 +32,14 @@ export function gradeDay(
       if (!nfl) out.open.push({ pickId: pick.id, reason: "No box score" });
       else if (!nfl.final) out.open.push({ pickId: pick.id, reason: "Game not final" });
       else {
-        const key = boxNameKey(pick.player);
-        const line = nfl.players.find((p) => p.key === key);
-        // A player with no line in the box score had no stats in that category, which grades as zero.
-        const actual = line ? nflStat(line, pick.market as NflMarket) : 0;
-        const outcome = gradeSide(pick.side, pick.line, actual);
-        out.grades.push({ pickId: pick.id, actual, outcome, profitAtLimit: profitUnits(outcome, pick.price ?? pick.limitOdds, 1) });
+        const line = matchPlayer(nfl.players, pick.player, pick.team);
+        if (line === "unsure") out.open.push({ pickId: pick.id, reason: "Another player with a similar name is in the box score" });
+        else {
+          // A player with no line in the box score had no stats in that category, which grades as zero.
+          const actual = line === "none" ? 0 : nflStat(line, pick.market as NflMarket);
+          const outcome = gradeSide(pick.side, pick.line, actual);
+          out.grades.push({ pickId: pick.id, actual, outcome, profitAtLimit: profitUnits(outcome, pick.price ?? pick.limitOdds, 1) });
+        }
       }
       continue;
     }
@@ -46,9 +48,8 @@ export function gradeDay(
       if (!nba) out.open.push({ pickId: pick.id, reason: "No box score" });
       else if (!nba.final) out.open.push({ pickId: pick.id, reason: "Game not final" });
       else {
-        const key = boxNameKey(pick.player);
-        const line = nba.players.find((p) => p.key === key);
-        if (!line) out.open.push({ pickId: pick.id, reason: "Player not in box score (did not play or renamed)" });
+        const line = matchPlayer(nba.players, pick.player, pick.team);
+        if (typeof line === "string") out.open.push({ pickId: pick.id, reason: "Player not in box score (did not play or renamed)" });
         else {
           const actual = statOf(line, pick.market as NbaMarket);
           const outcome = gradeSide(pick.side, pick.line, actual);
@@ -66,7 +67,7 @@ export function gradeDay(
       out.open.push({ pickId: pick.id, reason: "Game not final" });
       continue;
     }
-    const player = findPlayer(box, pick.player);
+    const player = findPlayer(box, pick.player, pick.team);
     if (!player) {
       out.open.push({ pickId: pick.id, reason: "Player not in box score (scratched or renamed)" });
       continue;
