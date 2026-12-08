@@ -13,9 +13,19 @@ describe("daily 3", () => {
     const legs = selectDaily3([leg("a", 1), leg("long", 1, { streak: 12 }), leg("b", 2), leg("ast", 2, { market: "assists", streak: 5 }), leg("close", 3, { streak: 5 })], inputs)!;
     expect(legs.map((p) => p.id).sort()).toEqual(["ast", "close", "long"]);
   });
-  it("gives no parlay when only two games qualify", () => {
+  it("leaves out legs that do not qualify", () => {
     const bad = [leg("mid", 3), leg("hurt", 3), leg("short", 3, { price: -600 }), leg("nohr", 3, { sid: undefined }), leg("old", 3, { gameStart: "2026-12-09T13:00Z" }), leg("nhl", 3, { sport: "nhl" })];
     expect(selectDaily3([leg("a", 1), leg("b", 2), ...bad], inputs)).toBeNull();
+  });
+  it("uses a second player from one game on a two-game night, but never one game alone", () => {
+    const legs = selectDaily3([leg("a", 1), leg("b", 2), leg("c", 2, { team: "ATL" })], inputs)!;
+    expect(legs.map((p) => p.id).sort()).toEqual(["a", "b", "c"]);
+    expect(selectDaily3([leg("a", 1), leg("b", 1), leg("c", 1)], inputs)).toBeNull();
+  });
+  it("keeps earlier legs while they still qualify", () => {
+    const picks = [leg("a", 1), leg("b", 2), leg("c", 3), leg("new", 1, { streak: 20 })];
+    expect(selectDaily3(picks, inputs, new Set(["a"]))!.map((p) => p.id)).toContain("a");
+    expect(selectDaily3(picks, { ...inputs, listed: (p) => p.id === "a" }, new Set(["a"]))!.map((p) => p.id)).toContain("new");
   });
   it("settles wins, losses, voids and waiting", () => {
     const day = { date: "2026-12-09", lockedAt: "", legs: [leg("a", 1), leg("b", 2), leg("c", 3)] };

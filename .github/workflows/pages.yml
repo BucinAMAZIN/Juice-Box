@@ -10,6 +10,9 @@ on:
     - cron: "47 13 * * *"
     - cron: "37 14 * * *"
     - cron: "43 18 * * *"
+    # Daily 3 refreshes: about 12:25pm and 4:35pm Eastern in winter (an hour later in summer).
+    - cron: "23 17 * * *"
+    - cron: "37 21 * * *"
     # Grades: 08:17 UTC (about 3am Eastern in winter) with backups at 09:11 and 10:29.
     - cron: "17 8 * * *"
     - cron: "11 9 * * *"
@@ -65,7 +68,7 @@ jobs:
           INPUT_TASK: ${{ inputs.task }}
         run: |
           if [ "$EVENT" = "schedule" ]; then
-            if [ "$SCHEDULE" = "47 13 * * *" ] || [ "$SCHEDULE" = "37 14 * * *" ] || [ "$SCHEDULE" = "43 18 * * *" ]; then echo "task=picks" >> "$GITHUB_OUTPUT"; else echo "task=grade" >> "$GITHUB_OUTPUT"; fi
+            if [ "$SCHEDULE" = "47 13 * * *" ] || [ "$SCHEDULE" = "37 14 * * *" ] || [ "$SCHEDULE" = "43 18 * * *" ] || [ "$SCHEDULE" = "23 17 * * *" ] || [ "$SCHEDULE" = "37 21 * * *" ]; then echo "task=picks" >> "$GITHUB_OUTPUT"; else echo "task=grade" >> "$GITHUB_OUTPUT"; fi
           elif [ "$EVENT" = "workflow_dispatch" ]; then
             echo "task=$INPUT_TASK" >> "$GITHUB_OUTPUT"
           else
@@ -130,9 +133,9 @@ jobs:
         continue-on-error: true
         run: npm run nba-logs
 
-      # One three-leg parlay a day, locked before the games. Runs after the lines so it has today's spreads.
+      # One three-leg parlay a day, refreshed until its first game starts. Runs after the lines so it has today's spreads.
       - name: Daily 3
-        if: steps.task.outputs.task == 'picks'
+        if: steps.task.outputs.task == 'picks' || steps.task.outputs.task == 'grade'
         continue-on-error: true
         run: npm run daily3
 
@@ -203,7 +206,7 @@ jobs:
             npm run buy3 || true
             npm run hr-lines || true
             npm run nba-logs || true
-            if [ "$TASK" = picks ]; then npm run daily3 || true; fi
+            npm run daily3 || true
           }
 
           commit_if_changed() {

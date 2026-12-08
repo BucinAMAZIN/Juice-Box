@@ -1,7 +1,8 @@
 /**
- * Daily 3: one three-leg NBA parlay a day, chosen by a fixed rule, saved before the games and never changed.
- * The rule came from looking at about two weeks of graded streaks and is not proven. Keeping it fixed
- * is what lets its record test it.
+ * Daily 3: one three-leg NBA parlay a day, chosen by a fixed rule. It is refreshed through the day: a leg
+ * stays unless it stops qualifying (injury list, price, no longer at Hard Rock). Once any leg's game
+ * starts it never changes, and that last version is the one the record counts.
+ * The rule came from looking at about two weeks of graded streaks and is not proven.
  */
 import { americanToDecimal, decimalToAmerican } from "../core/odds";
 import { lookupByName } from "../data/names";
@@ -16,7 +17,13 @@ export const LEGS = 3;
 /** A leg still ungraded this long after its game counts as void (the player did not play). */
 const VOID_AFTER_HOURS = 48;
 
-export interface Daily3Day { date: string; lockedAt: string; legs: HandedPick[] }
+export interface Daily3Day {
+  date: string;
+  lockedAt: string;
+  legs: HandedPick[];
+  /** Legs that were in an earlier version today and were swapped out. */
+  swapped?: string[];
+}
 export interface Daily3File { days: Daily3Day[] }
 
 export interface Daily3Inputs {
@@ -29,8 +36,11 @@ export interface Daily3Inputs {
   now: Date;
 }
 
-/** Three legs from three games, or null when fewer than three games have a qualifying leg. */
-export function selectDaily3(picks: HandedPick[], x: Daily3Inputs): HandedPick[] | null {
+/**
+ * Three legs, one per game where possible. With only two qualifying games a second player from one of them
+ * fills the third spot. Null when that still cannot be done. Legs named in keep are chosen first.
+ */
+export function selectDaily3(picks: HandedPick[], x: Daily3Inputs, keep: ReadonlySet<string> = new Set()): HandedPick[] | null {
   const soon = x.now.getTime() + 10 * 60_000;
   const fits = picks.filter((p) => {
     if (p.sport !== "nba" || p.price == null || p.price < PRICE_SHORTEST || p.price > PRICE_LONGEST) return false;
@@ -40,15 +50,20 @@ export function selectDaily3(picks: HandedPick[], x: Daily3Inputs): HandedPick[]
     return m == null || m < SKIP_MINUTES[0] || m >= SKIP_MINUTES[1];
   });
   const liked = (p: HandedPick): number => Number(p.market === "assists") + Number((x.spreads.get(p.gameId) ?? Infinity) < CLOSE_SPREAD);
-  fits.sort((a, b) => liked(b) - liked(a) || (b.streak ?? 0) - (a.streak ?? 0) || a.price! - b.price! || a.id.localeCompare(b.id));
+  fits.sort((a, b) => Number(keep.has(b.id)) - Number(keep.has(a.id)) || liked(b) - liked(a) || (b.streak ?? 0) - (a.streak ?? 0) || a.price! - b.price! || a.id.localeCompare(b.id));
   const legs: HandedPick[] = [];
-  for (const p of fits) {
-    if (legs.some((l) => l.gameId === p.gameId)) continue;
-    legs.push(p);
-    if (legs.length === LEGS) return legs;
-  }
-  return null;
+  const fill = (allowed: (p: HandedPick) => boolean): void => {
+    for (const p of fits) if (legs.length < LEGS && !legs.some((l) => l.player === p.player) && allowed(p)) legs.push(p);
+  };
+  fill((p) => !legs.some((l) => l.gameId === p.gameId));
+  if (new Set(legs.map((l) => l.gameId)).size < 2) return null;
+  // Short nights: a teammate's numbers move together most, so try the other team first.
+  fill((p) => !legs.some((l) => l.team === p.team));
+  fill(() => true);
+  return legs.length === LEGS ? legs : null;
 }
+
+export const sharesGame = (legs: HandedPick[]): boolean => new Set(legs.map((p) => p.gameId)).size < legs.length;
 
 export const parlayOdds = (legs: HandedPick[]): number => decimalToAmerican(legs.reduce((d, p) => d * americanToDecimal(p.price!), 1));
 
