@@ -1078,9 +1078,9 @@
     },
     {
       "pickId": "2026-11-29-s-nba-401910054-d-mitchell-points-19.5",
-      "actual": 14,
-      "outcome": "loss",
-      "profitAtLimit": -1
+      "actual": 27,
+      "outcome": "win",
+      "profitAtLimit": 0.25
     },
     {
       "pickId": "2026-11-29-s-nba-401910056-o-okongwu-rebounds-5.5",
