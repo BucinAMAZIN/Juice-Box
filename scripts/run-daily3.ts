@@ -4,7 +4,7 @@ import { hardRockUrl } from "../src/data/hardrock";
 import { loadInjuries } from "../src/data/injuries";
 import { hrRungAt, loadRowOffers } from "../src/data/linemate";
 import { fullNameKey, lookupByName } from "../src/data/names";
-import { parlayOdds, selectDaily3, type Daily3Day, type Daily3File } from "../src/engine/daily3";
+import { RULE, parlayOdds, selectDaily3, type Daily3Day, type Daily3File } from "../src/engine/daily3";
 import { STREAK_MARKETS_LM } from "../src/engine/streaks";
 import type { Injury } from "../src/engine/injury";
 import type { DayFile } from "../src/engine/types";
@@ -68,7 +68,7 @@ else {
     const kept = new Set(legs.map((p) => p.id));
     const swapped = [...(saved?.swapped ?? []), ...(saved?.legs ?? []).filter((p) => !kept.has(p.id)).map((p) => `${p.player} ${p.line + 0.5}+ ${p.market}`)];
     const same = saved && saved.legs.every((p) => legs.some((l) => l.id === p.id && l.price === p.price && l.sid === p.sid));
-    if (!same) entry = { date, lockedAt: now.toISOString(), legs, ...(swapped.length ? { swapped: [...new Set(swapped)] } : {}) };
+    if (!same) entry = { date, lockedAt: now.toISOString(), rule: RULE, legs, ...(swapped.length ? { swapped: [...new Set(swapped)] } : {}) };
     for (const p of legs) console.log(`  ${p.player} ${p.line + 0.5}+ ${p.market} ${p.price} streak ${p.streak}`);
     console.log(`Daily 3 ${date}: ${parlayOdds(legs)}`);
   }

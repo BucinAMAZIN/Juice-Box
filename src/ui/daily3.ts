@@ -42,14 +42,14 @@ export async function renderDaily3(view: HTMLElement, _ledger?: unknown, source:
   const units = settled.reduce((sum, x) => sum + x.result.units, 0);
   view.append(h("h2", {}, "Daily 3"),
     h("p", {}, `Record ${count("win")}-${count("loss")} · ${units >= 0 ? "+" : ""}${units.toFixed(2)} units at 1 a day`),
-    h("p", { class: "muted" }, "A test, not a sure thing. Updates through the day (about 9am, 12:30 and 4:30 Eastern) until the first leg starts, and the record counts that last version. Expect to lose often."));
+    h("p", { class: "muted" }, "A test, not a sure thing. Picks players averaging 28+ minutes, 34+ first. Updates through the day (about 9am, 12:30 and 4:30 Eastern) until the first leg starts, and the record counts that last version. Expect to lose often."));
   const today = now.toLocaleDateString("en-CA", { timeZone: "America/New_York" });
   if (days[0]?.date !== today) view.append(h("p", { class: "empty" }, "No Daily 3 for today yet. It needs qualifying legs from at least two NBA games."));
   for (const { day, grades, result } of settled) {
     const url = hardRockUrl(day.legs.map((p) => p.sid ?? ""));
     const open = day.legs.every((p) => Date.parse(p.gameStart) > now.getTime());
     view.append(h("h3", {}, `${day.date} · ${odds(parlayOdds(day.legs))} · ${WORD[result.state]}`),
-      day.date === today ? h("p", { class: "muted" }, `Updated ${new Date(day.lockedAt).toLocaleTimeString([], { hour: "numeric", minute: "2-digit" })}${day.swapped?.length ? ` · swapped out: ${day.swapped.join(", ")}` : ""}`) : "",
+      day.date === today ? h("p", { class: "muted" }, `Rule v${day.rule ?? 1} · updated ${new Date(day.lockedAt).toLocaleTimeString([], { hour: "numeric", minute: "2-digit" })}${day.swapped?.length ? ` · swapped out: ${day.swapped.join(", ")}` : ""}`) : "",
       sharesGame(day.legs) ? h("p", { class: "muted" }, "Two legs are from the same game, so they rise and fall together and Hard Rock may pay a different price than shown.") : "",
       ...day.legs.map((p) => leg(p, grades.find((g) => g.pickId === p.id))),
       open && url ? h("a", { class: "hr", href: url, target: "_blank", rel: "noopener" }, "Open all 3 at Hard Rock") : "",

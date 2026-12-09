@@ -5,8 +5,9 @@ import { renderDaily3 } from "../src/ui/daily3";
 import type { HandedPick } from "../src/engine/types";
 
 const now = new Date("2026-12-09T14:00:00Z");
-const leg = (id: string, gameId: number, over: Partial<HandedPick> = {}): HandedPick => ({ id, createdAt: "", gameStart: "2026-12-10T00:00Z", gameId, sport: "nba", kind: "streak", player: `Player ${id}`, team: "BOS", opponent: "ATL", market: "points", line: 9.5, side: "over", modelProb: 0.75, limitOdds: -300, mean: 9.5, price: -300, sid: "1", streak: 8, note: "", ...over });
-const inputs: Daily3Inputs = { minutes: new Map([["player mid", 26]]), spreads: new Map([[3, 2.5]]), listed: (p) => p.id === "hurt", now };
+const leg = (id: string, gameId: number, over: Partial<HandedPick> = {}): HandedPick => (heavyNames.set(`player ${id}`, 35), { id, createdAt: "", gameStart: "2026-12-10T00:00Z", gameId, sport: "nba", kind: "streak", player: `Player ${id}`, team: "BOS", opponent: "ATL", market: "points", line: 9.5, side: "over", modelProb: 0.75, limitOdds: -300, mean: 9.5, price: -300, sid: "1", streak: 8, note: "", ...over });
+const heavyNames = new Map<string, number>();
+const inputs: Daily3Inputs = { minutes: heavyNames, spreads: new Map([[3, 2.5]]), listed: (p) => p.id === "hurt", now };
 
 describe("daily 3", () => {
   it("takes one leg per game, preferring assists and close games, then streak", () => {
@@ -14,8 +15,14 @@ describe("daily 3", () => {
     expect(legs.map((p) => p.id).sort()).toEqual(["ast", "close", "long"]);
   });
   it("leaves out legs that do not qualify", () => {
-    const bad = [leg("mid", 3), leg("hurt", 3), leg("short", 3, { price: -600 }), leg("nohr", 3, { sid: undefined }), leg("old", 3, { gameStart: "2026-12-09T13:00Z" }), leg("nhl", 3, { sport: "nhl" })];
+    const bad = [leg("mid", 3), leg("bench", 3, { player: "Zuby Ejiofor" }), leg("hurt", 3), leg("short", 3, { price: -600 }), leg("nohr", 3, { sid: undefined }), leg("old", 3, { gameStart: "2026-12-09T13:00Z" }), leg("nhl", 3, { sport: "nhl" })];
+    heavyNames.set("player mid", 26);
     expect(selectDaily3([leg("a", 1), leg("b", 2), ...bad], inputs)).toBeNull();
+  });
+  it("prefers 34+ minute players over 28-34", () => {
+    const picks = [leg("a", 1), leg("b", 2), leg("c", 3), leg("mid", 3, { streak: 20 })];
+    heavyNames.set("player mid", 30);
+    expect(selectDaily3(picks, inputs)!.map((p) => p.id).sort()).toEqual(["a", "b", "c"]);
   });
   it("uses a second player from one game on a two-game night, but never one game alone", () => {
     const legs = selectDaily3([leg("a", 1), leg("b", 2), leg("c", 2, { team: "ATL" })], inputs)!;

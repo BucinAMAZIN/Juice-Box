@@ -10,8 +10,10 @@ import type { GradedPick, HandedPick } from "./types";
 
 export const PRICE_SHORTEST = -450;
 export const PRICE_LONGEST = -250;
-/** Players averaging at least the first and under the second are left out. */
-export const SKIP_MINUTES: [number, number] = [24, 28];
+/** Rule version saved with each day. 1: skipped 24-28 minute players. 2: needs 28+ average minutes and prefers 34+. */
+export const RULE = 2;
+export const MIN_MINUTES = 28;
+export const PREFER_MINUTES = 34;
 export const CLOSE_SPREAD = 4.5;
 export const LEGS = 3;
 /** A leg still ungraded this long after its game counts as void (the player did not play). */
@@ -23,6 +25,8 @@ export interface Daily3Day {
   legs: HandedPick[];
   /** Legs that were in an earlier version today and were swapped out. */
   swapped?: string[];
+  /** Which version of the selection rule picked this day. Missing means version 1. */
+  rule?: number;
 }
 export interface Daily3File { days: Daily3Day[] }
 
@@ -46,11 +50,13 @@ export function selectDaily3(picks: HandedPick[], x: Daily3Inputs, keep: Readonl
     if (p.sport !== "nba" || p.price == null || p.price < PRICE_SHORTEST || p.price > PRICE_LONGEST) return false;
     // A parlay is placed at one book, so every leg must be one Hard Rock lists.
     if (!p.sid || Date.parse(p.gameStart) <= soon || x.listed(p)) return false;
+    // A player missing from the minutes table averages well under 20, so he does not qualify.
     const m = lookupByName(x.minutes, p.player);
-    return m == null || m < SKIP_MINUTES[0] || m >= SKIP_MINUTES[1];
+    return m != null && m >= MIN_MINUTES;
   });
+  const heavy = (p: HandedPick): number => Number((lookupByName(x.minutes, p.player) ?? 0) >= PREFER_MINUTES);
   const liked = (p: HandedPick): number => Number(p.market === "assists") + Number((x.spreads.get(p.gameId) ?? Infinity) < CLOSE_SPREAD);
-  fits.sort((a, b) => Number(keep.has(b.id)) - Number(keep.has(a.id)) || liked(b) - liked(a) || (b.streak ?? 0) - (a.streak ?? 0) || a.price! - b.price! || a.id.localeCompare(b.id));
+  fits.sort((a, b) => heavy(b) - heavy(a) || Number(keep.has(b.id)) - Number(keep.has(a.id)) || liked(b) - liked(a) || (b.streak ?? 0) - (a.streak ?? 0) || a.price! - b.price! || a.id.localeCompare(b.id));
   const legs: HandedPick[] = [];
   const fill = (allowed: (p: HandedPick) => boolean): void => {
     for (const p of fits) if (legs.length < LEGS && !legs.some((l) => l.player === p.player) && allowed(p)) legs.push(p);
