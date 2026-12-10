@@ -1,0 +1,90 @@
+{
+  "date": "2026-12-09",
+  "gradedAt": "2026-12-10T06:48:52.103Z",
+  "grades": [
+    {
+      "pickId": "2026-12-09-s-nhl-2026020497-d-raddysh-sog-1.5",
+      "actual": 3,
+      "outcome": "win",
+      "profitAtLimit": 0.33333333333333326
+    },
+    {
+      "pickId": "2026-12-09-s-nhl-2026020496-n-hischier-sog-1.5",
+      "actual": 3,
+      "outcome": "win",
+      "profitAtLimit": 0.41666666666666674
+    },
+    {
+      "pickId": "2026-12-09-s-nhl-2026020496-n-hischier-points-0.5",
+      "actual": 3,
+      "outcome": "win",
+      "profitAtLimit": 0.5555555555555556
+    },
+    {
+      "pickId": "2026-12-09-s-nhl-2026020498-a-panarin-points-0.5",
+      "actual": 2,
+      "outcome": "win",
+      "profitAtLimit": 0.36363636363636376
+    },
+    {
+      "pickId": "2026-12-09-s-nhl-2026020496-a-gritsyuk-sog-2.5",
+      "actual": 2,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-09-s-nhl-2026020498-i-stenberg-points-0.5",
+      "actual": 1,
+      "outcome": "win",
+      "profitAtLimit": 0.9090909090909092
+    },
+    {
+      "pickId": "2026-12-09-s-nhl-2026020496-c-brown-points-0.5",
+      "actual": 2,
+      "outcome": "win",
+      "profitAtLimit": 0.7407407407407407
+    },
+    {
+      "pickId": "2026-12-09-s-nhl-2026020496-a-gritsyuk-sog-1.5",
+      "actual": 2,
+      "outcome": "win",
+      "profitAtLimit": 0.4444444444444444
+    },
+    {
+      "pickId": "2026-12-09-s-nhl-2026020498-m-celebrini-points-0.5",
+      "actual": 1,
+      "outcome": "win",
+      "profitAtLimit": 0.4444444444444444
+    },
+    {
+      "pickId": "2026-12-09-s-nhl-2026020497-m-rantanen-sog-1.5",
+      "actual": 2,
+      "outcome": "win",
+      "profitAtLimit": 0.2857142857142856
+    },
+    {
+      "pickId": "2026-12-09-s-nhl-2026020496-j-hughes-points-0.5",
+      "actual": 2,
+      "outcome": "win",
+      "profitAtLimit": 0.2777777777777777
+    },
+    {
+      "pickId": "2026-12-09-s-nhl-2026020498-a-kempe-points-0.5",
+      "actual": 1,
+      "outcome": "win",
+      "profitAtLimit": 0.4545454545454546
+    },
+    {
+      "pickId": "2026-12-09-s-nhl-2026020497-m-rantanen-points-0.5",
+      "actual": 1,
+      "outcome": "win",
+      "profitAtLimit": 0.3999999999999999
+    },
+    {
+      "pickId": "2026-12-09-s-nhl-2026020497-j-robertson-sog-2.5",
+      "actual": 2,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    }
+  ]
+}

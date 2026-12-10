@@ -229,7 +229,7 @@
     },
     {
       "date": "2026-12-10",
-      "lockedAt": "2026-12-10T05:16:47.247Z",
+      "lockedAt": "2026-12-10T06:50:12.879Z",
       "rule": 2,
       "legs": [
         {
@@ -269,42 +269,6 @@
           "seasonAvg": 5.7
         },
         {
-          "id": "2026-12-10-s-nba-401937108-f-wagner-assists-5.5",
-          "createdAt": "2026-12-10T05:14:50.974Z",
-          "gameStart": "2026-12-11T00:00Z",
-          "gameId": 401937108,
-          "sport": "nba",
-          "kind": "streak",
-          "player": "Franz Wagner",
-          "team": "ORL",
-          "opponent": "CHI",
-          "market": "assists",
-          "line": 5.5,
-          "side": "over",
-          "modelProb": 0.7222222222222222,
-          "limitOdds": -260,
-          "mean": 5.5,
-          "price": -260,
-          "book": "Hard Rock",
-          "streak": 10,
-          "home": true,
-          "alt": true,
-          "h2h": {
-            "games": 6,
-            "hits": 2
-          },
-          "split": {
-            "games": 5,
-            "hits": 5
-          },
-          "avg": 7.7,
-          "teamName": "Magic",
-          "sid": "3924898553840927112",
-          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/3924898553840927112",
-          "note": "Over 5.5 in 10 straight games.",
-          "seasonAvg": 7.8
-        },
-        {
           "id": "2026-12-10-s-nba-401937109-a-dybantsa-points-14.5",
           "createdAt": "2026-12-10T05:14:50.974Z",
           "gameStart": "2026-12-11T00:00Z",
@@ -339,13 +303,52 @@
           "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/636421979261501827",
           "note": "Over 14.5 in 10 straight games.",
           "seasonAvg": 17.4
+        },
+        {
+          "id": "2026-12-10-s-nba-401937113-a-mitchell-assists-2.5",
+          "createdAt": "2026-12-10T05:14:50.974Z",
+          "gameStart": "2026-12-11T02:00Z",
+          "gameId": 401937113,
+          "sport": "nba",
+          "kind": "streak",
+          "player": "Ajay Mitchell",
+          "team": "OKC",
+          "opponent": "PHX",
+          "market": "assists",
+          "line": 2.5,
+          "side": "over",
+          "modelProb": 0.7894736842105263,
+          "limitOdds": -375,
+          "mean": 2.5,
+          "price": -375,
+          "book": "Hard Rock",
+          "streak": 11,
+          "home": false,
+          "alt": true,
+          "h2h": {
+            "games": 4,
+            "hits": 3
+          },
+          "split": {
+            "games": 7,
+            "hits": 7
+          },
+          "avg": 4.55,
+          "teamName": "Thunder",
+          "sid": "141814833944330638",
+          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/141814833944330638",
+          "note": "Over 2.5 in 11 straight games.",
+          "seasonAvg": 4
         }
+      ],
+      "swapped": [
+        "Franz Wagner 6+ assists"
       ]
     },
     {
       "date": "2026-12-10",
       "sport": "multi",
-      "lockedAt": "2026-12-10T05:16:47.247Z",
+      "lockedAt": "2026-12-10T06:50:12.879Z",
       "rule": 2,
       "legs": [
         {
@@ -385,42 +388,6 @@
           "seasonAvg": 5.7
         },
         {
-          "id": "2026-12-10-s-nba-401937108-f-wagner-assists-5.5",
-          "createdAt": "2026-12-10T05:14:50.974Z",
-          "gameStart": "2026-12-11T00:00Z",
-          "gameId": 401937108,
-          "sport": "nba",
-          "kind": "streak",
-          "player": "Franz Wagner",
-          "team": "ORL",
-          "opponent": "CHI",
-          "market": "assists",
-          "line": 5.5,
-          "side": "over",
-          "modelProb": 0.7222222222222222,
-          "limitOdds": -260,
-          "mean": 5.5,
-          "price": -260,
-          "book": "Hard Rock",
-          "streak": 10,
-          "home": true,
-          "alt": true,
-          "h2h": {
-            "games": 6,
-            "hits": 2
-          },
-          "split": {
-            "games": 5,
-            "hits": 5
-          },
-          "avg": 7.7,
-          "teamName": "Magic",
-          "sid": "3924898553840927112",
-          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/3924898553840927112",
-          "note": "Over 5.5 in 10 straight games.",
-          "seasonAvg": 7.8
-        },
-        {
           "id": "2026-12-10-s-nba-401937109-a-dybantsa-points-14.5",
           "createdAt": "2026-12-10T05:14:50.974Z",
           "gameStart": "2026-12-11T00:00Z",
@@ -455,7 +422,46 @@
           "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/636421979261501827",
           "note": "Over 14.5 in 10 straight games.",
           "seasonAvg": 17.4
+        },
+        {
+          "id": "2026-12-10-s-nba-401937113-a-mitchell-assists-2.5",
+          "createdAt": "2026-12-10T05:14:50.974Z",
+          "gameStart": "2026-12-11T02:00Z",
+          "gameId": 401937113,
+          "sport": "nba",
+          "kind": "streak",
+          "player": "Ajay Mitchell",
+          "team": "OKC",
+          "opponent": "PHX",
+          "market": "assists",
+          "line": 2.5,
+          "side": "over",
+          "modelProb": 0.7894736842105263,
+          "limitOdds": -375,
+          "mean": 2.5,
+          "price": -375,
+          "book": "Hard Rock",
+          "streak": 11,
+          "home": false,
+          "alt": true,
+          "h2h": {
+            "games": 4,
+            "hits": 3
+          },
+          "split": {
+            "games": 7,
+            "hits": 7
+          },
+          "avg": 4.55,
+          "teamName": "Thunder",
+          "sid": "141814833944330638",
+          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/141814833944330638",
+          "note": "Over 2.5 in 11 straight games.",
+          "seasonAvg": 4
         }
+      ],
+      "swapped": [
+        "Franz Wagner 6+ assists"
       ]
     }
   ]
