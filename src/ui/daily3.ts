@@ -3,7 +3,7 @@ import { parlayOdds, settleDaily3, sharesGame, type Daily3Day, type Daily3File, 
 import type { DayGrades, GradedPick, HandedPick } from "../engine/types";
 import { clear, h } from "./dom";
 import { applyInjury, watchInjuries } from "./injuries";
-import { applyCached, watchProps } from "./live";
+import { applyCached, showProp, watchProps } from "./live";
 import { getJson } from "./picks";
 import { odds, propText } from "./streaks";
 
@@ -27,6 +27,8 @@ function leg(p: HandedPick, grade: GradedPick | undefined): HTMLElement {
     h("div", { class: "s-live", hidden: "" }),
   );
   if (!grade) { applyCached(row, p); applyInjury(row, p); }
+  // A settled leg keeps its progress bar: the final number against what the prop needed.
+  else showProp(row, p, { status: { state: "post", detail: "Final", frac: 1 }, stat: () => grade.actual });
   return row;
 }
 
