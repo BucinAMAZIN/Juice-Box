@@ -721,7 +721,11 @@
       "sid": "7122662114151498149",
       "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/7122662114151498149",
       "note": "Over 1.5 in 12 straight games.",
-      "seasonAvg": 2.3
+      "seasonAvg": 2.3,
+      "h2h": {
+        "games": 7,
+        "hits": 3
+      }
     },
     {
       "id": "2026-12-10-s-nba-401938680-v-edgecombe-pra-20.5",
@@ -4545,7 +4549,11 @@
       "avg": 24.38,
       "teamName": "Nets",
       "note": "Over 17.5 in 8 straight games.",
-      "seasonAvg": 22
+      "seasonAvg": 22,
+      "h2h": {
+        "games": 7,
+        "hits": 3
+      }
     },
     {
       "id": "2026-12-10-s-nba-401937111-p-watson-pr-12.5",
@@ -5154,7 +5162,11 @@
       "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/996821646518124935",
       "note": "Over 17.5 in 7 straight games.",
       "seasonAvg": 18.1,
-      "watch": "hot"
+      "watch": "hot",
+      "h2h": {
+        "games": 4,
+        "hits": 1
+      }
     },
     {
       "id": "2026-12-10-s-nba-401937114-d-melton-assists-2.5",
@@ -9261,7 +9273,11 @@
       "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/222323936852050319",
       "note": "Over 7.5 in 7 straight games.",
       "seasonAvg": 8.6,
-      "watch": "hot"
+      "watch": "hot",
+      "h2h": {
+        "games": 4,
+        "hits": 0
+      }
     },
     {
       "id": "2026-12-10-s-nba-401937113-k-williams-points-6.5",
@@ -9398,6 +9414,245 @@
       "sid": "3847861669999018402",
       "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/3847861669999018402",
       "note": "Over 1.5 in 6 straight games.",
+      "watch": "nhl"
+    },
+    {
+      "id": "2026-12-10-s-nba-401937108-b-hield-points-5.5",
+      "createdAt": "2026-12-10T09:56:18.133Z",
+      "gameStart": "2026-12-11T00:00Z",
+      "gameId": 401937108,
+      "sport": "nba",
+      "kind": "streak",
+      "player": "Buddy Hield",
+      "team": "CHI",
+      "opponent": "ORL",
+      "market": "points",
+      "line": 5.5,
+      "side": "over",
+      "modelProb": 0.7674418604651163,
+      "limitOdds": -330,
+      "mean": 5.5,
+      "price": -330,
+      "book": "Onyxodds",
+      "streak": 14,
+      "home": false,
+      "alt": true,
+      "split": {
+        "games": 6,
+        "hits": 6
+      },
+      "avg": 13.21,
+      "teamName": "Bulls",
+      "note": "Over 5.5 in 14 straight games.",
+      "seasonAvg": 10.9
+    },
+    {
+      "id": "2026-12-10-s-nba-401937108-b-hield-threes-1.5",
+      "createdAt": "2026-12-10T09:56:18.133Z",
+      "gameStart": "2026-12-11T00:00Z",
+      "gameId": 401937108,
+      "sport": "nba",
+      "kind": "streak",
+      "player": "Buddy Hield",
+      "team": "CHI",
+      "opponent": "ORL",
+      "market": "threes",
+      "line": 1.5,
+      "side": "over",
+      "modelProb": 0.5348837209302326,
+      "limitOdds": -115,
+      "mean": 1.5,
+      "price": -115,
+      "book": "Underdog",
+      "streak": 12,
+      "home": false,
+      "alt": false,
+      "h2h": {
+        "games": 4,
+        "hits": 0
+      },
+      "split": {
+        "games": 4,
+        "hits": 4
+      },
+      "avg": 3.67,
+      "teamName": "Bulls",
+      "note": "Over 1.5 in 12 straight games.",
+      "seasonAvg": 2.6,
+      "watch": "hot"
+    },
+    {
+      "id": "2026-12-10-s-nba-401937112-r-barrett-points-11.5",
+      "createdAt": "2026-12-10T09:56:18.133Z",
+      "gameStart": "2026-12-11T01:00Z",
+      "gameId": 401937112,
+      "sport": "nba",
+      "kind": "streak",
+      "player": "RJ Barrett",
+      "team": "TOR",
+      "opponent": "MIL",
+      "market": "points",
+      "line": 11.5,
+      "side": "over",
+      "modelProb": 0.7752808988764045,
+      "limitOdds": -345,
+      "mean": 11.5,
+      "price": -345,
+      "book": "Unibet",
+      "streak": 9,
+      "home": false,
+      "alt": true,
+      "h2h": {
+        "games": 6,
+        "hits": 5
+      },
+      "split": {
+        "games": 20,
+        "hits": 20
+      },
+      "avg": 21.67,
+      "teamName": "Raptors",
+      "note": "Over 11.5 in 9 straight games.",
+      "seasonAvg": 20.9
+    },
+    {
+      "id": "2026-12-10-s-nba-401937110-h-jones-ra-3.5",
+      "createdAt": "2026-12-10T09:56:18.133Z",
+      "gameStart": "2026-12-11T00:30Z",
+      "gameId": 401937110,
+      "sport": "nba",
+      "kind": "streak",
+      "player": "Herbert Jones",
+      "team": "NOP",
+      "opponent": "BKN",
+      "market": "ra",
+      "line": 3.5,
+      "side": "over",
+      "modelProb": 0.607843137254902,
+      "limitOdds": -155,
+      "mean": 3.5,
+      "price": -155,
+      "book": "Bet99",
+      "streak": 8,
+      "home": false,
+      "alt": false,
+      "h2h": {
+        "games": 1,
+        "hits": 1
+      },
+      "split": {
+        "games": 5,
+        "hits": 5
+      },
+      "avg": 5.88,
+      "teamName": "Pelicans",
+      "note": "Over 3.5 in 8 straight games.",
+      "seasonAvg": 4.7,
+      "watch": "hot"
+    },
+    {
+      "id": "2026-12-10-s-nba-401937117-k-dunn-ra-4.5",
+      "createdAt": "2026-12-10T09:56:18.133Z",
+      "gameStart": "2026-12-11T03:30Z",
+      "gameId": 401937117,
+      "sport": "nba",
+      "kind": "streak",
+      "player": "Kris Dunn",
+      "team": "LAC",
+      "opponent": "HOU",
+      "market": "ra",
+      "line": 4.5,
+      "side": "over",
+      "modelProb": 0.6941896024464832,
+      "limitOdds": -227,
+      "mean": 4.5,
+      "price": -227,
+      "book": "Dabble",
+      "streak": 8,
+      "home": true,
+      "alt": false,
+      "h2h": {
+        "games": 6,
+        "hits": 6
+      },
+      "split": {
+        "games": 11,
+        "hits": 10
+      },
+      "avg": 8.25,
+      "teamName": "Clippers",
+      "note": "Over 4.5 in 8 straight games.",
+      "seasonAvg": 7.9
+    },
+    {
+      "id": "2026-12-10-s-nba-401938680-i-joe-points-14.5",
+      "createdAt": "2026-12-10T09:56:18.133Z",
+      "gameStart": "2026-12-11T00:00Z",
+      "gameId": 401938680,
+      "sport": "nba",
+      "kind": "streak",
+      "player": "Isaiah Joe",
+      "team": "DET",
+      "opponent": "PHI",
+      "market": "points",
+      "line": 14.5,
+      "side": "over",
+      "modelProb": 0.6363636363636364,
+      "limitOdds": -175,
+      "mean": 14.5,
+      "price": -175,
+      "book": "Hard Rock",
+      "streak": 7,
+      "home": false,
+      "alt": false,
+      "h2h": {
+        "games": 5,
+        "hits": 1
+      },
+      "split": {
+        "games": 11,
+        "hits": 2
+      },
+      "avg": 19.86,
+      "teamName": "Pistons",
+      "sid": "1134983150928265613",
+      "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/1134983150928265613",
+      "note": "Over 14.5 in 7 straight games.",
+      "seasonAvg": 15.1,
+      "watch": "hot"
+    },
+    {
+      "id": "2026-12-10-s-nhl-2026020499-l-draisaitl-points-0.5",
+      "createdAt": "2026-12-10T09:56:18.133Z",
+      "gameStart": "2026-12-11T00:00:00Z",
+      "gameId": 2026020499,
+      "sport": "nhl",
+      "kind": "streak",
+      "player": "Leon Draisaitl",
+      "team": "EDM",
+      "opponent": "BUF",
+      "market": "points",
+      "line": 0.5,
+      "side": "over",
+      "modelProb": 0.8,
+      "limitOdds": -400,
+      "mean": 0.5,
+      "price": -400,
+      "book": "Fanatics",
+      "streak": 6,
+      "home": false,
+      "alt": true,
+      "h2h": {
+        "games": 4,
+        "hits": 4
+      },
+      "split": {
+        "games": 5,
+        "hits": 5
+      },
+      "avg": 1.67,
+      "teamName": "Oilers",
+      "note": "Over 0.5 in 6 straight games.",
       "watch": "nhl"
     }
   ],
