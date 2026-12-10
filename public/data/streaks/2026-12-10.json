@@ -9363,6 +9363,42 @@
       "note": "Over 9.5 in 7 straight games.",
       "seasonAvg": 12.6,
       "watch": "hot"
+    },
+    {
+      "id": "2026-12-10-s-nhl-2026020507-j-neighbours-sog-1.5",
+      "createdAt": "2026-12-10T07:55:27.991Z",
+      "gameStart": "2026-12-11T02:00:00Z",
+      "gameId": 2026020507,
+      "sport": "nhl",
+      "kind": "streak",
+      "player": "Jake Neighbours",
+      "team": "STL",
+      "opponent": "UTA",
+      "market": "sog",
+      "line": 1.5,
+      "side": "over",
+      "modelProb": 0.574468085106383,
+      "limitOdds": -135,
+      "mean": 1.5,
+      "price": -135,
+      "book": "Hard Rock",
+      "streak": 6,
+      "home": false,
+      "alt": false,
+      "h2h": {
+        "games": 9,
+        "hits": 2
+      },
+      "split": {
+        "games": 18,
+        "hits": 4
+      },
+      "avg": 2.17,
+      "teamName": "Blues",
+      "sid": "3847861669999018402",
+      "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/3847861669999018402",
+      "note": "Over 1.5 in 6 straight games.",
+      "watch": "nhl"
     }
   ],
   "tickets": [],

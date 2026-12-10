@@ -465,6 +465,122 @@
         "Franz Wagner 6+ assists",
         "Ajay Mitchell 3+ assists"
       ]
+    },
+    {
+      "date": "2026-12-10",
+      "sport": "nhl",
+      "lockedAt": "2026-12-10T07:57:27.016Z",
+      "rule": 2,
+      "legs": [
+        {
+          "id": "2026-12-10-s-nhl-2026020509-r-leonard-sog-1.5",
+          "createdAt": "2026-12-10T05:14:50.974Z",
+          "gameStart": "2026-12-11T02:30:00Z",
+          "gameId": 2026020509,
+          "sport": "nhl",
+          "kind": "streak",
+          "player": "Ryan Leonard",
+          "team": "WAS",
+          "opponent": "SEA",
+          "market": "sog",
+          "line": 1.5,
+          "side": "over",
+          "modelProb": 0.7647058823529411,
+          "limitOdds": -325,
+          "mean": 1.5,
+          "price": -426,
+          "book": "Hard Rock",
+          "streak": 20,
+          "home": false,
+          "alt": true,
+          "h2h": {
+            "games": 3,
+            "hits": 3
+          },
+          "split": {
+            "games": 19,
+            "hits": 19
+          },
+          "avg": 2.95,
+          "teamName": "Capitals",
+          "note": "Over 1.5 in 20 straight games.",
+          "watch": "nhl",
+          "sid": "6361564689564041618",
+          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/6361564689564041618"
+        },
+        {
+          "id": "2026-12-10-s-nhl-2026020505-b-brink-sog-0.5",
+          "createdAt": "2026-12-10T05:14:50.974Z",
+          "gameStart": "2026-12-11T00:00:00Z",
+          "gameId": 2026020505,
+          "sport": "nhl",
+          "kind": "streak",
+          "player": "Bobby Brink",
+          "team": "MIN",
+          "opponent": "CBJ",
+          "market": "sog",
+          "line": 0.5,
+          "side": "over",
+          "modelProb": 0.7777777777777779,
+          "limitOdds": -350,
+          "mean": 0.5,
+          "price": -350,
+          "book": "Hard Rock",
+          "streak": 8,
+          "home": false,
+          "alt": true,
+          "h2h": {
+            "games": 6,
+            "hits": 4
+          },
+          "split": {
+            "games": 4,
+            "hits": 4
+          },
+          "avg": 1.88,
+          "teamName": "Wild",
+          "sid": "7281996457637446061",
+          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/7281996457637446061",
+          "note": "Over 0.5 in 8 straight games.",
+          "watch": "nhl"
+        },
+        {
+          "id": "2026-12-10-s-nhl-2026020502-j-guentzel-sog-1.5",
+          "createdAt": "2026-12-10T05:14:50.974Z",
+          "gameStart": "2026-12-11T00:00:00Z",
+          "gameId": 2026020502,
+          "sport": "nhl",
+          "kind": "streak",
+          "player": "Jake Guentzel",
+          "team": "TBL",
+          "opponent": "BOS",
+          "market": "sog",
+          "line": 1.5,
+          "side": "over",
+          "modelProb": 0.7560975609756098,
+          "limitOdds": -310,
+          "mean": 1.5,
+          "price": -426,
+          "book": "Hard Rock",
+          "streak": 6,
+          "home": true,
+          "alt": true,
+          "h2h": {
+            "games": 4,
+            "hits": 1
+          },
+          "split": {
+            "games": 20,
+            "hits": 15
+          },
+          "avg": 2.5,
+          "teamName": "Lightning",
+          "note": "Over 1.5 in 6 straight games.",
+          "watch": "nhl",
+          "sid": "7421551026100109709",
+          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/7421551026100109709"
+        }
+      ]
     }
   ]
 }
