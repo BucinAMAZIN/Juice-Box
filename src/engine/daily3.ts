@@ -1,5 +1,6 @@
 /**
- * Daily 3: one three-leg NBA parlay a day, chosen by a fixed rule. It is refreshed through the day: a leg
+ * Daily 3: one three-leg parlay a day per sport (NBA, NFL, NHL, MLB) plus a Multi one that draws from every sport,
+ * chosen by a fixed rule. It is refreshed through the day: a leg
  * stays unless it stops qualifying (injury list, price, no longer at Hard Rock). Once any leg's game
  * starts it never changes, and that last version is the one the record counts.
  * The rule came from looking at about two weeks of graded streaks and is not proven.
@@ -19,8 +20,15 @@ export const LEGS = 3;
 /** A leg still ungraded this long after its game counts as void (the player did not play). */
 const VOID_AFTER_HOURS = 48;
 
+export type Daily3Sport = "nba" | "nfl" | "nhl" | "mlb" | "multi";
+export const DAILY3_SPORTS: Array<[Daily3Sport, string]> = [["nba", "NBA"], ["nfl", "NFL"], ["multi", "Multi"], ["mlb", "MLB"], ["nhl", "NHL"]];
+/** A saved day with no sport is an NBA day, from before the other sports were added. */
+export const daySport = (d: Daily3Day): Daily3Sport => d.sport ?? "nba";
+
 export interface Daily3Day {
   date: string;
+  /** Which Daily 3 this is. Missing means NBA. */
+  sport?: Daily3Sport;
   lockedAt: string;
   legs: HandedPick[];
   /** Legs that were in an earlier version today and were swapped out. */
@@ -38,6 +46,8 @@ export interface Daily3Inputs {
   /** Whether the player is on the game's injury list. */
   listed: (p: HandedPick) => boolean;
   now: Date;
+  /** Which Daily 3 to build. NBA when missing; "multi" takes legs from any sport. */
+  sport?: Daily3Sport;
 }
 
 /**
@@ -46,16 +56,18 @@ export interface Daily3Inputs {
  */
 export function selectDaily3(picks: HandedPick[], x: Daily3Inputs, keep: ReadonlySet<string> = new Set()): HandedPick[] | null {
   const soon = x.now.getTime() + 10 * 60_000;
+  const sport = x.sport ?? "nba";
   const fits = picks.filter((p) => {
-    if (p.sport !== "nba" || p.price == null || p.price < PRICE_SHORTEST || p.price > PRICE_LONGEST) return false;
+    if ((sport !== "multi" && p.sport !== sport) || p.price == null || p.price < PRICE_SHORTEST || p.price > PRICE_LONGEST) return false;
     // A parlay is placed at one book, so every leg must be one Hard Rock lists.
     if (!p.sid || Date.parse(p.gameStart) <= soon || x.listed(p)) return false;
-    // A player missing from the minutes table averages well under 20, so he does not qualify.
+    // The minutes rule is an NBA one. A player missing from the minutes table averages well under 20, so he does not qualify.
+    if (p.sport !== "nba") return true;
     const m = lookupByName(x.minutes, p.player);
     return m != null && m >= MIN_MINUTES;
   });
-  const heavy = (p: HandedPick): number => Number((lookupByName(x.minutes, p.player) ?? 0) >= PREFER_MINUTES);
-  const liked = (p: HandedPick): number => Number(p.market === "assists") + Number((x.spreads.get(p.gameId) ?? Infinity) < CLOSE_SPREAD);
+  const heavy = (p: HandedPick): number => Number(p.sport === "nba" && (lookupByName(x.minutes, p.player) ?? 0) >= PREFER_MINUTES);
+  const liked = (p: HandedPick): number => Number(p.sport === "nba" && p.market === "assists") + Number((x.spreads.get(p.gameId) ?? Infinity) < CLOSE_SPREAD);
   fits.sort((a, b) => heavy(b) - heavy(a) || Number(keep.has(b.id)) - Number(keep.has(a.id)) || liked(b) - liked(a) || (b.streak ?? 0) - (a.streak ?? 0) || a.price! - b.price! || a.id.localeCompare(b.id));
   const legs: HandedPick[] = [];
   const fill = (allowed: (p: HandedPick) => boolean): void => {

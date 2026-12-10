@@ -15,7 +15,7 @@ describe("daily 3", () => {
     expect(legs.map((p) => p.id).sort()).toEqual(["ast", "close", "long"]);
   });
   it("leaves out legs that do not qualify", () => {
-    const bad = [leg("mid", 3), leg("bench", 3, { player: "Zuby Ejiofor" }), leg("hurt", 3), leg("short", 3, { price: -600 }), leg("nohr", 3, { sid: undefined }), leg("old", 3, { gameStart: "2026-12-09T13:00Z" }), leg("nhl", 3, { sport: "nhl" })];
+    const bad = [leg("mid", 3), leg("bench", 3, { player: "Zuby Ejiofor" }), leg("hurt", 3), leg("short", 3, { price: -600 }), leg("nohr", 3, { sid: undefined }), leg("old", 3, { gameStart: "2026-12-09T13:00Z" }), leg("nfl", 3, { sport: "nfl" })];
     heavyNames.set("player mid", 26);
     expect(selectDaily3([leg("a", 1), leg("b", 2), ...bad], inputs)).toBeNull();
   });
@@ -34,6 +34,13 @@ describe("daily 3", () => {
     expect(selectDaily3(picks, inputs, new Set(["a"]))!.map((p) => p.id)).toContain("a");
     expect(selectDaily3(picks, { ...inputs, listed: (p) => p.id === "a" }, new Set(["a"]))!.map((p) => p.id)).toContain("new");
   });
+  it("builds an NHL day without a minutes rule, and a Multi day from any sport", () => {
+    const nhl = (id: string, gameId: number, over: Partial<HandedPick> = {}) => leg(id, gameId, { sport: "nhl", market: "sog", ...over, player: `Skater ${id}` });
+    const picks = [nhl("a", 1), nhl("b", 2), nhl("c", 3), leg("nba", 4)];
+    expect(selectDaily3(picks, { ...inputs, sport: "nhl" })!.map((p) => p.id).sort()).toEqual(["a", "b", "c"]);
+    expect(selectDaily3(picks, inputs)).toBeNull();
+    expect(selectDaily3(picks, { ...inputs, sport: "multi" })!.map((p) => p.sport).includes("nba")).toBe(true);
+  });
   it("settles wins, losses, voids and waiting", () => {
     const day = { date: "2026-12-09", lockedAt: "", legs: [leg("a", 1), leg("b", 2), leg("c", 3)] };
     const g = (pickId: string, outcome: "win" | "loss") => ({ pickId, outcome, actual: 1, profitAtLimit: 0 });
@@ -46,9 +53,18 @@ describe("daily 3", () => {
   it("draws the locked parlay and an empty state", async () => {
     const view = document.createElement("div");
     await renderDaily3(view, null, { load: async () => null, grades: async () => null }, now);
-    expect(view.textContent).toContain("No Daily 3 for today yet");
+    expect(view.textContent).toContain("No NBA Daily 3 for today yet");
     await renderDaily3(view, null, { load: async () => ({ days: [{ date: "2026-12-08", lockedAt: "", legs: [leg("a", 1), leg("b", 2), leg("c", 3)] }] }), grades: async () => null }, now);
     expect(view.querySelectorAll("article").length).toBe(3);
     expect(view.textContent).toContain("Record 0-0");
+    // Each open leg links straight to its Hard Rock bet, and there is a link for the whole slip.
+    expect(view.querySelectorAll("article a.hr-leg").length).toBe(3);
+    expect(view.querySelectorAll("a.hr").length).toBe(1);
+    expect(view.querySelectorAll("article .s-live").length).toBe(3);
+    const select = view.querySelector<HTMLSelectElement>("select.d3-sport")!;
+    expect([...select.options].map((o) => o.text)).toEqual(["NBA", "NFL", "Multi", "MLB", "NHL"]);
+    await renderDaily3(view, null, { load: async () => ({ days: [{ date: "2026-12-08", lockedAt: "", legs: [leg("a", 1), leg("b", 2), leg("c", 3)] }] }), grades: async () => null }, now, "nhl");
+    expect(view.querySelectorAll("article").length).toBe(0);
+    expect(view.textContent).toContain("No NHL Daily 3 for today yet");
   });
 });
