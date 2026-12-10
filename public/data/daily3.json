@@ -226,6 +226,237 @@
           "watch": "nhl"
         }
       ]
+    },
+    {
+      "date": "2026-12-10",
+      "lockedAt": "2026-12-10T05:16:47.247Z",
+      "rule": 2,
+      "legs": [
+        {
+          "id": "2026-12-10-s-nba-401938680-t-maxey-assists-3.5",
+          "createdAt": "2026-12-10T05:14:50.974Z",
+          "gameStart": "2026-12-11T00:00Z",
+          "gameId": 401938680,
+          "sport": "nba",
+          "kind": "streak",
+          "player": "Tyrese Maxey",
+          "team": "PHI",
+          "opponent": "DET",
+          "market": "assists",
+          "line": 3.5,
+          "side": "over",
+          "modelProb": 0.75,
+          "limitOdds": -300,
+          "mean": 3.5,
+          "price": -300,
+          "book": "Hard Rock",
+          "streak": 20,
+          "home": true,
+          "alt": true,
+          "h2h": {
+            "games": 8,
+            "hits": 6
+          },
+          "split": {
+            "games": 19,
+            "hits": 19
+          },
+          "avg": 5.75,
+          "teamName": "76ers",
+          "sid": "3653135155316523401",
+          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/3653135155316523401",
+          "note": "Over 3.5 in 20 straight games.",
+          "seasonAvg": 5.7
+        },
+        {
+          "id": "2026-12-10-s-nba-401937108-f-wagner-assists-5.5",
+          "createdAt": "2026-12-10T05:14:50.974Z",
+          "gameStart": "2026-12-11T00:00Z",
+          "gameId": 401937108,
+          "sport": "nba",
+          "kind": "streak",
+          "player": "Franz Wagner",
+          "team": "ORL",
+          "opponent": "CHI",
+          "market": "assists",
+          "line": 5.5,
+          "side": "over",
+          "modelProb": 0.7222222222222222,
+          "limitOdds": -260,
+          "mean": 5.5,
+          "price": -260,
+          "book": "Hard Rock",
+          "streak": 10,
+          "home": true,
+          "alt": true,
+          "h2h": {
+            "games": 6,
+            "hits": 2
+          },
+          "split": {
+            "games": 5,
+            "hits": 5
+          },
+          "avg": 7.7,
+          "teamName": "Magic",
+          "sid": "3924898553840927112",
+          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/3924898553840927112",
+          "note": "Over 5.5 in 10 straight games.",
+          "seasonAvg": 7.8
+        },
+        {
+          "id": "2026-12-10-s-nba-401937109-a-dybantsa-points-14.5",
+          "createdAt": "2026-12-10T05:14:50.974Z",
+          "gameStart": "2026-12-11T00:00Z",
+          "gameId": 401937109,
+          "sport": "nba",
+          "kind": "streak",
+          "player": "AJ Dybantsa",
+          "team": "WAS",
+          "opponent": "IND",
+          "market": "points",
+          "line": 14.5,
+          "side": "over",
+          "modelProb": 0.7333333333333333,
+          "limitOdds": -275,
+          "mean": 14.5,
+          "price": -275,
+          "book": "Hard Rock",
+          "streak": 10,
+          "home": true,
+          "alt": true,
+          "h2h": {
+            "games": 1,
+            "hits": 0
+          },
+          "split": {
+            "games": 5,
+            "hits": 5
+          },
+          "avg": 19.6,
+          "teamName": "Wizards",
+          "sid": "636421979261501827",
+          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/636421979261501827",
+          "note": "Over 14.5 in 10 straight games.",
+          "seasonAvg": 17.4
+        }
+      ]
+    },
+    {
+      "date": "2026-12-10",
+      "sport": "multi",
+      "lockedAt": "2026-12-10T05:16:47.247Z",
+      "rule": 2,
+      "legs": [
+        {
+          "id": "2026-12-10-s-nba-401938680-t-maxey-assists-3.5",
+          "createdAt": "2026-12-10T05:14:50.974Z",
+          "gameStart": "2026-12-11T00:00Z",
+          "gameId": 401938680,
+          "sport": "nba",
+          "kind": "streak",
+          "player": "Tyrese Maxey",
+          "team": "PHI",
+          "opponent": "DET",
+          "market": "assists",
+          "line": 3.5,
+          "side": "over",
+          "modelProb": 0.75,
+          "limitOdds": -300,
+          "mean": 3.5,
+          "price": -300,
+          "book": "Hard Rock",
+          "streak": 20,
+          "home": true,
+          "alt": true,
+          "h2h": {
+            "games": 8,
+            "hits": 6
+          },
+          "split": {
+            "games": 19,
+            "hits": 19
+          },
+          "avg": 5.75,
+          "teamName": "76ers",
+          "sid": "3653135155316523401",
+          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/3653135155316523401",
+          "note": "Over 3.5 in 20 straight games.",
+          "seasonAvg": 5.7
+        },
+        {
+          "id": "2026-12-10-s-nba-401937108-f-wagner-assists-5.5",
+          "createdAt": "2026-12-10T05:14:50.974Z",
+          "gameStart": "2026-12-11T00:00Z",
+          "gameId": 401937108,
+          "sport": "nba",
+          "kind": "streak",
+          "player": "Franz Wagner",
+          "team": "ORL",
+          "opponent": "CHI",
+          "market": "assists",
+          "line": 5.5,
+          "side": "over",
+          "modelProb": 0.7222222222222222,
+          "limitOdds": -260,
+          "mean": 5.5,
+          "price": -260,
+          "book": "Hard Rock",
+          "streak": 10,
+          "home": true,
+          "alt": true,
+          "h2h": {
+            "games": 6,
+            "hits": 2
+          },
+          "split": {
+            "games": 5,
+            "hits": 5
+          },
+          "avg": 7.7,
+          "teamName": "Magic",
+          "sid": "3924898553840927112",
+          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/3924898553840927112",
+          "note": "Over 5.5 in 10 straight games.",
+          "seasonAvg": 7.8
+        },
+        {
+          "id": "2026-12-10-s-nba-401937109-a-dybantsa-points-14.5",
+          "createdAt": "2026-12-10T05:14:50.974Z",
+          "gameStart": "2026-12-11T00:00Z",
+          "gameId": 401937109,
+          "sport": "nba",
+          "kind": "streak",
+          "player": "AJ Dybantsa",
+          "team": "WAS",
+          "opponent": "IND",
+          "market": "points",
+          "line": 14.5,
+          "side": "over",
+          "modelProb": 0.7333333333333333,
+          "limitOdds": -275,
+          "mean": 14.5,
+          "price": -275,
+          "book": "Hard Rock",
+          "streak": 10,
+          "home": true,
+          "alt": true,
+          "h2h": {
+            "games": 1,
+            "hits": 0
+          },
+          "split": {
+            "games": 5,
+            "hits": 5
+          },
+          "avg": 19.6,
+          "teamName": "Wizards",
+          "sid": "636421979261501827",
+          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/636421979261501827",
+          "note": "Over 14.5 in 10 straight games.",
+          "seasonAvg": 17.4
+        }
+      ]
     }
   ]
 }
