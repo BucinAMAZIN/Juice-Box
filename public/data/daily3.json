@@ -110,6 +110,122 @@
           "note": "Over 2.5 in 6 straight games."
         }
       ]
+    },
+    {
+      "date": "2026-12-09",
+      "sport": "nhl",
+      "lockedAt": "2026-12-09T20:00:00.000Z",
+      "rule": 2,
+      "legs": [
+        {
+          "id": "2026-12-09-s-nhl-2026020496-n-hischier-sog-1.5",
+          "createdAt": "2026-12-09T09:38:34.199Z",
+          "gameStart": "2026-12-10T00:00:00Z",
+          "gameId": 2026020496,
+          "sport": "nhl",
+          "kind": "streak",
+          "player": "Nico Hischier",
+          "team": "NJD",
+          "opponent": "DET",
+          "market": "sog",
+          "line": 1.5,
+          "side": "over",
+          "modelProb": 0.7058823529411764,
+          "limitOdds": -240,
+          "mean": 1.5,
+          "price": -250,
+          "book": "Hard Rock",
+          "streak": 8,
+          "home": true,
+          "alt": true,
+          "h2h": {
+            "games": 6,
+            "hits": 4
+          },
+          "split": {
+            "games": 4,
+            "hits": 4
+          },
+          "avg": 2.38,
+          "teamName": "Devils",
+          "sid": "5448730392488182191",
+          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/5448730392488182191",
+          "note": "Over 1.5 in 8 straight games.",
+          "watch": "nhl"
+        },
+        {
+          "id": "2026-12-09-s-nhl-2026020497-d-raddysh-sog-1.5",
+          "createdAt": "2026-12-09T09:38:34.199Z",
+          "gameStart": "2026-12-10T00:30:00Z",
+          "gameId": 2026020497,
+          "sport": "nhl",
+          "kind": "streak",
+          "player": "Darren Raddysh",
+          "team": "TOR",
+          "opponent": "DAL",
+          "market": "sog",
+          "line": 1.5,
+          "side": "over",
+          "modelProb": 0.75,
+          "limitOdds": -300,
+          "mean": 1.5,
+          "price": -275,
+          "book": "Hard Rock",
+          "streak": 9,
+          "home": false,
+          "alt": true,
+          "h2h": {
+            "games": 4,
+            "hits": 2
+          },
+          "split": {
+            "games": 6,
+            "hits": 6
+          },
+          "avg": 3.67,
+          "teamName": "Maple Leafs",
+          "sid": "908593950777016754",
+          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/908593950777016754",
+          "note": "Over 1.5 in 9 straight games.",
+          "watch": "nhl"
+        },
+        {
+          "id": "2026-12-09-s-nhl-2026020498-a-kempe-points-0.5",
+          "createdAt": "2026-12-09T09:38:34.199Z",
+          "gameStart": "2026-12-10T02:30:00Z",
+          "gameId": 2026020498,
+          "sport": "nhl",
+          "kind": "streak",
+          "player": "Adrian Kempe",
+          "team": "LAK",
+          "opponent": "SJS",
+          "market": "points",
+          "line": 0.5,
+          "side": "over",
+          "modelProb": 0.6875,
+          "limitOdds": -220,
+          "mean": 0.5,
+          "price": -220,
+          "book": "Hard Rock",
+          "streak": 5,
+          "home": true,
+          "alt": true,
+          "h2h": {
+            "games": 7,
+            "hits": 6
+          },
+          "split": {
+            "games": 4,
+            "hits": 4
+          },
+          "avg": 1,
+          "teamName": "Kings",
+          "sid": "4627287424335217063",
+          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/4627287424335217063",
+          "note": "Over 0.5 in 5 straight games.",
+          "watch": "nhl"
+        }
+      ]
     }
   ]
 }

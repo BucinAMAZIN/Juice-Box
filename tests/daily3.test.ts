@@ -63,6 +63,9 @@ describe("daily 3", () => {
     expect(view.querySelectorAll("article .s-live").length).toBe(3);
     const select = view.querySelector<HTMLSelectElement>("select.d3-sport")!;
     expect([...select.options].map((o) => o.text)).toEqual(["NBA", "NFL", "Multi", "MLB", "NHL"]);
+    await renderDaily3(view, null, { load: async () => ({ days: [{ date: "2026-12-08", lockedAt: "", legs: [leg("a", 1), leg("b", 2), leg("c", 3)] }, { date: "2026-12-07", lockedAt: "", legs: [leg("d", 1), leg("e", 2), leg("f", 3)] }] }), grades: async () => null }, now, "nba", "2026-12-07");
+    expect([...view.querySelectorAll<HTMLOptionElement>("select.d3-date option")].map((o) => o.text)).toEqual(["2026-12-08", "2026-12-07"]);
+    expect(view.querySelector("article")!.getAttribute("data-pick-id")).toBe("d");
     await renderDaily3(view, null, { load: async () => ({ days: [{ date: "2026-12-08", lockedAt: "", legs: [leg("a", 1), leg("b", 2), leg("c", 3)] }] }), grades: async () => null }, now, "nhl");
     expect(view.querySelectorAll("article").length).toBe(0);
     expect(view.textContent).toContain("No NHL Daily 3 for today yet");

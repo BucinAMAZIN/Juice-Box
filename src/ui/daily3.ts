@@ -41,7 +41,7 @@ const remembered = (): Daily3Sport => {
 };
 const label = (sport: Daily3Sport): string => DAILY3_SPORTS.find(([id]) => id === sport)![1];
 
-export async function renderDaily3(view: HTMLElement, _ledger?: unknown, source: Daily3Source = daily3Source, now = new Date(), sport: Daily3Sport = remembered()): Promise<void> {
+export async function renderDaily3(view: HTMLElement, _ledger?: unknown, source: Daily3Source = daily3Source, now = new Date(), sport: Daily3Sport = remembered(), date?: string): Promise<void> {
   clear(view);
   const all = (await source.load().catch(() => null))?.days ?? [];
   const days = all.filter((d) => daySport(d) === sport).sort((a, b) => b.date.localeCompare(a.date));
@@ -54,12 +54,15 @@ export async function renderDaily3(view: HTMLElement, _ledger?: unknown, source:
   const units = settled.reduce((sum, x) => sum + x.result.units, 0);
   const pick = h("select", { "aria-label": "Sport", class: "d3-sport", onchange: () => { try { localStorage.setItem(KEY, pick.value); } catch { /* the choice just is not remembered */ } void renderDaily3(view, _ledger, source, now, pick.value as Daily3Sport); } },
     ...DAILY3_SPORTS.map(([id, text]) => h("option", { value: id, selected: id === sport }, text)));
-  view.append(h("h2", {}, "Daily 3"), pick,
+  const shown = date && days.some((d) => d.date === date) ? date : days[0]?.date;
+  const dates = h("select", { "aria-label": "Pick a day", class: "d3-sport d3-date", onchange: () => void renderDaily3(view, _ledger, source, now, sport, dates.value) },
+    ...days.map((d) => h("option", { value: d.date, selected: d.date === shown }, d.date)));
+  view.append(h("h2", {}, "Daily 3"), h("div", { class: "d3-picks" }, pick, days.length ? dates : ""),
     h("p", {}, `Record ${count("win")}-${count("loss")} · ${units >= 0 ? "+" : ""}${units.toFixed(2)} units at 1 a day`),
     h("p", { class: "muted" }, "A test, not a sure thing. One 3-leg parlay a day for the sport you pick; Multi draws from every sport. NBA legs need players averaging 28+ minutes, 34+ first; NFL and NBA legs are checked against injury lists, hockey is not. Updates through the day (about 9am, 12:30 and 4:30 Eastern) until the first leg starts, and the record counts that last version. Expect to lose often."));
   const today = now.toLocaleDateString("en-CA", { timeZone: "America/New_York" });
   if (days[0]?.date !== today) view.append(h("p", { class: "empty" }, `No ${label(sport)} Daily 3 for today yet. It needs qualifying legs from at least two ${sport === "multi" ? "" : `${label(sport)} `}games.`));
-  for (const { day, grades, result } of settled) {
+  for (const { day, grades, result } of settled.filter((x) => x.day.date === shown)) {
     const url = hardRockUrl(day.legs.map((p) => p.sid ?? ""));
     const open = day.legs.every((p) => Date.parse(p.gameStart) > now.getTime());
     view.append(h("h3", {}, `${day.date} · ${odds(parlayOdds(day.legs))} · ${WORD[result.state]}`),
