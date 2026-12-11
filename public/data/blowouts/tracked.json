@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-10T14:20:05.351Z",
+ "updatedAt": "2026-12-11T01:34:41.548Z",
  "games": [
   {
    "id": "401864545",
@@ -280,6 +280,16 @@
    "dogScore": 14,
    "points": 55,
    "result": "over"
+  },
+  {
+   "id": "401874297",
+   "start": "2026-12-19T20:30Z",
+   "date": "2026-12-19",
+   "fav": "TEX",
+   "dog": "BOIS",
+   "spread": 20.5,
+   "total": 51.5,
+   "status": "pre"
   }
  ]
 }
