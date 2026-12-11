@@ -697,6 +697,122 @@
           "watch": "nhl"
         }
       ]
+    },
+    {
+      "date": "2026-12-11",
+      "sport": "nhl",
+      "lockedAt": "2026-12-11T09:28:07.836Z",
+      "rule": 2,
+      "legs": [
+        {
+          "id": "2026-12-11-s-nhl-2026020511-a-klapka-sog-0.5",
+          "createdAt": "2026-12-11T06:50:37.743Z",
+          "gameStart": "2026-12-12T00:00:00Z",
+          "gameId": 2026020511,
+          "sport": "nhl",
+          "kind": "streak",
+          "player": "Adam Klapka",
+          "team": "CGY",
+          "opponent": "PHI",
+          "market": "sog",
+          "line": 0.5,
+          "side": "over",
+          "modelProb": 0.7894736842105263,
+          "limitOdds": -375,
+          "mean": 0.5,
+          "price": -375,
+          "book": "Hard Rock",
+          "streak": 10,
+          "home": false,
+          "alt": true,
+          "h2h": {
+            "games": 4,
+            "hits": 3
+          },
+          "split": {
+            "games": 5,
+            "hits": 5
+          },
+          "avg": 2.2,
+          "teamName": "Flames",
+          "sid": "764314308671832460",
+          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/764314308671832460",
+          "note": "Over 0.5 in 10 straight games.",
+          "watch": "nhl"
+        },
+        {
+          "id": "2026-12-11-s-nhl-2026020512-s-jarvis-sog-1.5",
+          "createdAt": "2026-12-11T06:50:37.743Z",
+          "gameStart": "2026-12-12T00:00:00Z",
+          "gameId": 2026020512,
+          "sport": "nhl",
+          "kind": "streak",
+          "player": "Seth Jarvis",
+          "team": "CAR",
+          "opponent": "NYI",
+          "market": "sog",
+          "line": 1.5,
+          "side": "over",
+          "modelProb": 0.8,
+          "limitOdds": -400,
+          "mean": 1.5,
+          "price": -400,
+          "book": "Hard Rock",
+          "streak": 8,
+          "home": true,
+          "alt": true,
+          "h2h": {
+            "games": 5,
+            "hits": 4
+          },
+          "split": {
+            "games": 5,
+            "hits": 5
+          },
+          "avg": 3.5,
+          "teamName": "Hurricanes",
+          "sid": "7350073828709630362",
+          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/7350073828709630362",
+          "note": "Over 1.5 in 8 straight games.",
+          "watch": "nhl"
+        },
+        {
+          "id": "2026-12-11-s-nhl-2026020511-m-frost-sog-0.5",
+          "createdAt": "2026-12-11T09:26:45.272Z",
+          "gameStart": "2026-12-12T00:00:00Z",
+          "gameId": 2026020511,
+          "sport": "nhl",
+          "kind": "streak",
+          "player": "Morgan Frost",
+          "team": "CGY",
+          "opponent": "PHI",
+          "market": "sog",
+          "line": 0.5,
+          "side": "over",
+          "modelProb": 0.8,
+          "limitOdds": -400,
+          "mean": 0.5,
+          "price": -400,
+          "book": "Hard Rock",
+          "streak": 9,
+          "home": false,
+          "alt": true,
+          "h2h": {
+            "games": 4,
+            "hits": 4
+          },
+          "split": {
+            "games": 4,
+            "hits": 4
+          },
+          "avg": 1.78,
+          "teamName": "Flames",
+          "sid": "6966967264212025733",
+          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/6966967264212025733",
+          "note": "Over 0.5 in 9 straight games.",
+          "watch": "nhl"
+        }
+      ]
     }
   ]
 }

@@ -1751,7 +1751,11 @@
       "sid": "2051364479226216860",
       "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/2051364479226216860",
       "note": "Over 20.5 in 5 straight games.",
-      "seasonAvg": 21
+      "seasonAvg": 21,
+      "split": {
+        "games": 20,
+        "hits": 8
+      }
     },
     {
       "id": "2026-12-11-s-nba-401909456-p-pritchard-pa-17.5",
@@ -2519,6 +2523,144 @@
       "sid": "3097690618053394848",
       "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/3097690618053394848",
       "note": "Over 1.5 in 5 straight games.",
+      "watch": "nhl"
+    },
+    {
+      "id": "2026-12-11-s-nba-401909456-n-queta-pr-11.5",
+      "createdAt": "2026-12-11T09:26:45.272Z",
+      "gameStart": "2026-12-12T01:00Z",
+      "gameId": 401909456,
+      "sport": "nba",
+      "kind": "streak",
+      "player": "Neemias Queta",
+      "team": "BOS",
+      "opponent": "SAS",
+      "market": "pr",
+      "line": 11.5,
+      "side": "over",
+      "modelProb": 0.8,
+      "limitOdds": -400,
+      "mean": 11.5,
+      "price": -400,
+      "book": "Fanatics",
+      "streak": 12,
+      "home": true,
+      "alt": true,
+      "h2h": {
+        "games": 4,
+        "hits": 2
+      },
+      "split": {
+        "games": 5,
+        "hits": 5
+      },
+      "avg": 20.25,
+      "teamName": "Celtics",
+      "note": "Over 11.5 in 12 straight games.",
+      "seasonAvg": 17.8
+    },
+    {
+      "id": "2026-12-11-s-nhl-2026020511-m-frost-sog-0.5",
+      "createdAt": "2026-12-11T09:26:45.272Z",
+      "gameStart": "2026-12-12T00:00:00Z",
+      "gameId": 2026020511,
+      "sport": "nhl",
+      "kind": "streak",
+      "player": "Morgan Frost",
+      "team": "CGY",
+      "opponent": "PHI",
+      "market": "sog",
+      "line": 0.5,
+      "side": "over",
+      "modelProb": 0.8,
+      "limitOdds": -400,
+      "mean": 0.5,
+      "price": -400,
+      "book": "Hard Rock",
+      "streak": 9,
+      "home": false,
+      "alt": true,
+      "h2h": {
+        "games": 4,
+        "hits": 4
+      },
+      "split": {
+        "games": 4,
+        "hits": 4
+      },
+      "avg": 1.78,
+      "teamName": "Flames",
+      "sid": "6966967264212025733",
+      "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/6966967264212025733",
+      "note": "Over 0.5 in 9 straight games.",
+      "watch": "nhl"
+    },
+    {
+      "id": "2026-12-11-s-nhl-2026020510-m-seider-sog-0.5",
+      "createdAt": "2026-12-11T09:26:45.272Z",
+      "gameStart": "2026-12-12T00:00:00Z",
+      "gameId": 2026020510,
+      "sport": "nhl",
+      "kind": "streak",
+      "player": "Moritz Seider",
+      "team": "DET",
+      "opponent": "NYR",
+      "market": "sog",
+      "line": 0.5,
+      "side": "over",
+      "modelProb": 0.851851851851852,
+      "limitOdds": -575,
+      "mean": 0.5,
+      "price": -575,
+      "book": "Hard Rock",
+      "streak": 8,
+      "home": true,
+      "alt": false,
+      "h2h": {
+        "games": 4,
+        "hits": 4
+      },
+      "split": {
+        "games": 5,
+        "hits": 5
+      },
+      "avg": 2.13,
+      "teamName": "Red Wings",
+      "sid": "7088481595641954699",
+      "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/7088481595641954699",
+      "note": "Over 0.5 in 8 straight games.",
+      "watch": "nhl"
+    },
+    {
+      "id": "2026-12-11-s-nhl-2026020511-j-drysdale-sog-0.5",
+      "createdAt": "2026-12-11T09:26:45.272Z",
+      "gameStart": "2026-12-12T00:00:00Z",
+      "gameId": 2026020511,
+      "sport": "nhl",
+      "kind": "streak",
+      "player": "Jamie Drysdale",
+      "team": "PHI",
+      "opponent": "CGY",
+      "market": "sog",
+      "line": 0.5,
+      "side": "over",
+      "modelProb": 0.8257839721254355,
+      "limitOdds": -474,
+      "mean": 0.5,
+      "price": -474,
+      "book": "Hard Rock",
+      "streak": 6,
+      "home": true,
+      "alt": true,
+      "split": {
+        "games": 5,
+        "hits": 5
+      },
+      "avg": 1.83,
+      "teamName": "Flyers",
+      "sid": "3514887781088362894",
+      "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/3514887781088362894",
+      "note": "Over 0.5 in 6 straight games.",
       "watch": "nhl"
     }
   ],
