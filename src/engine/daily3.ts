@@ -4,6 +4,8 @@
  * stays unless it stops qualifying (injury list, price, no longer at Hard Rock). Once any leg's game
  * starts it never changes, and that last version is the one the record counts.
  * The rule came from looking at about two weeks of graded streaks and is not proven.
+ * Version 3 came from about three weeks of graded streaks (Nov 21 to Dec 10): NHL 2+ shots on goal hit 69%
+ * when priced at 77%, while 1+ shot hit its price; assists and rebounds from 34+ minute NBA players hit 90%+.
  */
 import { americanToDecimal, decimalToAmerican } from "../core/odds";
 import { lookupByName } from "../data/names";
@@ -11,11 +13,18 @@ import type { GradedPick, HandedPick } from "./types";
 
 export const PRICE_SHORTEST = -450;
 export const PRICE_LONGEST = -250;
-/** Rule version saved with each day. 1: skipped 24-28 minute players. 2: needs 28+ average minutes and prefers 34+. */
-export const RULE = 2;
+/**
+ * Rule version saved with each day. 1: skipped 24-28 minute players. 2: needs 28+ average minutes and prefers 34+.
+ * 3: also no NHL shots-on-goal leg above 1+ shot, and NBA assists and rebounds from 34+ minute players go first.
+ */
+export const RULE = 3;
 export const MIN_MINUTES = 28;
 export const PREFER_MINUTES = 34;
 export const CLOSE_SPREAD = 4.5;
+/** Highest NHL shots-on-goal line allowed: 0.5 is "1+ shot". 2+ shots is left out. */
+export const NHL_SOG_MAX_LINE = 0.5;
+/** NBA markets that go first when the player averages PREFER_MINUTES or more. */
+export const FAVORED_MARKETS: ReadonlySet<string> = new Set(["assists", "rebounds"]);
 export const LEGS = 3;
 /** A leg still ungraded this long after its game counts as void (the player did not play). */
 const VOID_AFTER_HOURS = 48;
@@ -61,14 +70,18 @@ export function selectDaily3(picks: HandedPick[], x: Daily3Inputs, keep: Readonl
     if ((sport !== "multi" && p.sport !== sport) || p.price == null || p.price < PRICE_SHORTEST || p.price > PRICE_LONGEST) return false;
     // A parlay is placed at one book, so every leg must be one Hard Rock lists.
     if (!p.sid || Date.parse(p.gameStart) <= soon || x.listed(p)) return false;
+    // Hockey shots: only the 1+ shot rung. 2+ shots missed far more often than its price said.
+    if (p.sport === "nhl" && p.market === "sog" && p.line > NHL_SOG_MAX_LINE) return false;
     // The minutes rule is an NBA one. A player missing from the minutes table averages well under 20, so he does not qualify.
     if (p.sport !== "nba") return true;
     const m = lookupByName(x.minutes, p.player);
     return m != null && m >= MIN_MINUTES;
   });
   const heavy = (p: HandedPick): number => Number(p.sport === "nba" && (lookupByName(x.minutes, p.player) ?? 0) >= PREFER_MINUTES);
+  // A priority, not a filter, so a thin night still gets a ticket.
+  const favored = (p: HandedPick): number => heavy(p) * Number(FAVORED_MARKETS.has(p.market));
   const liked = (p: HandedPick): number => Number(p.sport === "nba" && p.market === "assists") + Number((x.spreads.get(p.gameId) ?? Infinity) < CLOSE_SPREAD);
-  fits.sort((a, b) => heavy(b) - heavy(a) || Number(keep.has(b.id)) - Number(keep.has(a.id)) || liked(b) - liked(a) || (b.streak ?? 0) - (a.streak ?? 0) || a.price! - b.price! || a.id.localeCompare(b.id));
+  fits.sort((a, b) => favored(b) - favored(a) || heavy(b) - heavy(a) || Number(keep.has(b.id)) - Number(keep.has(a.id)) || liked(b) - liked(a) || (b.streak ?? 0) - (a.streak ?? 0) || a.price! - b.price! || a.id.localeCompare(b.id));
   const legs: HandedPick[] = [];
   const fill = (allowed: (p: HandedPick) => boolean): void => {
     for (const p of fits) if (legs.length < LEGS && !legs.some((l) => l.player === p.player) && allowed(p)) legs.push(p);

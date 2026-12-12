@@ -63,6 +63,7 @@ const path = `${DATA}/daily3.json`;
 const file = read<Daily3File>(path, { days: [] });
 const minutes = new Map(Object.entries(read<{ minutes: Record<string, number> }>(`${DATA}/nba-minutes.json`, { minutes: {} }).minutes));
 const entries: Daily3Day[] = [];
+const dropped: Daily3Day[] = [];
 for (const [sport, label] of DAILY3_SPORTS) {
   const saved = file.days.find((d) => d.date === date && daySport(d) === sport);
   const pool = sport === "multi" ? current : current.filter((p) => p.sport === sport);
@@ -76,21 +77,29 @@ for (const [sport, label] of DAILY3_SPORTS) {
     listed: (p) => { if (p.sport !== "nba" && p.sport !== "nfl") return false; const list = injuries.get(p.gameId); return failed.has(p.gameId) || !list || lookupByName(list, p.player) !== undefined; },
     now,
   }, before);
-  if (!legs) { console.log(`${label}: no Daily 3 can be built for ${date} right now${saved ? "; keeping the earlier one" : ""}.`); continue; }
+  if (!legs) {
+    // A ticket picked under an older rule is not kept when today's rule cannot rebuild it: better no ticket than one the rule now rejects.
+    if (saved && (saved.rule ?? 1) < RULE) {
+      dropped.push(saved);
+      console.log(`${label}: no rule v${RULE} Daily 3 can be built for ${date} right now; removing the earlier rule v${saved.rule ?? 1} one.`);
+    } else console.log(`${label}: no Daily 3 can be built for ${date} right now${saved ? "; keeping the earlier one" : ""}.`);
+    continue;
+  }
   const kept = new Set(legs.map((p) => p.id));
   const swapped = [...(saved?.swapped ?? []), ...(saved?.legs ?? []).filter((p) => !kept.has(p.id)).map((p) => `${p.player} ${p.line + 0.5}+ ${p.market}`)];
-  const same = saved && saved.legs.every((p) => legs.some((l) => l.id === p.id && l.price === p.price && l.sid === p.sid));
+  const same = saved && saved.rule === RULE && saved.legs.length === legs.length && saved.legs.every((p) => legs.some((l) => l.id === p.id && l.price === p.price && l.sid === p.sid));
   if (!same) entries.push({ date, ...(sport === "nba" ? {} : { sport }), lockedAt: now.toISOString(), rule: RULE, legs, ...(swapped.length ? { swapped: [...new Set(swapped)] } : {}) });
   for (const p of legs) console.log(`  ${p.player} ${p.line + 0.5}+ ${p.market} ${p.price} streak ${p.streak}`);
   console.log(`${label} Daily 3 ${date}: ${parlayOdds(legs)}`);
 }
-const entry = entries.length > 0 ? entries : null;
+const entry = entries.length > 0 || dropped.length > 0 ? entries : null;
 if (dry) {
   if (entry) console.log(`DAILY3_JSON ${JSON.stringify(entry)}`);
+  for (const d of dropped) console.log(`Would remove the ${daySport(d)} Daily 3 for ${d.date}.`);
   console.log("Dry run: nothing written.");
   process.exit(0);
 }
-if (entry) writeFileSync(path, JSON.stringify({ days: [...file.days.filter((d) => !entry.some((e) => e.date === d.date && daySport(e) === daySport(d))), ...entry] }, null, 2) + "\n");
+if (entry) writeFileSync(path, JSON.stringify({ days: [...file.days.filter((d) => !dropped.includes(d) && !entry.some((e) => e.date === d.date && daySport(e) === daySport(d))), ...entry] }, null, 2) + "\n");
 
 if ([...injuries.keys()].some((id) => upcoming.some((p) => p.sport === "nba" && p.gameId === id))) {
   mkdirSync(`${DATA}/nba-context`, { recursive: true });

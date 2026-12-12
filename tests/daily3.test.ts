@@ -35,11 +35,28 @@ describe("daily 3", () => {
     expect(selectDaily3(picks, { ...inputs, listed: (p) => p.id === "a" }, new Set(["a"]))!.map((p) => p.id)).toContain("new");
   });
   it("builds an NHL day without a minutes rule, and a Multi day from any sport", () => {
-    const nhl = (id: string, gameId: number, over: Partial<HandedPick> = {}) => leg(id, gameId, { sport: "nhl", market: "sog", ...over, player: `Skater ${id}` });
+    const nhl = (id: string, gameId: number, over: Partial<HandedPick> = {}) => leg(id, gameId, { sport: "nhl", market: "sog", line: 0.5, ...over, player: `Skater ${id}` });
     const picks = [nhl("a", 1), nhl("b", 2), nhl("c", 3), leg("nba", 4)];
     expect(selectDaily3(picks, { ...inputs, sport: "nhl" })!.map((p) => p.id).sort()).toEqual(["a", "b", "c"]);
     expect(selectDaily3(picks, inputs)).toBeNull();
     expect(selectDaily3(picks, { ...inputs, sport: "multi" })!.map((p) => p.sport).includes("nba")).toBe(true);
+  });
+  it("leaves out NHL 2+ shots but keeps 1+ shot and other hockey markets", () => {
+    const nhl = (id: string, gameId: number, over: Partial<HandedPick> = {}) => leg(id, gameId, { sport: "nhl", market: "sog", line: 0.5, ...over, player: `Skater ${id}` });
+    const picks = [nhl("one", 1), nhl("two", 2, { line: 1.5, streak: 20 }), nhl("pts", 2, { market: "points" }), nhl("c", 3)];
+    expect(selectDaily3(picks, { ...inputs, sport: "nhl" })!.map((p) => p.id).sort()).toEqual(["c", "one", "pts"]);
+    expect(selectDaily3([nhl("a", 1, { line: 1.5 }), nhl("b", 2, { line: 2.5 }), nhl("c", 3, { line: 1.5 })], { ...inputs, sport: "nhl" })).toBeNull();
+  });
+  it("puts assists and rebounds from 34+ minute players first, without needing them", () => {
+    const picks = [leg("pts", 1, { streak: 20 }), leg("reb", 1, { market: "rebounds", streak: 5 }), leg("b", 2, { streak: 15 }), leg("ast", 2, { market: "assists", streak: 5 }), leg("c", 3), leg("mid", 3, { market: "assists" })];
+    heavyNames.set("player mid", 30);
+    expect(selectDaily3(picks, inputs)!.map((p) => p.id).sort()).toEqual(["ast", "c", "reb"]);
+    // A night with none of them still gets a ticket.
+    expect(selectDaily3([leg("a", 1), leg("b", 2), leg("c", 3)], inputs)!.length).toBe(3);
+  });
+  it("lets a favored leg replace a kept one", () => {
+    const picks = [leg("a", 1), leg("b", 2), leg("c", 3), leg("ast", 1, { market: "assists" })];
+    expect(selectDaily3(picks, inputs, new Set(["a", "b", "c"]))!.map((p) => p.id).sort()).toEqual(["ast", "b", "c"]);
   });
   it("settles wins, losses, voids and waiting", () => {
     const day = { date: "2026-12-09", lockedAt: "", legs: [leg("a", 1), leg("b", 2), leg("c", 3)] };
