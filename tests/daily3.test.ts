@@ -41,11 +41,16 @@ describe("daily 3", () => {
     expect(selectDaily3(picks, inputs)).toBeNull();
     expect(selectDaily3(picks, { ...inputs, sport: "multi" })!.map((p) => p.sport).includes("nba")).toBe(true);
   });
-  it("leaves out NHL 2+ shots but keeps 1+ shot and other hockey markets", () => {
+  it("NHL uses the original rules: 2+ shots allowed, legs down to -450 only, no ticket minimum", () => {
     const nhl = (id: string, gameId: number, over: Partial<HandedPick> = {}) => leg(id, gameId, { sport: "nhl", market: "sog", line: 0.5, ...over, player: `Skater ${id}` });
-    const picks = [nhl("one", 1), nhl("two", 2, { line: 1.5, streak: 20 }), nhl("pts", 2, { market: "points" }), nhl("c", 3)];
-    expect(selectDaily3(picks, { ...inputs, sport: "nhl" })!.map((p) => p.id).sort()).toEqual(["c", "one", "pts"]);
-    expect(selectDaily3([nhl("a", 1, { line: 1.5 }), nhl("b", 2, { line: 2.5 }), nhl("c", 3, { line: 1.5 })], { ...inputs, sport: "nhl" })).toBeNull();
+    const picks = [nhl("one", 1), nhl("two", 2, { line: 1.5, streak: 20 }), nhl("c", 3)];
+    expect(selectDaily3(picks, { ...inputs, sport: "nhl" })!.map((p) => p.id).sort()).toEqual(["c", "one", "two"]);
+    expect(selectDaily3([nhl("a", 1, { price: -450 }), nhl("b", 2, { price: -450 }), nhl("c", 3, { price: -450 })], { ...inputs, sport: "nhl" })!.length).toBe(3);
+    expect(selectDaily3([nhl("a", 1, { price: -500 }), nhl("b", 2), nhl("c", 3)], { ...inputs, sport: "nhl" })).toBeNull();
+  });
+  it("Multi also takes NHL 2+ shots", () => {
+    const nhl = (id: string, gameId: number) => leg(id, gameId, { sport: "nhl", market: "sog", line: 1.5, player: `Skater ${id}` });
+    expect(selectDaily3([nhl("a", 1), nhl("b", 2), nhl("c", 3)], { ...inputs, sport: "multi" })!.length).toBe(3);
   });
   it("puts assists and rebounds from 34+ minute players first, without needing them", () => {
     const picks = [leg("pts", 1, { streak: 20 }), leg("reb", 1, { market: "rebounds", streak: 5 }), leg("b", 2, { streak: 15 }), leg("ast", 2, { market: "assists", streak: 5 }), leg("c", 3), leg("mid", 3, { market: "assists" })];

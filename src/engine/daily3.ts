@@ -20,12 +20,19 @@ export const PRICE_LONGEST = -250;
  * 4: legs priced down to -550 (was -450), and the three legs together must pay at least +100.
  */
 export const RULE = 4;
+/**
+ * NHL goes back to the original rules (Dec 12, the user's call): legs priced -250 to -450, 2+ shots on goal allowed,
+ * no minimum on what the ticket pays. Saved NHL days carry this number; the other tabs carry RULE.
+ */
+export const NHL_ORIGINAL_RULE = 2;
+export const NHL_PRICE_SHORTEST = -450;
+export const ruleFor = (sport: Daily3Sport): number => (sport === "nhl" ? NHL_ORIGINAL_RULE : RULE);
 /** Shortest price the whole ticket may pay, as a decimal: 2.0 is +100. */
 export const MIN_TICKET_DECIMAL = 2;
 export const MIN_MINUTES = 28;
 export const PREFER_MINUTES = 34;
 export const CLOSE_SPREAD = 4.5;
-/** Highest NHL shots-on-goal line allowed: 0.5 is "1+ shot". 2+ shots is left out. */
+/** Highest NHL shots-on-goal line the test Daily 3 allows: 0.5 is "1+ shot". The live Daily 3 allows 2+ shots again. */
 export const NHL_SOG_MAX_LINE = 0.5;
 /** NBA markets that go first when the player averages PREFER_MINUTES or more. */
 export const FAVORED_MARKETS: ReadonlySet<string> = new Set(["assists", "rebounds"]);
@@ -71,6 +78,8 @@ export interface Daily3Inputs {
  */
 export function selectDaily3(picks: HandedPick[], x: Daily3Inputs, keep: ReadonlySet<string> = new Set()): HandedPick[] | null {
   let pool = picks;
+  // The original NHL rule has no minimum on what the ticket pays.
+  if ((x.sport ?? "nba") === "nhl") return pickLegs(pool, x, keep);
   for (;;) {
     const legs = pickLegs(pool, x, keep);
     if (!legs || ticketDecimal(legs) >= MIN_TICKET_DECIMAL - 1e-9) return legs;
@@ -86,11 +95,9 @@ function pickLegs(picks: HandedPick[], x: Daily3Inputs, keep: ReadonlySet<string
   const soon = x.now.getTime() + 10 * 60_000;
   const sport = x.sport ?? "nba";
   const fits = picks.filter((p) => {
-    if ((sport !== "multi" && p.sport !== sport) || p.price == null || p.price < PRICE_SHORTEST || p.price > PRICE_LONGEST) return false;
+    if ((sport !== "multi" && p.sport !== sport) || p.price == null || p.price < (sport === "nhl" ? NHL_PRICE_SHORTEST : PRICE_SHORTEST) || p.price > PRICE_LONGEST) return false;
     // A parlay is placed at one book, so every leg must be one Hard Rock lists.
     if (!p.sid || Date.parse(p.gameStart) <= soon || x.listed(p)) return false;
-    // Hockey shots: only the 1+ shot rung. 2+ shots missed far more often than its price said.
-    if (p.sport === "nhl" && p.market === "sog" && p.line > NHL_SOG_MAX_LINE) return false;
     // The minutes rule is an NBA one. A player missing from the minutes table averages well under 20, so he does not qualify.
     if (p.sport !== "nba") return true;
     const m = lookupByName(x.minutes, p.player);

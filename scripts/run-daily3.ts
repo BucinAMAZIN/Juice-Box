@@ -4,7 +4,7 @@ import { hardRockUrl } from "../src/data/hardrock";
 import { loadInjuries } from "../src/data/injuries";
 import { hrRungAt, loadRowOffers } from "../src/data/linemate";
 import { fullNameKey, lookupByName } from "../src/data/names";
-import { DAILY3_SPORTS, RULE, daySport, parlayOdds, selectDaily3, type Daily3Day, type Daily3File } from "../src/engine/daily3";
+import { DAILY3_SPORTS, ruleFor, daySport, parlayOdds, selectDaily3, type Daily3Day, type Daily3File } from "../src/engine/daily3";
 import { STREAK_MARKETS_LM } from "../src/engine/streaks";
 import { opponentAllowed, type AllowedFile } from "../src/engine/allowed";
 import { refreshMatchupDays } from "../src/engine/daily3matchup";
@@ -82,16 +82,16 @@ for (const [sport, label] of DAILY3_SPORTS) {
   }, before);
   if (!legs) {
     // A ticket picked under an older rule is not kept when today's rule cannot rebuild it: better no ticket than one the rule now rejects.
-    if (saved && (saved.rule ?? 1) < RULE) {
+    if (saved && (saved.rule ?? 1) !== ruleFor(sport)) {
       dropped.push(saved);
-      console.log(`${label}: no rule v${RULE} Daily 3 can be built for ${date} right now; removing the earlier rule v${saved.rule ?? 1} one.`);
+      console.log(`${label}: no rule v${ruleFor(sport)} Daily 3 can be built for ${date} right now; removing the earlier rule v${saved.rule ?? 1} one.`);
     } else console.log(`${label}: no Daily 3 can be built for ${date} right now${saved ? "; keeping the earlier one" : ""}.`);
     continue;
   }
   const kept = new Set(legs.map((p) => p.id));
   const swapped = [...(saved?.swapped ?? []), ...(saved?.legs ?? []).filter((p) => !kept.has(p.id)).map((p) => `${p.player} ${p.line + 0.5}+ ${p.market}`)];
-  const same = saved && saved.rule === RULE && saved.legs.length === legs.length && saved.legs.every((p) => legs.some((l) => l.id === p.id && l.price === p.price && l.sid === p.sid));
-  if (!same) entries.push({ date, ...(sport === "nba" ? {} : { sport }), lockedAt: now.toISOString(), rule: RULE, legs, ...(swapped.length ? { swapped: [...new Set(swapped)] } : {}) });
+  const same = saved && saved.rule === ruleFor(sport) && saved.legs.length === legs.length && saved.legs.every((p) => legs.some((l) => l.id === p.id && l.price === p.price && l.sid === p.sid));
+  if (!same) entries.push({ date, ...(sport === "nba" ? {} : { sport }), lockedAt: now.toISOString(), rule: ruleFor(sport), legs, ...(swapped.length ? { swapped: [...new Set(swapped)] } : {}) });
   for (const p of legs) console.log(`  ${p.player} ${p.line + 0.5}+ ${p.market} ${p.price} streak ${p.streak}`);
   console.log(`${label} Daily 3 ${date}: ${parlayOdds(legs)}`);
 }
