@@ -6,18 +6,22 @@
  * The rule came from looking at about two weeks of graded streaks and is not proven.
  * Version 3 came from about three weeks of graded streaks (Nov 21 to Dec 10): NHL 2+ shots on goal hit 69%
  * when priced at 77%, while 1+ shot hit its price; assists and rebounds from 34+ minute NBA players hit 90%+.
+ * Version 4 (Dec 12, the user's call): legs may be priced down to -550, and the whole ticket must still pay +100 or more.
  */
 import { americanToDecimal, decimalToAmerican } from "../core/odds";
 import { lookupByName } from "../data/names";
 import type { GradedPick, HandedPick } from "./types";
 
-export const PRICE_SHORTEST = -450;
+export const PRICE_SHORTEST = -550;
 export const PRICE_LONGEST = -250;
 /**
  * Rule version saved with each day. 1: skipped 24-28 minute players. 2: needs 28+ average minutes and prefers 34+.
  * 3: also no NHL shots-on-goal leg above 1+ shot, and NBA assists and rebounds from 34+ minute players go first.
+ * 4: legs priced down to -550 (was -450), and the three legs together must pay at least +100.
  */
-export const RULE = 3;
+export const RULE = 4;
+/** Shortest price the whole ticket may pay, as a decimal: 2.0 is +100. */
+export const MIN_TICKET_DECIMAL = 2;
 export const MIN_MINUTES = 28;
 export const PREFER_MINUTES = 34;
 export const CLOSE_SPREAD = 4.5;
@@ -62,8 +66,23 @@ export interface Daily3Inputs {
 /**
  * Three legs, one per game where possible. With only two qualifying games a second player from one of them
  * fills the third spot. Null when that still cannot be done. Legs named in keep are chosen first.
+ * When the three would pay less than +100, the shortest-priced leg is set aside and the pick is made again,
+ * until the ticket pays +100 or no ticket can be built.
  */
 export function selectDaily3(picks: HandedPick[], x: Daily3Inputs, keep: ReadonlySet<string> = new Set()): HandedPick[] | null {
+  let pool = picks;
+  for (;;) {
+    const legs = pickLegs(pool, x, keep);
+    if (!legs || ticketDecimal(legs) >= MIN_TICKET_DECIMAL - 1e-9) return legs;
+    const steepest = legs.reduce((a, b) => (b.price! < a.price! ? b : a));
+    pool = pool.filter((p) => p.id !== steepest.id);
+  }
+}
+
+const ticketDecimal = (legs: HandedPick[]): number => legs.reduce((d, p) => d * americanToDecimal(p.price!), 1);
+
+/** One pass of the pick, with no check on what the whole ticket pays. */
+function pickLegs(picks: HandedPick[], x: Daily3Inputs, keep: ReadonlySet<string>): HandedPick[] | null {
   const soon = x.now.getTime() + 10 * 60_000;
   const sport = x.sport ?? "nba";
   const fits = picks.filter((p) => {
@@ -96,7 +115,7 @@ export function selectDaily3(picks: HandedPick[], x: Daily3Inputs, keep: Readonl
 
 export const sharesGame = (legs: HandedPick[]): boolean => new Set(legs.map((p) => p.gameId)).size < legs.length;
 
-export const parlayOdds = (legs: HandedPick[]): number => decimalToAmerican(legs.reduce((d, p) => d * americanToDecimal(p.price!), 1));
+export const parlayOdds = (legs: HandedPick[]): number => decimalToAmerican(ticketDecimal(legs));
 
 export type Daily3Result = { state: "pending" | "win" | "loss" | "void"; units: number };
 

@@ -58,6 +58,20 @@ describe("daily 3", () => {
     const picks = [leg("a", 1), leg("b", 2), leg("c", 3), leg("ast", 1, { market: "assists" })];
     expect(selectDaily3(picks, inputs, new Set(["a", "b", "c"]))!.map((p) => p.id).sort()).toEqual(["ast", "b", "c"]);
   });
+  it("takes legs priced down to -550 but not past it", () => {
+    const legs = selectDaily3([leg("a", 1, { price: -250 }), leg("b", 2, { price: -250 }), leg("steep", 3, { price: -550 }), leg("past", 4, { price: -560, streak: 30 })], inputs)!;
+    expect(legs.map((p) => p.id).sort()).toEqual(["a", "b", "steep"]);
+  });
+  it("swaps out the steepest leg until the ticket pays +100", () => {
+    // -550, -500 and -300 pay about +65, so the -550 leg gives way to the longer one from the same game.
+    const picks = [leg("a", 1, { price: -550, streak: 20 }), leg("a2", 1, { price: -250, streak: 2 }), leg("b", 2, { price: -500 }), leg("c", 3, { price: -300 })];
+    const legs = selectDaily3(picks, inputs)!;
+    expect(legs.map((p) => p.id).sort()).toEqual(["a2", "b", "c"]);
+    expect(parlayOdds(legs)).toBeGreaterThanOrEqual(100);
+  });
+  it("builds no ticket when nothing reaches +100", () => {
+    expect(selectDaily3([leg("a", 1, { price: -550 }), leg("b", 2, { price: -550 }), leg("c", 3, { price: -550 })], inputs)).toBeNull();
+  });
   it("settles wins, losses, voids and waiting", () => {
     const day = { date: "2026-12-09", lockedAt: "", legs: [leg("a", 1), leg("b", 2), leg("c", 3)] };
     const g = (pickId: string, outcome: "win" | "loss") => ({ pickId, outcome, actual: 1, profitAtLimit: 0 });
