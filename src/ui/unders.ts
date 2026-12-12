@@ -55,7 +55,7 @@ function row(p: UnderPick, grade: GradedPick | undefined, now: Date): HTMLElemen
   );
 }
 
-export async function renderUnders(view: HTMLElement, _ledger?: unknown, source: UndersSource = undersSource, now = new Date(), date?: string): Promise<void> {
+export async function renderUnders(view: HTMLElement, _ledger?: unknown, source: UndersSource = undersSource, now = new Date(), date?: string, sport = "all"): Promise<void> {
   clear(view);
   await loadMatchupData();
   const dates = [...((await source.index().catch(() => null))?.dates ?? [])].sort().reverse();
@@ -77,7 +77,18 @@ export async function renderUnders(view: HTMLElement, _ledger?: unknown, source:
     recordText("NHL above season average", underRecord(all.filter((x) => sportOf(x) === "nhl" && x.pick.aboveAvg))), h("br", {}),
     recordText("NBA", underRecord(all.filter((x) => sportOf(x) === "nba")))));
   const shown = date && dates.includes(date) ? date : dates[0]!;
-  const pickDay = h("select", { "aria-label": "Pick a day", class: "d3-sport d3-date", onchange: () => void renderUnders(view, _ledger, source, now, pickDay.value) },
+  const again = (): void => void renderUnders(view, _ledger, source, now, pickDay.value, pickSport.value);
+  const pickDay = h("select", { "aria-label": "Pick a day", class: "d3-sport d3-date", onchange: again },
     ...dates.map((d) => h("option", { value: d, selected: d === shown }, d)));
-  view.append(h("div", { class: "d3-picks" }, pickDay), ...all.filter((x) => x.date === shown).map((x) => row(x.pick, x.grade, now)));
+  const pickSport = h("select", { "aria-label": "Pick a sport", class: "d3-sport", onchange: again },
+    ...[["all", "All sports"], ["nhl", "NHL"], ["nba", "NBA"]].map(([v, l]) => h("option", { value: v!, selected: v === sport }, l!)));
+  const SPORT_ORDER: Record<string, number> = { nhl: 0, nba: 1 };
+  const day = all.filter((x) => x.date === shown && (sport === "all" || sportOf(x) === sport))
+    .sort((a, b) => (SPORT_ORDER[sportOf(a)] ?? 9) - (SPORT_ORDER[sportOf(b)] ?? 9)
+      || Number(!!b.pick.aboveAvg) - Number(!!a.pick.aboveAvg)
+      || Date.parse(a.pick.gameStart) - Date.parse(b.pick.gameStart)
+      || a.pick.player.localeCompare(b.pick.player));
+  view.append(h("div", { class: "d3-picks" }, pickDay, pickSport),
+    h("p", { class: "muted" }, `${day.length} under${day.length === 1 ? "" : "s"} on ${shown}`),
+    ...day.map((x) => row(x.pick, x.grade, now)));
 }
