@@ -1,0 +1,60 @@
+{
+  "date": "2026-12-11",
+  "gradedAt": "2026-12-12T03:35:46.554Z",
+  "grades": [
+    {
+      "pickId": "2026-12-11-s-nhl-2026020511-a-klapka-sog-0.5",
+      "actual": 2,
+      "outcome": "win",
+      "profitAtLimit": 0.2666666666666666
+    },
+    {
+      "pickId": "2026-12-11-s-nhl-2026020512-j-blake-points-0.5",
+      "actual": 1,
+      "outcome": "win",
+      "profitAtLimit": 0.5128205128205128
+    },
+    {
+      "pickId": "2026-12-11-s-nhl-2026020512-s-jarvis-sog-1.5",
+      "actual": 3,
+      "outcome": "win",
+      "profitAtLimit": 0.25
+    },
+    {
+      "pickId": "2026-12-11-s-nhl-2026020510-m-kasper-sog-1.5",
+      "actual": 1,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-11-s-nhl-2026020510-m-seider-sog-1.5",
+      "actual": 5,
+      "outcome": "win",
+      "profitAtLimit": 0.8
+    },
+    {
+      "pickId": "2026-12-11-s-nhl-2026020512-t-hall-sog-1.5",
+      "actual": 2,
+      "outcome": "win",
+      "profitAtLimit": 0.5128205128205128
+    },
+    {
+      "pickId": "2026-12-11-s-nhl-2026020511-m-frost-sog-0.5",
+      "actual": 3,
+      "outcome": "win",
+      "profitAtLimit": 0.25
+    },
+    {
+      "pickId": "2026-12-11-s-nhl-2026020510-m-seider-sog-0.5",
+      "actual": 5,
+      "outcome": "win",
+      "profitAtLimit": 0.17391304347826075
+    },
+    {
+      "pickId": "2026-12-11-s-nhl-2026020511-j-drysdale-sog-0.5",
+      "actual": 1,
+      "outcome": "win",
+      "profitAtLimit": 0.21097046413502119
+    }
+  ]
+}
