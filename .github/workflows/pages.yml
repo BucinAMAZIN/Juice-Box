@@ -141,6 +141,12 @@ jobs:
         continue-on-error: true
         run: npm run allowed
 
+      # "Picks like this hit X%" from every graded pick, for the line under each pick and its snapshot. Display only.
+      - name: Hit rates
+        if: steps.task.outputs.task == 'picks' || steps.task.outputs.task == 'grade'
+        continue-on-error: true
+        run: npm run hitrates
+
       - name: Daily 3
         if: steps.task.outputs.task == 'picks' || steps.task.outputs.task == 'grade'
         continue-on-error: true
@@ -209,6 +215,7 @@ jobs:
           npm run unders -- --dry-run
           npm run grade-unders -- --dry-run
           npm run allowed -- --dry-run
+          npm run hitrates -- --dry-run
           npm run snapshots -- --dry-run
 
       # If another run pushed data first and the rebase conflicts, throw our commit away, reset to the
@@ -236,6 +243,7 @@ jobs:
             npm run hr-lines || true
             npm run nba-logs || true
             npm run allowed || true
+            npm run hitrates || true
             npm run daily3 || true
             if [ "$TASK" = picks ]; then npm run unders || true; fi
             npm run grade-unders || true

@@ -22,6 +22,7 @@ const ctx: SnapshotContext = {
   minutes: { nba: new Map(Object.entries(minutes.minutes ?? {})), nhl: new Map(Object.entries(minutes.nhl ?? {})) },
   allowed: read<AllowedFile | null>(`${DATA}/allowed.json`, null),
   games: { nba: gamesOf("nba"), nhl: gamesOf("nhl") },
+  hitRates: read<{ cells?: SnapshotContext["hitRates"] }>(`${DATA}/hitrates.json`, {}).cells,
 };
 
 // Today plus any earlier day that already has snapshots waiting on results.

@@ -4,7 +4,7 @@ import type { DayGrades, GradedPick, HandedPick } from "../engine/types";
 import { clear, h } from "./dom";
 import { applyInjury, watchInjuries } from "./injuries";
 import { applyCached, showProp, watchProps } from "./live";
-import { loadMatchupData, matchupLine } from "./matchup";
+import { hitRateLine, loadMatchupData, matchupLine } from "./matchup";
 import { getJson } from "./picks";
 import { odds, propText } from "./streaks";
 
@@ -16,6 +16,13 @@ export const daily3Source: Daily3Source = {
   load: () => getJson<Daily3File>("daily3.json"),
   grades: (date) => getJson<DayGrades>(`streak-grades/${date}.json`),
 };
+/** The test Daily 3 picked by season average against the line: its own file, graded like the live one. */
+export const daily3TestSource: Daily3Source = {
+  load: () => getJson<Daily3File>("daily3-matchup.json"),
+  grades: (date) => getJson<DayGrades>(`streak-grades/${date}.json`),
+};
+export type Daily3Kind = "live" | "test";
+const TEST_ABOUT = "A test beside the live Daily 3, tracked and graded but changing nothing there. Legs are picked by the numbers: the player's season average has to be at least 35% above what the leg needs, the biggest cushion goes first, then the opponent that allows the most of that stat, then the streak. Same limits as the live ticket: legs priced -250 to -550, NBA players averaging 28+ minutes, NHL shots only at 1+, injury lists checked, and the ticket must pay +100 or more. Expect to lose often.";
 
 const WORD: Record<Daily3Result["state"], string> = { pending: "Waiting", win: "Won", loss: "Lost", void: "Void" };
 
@@ -26,6 +33,7 @@ function leg(p: HandedPick, grade: GradedPick | undefined, now: Date): HTMLEleme
     h("div", { class: "s-main" }, h("strong", {}, propText(p)),
       h("div", { class: "muted" }, `${p.teamName ?? p.team} vs ${p.opponent} · ${new Date(p.gameStart).toLocaleTimeString([], { hour: "numeric", minute: "2-digit" })} · streak ${p.streak}`),
       matchupLine(p),
+      hitRateLine(p),
       grade ? h("div", { class: "signals" }, `${grade.outcome === "win" ? "Hit" : grade.outcome === "loss" ? "Missed" : "Push"}: ${grade.actual}`) : null),
     h("div", { class: "s-side" }, h("span", { class: "s-odds" }, odds(p.price ?? 0)),
       open && url ? h("a", { class: "hr-leg", href: url, target: "_blank", rel: "noopener" }, "Hard Rock") : null),
@@ -43,7 +51,7 @@ const remembered = (): Daily3Sport => {
 };
 const label = (sport: Daily3Sport): string => DAILY3_SPORTS.find(([id]) => id === sport)![1];
 
-export async function renderDaily3(view: HTMLElement, _ledger?: unknown, source: Daily3Source = daily3Source, now = new Date(), sport: Daily3Sport = remembered(), date?: string): Promise<void> {
+export async function renderDaily3(view: HTMLElement, _ledger?: unknown, source: Daily3Source = daily3Source, now = new Date(), sport: Daily3Sport = remembered(), date?: string, kind: Daily3Kind = "live"): Promise<void> {
   clear(view);
   await loadMatchupData();
   const all = (await source.load().catch(() => null))?.days ?? [];
@@ -55,21 +63,21 @@ export async function renderDaily3(view: HTMLElement, _ledger?: unknown, source:
   }
   const count = (s: Daily3Result["state"]) => settled.filter((x) => x.result.state === s).length;
   const units = settled.reduce((sum, x) => sum + x.result.units, 0);
-  const pick = h("select", { "aria-label": "Sport", class: "d3-sport", onchange: () => { try { localStorage.setItem(KEY, pick.value); } catch { /* the choice just is not remembered */ } void renderDaily3(view, _ledger, source, now, pick.value as Daily3Sport); } },
+  const pick = h("select", { "aria-label": "Sport", class: "d3-sport", onchange: () => { try { localStorage.setItem(KEY, pick.value); } catch { /* the choice just is not remembered */ } void renderDaily3(view, _ledger, source, now, pick.value as Daily3Sport, undefined, kind); } },
     ...DAILY3_SPORTS.map(([id, text]) => h("option", { value: id, selected: id === sport }, text)));
   const shown = date && days.some((d) => d.date === date) ? date : days[0]?.date;
-  const dates = h("select", { "aria-label": "Pick a day", class: "d3-sport d3-date", onchange: () => void renderDaily3(view, _ledger, source, now, sport, dates.value) },
+  const dates = h("select", { "aria-label": "Pick a day", class: "d3-sport d3-date", onchange: () => void renderDaily3(view, _ledger, source, now, sport, dates.value, kind) },
     ...days.map((d) => h("option", { value: d.date, selected: d.date === shown }, d.date)));
-  view.append(h("h2", {}, "Daily 3"), h("div", { class: "d3-picks" }, pick, days.length ? dates : ""),
+  view.append(h("h2", {}, kind === "test" ? "Daily 3 test: by the numbers" : "Daily 3"), h("div", { class: "d3-picks" }, pick, days.length ? dates : ""),
     h("p", {}, `Record ${count("win")}-${count("loss")} · ${units >= 0 ? "+" : ""}${units.toFixed(2)} units at 1 a day`),
-    h("p", { class: "muted" }, "A test, not a sure thing. One 3-leg parlay a day for the sport you pick; Multi draws from every sport. NBA legs need players averaging 28+ minutes, 34+ first, and their assists and rebounds before anything else; NHL shots on goal only at 1+ shot; legs priced -250 to -550, and the ticket must pay +100 or more; NFL and NBA legs are checked against injury lists, hockey is not. Updates through the day (about 9am, 12:30 and 4:30 Eastern) until the first leg starts, and the record counts that last version. Expect to lose often."));
+    h("p", { class: "muted" }, kind === "test" ? TEST_ABOUT : "A test, not a sure thing. One 3-leg parlay a day for the sport you pick; Multi draws from every sport. NBA legs need players averaging 28+ minutes, 34+ first, and their assists and rebounds before anything else; NHL shots on goal only at 1+ shot; legs priced -250 to -550, and the ticket must pay +100 or more; NFL and NBA legs are checked against injury lists, hockey is not. Updates through the day (about 9am, 12:30 and 4:30 Eastern) until the first leg starts, and the record counts that last version. Expect to lose often."));
   const today = now.toLocaleDateString("en-CA", { timeZone: "America/New_York" });
-  if (days[0]?.date !== today) view.append(h("p", { class: "empty" }, `No ${label(sport)} Daily 3 for today yet. It needs qualifying legs from at least two ${sport === "multi" ? "" : `${label(sport)} `}games.`));
+  if (days[0]?.date !== today) view.append(h("p", { class: "empty" }, `No ${label(sport)} ${kind === "test" ? "test " : ""}Daily 3 for today yet. It needs qualifying legs from at least two ${sport === "multi" ? "" : `${label(sport)} `}games.`));
   for (const { day, grades, result } of settled.filter((x) => x.day.date === shown)) {
     const url = hardRockUrl(day.legs.map((p) => p.sid ?? ""));
     const open = day.legs.every((p) => Date.parse(p.gameStart) > now.getTime());
     view.append(h("h3", {}, `${day.date} · ${odds(parlayOdds(day.legs))} · ${WORD[result.state]}`),
-      day.date === today ? h("p", { class: "muted" }, `Rule v${day.rule ?? 1} · updated ${new Date(day.lockedAt).toLocaleTimeString([], { hour: "numeric", minute: "2-digit" })}${day.swapped?.length ? ` · swapped out: ${day.swapped.join(", ")}` : ""}`) : "",
+      day.date === today ? h("p", { class: "muted" }, `${kind === "test" ? "Test rule" : "Rule"} v${day.rule ?? 1} · updated ${new Date(day.lockedAt).toLocaleTimeString([], { hour: "numeric", minute: "2-digit" })}${day.swapped?.length ? ` · swapped out: ${day.swapped.join(", ")}` : ""}`) : "",
       sharesGame(day.legs) ? h("p", { class: "muted" }, "Two legs are from the same game, so they rise and fall together and Hard Rock may pay a different price than shown.") : "",
       ...day.legs.map((p) => leg(p, grades.find((g) => g.pickId === p.id), now)),
       open && url ? h("a", { class: "hr", href: url, target: "_blank", rel: "noopener" }, "Open all 3 at Hard Rock") : "",

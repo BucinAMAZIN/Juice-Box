@@ -1,7 +1,7 @@
 import type { DayGrades, GradedPick } from "../engine/types";
 import type { UnderDay, UnderPick } from "../engine/unders";
 import { clear, h } from "./dom";
-import { loadMatchupData, matchupLine } from "./matchup";
+import { hitRateLine, loadMatchupData, matchupLine } from "./matchup";
 import { getJson } from "./picks";
 import { odds } from "./streaks";
 
@@ -47,6 +47,7 @@ function row(p: UnderPick, grade: GradedPick | undefined, now: Date): HTMLElemen
       h("strong", {}, `${(p.sport ?? "nhl").toUpperCase()} · ${p.player} under ${p.line} ${STAT[p.market]}`),
       h("div", { class: "muted" }, `${p.teamName ?? p.team} vs ${p.opponent} · ${new Date(p.gameStart).toLocaleTimeString([], { hour: "numeric", minute: "2-digit" })}${facts ? ` · ${facts}` : ""}`),
       matchupLine(p),
+      hitRateLine(p),
       p.aboveAvg ? h("div", { class: "signals" }, "Line above his season average") : null,
       grade ? h("div", { class: "signals" }, `${grade.outcome === "win" ? "Hit" : grade.outcome === "loss" ? "Missed" : "Push"}: ${grade.actual}`) : null),
     h("div", { class: "s-side" }, h("span", { class: "s-odds" }, odds(p.price)),

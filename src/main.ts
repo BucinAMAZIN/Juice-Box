@@ -1,6 +1,6 @@
 import "./styles.css";
 import { Ledger } from "./data/ledger";
-import { renderDaily3 } from "./ui/daily3";
+import { daily3TestSource, renderDaily3 } from "./ui/daily3";
 import { h } from "./ui/dom";
 import { renderLines } from "./ui/lines";
 import { renderRecords } from "./ui/records";
@@ -14,6 +14,7 @@ const root = document.getElementById("app")!;
 const TABS = [
   ["streaks", "Streaks", renderStreaks],
   ["daily3", "Daily 3", renderDaily3],
+  ["daily3test", "D3 test", (v: HTMLElement, _l?: unknown) => renderDaily3(v, null, daily3TestSource, new Date(), undefined, undefined, "test")],
   ["unders", "Unders", renderUnders],
   ["results", "Results", renderResults],
   ["records", "Records", renderRecords],

@@ -28,7 +28,8 @@
     "unders": "tsx scripts/run-unders.ts",
     "grade-unders": "tsx scripts/run-grade-unders.ts",
     "allowed": "tsx scripts/run-allowed.ts",
-    "snapshots": "tsx scripts/run-snapshots.ts"
+    "snapshots": "tsx scripts/run-snapshots.ts",
+    "hitrates": "tsx scripts/run-hitrates.ts"
   },
   "devDependencies": {
     "@types/node": "^22.20.5",

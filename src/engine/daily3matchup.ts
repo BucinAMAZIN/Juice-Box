@@ -1,0 +1,88 @@
+/**
+ * Test Daily 3 "by the numbers" (Dec 12, the user's yes): legs chosen by how far the player's season average
+ * clears what the leg needs, then by how much the opponent allows in that stat. Tracked and graded beside the
+ * live Daily 3, which it never changes. Same price limits (-250 to -550), Hard Rock only, NBA 28+ minutes,
+ * NHL shots only at 1+, ticket pays +100 or more.
+ * Why: in graded streak history (Nov 21 to Dec 11) NBA legs whose season average was 35%+ above the need hit
+ * 85% when priced at 78%; legs only 0-25% above hit 67%. What the opponent allows mattered far less.
+ */
+import { americanToDecimal } from "../core/odds";
+import { lookupByName } from "../data/names";
+import { LEGS, MIN_MINUTES, MIN_TICKET_DECIMAL, NHL_SOG_MAX_LINE, PRICE_LONGEST, PRICE_SHORTEST, daySport, parlayOdds, type Daily3Day, type Daily3Inputs, type Daily3Sport } from "./daily3";
+import type { HandedPick } from "./types";
+
+export const MATCHUP_RULE = 1;
+/** The season average must clear what the leg needs by this share: 0.35 means 35% above. */
+export const MIN_CUSHION = 0.35;
+
+export interface MatchupInputs extends Daily3Inputs {
+  seasonAvg(p: HandedPick): number | undefined;
+  /** Where the opponent ranks in allowing this stat: 1 allows the most. */
+  oppRank(p: HandedPick): number | undefined;
+}
+
+/** How far the season average clears what the over needs (line + 0.5), as a share of the need. */
+export function cushion(p: HandedPick, avg: number | undefined): number | undefined {
+  if (avg == null) return undefined;
+  const need = p.line + 0.5;
+  return need > 0 ? (avg - need) / need : undefined;
+}
+
+export function selectMatchupDaily3(picks: HandedPick[], x: MatchupInputs, keep: ReadonlySet<string> = new Set()): HandedPick[] | null {
+  const soon = x.now.getTime() + 10 * 60_000;
+  const sport = x.sport ?? "nba";
+  const cush = new Map<string, number>();
+  let pool = picks.filter((p) => {
+    if ((sport !== "multi" && p.sport !== sport) || p.price == null || p.price < PRICE_SHORTEST || p.price > PRICE_LONGEST) return false;
+    if (!p.sid || Date.parse(p.gameStart) <= soon || x.listed(p)) return false;
+    if (p.sport === "nhl" && p.market === "sog" && p.line > NHL_SOG_MAX_LINE) return false;
+    if (p.sport === "nba" && (lookupByName(x.minutes, p.player) ?? 0) < MIN_MINUTES) return false;
+    const c = cushion(p, x.seasonAvg(p));
+    if (c == null || c < MIN_CUSHION) return false;
+    cush.set(p.id, c);
+    return true;
+  });
+  const rank = (p: HandedPick): number => x.oppRank(p) ?? 99;
+  pool.sort((a, b) => Number(keep.has(b.id)) - Number(keep.has(a.id)) || cush.get(b.id)! - cush.get(a.id)! || rank(a) - rank(b) || (b.streak ?? 0) - (a.streak ?? 0) || a.price! - b.price! || a.id.localeCompare(b.id));
+  for (;;) {
+    const legs: HandedPick[] = [];
+    const fill = (allowed: (p: HandedPick) => boolean): void => {
+      for (const p of pool) if (legs.length < LEGS && !legs.some((l) => l.player === p.player) && allowed(p)) legs.push(p);
+    };
+    fill((p) => !legs.some((l) => l.gameId === p.gameId));
+    if (new Set(legs.map((l) => l.gameId)).size < 2) return null;
+    fill((p) => !legs.some((l) => l.team === p.team));
+    fill(() => true);
+    if (legs.length < LEGS) return null;
+    if (legs.reduce((d, p) => d * americanToDecimal(p.price!), 1) >= MIN_TICKET_DECIMAL - 1e-9) return legs;
+    const steepest = legs.reduce((a, b) => (b.price! < a.price! ? b : a));
+    pool = pool.filter((p) => p.id !== steepest.id);
+  }
+}
+
+/**
+ * Rebuild today's test tickets the way the live Daily 3 is refreshed: a ticket whose first game has started
+ * is final; otherwise it is rebuilt from the current prices, keeping legs that still qualify.
+ */
+export function refreshMatchupDays(days: Daily3Day[], date: string, current: HandedPick[], sports: Daily3Sport[], x: Omit<MatchupInputs, "sport">): { days: Daily3Day[]; log: string[] } {
+  const log: string[] = [];
+  let out = [...days];
+  for (const sport of sports) {
+    const saved = out.find((d) => d.date === date && daySport(d) === sport);
+    if (saved && saved.legs.some((p) => Date.parse(p.gameStart) <= x.now.getTime())) continue;
+    const pool = sport === "multi" ? current : current.filter((p) => p.sport === sport);
+    const legs = pool.length ? selectMatchupDaily3(pool, { ...x, sport }, new Set((saved?.legs ?? []).map((p) => p.id))) : null;
+    if (!legs) {
+      log.push(`Test Daily 3 ${sport}: no ticket by the numbers for ${date}${saved ? "; keeping the earlier one" : ""}.`);
+      continue;
+    }
+    const same = saved && saved.legs.length === legs.length && saved.legs.every((p) => legs.some((l) => l.id === p.id && l.price === p.price));
+    if (same) continue;
+    const kept = new Set(legs.map((p) => p.id));
+    const swapped = [...(saved?.swapped ?? []), ...(saved?.legs ?? []).filter((p) => !kept.has(p.id)).map((p) => `${p.player} ${p.line + 0.5}+ ${p.market}`)];
+    out = out.filter((d) => d !== saved);
+    out.push({ date, ...(sport === "nba" ? {} : { sport }), lockedAt: x.now.toISOString(), rule: MATCHUP_RULE, legs, ...(swapped.length ? { swapped: [...new Set(swapped)] } : {}) });
+    log.push(`Test Daily 3 ${sport} ${date}: ${legs.map((p) => `${p.player} ${p.line + 0.5}+ ${p.market} ${p.price}`).join(", ")} = ${parlayOdds(legs)}`);
+  }
+  return { days: out, log };
+}

@@ -6,6 +6,9 @@ import { hrRungAt, loadRowOffers } from "../src/data/linemate";
 import { fullNameKey, lookupByName } from "../src/data/names";
 import { DAILY3_SPORTS, RULE, daySport, parlayOdds, selectDaily3, type Daily3Day, type Daily3File } from "../src/engine/daily3";
 import { STREAK_MARKETS_LM } from "../src/engine/streaks";
+import { opponentAllowed, type AllowedFile } from "../src/engine/allowed";
+import { refreshMatchupDays } from "../src/engine/daily3matchup";
+import { seasonAvgOfPick } from "../src/engine/snapshot";
 import type { Injury } from "../src/engine/injury";
 import type { DayFile, HandedPick } from "../src/engine/types";
 
@@ -92,6 +95,29 @@ for (const [sport, label] of DAILY3_SPORTS) {
   for (const p of legs) console.log(`  ${p.player} ${p.line + 0.5}+ ${p.market} ${p.price} streak ${p.streak}`);
   console.log(`${label} Daily 3 ${date}: ${parlayOdds(legs)}`);
 }
+// Test Daily 3 by the numbers: its own file, built after the live one and never feeding it.
+let matchupDays: Daily3Day[] | null = null;
+try {
+  const testPath = `${DATA}/daily3-matchup.json`;
+  const seasonAvgs = read(`${DATA}/season-avgs.json`, {});
+  const allowed = read<AllowedFile | null>(`${DATA}/allowed.json`, null);
+  const avgCtx = { seasonAvgs, minutes: { nba: minutes, nhl: new Map<string, number>() }, allowed, games: {} };
+  const { days: next, log } = refreshMatchupDays(read<Daily3File>(testPath, { days: [] }).days, date, current, DAILY3_SPORTS.map(([s]) => s), {
+    minutes,
+    spreads: new Map(),
+    listed: (p) => { if (p.sport !== "nba" && p.sport !== "nfl") return false; const list = injuries.get(p.gameId); return failed.has(p.gameId) || !list || lookupByName(list, p.player) !== undefined; },
+    now,
+    seasonAvg: (p) => seasonAvgOfPick(p, avgCtx),
+    oppRank: (p) => opponentAllowed(allowed?.[p.sport as "nba" | "nhl" | "nfl"], p.sport, p.market, p.opponent)?.rank,
+  });
+  for (const l of log) console.log(l);
+  matchupDays = next;
+  if (!dry) writeFileSync(testPath, JSON.stringify({ days: next }, null, 2) + "\n");
+} catch (err) {
+  console.log(`Test Daily 3: skipped (${err instanceof Error ? err.message : err})`);
+}
+void matchupDays;
+
 const entry = entries.length > 0 || dropped.length > 0 ? entries : null;
 if (dry) {
   if (entry) console.log(`DAILY3_JSON ${JSON.stringify(entry)}`);

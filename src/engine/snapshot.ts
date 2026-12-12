@@ -7,6 +7,7 @@ import { lookupByName } from "../data/names";
 import { normalizeTeam } from "../data/linemate";
 import { opponentAllowed, type AllowedFile, type GameTotals } from "./allowed";
 import { statOf as nflStatOf } from "./nfl";
+import { breakEven, hitRateFor, type HitCell } from "./hitrate";
 import { seasonAvgFor } from "./unders";
 import type { NflMarket } from "./types";
 
@@ -67,6 +68,8 @@ export interface Snapshot {
   split?: { games: number; hits: number };
   /** Daily 3 tickets (by sport) that used this pick as a leg, as of the last update before the game. */
   daily3?: string[];
+  /** How often graded picks like this hit for this side, and what the price needed, on the day it was listed. */
+  hitRate?: { category: string; n: number; hits: number; rate: number; breakEven?: number };
   result?: { outcome: string; actual: number };
 }
 
@@ -81,6 +84,8 @@ export interface SnapshotContext {
   allowed: AllowedFile | null;
   /** Finished games by sport, for back-to-backs. */
   games: Partial<Record<"nba" | "nhl", GameTotals[]>>;
+  /** Hit-rate categories from graded history. */
+  hitRates?: Record<string, HitCell>;
 }
 
 const round2 = (n: number): number => Math.round(n * 100) / 100;
@@ -119,6 +124,8 @@ export function snapshotOf(p: SnapshotPick, list: Snapshot["list"], date: string
   const b2b = played(ctx, p.sport, p.team, yesterday);
   const oppB2b = played(ctx, p.sport, p.opponent, yesterday);
   const opp = opponentAllowed(ctx.allowed?.[p.sport as "nba" | "nhl" | "nfl"], p.sport, p.market, p.opponent);
+  const hr = hitRateFor(ctx.hitRates, { sport: p.sport, market: p.market, line: p.line, seasonAvg, minutes, oppRank: opp?.rank, oppOf: opp?.of }, side);
+  const price = side === "over" ? overPrice : underPrice;
   return {
     takenAt: now.toISOString(),
     list,
@@ -143,6 +150,7 @@ export function snapshotOf(p: SnapshotPick, list: Snapshot["list"], date: string
     ...(p.underStreak != null ? { underStreak: p.underStreak } : {}),
     ...(p.h2h ? { h2h: p.h2h } : {}),
     ...(p.split ? { split: p.split } : {}),
+    ...(hr ? { hitRate: { category: hr.key, n: hr.n, hits: hr.hits, rate: round2(hr.rate), ...(price != null ? { breakEven: round2(breakEven(price)) } : {}) } } : {}),
   };
 }
 

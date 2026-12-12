@@ -3,11 +3,20 @@
  * allows per game in that stat. Display only.
  */
 import { opponentAllowed, type AllowedFile } from "../engine/allowed";
+import { breakEven, hitRateFor, type HitRateFile } from "../engine/hitrate";
+import { lookupByName } from "../data/names";
 import type { HandedPick } from "../engine/types";
 import { h } from "./dom";
 import { seasonAvgOf, setSeasonAvgs } from "./seasonavg";
 
 let allowed: AllowedFile | null = null;
+let hitRates: HitRateFile | null = null;
+let nbaMinutes = new Map<string, number>();
+
+export function setHitRates(j: HitRateFile | null, minutes?: Record<string, number>): void {
+  hitRates = j;
+  if (minutes) nbaMinutes = new Map(Object.entries(minutes));
+}
 let loading: Promise<void> | null = null;
 
 export function setAllowed(j: AllowedFile | null): void {
@@ -22,9 +31,10 @@ export function loadMatchupData(): Promise<void> {
     const get = async <T>(path: string): Promise<T | null> => {
       try { const r = await fetch(`${base}data/${path}`); return r.ok ? ((await r.json()) as T) : null; } catch { return null; }
     };
-    const [avgs, allow] = await Promise.all([get<Parameters<typeof setSeasonAvgs>[0]>("season-avgs.json"), get<AllowedFile>("allowed.json")]);
+    const [avgs, allow, rates, mins] = await Promise.all([get<Parameters<typeof setSeasonAvgs>[0]>("season-avgs.json"), get<AllowedFile>("allowed.json"), get<HitRateFile>("hitrates.json"), get<{ minutes?: Record<string, number> }>("nba-minutes.json")]);
     if (avgs) setSeasonAvgs(avgs);
     if (allow) setAllowed(allow);
+    if (rates) setHitRates(rates, mins?.minutes);
   })();
   return loading;
 }
@@ -61,4 +71,25 @@ export function matchupText(p: MatchupPick): string | null {
 export function matchupLine(p: MatchupPick): HTMLElement | null {
   const text = matchupText(p);
   return text ? h("div", { class: "signals matchup", title: "His averages, tonight's line, and what the opponent allows per game in this stat this season" }, text) : null;
+}
+
+type RatePick = MatchupPick & { price?: number };
+
+/** "Picks like this hit 88% (45 of 51) · this price needs 78% · NBA rebounds overs · avg 50%+ over the line", or null. */
+export function hitRateText(p: RatePick): string | null {
+  const side = p.side === "under" ? "under" : "over";
+  const season = p.seasonAvg ?? seasonAvgOf(p as HandedPick) ?? undefined;
+  const opp = opponentAllowed(allowed?.[p.sport as "nba" | "nhl" | "nfl"], p.sport, p.market, p.opponent);
+  const minutes = p.sport === "nba" ? lookupByName(nbaMinutes, p.player) : undefined;
+  const r = hitRateFor(hitRates?.cells, { sport: p.sport, market: p.market, line: p.line, seasonAvg: season, minutes, oppRank: opp?.rank, oppOf: opp?.of }, side);
+  if (!r) return null;
+  const need = p.price != null ? ` · this price needs ${Math.round(100 * breakEven(p.price))}%` : "";
+  return `Picks like this hit ${Math.round(100 * r.rate)}% (${r.hits} of ${r.n})${need} · ${r.label}`;
+}
+
+export function hitRateLine(p: RatePick): HTMLElement | null {
+  const text = hitRateText(p);
+  if (!text) return null;
+  const note = hitRates && hitRates.savedOnDay < hitRates.rows ? " Days before Dec 12 use today's season averages, which flatters these a little." : "";
+  return h("div", { class: "signals hitrate", title: `How often graded picks in the same category actually hit, ${hitRates?.from} to ${hitRates?.to}.${note}` }, text);
 }
