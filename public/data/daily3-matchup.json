@@ -1,0 +1,237 @@
+{
+  "days": [
+    {
+      "date": "2026-12-12",
+      "lockedAt": "2026-12-12T14:25:03.078Z",
+      "rule": 1,
+      "legs": [
+        {
+          "id": "2026-12-12-s-nba-401910092-j-suggs-rebounds-2.5",
+          "createdAt": "2026-12-12T06:48:29.440Z",
+          "gameStart": "2026-12-13T00:30Z",
+          "gameId": 401910092,
+          "sport": "nba",
+          "kind": "streak",
+          "player": "Jalen Suggs",
+          "team": "ORL",
+          "opponent": "PHI",
+          "market": "rebounds",
+          "line": 2.5,
+          "side": "over",
+          "modelProb": 0.7894736842105263,
+          "limitOdds": -375,
+          "mean": 2.5,
+          "price": -350,
+          "book": "Hard Rock",
+          "streak": 10,
+          "home": false,
+          "alt": true,
+          "h2h": {
+            "games": 4,
+            "hits": 4
+          },
+          "split": {
+            "games": 9,
+            "hits": 9
+          },
+          "avg": 5.7,
+          "teamName": "Magic",
+          "sid": "1027015077496226209",
+          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/1027015077496226209",
+          "note": "Over 2.5 in 10 straight games.",
+          "seasonAvg": 5.3
+        },
+        {
+          "id": "2026-12-12-s-nba-401910090-t-herro-threes-1.5",
+          "createdAt": "2026-12-12T06:48:29.440Z",
+          "gameStart": "2026-12-12T22:00Z",
+          "gameId": 401910090,
+          "sport": "nba",
+          "kind": "streak",
+          "player": "Tyler Herro",
+          "team": "MIL",
+          "opponent": "MEM",
+          "market": "threes",
+          "line": 1.5,
+          "side": "over",
+          "modelProb": 0.7894736842105263,
+          "limitOdds": -375,
+          "mean": 1.5,
+          "price": -400,
+          "book": "Hard Rock",
+          "streak": 9,
+          "home": false,
+          "alt": true,
+          "h2h": {
+            "games": 3,
+            "hits": 1
+          },
+          "split": {
+            "games": 4,
+            "hits": 4
+          },
+          "avg": 3.78,
+          "teamName": "Bucks",
+          "sid": "4508137730770862504",
+          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/4508137730770862504",
+          "note": "Over 1.5 in 9 straight games.",
+          "seasonAvg": 3,
+          "watch": "hot"
+        },
+        {
+          "id": "2026-12-12-s-nba-401910097-n-alexanderwalker-assists-1.5",
+          "createdAt": "2026-12-12T06:48:29.440Z",
+          "gameStart": "2026-12-13T03:00Z",
+          "gameId": 401910097,
+          "sport": "nba",
+          "kind": "streak",
+          "player": "Nickeil Alexander-Walker",
+          "team": "ATL",
+          "opponent": "POR",
+          "market": "assists",
+          "line": 1.5,
+          "side": "over",
+          "modelProb": 0.7894736842105263,
+          "limitOdds": -375,
+          "mean": 1.5,
+          "price": -300,
+          "book": "Hard Rock",
+          "streak": 6,
+          "home": false,
+          "alt": false,
+          "h2h": {
+            "games": 6,
+            "hits": 6
+          },
+          "split": {
+            "games": 8,
+            "hits": 8
+          },
+          "avg": 2.83,
+          "teamName": "Hawks",
+          "sid": "8740431475639452063",
+          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/8740431475639452063",
+          "note": "Over 1.5 in 6 straight games.",
+          "seasonAvg": 2.9
+        }
+      ]
+    },
+    {
+      "date": "2026-12-12",
+      "sport": "multi",
+      "lockedAt": "2026-12-12T14:25:03.078Z",
+      "rule": 1,
+      "legs": [
+        {
+          "id": "2026-12-12-s-nba-401910092-j-suggs-rebounds-2.5",
+          "createdAt": "2026-12-12T06:48:29.440Z",
+          "gameStart": "2026-12-13T00:30Z",
+          "gameId": 401910092,
+          "sport": "nba",
+          "kind": "streak",
+          "player": "Jalen Suggs",
+          "team": "ORL",
+          "opponent": "PHI",
+          "market": "rebounds",
+          "line": 2.5,
+          "side": "over",
+          "modelProb": 0.7894736842105263,
+          "limitOdds": -375,
+          "mean": 2.5,
+          "price": -350,
+          "book": "Hard Rock",
+          "streak": 10,
+          "home": false,
+          "alt": true,
+          "h2h": {
+            "games": 4,
+            "hits": 4
+          },
+          "split": {
+            "games": 9,
+            "hits": 9
+          },
+          "avg": 5.7,
+          "teamName": "Magic",
+          "sid": "1027015077496226209",
+          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/1027015077496226209",
+          "note": "Over 2.5 in 10 straight games.",
+          "seasonAvg": 5.3
+        },
+        {
+          "id": "2026-12-12-s-nba-401910090-t-herro-threes-1.5",
+          "createdAt": "2026-12-12T06:48:29.440Z",
+          "gameStart": "2026-12-12T22:00Z",
+          "gameId": 401910090,
+          "sport": "nba",
+          "kind": "streak",
+          "player": "Tyler Herro",
+          "team": "MIL",
+          "opponent": "MEM",
+          "market": "threes",
+          "line": 1.5,
+          "side": "over",
+          "modelProb": 0.7894736842105263,
+          "limitOdds": -375,
+          "mean": 1.5,
+          "price": -400,
+          "book": "Hard Rock",
+          "streak": 9,
+          "home": false,
+          "alt": true,
+          "h2h": {
+            "games": 3,
+            "hits": 1
+          },
+          "split": {
+            "games": 4,
+            "hits": 4
+          },
+          "avg": 3.78,
+          "teamName": "Bucks",
+          "sid": "4508137730770862504",
+          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/4508137730770862504",
+          "note": "Over 1.5 in 9 straight games.",
+          "seasonAvg": 3,
+          "watch": "hot"
+        },
+        {
+          "id": "2026-12-12-s-nba-401910097-n-alexanderwalker-assists-1.5",
+          "createdAt": "2026-12-12T06:48:29.440Z",
+          "gameStart": "2026-12-13T03:00Z",
+          "gameId": 401910097,
+          "sport": "nba",
+          "kind": "streak",
+          "player": "Nickeil Alexander-Walker",
+          "team": "ATL",
+          "opponent": "POR",
+          "market": "assists",
+          "line": 1.5,
+          "side": "over",
+          "modelProb": 0.7894736842105263,
+          "limitOdds": -375,
+          "mean": 1.5,
+          "price": -300,
+          "book": "Hard Rock",
+          "streak": 6,
+          "home": false,
+          "alt": false,
+          "h2h": {
+            "games": 6,
+            "hits": 6
+          },
+          "split": {
+            "games": 8,
+            "hits": 8
+          },
+          "avg": 2.83,
+          "teamName": "Hawks",
+          "sid": "8740431475639452063",
+          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/8740431475639452063",
+          "note": "Over 1.5 in 6 straight games.",
+          "seasonAvg": 2.9
+        }
+      ]
+    }
+  ]
+}
