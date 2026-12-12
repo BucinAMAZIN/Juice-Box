@@ -59,7 +59,7 @@ export async function renderResults(root: HTMLElement, _ledger?: unknown, source
         "section",
         { class: "day" },
         h("h3", {}, `${date} · ${byId.size ? `${w}-${l}` : "not graded yet"}${open > 0 && byId.size ? ` · ${open} open` : ""}`),
-        ...[...day.picks].sort((a, b) => (b.streak ?? 0) - (a.streak ?? 0)).map((p) => row(p, byId.get(p.id)?.outcome, byId.get(p.id)?.actual)),
+        ...[...day.picks].sort((a, b) => String(a.market).localeCompare(String(b.market)) || a.sport.localeCompare(b.sport) || (b.streak ?? 0) - (a.streak ?? 0)).map((p) => row(p, byId.get(p.id)?.outcome, byId.get(p.id)?.actual)),
       ),
     );
   }
