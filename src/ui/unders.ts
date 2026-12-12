@@ -4,6 +4,8 @@ import { clear, h } from "./dom";
 import { hitRateLine, loadMatchupData, matchupLine } from "./matchup";
 import { getJson } from "./picks";
 import { odds } from "./streaks";
+import { applyCached, showProp, watchProps } from "./live";
+import type { HandedPick } from "../engine/types";
 
 export interface UndersSource {
   index(): Promise<{ dates: string[] } | null>;
@@ -42,7 +44,9 @@ function row(p: UnderPick, grade: GradedPick | undefined, now: Date): HTMLElemen
     p.underStreak ? `under ${p.line} in ${p.underStreak} straight` : "",
     p.overStreak ? `over ${p.line} in ${p.overStreak} straight` : "",
   ].filter(Boolean).join(" · ");
-  return h("article", { class: "streak", "data-pick-id": p.id },
+  const asPick = p as unknown as HandedPick;
+  const el = h("article", { class: "streak", "data-pick-id": p.id },
+    h("div", { class: "s-pick" }),
     h("div", { class: "s-main" },
       h("strong", {}, `${(p.sport ?? "nhl").toUpperCase()} · ${p.player} under ${p.line} ${STAT[p.market]}`),
       h("div", { class: "muted" }, `${p.teamName ?? p.team} vs ${p.opponent} · ${new Date(p.gameStart).toLocaleTimeString([], { hour: "numeric", minute: "2-digit" })}${facts ? ` · ${facts}` : ""}`),
@@ -52,7 +56,12 @@ function row(p: UnderPick, grade: GradedPick | undefined, now: Date): HTMLElemen
       grade ? h("div", { class: "signals" }, `${grade.outcome === "win" ? "Hit" : grade.outcome === "loss" ? "Missed" : "Push"}: ${grade.actual}`) : null),
     h("div", { class: "s-side" }, h("span", { class: "s-odds" }, odds(p.price)),
       open && p.url ? h("a", { class: "hr-leg", href: p.url, target: "_blank", rel: "noopener" }, "Hard Rock") : null),
+    h("div", { class: "s-live", hidden: "" }),
   );
+  // Every under carries a tracker: the player's number so far against the line, or the final number once graded.
+  if (!grade) applyCached(el, asPick);
+  else showProp(el, asPick, { status: { state: "post", detail: "Final", frac: 1 }, stat: () => grade.actual });
+  return el;
 }
 
 export async function renderUnders(view: HTMLElement, _ledger?: unknown, source: UndersSource = undersSource, now = new Date(), date?: string, sport = "all"): Promise<void> {
@@ -91,4 +100,5 @@ export async function renderUnders(view: HTMLElement, _ledger?: unknown, source:
   view.append(h("div", { class: "d3-picks" }, pickDay, pickSport),
     h("p", { class: "muted" }, `${day.length} under${day.length === 1 ? "" : "s"} on ${shown}`),
     ...day.map((x) => row(x.pick, x.grade, now)));
+  watchProps(view, () => day.filter((x) => !x.grade).map((x) => x.pick as unknown as HandedPick));
 }
