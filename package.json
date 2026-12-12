@@ -26,7 +26,8 @@
     "hr-lines": "tsx scripts/run-hr-lines.ts",
     "lines": "tsx scripts/run-lines.ts",
     "unders": "tsx scripts/run-unders.ts",
-    "grade-unders": "tsx scripts/run-grade-unders.ts"
+    "grade-unders": "tsx scripts/run-grade-unders.ts",
+    "allowed": "tsx scripts/run-allowed.ts"
   },
   "devDependencies": {
     "@types/node": "^22.20.5",

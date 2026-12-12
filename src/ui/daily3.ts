@@ -4,6 +4,7 @@ import type { DayGrades, GradedPick, HandedPick } from "../engine/types";
 import { clear, h } from "./dom";
 import { applyInjury, watchInjuries } from "./injuries";
 import { applyCached, showProp, watchProps } from "./live";
+import { loadMatchupData, matchupLine } from "./matchup";
 import { getJson } from "./picks";
 import { odds, propText } from "./streaks";
 
@@ -24,6 +25,7 @@ function leg(p: HandedPick, grade: GradedPick | undefined, now: Date): HTMLEleme
   const row = h("article", { class: "streak", "data-pick-id": p.id },
     h("div", { class: "s-main" }, h("strong", {}, propText(p)),
       h("div", { class: "muted" }, `${p.teamName ?? p.team} vs ${p.opponent} · ${new Date(p.gameStart).toLocaleTimeString([], { hour: "numeric", minute: "2-digit" })} · streak ${p.streak}`),
+      matchupLine(p),
       grade ? h("div", { class: "signals" }, `${grade.outcome === "win" ? "Hit" : grade.outcome === "loss" ? "Missed" : "Push"}: ${grade.actual}`) : null),
     h("div", { class: "s-side" }, h("span", { class: "s-odds" }, odds(p.price ?? 0)),
       open && url ? h("a", { class: "hr-leg", href: url, target: "_blank", rel: "noopener" }, "Hard Rock") : null),
@@ -43,6 +45,7 @@ const label = (sport: Daily3Sport): string => DAILY3_SPORTS.find(([id]) => id ==
 
 export async function renderDaily3(view: HTMLElement, _ledger?: unknown, source: Daily3Source = daily3Source, now = new Date(), sport: Daily3Sport = remembered(), date?: string): Promise<void> {
   clear(view);
+  await loadMatchupData();
   const all = (await source.load().catch(() => null))?.days ?? [];
   const days = all.filter((d) => daySport(d) === sport).sort((a, b) => b.date.localeCompare(a.date));
   const settled: Array<{ day: Daily3Day; grades: GradedPick[]; result: Daily3Result }> = [];

@@ -1,6 +1,7 @@
 import type { DayGrades, GradedPick } from "../engine/types";
 import type { UnderDay, UnderPick } from "../engine/unders";
 import { clear, h } from "./dom";
+import { loadMatchupData, matchupLine } from "./matchup";
 import { getJson } from "./picks";
 import { odds } from "./streaks";
 
@@ -38,8 +39,6 @@ const recordText = (label: string, r: UnderRecord): string =>
 function row(p: UnderPick, grade: GradedPick | undefined, now: Date): HTMLElement {
   const open = Date.parse(p.gameStart) > now.getTime();
   const facts = [
-    p.seasonAvg != null ? `season avg ${p.seasonAvg}` : "",
-    p.recentAvg != null ? `recent avg ${p.recentAvg}` : "",
     p.underStreak ? `under ${p.line} in ${p.underStreak} straight` : "",
     p.overStreak ? `over ${p.line} in ${p.overStreak} straight` : "",
   ].filter(Boolean).join(" · ");
@@ -47,6 +46,7 @@ function row(p: UnderPick, grade: GradedPick | undefined, now: Date): HTMLElemen
     h("div", { class: "s-main" },
       h("strong", {}, `${(p.sport ?? "nhl").toUpperCase()} · ${p.player} under ${p.line} ${STAT[p.market]}`),
       h("div", { class: "muted" }, `${p.teamName ?? p.team} vs ${p.opponent} · ${new Date(p.gameStart).toLocaleTimeString([], { hour: "numeric", minute: "2-digit" })}${facts ? ` · ${facts}` : ""}`),
+      matchupLine(p),
       p.aboveAvg ? h("div", { class: "signals" }, "Line above his season average") : null,
       grade ? h("div", { class: "signals" }, `${grade.outcome === "win" ? "Hit" : grade.outcome === "loss" ? "Missed" : "Push"}: ${grade.actual}`) : null),
     h("div", { class: "s-side" }, h("span", { class: "s-odds" }, odds(p.price)),
@@ -56,6 +56,7 @@ function row(p: UnderPick, grade: GradedPick | undefined, now: Date): HTMLElemen
 
 export async function renderUnders(view: HTMLElement, _ledger?: unknown, source: UndersSource = undersSource, now = new Date(), date?: string): Promise<void> {
   clear(view);
+  await loadMatchupData();
   const dates = [...((await source.index().catch(() => null))?.dates ?? [])].sort().reverse();
   const all: Array<{ pick: UnderPick; grade: GradedPick | undefined; date: string }> = [];
   for (const d of dates) {

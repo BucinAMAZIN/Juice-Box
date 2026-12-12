@@ -85,6 +85,7 @@ import { heatHue } from "../engine/heat";
 import { type Models, evidence, fit, gradedRows, letter, linemateChance, ourChance } from "./grading";
 import { loadHistory } from "./results";
 import { seasonAvgOf, setSeasonAvgs } from "./seasonavg";
+import { loadMatchupData, matchupLine } from "./matchup";
 import { applyInjury, watchInjuries } from "./injuries";
 import { applyCached, watchProps } from "./live";
 
@@ -109,7 +110,7 @@ function row(p: HandedPick, state: StreakState, refresh: () => void): HTMLElemen
     "article",
     { class: hue == null ? "streak" : "streak heat", "data-pick-id": p.id, ...(hue == null ? {} : { style: `--heat:${hue}` }), title: ours != null ? `Our chance ${Math.round(ours * 100)}%, Linemate ${Math.round(lm * 100)}%` : `Linemate ${Math.round(lm * 100)}%. We have too few graded ${SPORT[p.sport] ?? p.sport} props to grade it ourselves yet, so the colour follows the price.` },
     pick,
-    h("div", { class: "s-main" }, h("strong", {}, propText(p)), h("div", { class: "muted" }, `${p.teamName ?? p.team} vs ${p.opponent} · ${SPORT[p.sport] ?? p.sport.toUpperCase()} · ${started ? "started" : startTime(p.gameStart)}`), signalLine(p), mode === "ours" ? (ours != null ? h("div", { class: "signals" }, `Our results: ${evidence(p, state.models ?? new Map()).join(" · ") || "too few in each slice"}`) : h("div", { class: "signals" }, `No graded ${SPORT[p.sport] ?? p.sport.toUpperCase()} results yet, so no colour. Grading starts at 30.`)) : null),
+    h("div", { class: "s-main" }, h("strong", {}, propText(p)), h("div", { class: "muted" }, `${p.teamName ?? p.team} vs ${p.opponent} · ${SPORT[p.sport] ?? p.sport.toUpperCase()} · ${started ? "started" : startTime(p.gameStart)}`), signalLine(p), matchupLine({ ...p, avg: undefined }), mode === "ours" ? (ours != null ? h("div", { class: "signals" }, `Our results: ${evidence(p, state.models ?? new Map()).join(" · ") || "too few in each slice"}`) : h("div", { class: "signals" }, `No graded ${SPORT[p.sport] ?? p.sport.toUpperCase()} results yet, so no colour. Grading starts at 30.`)) : null),
     h("div", { class: "s-side" },
     p.url && !started ? h("a", { class: "hr s-odds", href: p.url, target: "_blank", rel: "noopener" }, odds(p.price ?? 0)) : h("span", { class: "s-odds off", title: `Linemate has no Hard Rock price for this line, so this is ${p.book ?? "another book"}'s price. Hard Rock may still offer it: check the Hard Rock app.` }, p.price != null ? odds(p.price) : "–", h("small", {}, p.book && p.book !== "Hard Rock" ? `${p.book} · check HR` : "started")),
     h("div", { class: "s-grades", title: mode === "linemate" ? "Linemate's grade: what its own numbers say at face value." : "Our grade: learned from our graded win-loss results." }, mode === "linemate" ? h("span", {}, `${letter(lm)} ${Math.round(lm * 100)}%`) : h("span", {}, ours != null ? `${letter(ours)} ${Math.round(ours * 100)}%` : "No data yet")),
@@ -245,6 +246,7 @@ export async function renderStreaks(view: HTMLElement, _ledger?: unknown, source
   const loadModels = async () => fit(gradedRows(await loadHistory(source).catch(() => [])));
   try { const r = await fetch(`${import.meta.env.BASE_URL}data/nba-minutes.json`); if (r.ok) { const j = (await r.json()) as { minutes: Record<string, number>; nhl?: Record<string, number> }; setMinutes(new Map(Object.entries(j.minutes)), new Map(Object.entries(j.nhl ?? {}))); } } catch { /* the filter then treats every NBA player as unknown */ }
   try { const r = await fetch(`${import.meta.env.BASE_URL}data/season-avgs.json`); if (r.ok) setSeasonAvgs((await r.json()) as Parameters<typeof setSeasonAvgs>[0]); } catch { /* rows just omit the season average */ }
+  await loadMatchupData();
   let state: StreakState = { chosen: new Map(), tab: "multi", filters: loadFilters(), blow: await loadBlow(), models: await loadModels(), grading: "ours" };
   let shown = dates[dates.length - 1]!;
   let shownPicks: HandedPick[] = [];
