@@ -813,6 +813,353 @@
           "watch": "nhl"
         }
       ]
+    },
+    {
+      "date": "2026-12-12",
+      "lockedAt": "2026-12-12T06:50:23.090Z",
+      "rule": 2,
+      "legs": [
+        {
+          "id": "2026-12-12-s-nba-401910092-t-maxey-assists-3.5",
+          "createdAt": "2026-12-12T06:48:29.440Z",
+          "gameStart": "2026-12-13T00:30Z",
+          "gameId": 401910092,
+          "sport": "nba",
+          "kind": "streak",
+          "player": "Tyrese Maxey",
+          "team": "PHI",
+          "opponent": "ORL",
+          "market": "assists",
+          "line": 3.5,
+          "side": "over",
+          "modelProb": 0.75,
+          "limitOdds": -300,
+          "mean": 3.5,
+          "price": -300,
+          "book": "Hard Rock",
+          "streak": 20,
+          "home": true,
+          "alt": true,
+          "h2h": {
+            "games": 5,
+            "hits": 4
+          },
+          "split": {
+            "games": 20,
+            "hits": 20
+          },
+          "avg": 5.75,
+          "teamName": "76ers",
+          "sid": "8057327420889498027",
+          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/8057327420889498027",
+          "note": "Over 3.5 in 20 straight games.",
+          "seasonAvg": 5.6
+        },
+        {
+          "id": "2026-12-12-s-nba-401910091-t-young-assists-6.5",
+          "createdAt": "2026-12-12T06:48:29.440Z",
+          "gameStart": "2026-12-13T00:00Z",
+          "gameId": 401910091,
+          "sport": "nba",
+          "kind": "streak",
+          "player": "Trae Young",
+          "team": "WAS",
+          "opponent": "CHA",
+          "market": "assists",
+          "line": 6.5,
+          "side": "over",
+          "modelProb": 0.7777777777777779,
+          "limitOdds": -350,
+          "mean": 6.5,
+          "price": -350,
+          "book": "Hard Rock",
+          "streak": 7,
+          "home": true,
+          "alt": true,
+          "h2h": {
+            "games": 6,
+            "hits": 6
+          },
+          "split": {
+            "games": 7,
+            "hits": 7
+          },
+          "avg": 10.14,
+          "teamName": "Wizards",
+          "sid": "1745955451379515786",
+          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/1745955451379515786",
+          "note": "Over 6.5 in 7 straight games.",
+          "seasonAvg": 9.1
+        },
+        {
+          "id": "2026-12-12-s-nba-401910096-n-jokic-threes-0.5",
+          "createdAt": "2026-12-12T06:48:29.440Z",
+          "gameStart": "2026-12-13T02:30Z",
+          "gameId": 401910096,
+          "sport": "nba",
+          "kind": "streak",
+          "player": "Nikola Jokic",
+          "team": "DEN",
+          "opponent": "UTA",
+          "market": "threes",
+          "line": 0.5,
+          "side": "over",
+          "modelProb": 0.8098859315589353,
+          "limitOdds": -426,
+          "mean": 0.5,
+          "price": -426,
+          "book": "Hard Rock",
+          "streak": 15,
+          "home": false,
+          "alt": true,
+          "h2h": {
+            "games": 9,
+            "hits": 7
+          },
+          "split": {
+            "games": 10,
+            "hits": 10
+          },
+          "avg": 1.53,
+          "teamName": "Nuggets",
+          "sid": "7665595190893216132",
+          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/7665595190893216132",
+          "note": "Over 0.5 in 15 straight games.",
+          "seasonAvg": 1.4
+        }
+      ]
+    },
+    {
+      "date": "2026-12-12",
+      "sport": "multi",
+      "lockedAt": "2026-12-12T06:50:23.090Z",
+      "rule": 2,
+      "legs": [
+        {
+          "id": "2026-12-12-s-nba-401910092-t-maxey-assists-3.5",
+          "createdAt": "2026-12-12T06:48:29.440Z",
+          "gameStart": "2026-12-13T00:30Z",
+          "gameId": 401910092,
+          "sport": "nba",
+          "kind": "streak",
+          "player": "Tyrese Maxey",
+          "team": "PHI",
+          "opponent": "ORL",
+          "market": "assists",
+          "line": 3.5,
+          "side": "over",
+          "modelProb": 0.75,
+          "limitOdds": -300,
+          "mean": 3.5,
+          "price": -300,
+          "book": "Hard Rock",
+          "streak": 20,
+          "home": true,
+          "alt": true,
+          "h2h": {
+            "games": 5,
+            "hits": 4
+          },
+          "split": {
+            "games": 20,
+            "hits": 20
+          },
+          "avg": 5.75,
+          "teamName": "76ers",
+          "sid": "8057327420889498027",
+          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/8057327420889498027",
+          "note": "Over 3.5 in 20 straight games.",
+          "seasonAvg": 5.6
+        },
+        {
+          "id": "2026-12-12-s-nba-401910091-t-young-assists-6.5",
+          "createdAt": "2026-12-12T06:48:29.440Z",
+          "gameStart": "2026-12-13T00:00Z",
+          "gameId": 401910091,
+          "sport": "nba",
+          "kind": "streak",
+          "player": "Trae Young",
+          "team": "WAS",
+          "opponent": "CHA",
+          "market": "assists",
+          "line": 6.5,
+          "side": "over",
+          "modelProb": 0.7777777777777779,
+          "limitOdds": -350,
+          "mean": 6.5,
+          "price": -350,
+          "book": "Hard Rock",
+          "streak": 7,
+          "home": true,
+          "alt": true,
+          "h2h": {
+            "games": 6,
+            "hits": 6
+          },
+          "split": {
+            "games": 7,
+            "hits": 7
+          },
+          "avg": 10.14,
+          "teamName": "Wizards",
+          "sid": "1745955451379515786",
+          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/1745955451379515786",
+          "note": "Over 6.5 in 7 straight games.",
+          "seasonAvg": 9.1
+        },
+        {
+          "id": "2026-12-12-s-nba-401910096-n-jokic-threes-0.5",
+          "createdAt": "2026-12-12T06:48:29.440Z",
+          "gameStart": "2026-12-13T02:30Z",
+          "gameId": 401910096,
+          "sport": "nba",
+          "kind": "streak",
+          "player": "Nikola Jokic",
+          "team": "DEN",
+          "opponent": "UTA",
+          "market": "threes",
+          "line": 0.5,
+          "side": "over",
+          "modelProb": 0.8098859315589353,
+          "limitOdds": -426,
+          "mean": 0.5,
+          "price": -426,
+          "book": "Hard Rock",
+          "streak": 15,
+          "home": false,
+          "alt": true,
+          "h2h": {
+            "games": 9,
+            "hits": 7
+          },
+          "split": {
+            "games": 10,
+            "hits": 10
+          },
+          "avg": 1.53,
+          "teamName": "Nuggets",
+          "sid": "7665595190893216132",
+          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/7665595190893216132",
+          "note": "Over 0.5 in 15 straight games.",
+          "seasonAvg": 1.4
+        }
+      ]
+    },
+    {
+      "date": "2026-12-12",
+      "sport": "nhl",
+      "lockedAt": "2026-12-12T06:50:23.090Z",
+      "rule": 2,
+      "legs": [
+        {
+          "id": "2026-12-12-s-nhl-2026020516-j-guentzel-sog-1.5",
+          "createdAt": "2026-12-12T06:48:29.440Z",
+          "gameStart": "2026-12-12T20:30:00Z",
+          "gameId": 2026020516,
+          "sport": "nhl",
+          "kind": "streak",
+          "player": "Jake Guentzel",
+          "team": "TBL",
+          "opponent": "PIT",
+          "market": "sog",
+          "line": 1.5,
+          "side": "over",
+          "modelProb": 0.8098859315589353,
+          "limitOdds": -426,
+          "mean": 1.5,
+          "price": -426,
+          "book": "Hard Rock",
+          "streak": 7,
+          "home": true,
+          "alt": true,
+          "h2h": {
+            "games": 6,
+            "hits": 6
+          },
+          "split": {
+            "games": 4,
+            "hits": 4
+          },
+          "avg": 3.14,
+          "teamName": "Lightning",
+          "sid": "6425335809790050691",
+          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/6425335809790050691",
+          "note": "Over 1.5 in 7 straight games.",
+          "watch": "nhl"
+        },
+        {
+          "id": "2026-12-12-s-nhl-2026020515-c-garland-sog-0.5",
+          "createdAt": "2026-12-12T06:48:29.440Z",
+          "gameStart": "2026-12-12T18:00:00Z",
+          "gameId": 2026020515,
+          "sport": "nhl",
+          "kind": "streak",
+          "player": "Conor Garland",
+          "team": "CBJ",
+          "opponent": "MTL",
+          "market": "sog",
+          "line": 0.5,
+          "side": "over",
+          "modelProb": 0.7777777777777779,
+          "limitOdds": -350,
+          "mean": 0.5,
+          "price": -350,
+          "book": "Hard Rock",
+          "streak": 6,
+          "home": true,
+          "alt": true,
+          "h2h": {
+            "games": 6,
+            "hits": 6
+          },
+          "split": {
+            "games": 7,
+            "hits": 7
+          },
+          "avg": 1.5,
+          "teamName": "Blue Jackets",
+          "sid": "7048877440615186843",
+          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/7048877440615186843",
+          "note": "Over 0.5 in 6 straight games.",
+          "watch": "nhl"
+        },
+        {
+          "id": "2026-12-12-s-nhl-2026020521-m-tkachuk-sog-1.5",
+          "createdAt": "2026-12-12T06:48:29.440Z",
+          "gameStart": "2026-12-13T00:00:00Z",
+          "gameId": 2026020521,
+          "sport": "nhl",
+          "kind": "streak",
+          "player": "Matthew Tkachuk",
+          "team": "FLA",
+          "opponent": "DET",
+          "market": "sog",
+          "line": 1.5,
+          "side": "over",
+          "modelProb": 0.7333333333333333,
+          "limitOdds": -275,
+          "mean": 1.5,
+          "price": -275,
+          "book": "Hard Rock",
+          "streak": 5,
+          "home": false,
+          "alt": true,
+          "h2h": {
+            "games": 6,
+            "hits": 3
+          },
+          "split": {
+            "games": 6,
+            "hits": 6
+          },
+          "avg": 2.6,
+          "teamName": "Panthers",
+          "sid": "2105413010043568548",
+          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/2105413010043568548",
+          "note": "Over 1.5 in 5 straight games.",
+          "watch": "nhl"
+        }
+      ]
     }
   ]
 }
