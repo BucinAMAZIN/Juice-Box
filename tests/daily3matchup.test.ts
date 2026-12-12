@@ -38,6 +38,16 @@ describe("test daily 3 by the numbers", () => {
     const legs = selectMatchupDaily3([leg("ha", 1, { price: -550 }), leg("hb", 2, { price: -450 }), leg("hc", 3, { price: -450 }), leg("hd", 4, { price: -260 })], x)!;
     expect(legs.map((p) => p.id)).not.toContain("ha");
   });
+  it("builds a late ticket from games already started, flags it, and skips games that began over 3 hours ago", () => {
+    for (const id of ["la", "lb", "lc", "old"]) avg.set(id, 20);
+    const live = (id: string, g: number, start = "2026-12-12T13:00Z") => leg(id, g, { gameStart: start });
+    const rows = [live("la", 1), live("lb", 2), live("lc", 3), live("old", 4, "2026-12-12T08:00Z")];
+    const { days } = refreshMatchupDays([], "2026-12-12", [], ["nba"], x, rows);
+    expect(days[0]!.late).toBe(true);
+    expect(days[0]!.legs.map((p) => p.id).sort()).toEqual(["la", "lb", "lc"]);
+    expect(refreshMatchupDays([], "2026-12-12", [], ["nba"], x, [live("la", 1), live("old", 4, "2026-12-12T08:00Z")]).days).toHaveLength(0);
+    expect(refreshMatchupDays([], "2026-12-12", [leg("la", 1), leg("lb", 2), leg("lc", 3)], ["nba"], x, rows).days[0]!.late).toBeUndefined();
+  });
   it("writes its own days and leaves a started ticket alone", () => {
     for (const id of ["a", "b", "c"]) avg.set(id, 20);
     const { days } = refreshMatchupDays([], "2026-12-12", [leg("a", 1), leg("b", 2), leg("c", 3)], ["nba"], x);

@@ -109,7 +109,7 @@ try {
     now,
     seasonAvg: (p) => seasonAvgOfPick(p, avgCtx),
     oppRank: (p) => opponentAllowed(allowed?.[p.sport as "nba" | "nhl" | "nfl"], p.sport, p.market, p.opponent)?.rank,
-  });
+  }, day?.picks ?? []);
   for (const l of log) console.log(l);
   matchupDays = next;
   if (!dry) writeFileSync(testPath, JSON.stringify({ days: next }, null, 2) + "\n");

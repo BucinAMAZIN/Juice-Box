@@ -77,7 +77,7 @@ export async function renderDaily3(view: HTMLElement, _ledger?: unknown, source:
     const url = hardRockUrl(day.legs.map((p) => p.sid ?? ""));
     const open = day.legs.every((p) => Date.parse(p.gameStart) > now.getTime());
     view.append(h("h3", {}, `${day.date} · ${odds(parlayOdds(day.legs))} · ${WORD[result.state]}`),
-      day.date === today ? h("p", { class: "muted" }, `${kind === "test" ? "Test rule" : "Rule"} v${day.rule ?? 1} · updated ${new Date(day.lockedAt).toLocaleTimeString([], { hour: "numeric", minute: "2-digit" })}${day.swapped?.length ? ` · swapped out: ${day.swapped.join(", ")}` : ""}`) : "",
+      day.date === today ? h("p", { class: "muted" }, `${kind === "test" ? "Test rule" : "Rule"} v${day.rule ?? 1} · updated ${new Date(day.lockedAt).toLocaleTimeString([], { hour: "numeric", minute: "2-digit" })}${day.late ? " · built after games had started, from the prices saved before them" : ""}${day.swapped?.length ? ` · swapped out: ${day.swapped.join(", ")}` : ""}`) : "",
       sharesGame(day.legs) ? h("p", { class: "muted" }, "Two legs are from the same game, so they rise and fall together and Hard Rock may pay a different price than shown.") : "",
       ...day.legs.map((p) => leg(p, grades.find((g) => g.pickId === p.id), now)),
       open && url ? h("a", { class: "hr", href: url, target: "_blank", rel: "noopener" }, "Open all 3 at Hard Rock") : "",

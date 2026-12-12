@@ -55,6 +55,8 @@ export interface Daily3Day {
   swapped?: string[];
   /** Which version of the selection rule picked this day. Missing means version 1. */
   rule?: number;
+  /** Built after a leg's game had already started, from the rows and prices saved before it. Only the test Daily 3 does this. */
+  late?: boolean;
 }
 export interface Daily3File { days: Daily3Day[] }
 
