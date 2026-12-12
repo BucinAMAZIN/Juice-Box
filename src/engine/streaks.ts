@@ -89,6 +89,7 @@ export function buildStreakPicks(sport: LmSport, offers: Offer[], games: GameRef
       continue;
     }
     const gameId = game.id;
+    const under = o.hrUnder?.find((r) => Math.abs(r.value - o.line!) < 1e-9);
     out.push({
       id: `${date}-s-${sport}-${gameId}-${slug(o.key)}-${market}-${o.line}`,
       createdAt: now.toISOString(),
@@ -115,6 +116,7 @@ export function buildStreakPicks(sport: LmSport, offers: Offer[], games: GameRef
       ...(o.split ? { split: o.split } : {}),
       ...(o.avg != null ? { avg: Math.round(o.avg * 100) / 100 } : {}),
       ...(o.teamName ? { teamName: o.teamName } : {}),
+      ...(under ? { underPrice: under.american } : {}),
       ...(hr?.sid ? { sid: hr.sid, url: hardRockUrl([hr.sid]) } : {}),
       note: `Over ${o.line} in ${o.recent.games} straight games.`,
     });
@@ -135,7 +137,7 @@ export function appendStreaks(saved: DayFile | null, date: string, fresh: Handed
     const f = freshById.get(p.id);
     if (!f) return p;
     const extra: Partial<HandedPick> = {};
-    for (const k of ["home", "alt", "h2h", "split", "avg"] as const) if (p[k] === undefined && f[k] !== undefined) Object.assign(extra, { [k]: f[k] });
+    for (const k of ["home", "alt", "h2h", "split", "avg", "underPrice"] as const) if (p[k] === undefined && f[k] !== undefined) Object.assign(extra, { [k]: f[k] });
     return Object.keys(extra).length ? { ...p, ...extra } : p;
   });
   return { day: { ...base, picks: [...filled, ...add], notes: saved ? base.notes : notes }, added: add.length };

@@ -49,6 +49,8 @@ export interface HandedPick {
   /** Streak picks: season average for this stat when saved, and why the row is being watched for a break. Record only. */
   seasonAvg?: number;
   watch?: "nhl" | "hot";
+  /** Streak picks: Hard Rock's under price at the same line when the pick was listed. Record only. */
+  underPrice?: number;
   note: string;
 }
 

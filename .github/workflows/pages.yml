@@ -157,6 +157,12 @@ jobs:
         continue-on-error: true
         run: npm run grade-unders
 
+      # Each pick's numbers on the day it is listed (averages, both prices, minutes, rest, opponent), plus its result. Tracking only.
+      - name: Pick snapshots
+        if: steps.task.outputs.task == 'picks' || steps.task.outputs.task == 'grade'
+        continue-on-error: true
+        run: npm run snapshots
+
       - name: Probe Linemate feed
         if: steps.task.outputs.task == 'probe'
         run: |
@@ -203,6 +209,7 @@ jobs:
           npm run unders -- --dry-run
           npm run grade-unders -- --dry-run
           npm run allowed -- --dry-run
+          npm run snapshots -- --dry-run
 
       # If another run pushed data first and the rebase conflicts, throw our commit away, reset to the
       # latest main and redo the (repeat-safe) picks/grade steps on top of it, then push again.
@@ -232,6 +239,7 @@ jobs:
             npm run daily3 || true
             if [ "$TASK" = picks ]; then npm run unders || true; fi
             npm run grade-unders || true
+            npm run snapshots || true
           }
 
           commit_if_changed() {

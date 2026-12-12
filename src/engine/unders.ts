@@ -80,6 +80,9 @@ export interface UnderPick {
   overStreak?: number;
   /** Linemate's recent average in this stat. */
   recentAvg?: number;
+  /** Hard Rock's over price at the same line, and whether his team is at home. Record only. */
+  overPrice?: number;
+  home?: boolean;
   note: string;
 }
 
@@ -160,6 +163,7 @@ export function buildUnders(
       outOfRange++;
       continue;
     }
+    const overRung = o.hr.find((r) => Math.abs(r.value - rung.value) < 1e-9);
     const overStreak = streakAt.get(rung.value);
     const underStreak = underAt.get(rung.value);
     const aboveAvg = avg != null && rung.value > avg;
@@ -189,6 +193,8 @@ export function buildUnders(
       ...(underStreak ? { underStreak } : {}),
       ...(overStreak ? { overStreak } : {}),
       ...(o.avg != null ? { recentAvg: round2(o.avg) } : {}),
+      ...(overRung ? { overPrice: overRung.american } : {}),
+      home: normalizeTeam(game.home) === o.team,
       note: `Under ${rung.value}${why ? `: ${why}` : ""}.`,
     });
   }
