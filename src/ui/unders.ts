@@ -15,7 +15,10 @@ export const undersSource: UndersSource = {
   grades: (date) => getJson<DayGrades>(`under-grades/${date}.json`),
 };
 
-const STAT: Record<UnderPick["market"], string> = { sog: "shots on goal", points: "points", assists: "assists" };
+const STAT: Record<UnderPick["market"], string> = {
+  sog: "shots on goal", points: "points", assists: "assists", rebounds: "rebounds", threes: "threes",
+  pr: "points + rebounds", pa: "points + assists", ra: "rebounds + assists", pra: "points + rebounds + assists",
+};
 
 export interface UnderRecord { won: number; lost: number; push: number; units: number }
 export function underRecord(pairs: Array<{ pick: UnderPick; grade: GradedPick | undefined }>): UnderRecord {
@@ -42,7 +45,7 @@ function row(p: UnderPick, grade: GradedPick | undefined, now: Date): HTMLElemen
   ].filter(Boolean).join(" · ");
   return h("article", { class: "streak", "data-pick-id": p.id },
     h("div", { class: "s-main" },
-      h("strong", {}, `${p.player} under ${p.line} ${STAT[p.market]}`),
+      h("strong", {}, `${(p.sport ?? "nhl").toUpperCase()} · ${p.player} under ${p.line} ${STAT[p.market]}`),
       h("div", { class: "muted" }, `${p.teamName ?? p.team} vs ${p.opponent} · ${new Date(p.gameStart).toLocaleTimeString([], { hour: "numeric", minute: "2-digit" })}${facts ? ` · ${facts}` : ""}`),
       p.aboveAvg ? h("div", { class: "signals" }, "Line above his season average") : null,
       grade ? h("div", { class: "signals" }, `${grade.outcome === "win" ? "Hit" : grade.outcome === "loss" ? "Missed" : "Push"}: ${grade.actual}`) : null),
@@ -60,13 +63,17 @@ export async function renderUnders(view: HTMLElement, _ledger?: unknown, source:
     const byId = new Map((grades?.grades ?? []).map((g) => [g.pickId, g]));
     for (const pick of day?.picks ?? []) all.push({ pick, grade: byId.get(pick.id), date: d });
   }
-  view.append(h("h2", {}, "NHL unders"),
-    h("p", { class: "muted" }, "A separate test list, not part of the Daily 3: unders on 3+ shots on goal, 2+ points and 2+ assists, priced at Hard Rock. Lines above the player's season average are listed first. Expect to lose often."));
+  view.append(h("h2", {}, "Unders"),
+    h("p", { class: "muted" }, "A separate test list, not part of the Daily 3, priced at Hard Rock. NHL: unders on 3+ shots on goal, 2+ points and 2+ assists, with lines above the player's season average listed first. NBA: unders only on lines above the player's season average. Expect to lose often."));
   if (all.length === 0) {
-    view.append(h("p", { class: "empty" }, "No NHL unders listed yet."));
+    view.append(h("p", { class: "empty" }, "No unders listed yet."));
     return;
   }
-  view.append(h("p", { class: "d3-record" }, recordText("All", underRecord(all)), h("br", {}), recordText("Above season average", underRecord(all.filter((x) => x.pick.aboveAvg)))));
+  const sportOf = (x: { pick: UnderPick }): string => x.pick.sport ?? "nhl";
+  view.append(h("p", { class: "d3-record" }, recordText("All", underRecord(all)), h("br", {}),
+    recordText("NHL", underRecord(all.filter((x) => sportOf(x) === "nhl"))), h("br", {}),
+    recordText("NHL above season average", underRecord(all.filter((x) => sportOf(x) === "nhl" && x.pick.aboveAvg))), h("br", {}),
+    recordText("NBA", underRecord(all.filter((x) => sportOf(x) === "nba")))));
   const shown = date && dates.includes(date) ? date : dates[0]!;
   const pickDay = h("select", { "aria-label": "Pick a day", class: "d3-sport d3-date", onchange: () => void renderUnders(view, _ledger, source, now, pickDay.value) },
     ...dates.map((d) => h("option", { value: d, selected: d === shown }, d)));

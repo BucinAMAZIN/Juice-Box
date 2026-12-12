@@ -139,13 +139,13 @@ jobs:
         continue-on-error: true
         run: npm run daily3
 
-      # NHL unders: a separate list on the higher lines, listed on picks runs and graded on grade runs. Never feeds the Daily 3.
-      - name: NHL unders
+      # Unders (NHL higher lines, NBA lines above the season average): a separate list, listed on picks runs and graded on grade runs. Never feeds the Daily 3.
+      - name: Unders (NHL and NBA)
         if: steps.task.outputs.task == 'picks'
         continue-on-error: true
         run: npm run unders
 
-      - name: Grade NHL unders
+      - name: Grade unders
         if: steps.task.outputs.task == 'picks' || steps.task.outputs.task == 'grade'
         continue-on-error: true
         run: npm run grade-unders

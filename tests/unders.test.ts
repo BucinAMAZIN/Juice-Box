@@ -91,10 +91,36 @@ describe("NHL unders", () => {
     const view = document.createElement("main");
     await renderUnders(view, undefined, { index: async () => ({ dates: [date] }), day: async () => ({ date, generatedAt: "", picks }), grades: async () => ({ date, gradedAt: "", grades }) }, now);
     expect(view.textContent).toContain("All: 1-1, -0.33 units");
-    expect(view.textContent).toContain("Above season average: 1-0, +0.67 units");
-    expect(view.textContent).toContain("Jake Guentzel under 2.5 shots on goal");
+    expect(view.textContent).toContain("NHL above season average: 1-0, +0.67 units");
+    expect(view.textContent).toContain("NHL · Jake Guentzel under 2.5 shots on goal");
     const empty = document.createElement("main");
     await renderUnders(empty, undefined, { index: async () => null, day: async () => null, grades: async () => null }, now);
-    expect(empty.textContent).toContain("No NHL unders listed yet.");
+    expect(empty.textContent).toContain("No unders listed yet.");
+  });
+});
+
+describe("NBA unders", () => {
+  const nbaGames = [{ id: 401, startUtc: "2026-12-13T00:30:00Z", away: "TBL", home: "PIT", state: "pre" }];
+  const nbaOffer = (name: [string, string], market: string, under: Record<string, number>, over: object = {}): Offer => parseOffer(raw(name, market, under, over), "nba")!;
+  const nbaAvgs = new Map([["bones hyland", { points: 12.0, rebounds: 1.9, assists: 3.2, threes: 2.4 }]]);
+
+  it("lists only lines above the season average, at the lowest such line", () => {
+    const pts = nbaOffer(["Bones", "Hyland"], "POINTS", { "11.5": -150, "12.5": -120, "14.5": 140 });
+    const { picks, log } = buildUnders([pts], nbaGames, nbaAvgs, now, date, "nba");
+    expect(picks.map((p) => [p.sport, p.market, p.line, p.price, p.aboveAvg, p.seasonAvg])).toEqual([["nba", "points", 12.5, -120, true, 12]]);
+    expect(picks[0]!.id).toBe(`${date}-u-nba-401-b-hyland-points-12.5`);
+    expect(log[0]).toMatch(/^NBA unders/);
+  });
+
+  it("adds up combined markets from their parts, and skips players without a season average", () => {
+    const pr = nbaOffer(["Bones", "Hyland"], "POINTS_PLUS_REBOUNDS", { "13.5": -160, "14.5": -130 });
+    const unknown = nbaOffer(["No", "Average"], "POINTS", { "20.5": -110 });
+    const { picks } = buildUnders([pr, unknown], nbaGames, nbaAvgs, now, date, "nba");
+    expect(picks.map((p) => [p.player, p.market, p.line, p.seasonAvg])).toEqual([["Bones Hyland", "pr", 14.5, 13.9]]);
+  });
+
+  it("leaves out a player whose every under line is at or below his season average", () => {
+    const low = nbaOffer(["Bones", "Hyland"], "ASSISTS", { "2.5": -200, "3.0": -150 });
+    expect(buildUnders([low], nbaGames, nbaAvgs, now, date, "nba").picks).toEqual([]);
   });
 });
