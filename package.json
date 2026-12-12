@@ -24,7 +24,9 @@
     "leans": "tsx scripts/run-leans.ts",
     "buy3": "tsx scripts/run-buy3.ts",
     "hr-lines": "tsx scripts/run-hr-lines.ts",
-    "lines": "tsx scripts/run-lines.ts"
+    "lines": "tsx scripts/run-lines.ts",
+    "unders": "tsx scripts/run-unders.ts",
+    "grade-unders": "tsx scripts/run-grade-unders.ts"
   },
   "devDependencies": {
     "@types/node": "^22.20.5",

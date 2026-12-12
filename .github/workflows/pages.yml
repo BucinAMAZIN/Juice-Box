@@ -139,6 +139,17 @@ jobs:
         continue-on-error: true
         run: npm run daily3
 
+      # NHL unders: a separate list on the higher lines, listed on picks runs and graded on grade runs. Never feeds the Daily 3.
+      - name: NHL unders
+        if: steps.task.outputs.task == 'picks'
+        continue-on-error: true
+        run: npm run unders
+
+      - name: Grade NHL unders
+        if: steps.task.outputs.task == 'picks' || steps.task.outputs.task == 'grade'
+        continue-on-error: true
+        run: npm run grade-unders
+
       - name: Probe Linemate feed
         if: steps.task.outputs.task == 'probe'
         run: |
@@ -182,6 +193,8 @@ jobs:
           npm run team-trends -- --dry-run
           npm run nba-logs -- --dry-run
           npm run daily3 -- --dry-run
+          npm run unders -- --dry-run
+          npm run grade-unders -- --dry-run
 
       # If another run pushed data first and the rebase conflicts, throw our commit away, reset to the
       # latest main and redo the (repeat-safe) picks/grade steps on top of it, then push again.
@@ -207,6 +220,8 @@ jobs:
             npm run hr-lines || true
             npm run nba-logs || true
             npm run daily3 || true
+            if [ "$TASK" = picks ]; then npm run unders || true; fi
+            npm run grade-unders || true
           }
 
           commit_if_changed() {

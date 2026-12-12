@@ -53,6 +53,8 @@ export interface Offer {
   ladder: Rung[];
   /** Hard Rock's own price per line with its selection id, lowest line first. */
   hr: Rung[];
+  /** Hard Rock's under price per line, read from the same row, when it lists one. Used by the NHL unders list. */
+  hrUnder?: Rung[];
   /** Linemate's last-N hit record for the featured line, when it gave one. */
   recent?: { games: number; hits: number };
   /** The line this row's hit record is for, and the team's display name. */
@@ -125,6 +127,12 @@ export function parseOffer(raw: unknown, sport: LmSport): Offer | null {
     }
   }
   if (best.size === 0) return null;
+  const hrUnder = new Map<number, Rung>();
+  const hrBook = isObj(books[PRICE_BOOK]) ? (books[PRICE_BOOK] as Obj).under : null;
+  if (isObj(hrBook)) {
+    if (isObj(hrBook.current)) addRung(hrUnder, hrBook.current.value, hrBook.current.odds, PRICE_BOOK, hrBook.current.operatorData);
+    if (isObj(hrBook.alternates)) for (const alt of Object.values(hrBook.alternates)) if (isObj(alt)) addRung(hrUnder, alt.value, alt.odds, PRICE_BOOK, alt.operatorData);
+  }
   let recent: Offer["recent"];
   let h2h: Offer["h2h"];
   let split: Offer["split"];
@@ -157,6 +165,7 @@ export function parseOffer(raw: unknown, sport: LmSport): Offer | null {
     hr: [...hrBest.values()].sort((a, b) => a.value - b.value),
   };
   if (recent) out.recent = recent;
+  if (hrUnder.size > 0) out.hrUnder = [...hrUnder.values()].sort((a, b) => a.value - b.value);
   if (h2h) out.h2h = h2h;
   if (split) out.split = split;
   if (avg != null) out.avg = avg;

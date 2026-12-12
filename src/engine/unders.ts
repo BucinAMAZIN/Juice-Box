@@ -1,0 +1,175 @@
+/**
+ * NHL unders: a separate, tracked list of under bets on the higher lines (under 2.5+ shots on goal,
+ * under 1.5 points, under 1.5 assists), priced at Hard Rock. It never feeds the Daily 3: it is kept
+ * on its own until its graded record shows whether it holds up.
+ * Why: in graded streak history (Nov 21 to Dec 11) the over on 3+ shots lost 16 of 26 times while
+ * its price said it would lose about 44% of the time. Lines above a player's season average are
+ * flagged and listed first, because the user wants that idea tracked; in the same history those
+ * unders won about as often as their price said, so the flag is not yet an edge.
+ */
+import { easternDate } from "../data/autograde";
+import { normalizeTeam, type Offer, type Rung } from "../data/linemate";
+import { hardRockUrl } from "../data/hardrock";
+import { lookupByName } from "../data/names";
+import { impliedProb } from "../core/odds";
+import type { GameRef } from "./streaks";
+
+export const UNDER_MARKETS_LM: Record<string, UnderMarket> = { SHOTS_ON_GOAL: "sog", POINTS: "points", ASSISTS: "assists" };
+export type UnderMarket = "sog" | "points" | "assists";
+/** Lowest line an under is listed at, per market: 2.5 is "under 3 shots", 1.5 is "under 2 points or assists". */
+export const UNDER_MIN_LINE: Record<UnderMarket, number> = { sog: 2.5, points: 1.5, assists: 1.5 };
+/** Hard Rock under prices outside this window are left off: too steep to be worth it, or too long to be a real lean. */
+export const UNDER_PRICE_MIN = -400;
+export const UNDER_PRICE_MAX = 250;
+/** Fewest straight games over a line that counts as an over streak, the same as the streaks list. */
+export const OVER_STREAK = 5;
+const LEAD_MINUTES = 10;
+
+export interface UnderPick {
+  id: string;
+  createdAt: string;
+  gameStart: string;
+  gameId: number;
+  sport: "nhl";
+  kind: "under";
+  player: string;
+  team: string;
+  opponent: string;
+  teamName?: string;
+  market: UnderMarket;
+  /** Half-point line: the bet wins when the player finishes below it. */
+  line: number;
+  side: "under";
+  /** Hard Rock's under price when the pick was listed. limitOdds repeats it so the shared grader can settle it. */
+  price: number;
+  limitOdds: number;
+  modelProb: number;
+  mean: number;
+  book: "Hard Rock";
+  sid?: string;
+  url?: string;
+  /** The player's season average in this stat, when known. */
+  seasonAvg?: number;
+  /** The line sits above the season average. Listed first. */
+  aboveAvg: boolean;
+  /** Straight games the player has stayed under this same line, from Linemate's under rows, when 5+. */
+  underStreak?: number;
+  /** Straight games the player has gone over this same line, when he is on an over streak of 5+. */
+  overStreak?: number;
+  /** Linemate's recent average in this stat. */
+  recentAvg?: number;
+  note: string;
+}
+
+export interface UnderDay {
+  date: string;
+  generatedAt: string;
+  picks: UnderPick[];
+}
+
+const slug = (s: string): string => s.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
+const round2 = (n: number): number => Math.round(n * 100) / 100;
+
+/** Rank: lines above the season average first, then under streaks, then over streaks to fade, then the shorter price. */
+export const underOrder = (a: UnderPick, b: UnderPick): number =>
+  Number(b.aboveAvg) - Number(a.aboveAvg) || (b.underStreak ?? 0) - (a.underStreak ?? 0) || (b.overStreak ?? 0) - (a.overStreak ?? 0) || a.price - b.price || a.id.localeCompare(b.id);
+
+/**
+ * One under per player and market: the lowest Hard Rock under line at or above that market's minimum,
+ * for an NHL game today that has not started, priced inside the window.
+ */
+export function buildUnders(
+  offers: Offer[],
+  games: GameRef[],
+  seasonAvgs: Map<string, Partial<Record<UnderMarket, number>>>,
+  now: Date,
+  date: string,
+): { picks: UnderPick[]; log: string[] } {
+  const cutoff = now.getTime() + LEAD_MINUTES * 60_000;
+  const open = games.filter((g) => /^(pre|fut)$/i.test(g.state) && Date.parse(g.startUtc) > cutoff && easternDate(g.startUtc) === date);
+  const gameFor = (team: string, opp: string): GameRef | undefined =>
+    open.find((g) => {
+      const a = normalizeTeam(g.away);
+      const h = normalizeTeam(g.home);
+      return (a === team && h === opp) || (a === opp && h === team);
+    });
+
+  // Gather every row for a player and market: the under ladder, over streaks by line, and the row details.
+  const groups = new Map<string, { first: Offer; market: UnderMarket; under: Map<number, Rung>; streakAt: Map<number, number>; underAt: Map<number, number> }>();
+  for (const o of offers) {
+    const market = UNDER_MARKETS_LM[o.marketName];
+    if (!market) continue;
+    const key = `${o.key}|${o.team}|${market}`;
+    const g = groups.get(key) ?? { first: o, market, under: new Map(), streakAt: new Map(), underAt: new Map() };
+    groups.set(key, g);
+    for (const r of o.hrUnder ?? []) if (!g.under.has(r.value)) g.under.set(r.value, r);
+    if (o.line != null && o.recent && o.recent.games >= OVER_STREAK && o.recent.hits === o.recent.games) {
+      const at = o.side === "over" ? g.streakAt : g.underAt;
+      at.set(o.line, Math.max(at.get(o.line) ?? 0, o.recent.games));
+    }
+  }
+
+  let noGame = 0;
+  let noLine = 0;
+  let outOfRange = 0;
+  const out: UnderPick[] = [];
+  for (const { first: o, market, under, streakAt, underAt } of groups.values()) {
+    const rung = [...under.values()].filter((r) => r.value >= UNDER_MIN_LINE[market] - 1e-9).sort((a, b) => a.value - b.value)[0];
+    if (!rung) {
+      noLine++;
+      continue;
+    }
+    const game = gameFor(o.team, o.opponent);
+    if (!game) {
+      noGame++;
+      continue;
+    }
+    if (rung.american < UNDER_PRICE_MIN || rung.american > UNDER_PRICE_MAX) {
+      outOfRange++;
+      continue;
+    }
+    const avg = lookupByName(seasonAvgs, o.fullName)?.[market];
+    const overStreak = streakAt.get(rung.value);
+    const underStreak = underAt.get(rung.value);
+    const aboveAvg = avg != null && rung.value > avg;
+    const why = [aboveAvg ? `line is above his season average of ${round2(avg!)}` : "", underStreak ? `under ${rung.value} in ${underStreak} straight` : "", overStreak ? `over ${rung.value} in ${overStreak} straight` : ""].filter(Boolean).join("; ");
+    out.push({
+      id: `${date}-u-nhl-${game.id}-${slug(o.key)}-${market}-${rung.value}`,
+      createdAt: now.toISOString(),
+      gameStart: game.startUtc,
+      gameId: game.id,
+      sport: "nhl",
+      kind: "under",
+      player: o.fullName,
+      team: o.team,
+      opponent: o.opponent,
+      ...(o.teamName ? { teamName: o.teamName } : {}),
+      market,
+      line: rung.value,
+      side: "under",
+      price: rung.american,
+      limitOdds: rung.american,
+      modelProb: impliedProb(rung.american),
+      mean: rung.value,
+      book: "Hard Rock",
+      ...(rung.sid ? { sid: rung.sid, url: hardRockUrl([rung.sid]) } : {}),
+      ...(avg != null ? { seasonAvg: round2(avg) } : {}),
+      aboveAvg,
+      ...(underStreak ? { underStreak } : {}),
+      ...(overStreak ? { overStreak } : {}),
+      ...(o.avg != null ? { recentAvg: round2(o.avg) } : {}),
+      note: `Under ${rung.value}${why ? `: ${why}` : ""}.`,
+    });
+  }
+  out.sort(underOrder);
+  const log = [`NHL unders: ${groups.size} player markets, ${noLine} without a Hard Rock under at the higher lines, ${noGame} without an open game, ${outOfRange} priced outside ${UNDER_PRICE_MIN} to +${UNDER_PRICE_MAX}, ${out.length} listed (${out.filter((p) => p.aboveAvg).length} above the season average, ${out.filter((p) => p.underStreak).length} on an under streak)`];
+  return { picks: out, log };
+}
+
+/** Add new unders to the saved day. Saved rows are never changed, so the first price listed is the one graded. */
+export function appendUnders(saved: UnderDay | null, date: string, fresh: UnderPick[], now: Date): { day: UnderDay; added: number } {
+  const have = new Set((saved?.picks ?? []).map((p) => p.id));
+  const add = fresh.filter((p) => !have.has(p.id));
+  const picks = [...(saved?.picks ?? []), ...add].sort(underOrder);
+  return { day: { date, generatedAt: add.length > 0 || !saved ? now.toISOString() : saved.generatedAt, picks }, added: add.length };
+}

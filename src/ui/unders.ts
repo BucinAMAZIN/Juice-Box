@@ -1,0 +1,74 @@
+import type { DayGrades, GradedPick } from "../engine/types";
+import type { UnderDay, UnderPick } from "../engine/unders";
+import { clear, h } from "./dom";
+import { getJson } from "./picks";
+import { odds } from "./streaks";
+
+export interface UndersSource {
+  index(): Promise<{ dates: string[] } | null>;
+  day(date: string): Promise<UnderDay | null>;
+  grades(date: string): Promise<DayGrades | null>;
+}
+export const undersSource: UndersSource = {
+  index: () => getJson<{ dates: string[] }>("unders/index.json"),
+  day: (date) => getJson<UnderDay>(`unders/${date}.json`),
+  grades: (date) => getJson<DayGrades>(`under-grades/${date}.json`),
+};
+
+const STAT: Record<UnderPick["market"], string> = { sog: "shots on goal", points: "points", assists: "assists" };
+
+export interface UnderRecord { won: number; lost: number; push: number; units: number }
+export function underRecord(pairs: Array<{ pick: UnderPick; grade: GradedPick | undefined }>): UnderRecord {
+  const r: UnderRecord = { won: 0, lost: 0, push: 0, units: 0 };
+  for (const { grade } of pairs) {
+    if (!grade) continue;
+    if (grade.outcome === "win") r.won++;
+    else if (grade.outcome === "loss") r.lost++;
+    else r.push++;
+    r.units += grade.profitAtLimit ?? 0;
+  }
+  return r;
+}
+const recordText = (label: string, r: UnderRecord): string =>
+  `${label}: ${r.won}-${r.lost}${r.push ? `-${r.push}` : ""}, ${r.units >= 0 ? "+" : ""}${r.units.toFixed(2)} units`;
+
+function row(p: UnderPick, grade: GradedPick | undefined, now: Date): HTMLElement {
+  const open = Date.parse(p.gameStart) > now.getTime();
+  const facts = [
+    p.seasonAvg != null ? `season avg ${p.seasonAvg}` : "",
+    p.recentAvg != null ? `recent avg ${p.recentAvg}` : "",
+    p.underStreak ? `under ${p.line} in ${p.underStreak} straight` : "",
+    p.overStreak ? `over ${p.line} in ${p.overStreak} straight` : "",
+  ].filter(Boolean).join(" · ");
+  return h("article", { class: "streak", "data-pick-id": p.id },
+    h("div", { class: "s-main" },
+      h("strong", {}, `${p.player} under ${p.line} ${STAT[p.market]}`),
+      h("div", { class: "muted" }, `${p.teamName ?? p.team} vs ${p.opponent} · ${new Date(p.gameStart).toLocaleTimeString([], { hour: "numeric", minute: "2-digit" })}${facts ? ` · ${facts}` : ""}`),
+      p.aboveAvg ? h("div", { class: "signals" }, "Line above his season average") : null,
+      grade ? h("div", { class: "signals" }, `${grade.outcome === "win" ? "Hit" : grade.outcome === "loss" ? "Missed" : "Push"}: ${grade.actual}`) : null),
+    h("div", { class: "s-side" }, h("span", { class: "s-odds" }, odds(p.price)),
+      open && p.url ? h("a", { class: "hr-leg", href: p.url, target: "_blank", rel: "noopener" }, "Hard Rock") : null),
+  );
+}
+
+export async function renderUnders(view: HTMLElement, _ledger?: unknown, source: UndersSource = undersSource, now = new Date(), date?: string): Promise<void> {
+  clear(view);
+  const dates = [...((await source.index().catch(() => null))?.dates ?? [])].sort().reverse();
+  const all: Array<{ pick: UnderPick; grade: GradedPick | undefined; date: string }> = [];
+  for (const d of dates) {
+    const [day, grades] = await Promise.all([source.day(d).catch(() => null), source.grades(d).catch(() => null)]);
+    const byId = new Map((grades?.grades ?? []).map((g) => [g.pickId, g]));
+    for (const pick of day?.picks ?? []) all.push({ pick, grade: byId.get(pick.id), date: d });
+  }
+  view.append(h("h2", {}, "NHL unders"),
+    h("p", { class: "muted" }, "A separate test list, not part of the Daily 3: unders on 3+ shots on goal, 2+ points and 2+ assists, priced at Hard Rock. Lines above the player's season average are listed first. Expect to lose often."));
+  if (all.length === 0) {
+    view.append(h("p", { class: "empty" }, "No NHL unders listed yet."));
+    return;
+  }
+  view.append(h("p", { class: "d3-record" }, recordText("All", underRecord(all)), h("br", {}), recordText("Above season average", underRecord(all.filter((x) => x.pick.aboveAvg)))));
+  const shown = date && dates.includes(date) ? date : dates[0]!;
+  const pickDay = h("select", { "aria-label": "Pick a day", class: "d3-sport d3-date", onchange: () => void renderUnders(view, _ledger, source, now, pickDay.value) },
+    ...dates.map((d) => h("option", { value: d, selected: d === shown }, d)));
+  view.append(h("div", { class: "d3-picks" }, pickDay), ...all.filter((x) => x.date === shown).map((x) => row(x.pick, x.grade, now)));
+}

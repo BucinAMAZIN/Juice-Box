@@ -6,6 +6,7 @@ import { renderLines } from "./ui/lines";
 import { renderRecords } from "./ui/records";
 import { renderResults } from "./ui/results";
 import { renderStreaks } from "./ui/streaks";
+import { renderUnders } from "./ui/unders";
 
 const ledger = new Ledger(localStorage);
 const root = document.getElementById("app")!;
@@ -13,6 +14,7 @@ const root = document.getElementById("app")!;
 const TABS = [
   ["streaks", "Streaks", renderStreaks],
   ["daily3", "Daily 3", renderDaily3],
+  ["unders", "Unders", renderUnders],
   ["results", "Results", renderResults],
   ["records", "Records", renderRecords],
   ["lines", "Lines", renderLines],
