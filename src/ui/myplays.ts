@@ -137,8 +137,11 @@ export async function renderMyPlays(view: HTMLElement): Promise<void> {
       }
       drawForm();
     } });
+    const saveNote = h("p", { class: "tk-note", role: "alert" });
+    const complain = (msg: string): void => { saveNote.textContent = msg; saveNote.scrollIntoView?.({ block: "center" }); };
     function drawForm(): void {
       clear(form);
+      saveNote.textContent = "";
       const date = h("input", { type: "date", value: easternDate(new Date().toISOString()), "aria-label": "Game date" });
       const stake = h("input", { type: "number", inputMode: "decimal", step: "0.01", min: "0", placeholder: "10.00", value: draft.stake != null ? String(draft.stake) : "", "aria-label": "Stake" });
       const toWin = h("input", { type: "number", inputMode: "decimal", step: "0.01", min: "0", placeholder: "to win", value: draft.toWin != null ? String(draft.toWin) : "", "aria-label": "To win" });
@@ -152,7 +155,7 @@ export async function renderMyPlays(view: HTMLElement): Promise<void> {
           const side = h("select", { "aria-label": "Over or under", onchange: () => { l.side = side.value as "over" | "under"; } }, h("option", { value: "over", selected: l.side === "over" }, "Over"), h("option", { value: "under", selected: l.side === "under" }, "Under"));
           const line = h("input", { type: "number", step: "0.5", value: String(l.line), "aria-label": "Line", onchange: () => { l.line = Number(line.value); } });
           const price = h("input", { type: "number", step: "5", placeholder: "price", value: l.price != null ? String(l.price) : "", "aria-label": "Leg price", onchange: () => { l.price = price.value ? Number(price.value) : undefined; } });
-          legsBox.append(h("div", { class: "tk-edit" }, player, h("div", { class: "tk-row" }, side, line, market, price), h("button", { type: "button", class: "chip", onclick: () => { draft.legs.splice(i, 1); drawLegs(); } }, "Remove leg")));
+          legsBox.append(h("div", { class: "tk-edit" }, player, h("div", { class: "tk-legrow" }, side, line, price), market, h("button", { type: "button", class: "chip", onclick: () => { draft.legs.splice(i, 1); drawLegs(); } }, "Remove leg")));
         });
       };
       drawLegs();
@@ -161,14 +164,15 @@ export async function renderMyPlays(view: HTMLElement): Promise<void> {
         h("button", { type: "button", class: "chip", onclick: () => { draft.legs.push({ player: "", market: "points", line: 0.5, side: "over" }); drawLegs(); } }, "+ Add a leg"),
         h("div", { class: "tk-row" }, h("label", {}, "Stake $ ", stake), h("label", {}, "Ticket odds ", tOdds), h("label", {}, "To win $ ", toWin)),
         h("p", { class: "muted" }, "Stake and odds are enough: To win is worked out from them if you leave it blank."),
+        saveNote,
         h("button", { type: "button", class: "chip on", onclick: async () => {
           const legs = draft.legs.filter((l) => l.player.trim());
           const st = Number(stake.value);
           let win = Number(toWin.value);
-          if (legs.length === 0 || !(st > 0)) { status.textContent = "Add at least one leg and a stake."; return; }
+          if (legs.length === 0 || !(st > 0)) { complain("Add at least one leg and a stake."); return; }
           const od = Number(tOdds.value);
           if (!(win > 0) && od && Math.abs(od) >= 100) win = profitAt(st, od);
-          if (!(win > 0)) { const p = profitFromLegs(st, legs); if (p == null) { status.textContent = "Add the ticket odds or what it pays (To win)."; return; } win = p; }
+          if (!(win > 0)) { const p = profitFromLegs(st, legs); if (p == null) { complain("Add the ticket odds or what it pays (To win)."); return; } win = p; }
           const day = await getDay(date.value);
           const saved: Ticket = { id: `${Date.now().toString(36)}${Math.random().toString(36).slice(2, 6)}`, createdAt: new Date().toISOString(), date: date.value, stake: st, toWin: win,
             legs: legs.map((l) => { const pick = matchLeg(l, day.cands); return pick ? { ...l, pick } : { ...l }; }) };

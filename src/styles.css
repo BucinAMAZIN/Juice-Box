@@ -406,3 +406,8 @@ html, body { max-width: 100%; overflow-x: hidden; -webkit-text-size-adjust: 100%
 .tab { padding: 9px 2px calc(9px + env(safe-area-inset-bottom)); font-size: 12px; white-space: nowrap; }
 .tabs .tab:nth-child(-n+4) { padding-bottom: 9px; border-bottom: 2px solid var(--text); }
 body { padding-bottom: calc(104px + env(safe-area-inset-bottom)); }
+.tk-legrow { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 6px; }
+.tk-legrow input, .tk-legrow select { width: 100%; }
+.tk-add input[type="date"] { width: 100%; }
+.tk-note { color: #b3261e; font-weight: 700; margin: 0; }
+.tk-note:empty { display: none; }
