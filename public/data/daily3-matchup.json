@@ -232,6 +232,123 @@
           "seasonAvg": 2.9
         }
       ]
+    },
+    {
+      "date": "2026-12-13",
+      "sport": "multi",
+      "lockedAt": "2026-12-13T05:10:48.098Z",
+      "rule": 1,
+      "legs": [
+        {
+          "id": "2026-12-13-s-nba-401910100-p-siakam-threes-0.5",
+          "createdAt": "2026-12-13T05:07:57.763Z",
+          "gameStart": "2026-12-13T22:00Z",
+          "gameId": 401910100,
+          "sport": "nba",
+          "kind": "streak",
+          "player": "Pascal Siakam",
+          "team": "IND",
+          "opponent": "DET",
+          "market": "threes",
+          "line": 0.5,
+          "side": "over",
+          "modelProb": 0.7894736842105263,
+          "limitOdds": -375,
+          "mean": 0.5,
+          "price": -375,
+          "book": "Hard Rock",
+          "streak": 5,
+          "home": true,
+          "alt": true,
+          "h2h": {
+            "games": 6,
+            "hits": 4
+          },
+          "split": {
+            "games": 7,
+            "hits": 6
+          },
+          "avg": 2.8,
+          "teamName": "Pacers",
+          "sid": "6116813866553966983",
+          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/6116813866553966983",
+          "note": "Over 0.5 in 5 straight games.",
+          "seasonAvg": 1.9,
+          "watch": "hot"
+        },
+        {
+          "id": "2026-12-13-s-nhl-2026020527-f-minten-sog-0.5",
+          "createdAt": "2026-12-13T05:07:57.763Z",
+          "gameStart": "2026-12-13T18:00:00Z",
+          "gameId": 2026020527,
+          "sport": "nhl",
+          "kind": "streak",
+          "player": "Fraser Minten",
+          "team": "BOS",
+          "opponent": "CAR",
+          "market": "sog",
+          "line": 0.5,
+          "side": "over",
+          "modelProb": 0.8,
+          "limitOdds": -400,
+          "mean": 0.5,
+          "price": -400,
+          "book": "Hard Rock",
+          "streak": 15,
+          "home": false,
+          "alt": true,
+          "h2h": {
+            "games": 4,
+            "hits": 3
+          },
+          "split": {
+            "games": 4,
+            "hits": 4
+          },
+          "avg": 1.73,
+          "teamName": "Bruins",
+          "sid": "3324514039532487053",
+          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/3324514039532487053",
+          "note": "Over 0.5 in 15 straight games.",
+          "watch": "nhl"
+        },
+        {
+          "id": "2026-12-13-s-nba-401910101-j-smith-points-9.5",
+          "createdAt": "2026-12-13T05:07:57.763Z",
+          "gameStart": "2026-12-13T23:00Z",
+          "gameId": 401910101,
+          "sport": "nba",
+          "kind": "streak",
+          "player": "Jabari Smith",
+          "team": "HOU",
+          "opponent": "CHI",
+          "market": "points",
+          "line": 9.5,
+          "side": "over",
+          "modelProb": 0.7777777777777779,
+          "limitOdds": -350,
+          "mean": 9.5,
+          "price": -350,
+          "book": "Hard Rock",
+          "streak": 10,
+          "home": false,
+          "alt": true,
+          "h2h": {
+            "games": 4,
+            "hits": 3
+          },
+          "split": {
+            "games": 4,
+            "hits": 4
+          },
+          "avg": 16.2,
+          "teamName": "Rockets",
+          "sid": "6520429681574019477",
+          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/6520429681574019477",
+          "note": "Over 9.5 in 10 straight games.",
+          "seasonAvg": 15.8
+        }
+      ]
     }
   ]
 }
