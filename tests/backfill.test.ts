@@ -4,6 +4,7 @@ import { backfillGames } from "../src/data/backfill";
 import { buildRecent, buildRecentSport, gameMarks, seasonStart, type RecentGame } from "../src/engine/gamelog";
 import { parseNhlLog } from "../src/data/gamelogs";
 import { chartEl, teamLogo } from "../src/ui/detail";
+import { TEAM_COLORS, teamColor, tint } from "../src/engine/teamcolors";
 
 const ev = (id: string, date: string, completed = true) => ({ id, date, competitions: [{ status: { type: { completed } } }] });
 
@@ -31,9 +32,10 @@ describe("season marks", () => {
   const g = (d: string, tm?: string): RecentGame => ({ d, ...(tm ? { tm } : {}), min: 30, points: 10, rebounds: 1, assists: 1, threes: 1 });
   it("marks last season and games for another team", () => {
     const m = gameMarks([g("2026-03-01", "LAL"), g("2026-11-01", "LAL"), g("2026-12-01", "DAL")], "nba");
-    expect(m).toEqual([{ old: true, other: "LAL" }, { old: false, other: "LAL" }, { old: false }]);
+    expect(m).toEqual([{ old: true, team: "LAL", other: "LAL" }, { old: false, team: "LAL", other: "LAL" }, { old: false, team: "DAL" }]);
     expect(gameMarks([], "nba")).toEqual([]);
     expect(gameMarks([g("2026-12-01")], "nba")).toEqual([{ old: false }]);
+    expect(gameMarks([g("2026-12-01", "DAL"), g("2026-12-03")], "nba").map((x) => x.team)).toEqual(["DAL", "DAL"]);
   });
   it("carries the team into the recent-games files", () => {
     const r = buildRecent({ "2026-12-01": { games: { a: [{ name: "A B", team: "DAL", minutes: 30, points: 1, rebounds: 1, assists: 1, threes: 1 }] } } }, "t");
@@ -48,13 +50,27 @@ describe("season marks", () => {
 });
 
 describe("chart marks", () => {
-  it("colors last season's bars and adds a logo for another team", () => {
-    const el = chartEl([10, 20], 15, null, false, false, [{ old: true, other: "LAL", sport: "nba" }, { old: false }]);
-    const bars = el.querySelectorAll(".gc-bar");
-    expect(bars[0]!.classList.contains("old")).toBe(true);
-    expect(bars[1]!.classList.contains("old")).toBe(false);
+  it("colors bars by team: solid for a hit, striped for a miss, lighter for last season, with a divider and a logo for another team", () => {
+    const el = chartEl([10, 40, 50], 30, 35, false, false, [{ old: true, team: "LAL", other: "LAL", sport: "nba" }, { old: false, team: "DAL", sport: "nba" }, { old: false, team: "DAL", sport: "nba" }]);
+    const bars = [...el.querySelectorAll<HTMLElement>(".gc-bar")];
+    expect(bars[0]!.style.background).toContain("repeating-linear-gradient"); // missed, last season
+    expect(bars[1]!.style.background).toMatch(/#00538c|rgb\(0, 83, 140\)/i); // Dallas blue, cleared
     expect(el.querySelectorAll("img.gc-logo")).toHaveLength(1);
-    expect(el.classList.contains("logos")).toBe(true);
+    expect(el.querySelector(".gc-split")).not.toBeNull();
+    expect(el.classList.contains("tc")).toBe(true);
     expect(teamLogo("nba", "LAL")).toBe("https://a.espncdn.com/i/teamlogos/nba/500/lal.png");
+  });
+  it("falls back to green and red when the team is not known", () => {
+    const el = chartEl([10, 40], 30, null, false, false, [{ old: false }, { old: false }]);
+    expect(el.querySelectorAll(".gc-bar.miss")).toHaveLength(1);
+    expect(el.querySelectorAll(".gc-bar.hit")).toHaveLength(1);
+  });
+  it("knows every team's color", () => {
+    expect(teamColor("nfl", "CHI")).toBe("#E64100");
+    expect(teamColor("nba", "zzz")).toBeUndefined();
+    expect(Object.keys(TEAM_COLORS.nba!)).toHaveLength(30);
+    expect(Object.keys(TEAM_COLORS.nhl!)).toHaveLength(32);
+    expect(Object.keys(TEAM_COLORS.nfl!)).toHaveLength(32);
+    expect(tint("#000000", 0.5)).toBe("#808080");
   });
 });

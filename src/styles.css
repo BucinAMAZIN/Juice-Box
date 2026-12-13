@@ -533,3 +533,10 @@ input[hidden] { display: none !important; }
 .gc-col { position: relative; }
 .gc.logos { margin-bottom: 20px; }
 .gc-logo { position: absolute; bottom: -19px; left: 50%; transform: translateX(-50%); width: 16px; height: 16px; object-fit: contain; }
+
+/* Team-color bars: the average line turns purple so it shows on orange bars; a divider splits last season from this one. */
+.gc.tc .gc-line.avg { border-top-color: #6A3DF0; }
+.gc.seasons { margin-top: 18px; }
+.gc-split { position: absolute; top: -16px; bottom: 0; border-left: 2px dotted var(--text); z-index: 2; pointer-events: none; }
+.gc-split span { position: absolute; top: 0; font-size: 9px; font-weight: 700; white-space: nowrap; }
+.gc-split .l { right: 4px; } .gc-split .r { left: 4px; }

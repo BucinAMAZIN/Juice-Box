@@ -84,10 +84,15 @@ export function seasonStart(sport: string, latest: string): string {
   return `${m >= month ? y : y - 1}-${day}`;
 }
 
-/** For each game: is it from an earlier season than the newest game, and did he play for a different team than in the newest game. */
-export function gameMarks(games: RecentGame[], sport: string): Array<{ old: boolean; other?: string }> {
+/** For each game: is it from an earlier season than the newest game, which team he played for, and whether that is a different team than in the newest game. */
+export function gameMarks(games: RecentGame[], sport: string): Array<{ old: boolean; team?: string; other?: string }> {
   const last = games[games.length - 1];
   if (!last) return [];
   const start = seasonStart(sport, last.d);
-  return games.map((g) => ({ old: g.d < start, ...(g.tm && last.tm && g.tm !== last.tm ? { other: g.tm } : {}) }));
+  // A game with no team on file borrows the nearest team that is known, so one gap does not break the colors.
+  let known: string | undefined = games.find((g) => g.tm)?.tm;
+  return games.map((g) => {
+    if (g.tm) known = g.tm;
+    return { old: g.d < start, ...(known ? { team: known } : {}), ...(g.tm && last.tm && g.tm !== last.tm ? { other: g.tm } : {}) };
+  });
 }
