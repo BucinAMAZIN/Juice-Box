@@ -8,9 +8,11 @@ export function syncPanel(onChanged: () => void): HTMLElement {
   const box = h("section", { class: "card tk-sync" });
   const msg = h("p", { class: "muted", "aria-live": "polite" });
   const run = async (): Promise<void> => {
+    let note = "";
     msg.textContent = "Syncing…";
-    try { const r = await syncNow(); msg.textContent = `Synced ${when(lastSynced())}.`; if (r?.changed) onChanged(); } catch (e) { msg.textContent = `${e instanceof Error ? e.message : "Could not reach the cloud"}. Your data on this device is untouched.`; }
+    try { const r = await syncNow(); if (r?.changed) onChanged(); } catch (e) { note = `${e instanceof Error ? e.message : "Could not reach the cloud"}. Your data on this device is untouched.`; }
     draw();
+    if (note) msg.textContent = note;
   };
   function draw(): void {
     const code = syncCode();
