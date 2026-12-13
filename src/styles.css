@@ -401,7 +401,8 @@ html, body { max-width: 100%; overflow-x: hidden; -webkit-text-size-adjust: 100%
 .tk-row input[type="number"] { width: 90px; }
 .tk-backup { margin: 16px 0 24px; display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
 .tk-backup p { flex-basis: 100%; }
-/* Eight tabs no longer fit one row on a phone: the bar scrolls sideways instead of squeezing them together. */
-.tabs { overflow-x: auto; scrollbar-width: none; -webkit-overflow-scrolling: touch; }
-.tabs::-webkit-scrollbar { display: none; }
-.tab { flex: 1 0 auto; padding-left: 10px; padding-right: 10px; }
+/* Eight tabs: two rows of four, so every tab is on screen instead of hiding past the edge. */
+.tabs { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); overflow: visible; }
+.tab { padding: 9px 2px calc(9px + env(safe-area-inset-bottom)); font-size: 12px; white-space: nowrap; }
+.tabs .tab:nth-child(-n+4) { padding-bottom: 9px; border-bottom: 2px solid var(--text); }
+body { padding-bottom: calc(104px + env(safe-area-inset-bottom)); }
