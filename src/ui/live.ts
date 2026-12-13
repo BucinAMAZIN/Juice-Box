@@ -56,7 +56,7 @@ export function applyCached(row: HTMLElement, pick: HandedPick): void {
 
 const INTERVAL_MS = 20_000;
 /** A game is worth polling from just before kickoff until a few hours after, or until it is final. */
-const eligible = (p: HandedPick, now: number): boolean => Date.parse(p.gameStart) <= now + 5 * 60_000 && Date.parse(p.gameStart) >= now - 6 * 3_600_000;
+const eligible = (p: HandedPick, now: number): boolean => Date.parse(p.gameStart) <= now + 5 * 60_000 && Date.parse(p.gameStart) >= now - 14 * 3_600_000;
 
 /**
  * Keep every prop row under `root` up to date while its game is on. Polls once a minute or so, only while the page is
