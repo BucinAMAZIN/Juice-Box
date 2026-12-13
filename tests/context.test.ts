@@ -8,10 +8,19 @@ const call = (o: Partial<Call>): Call => ({ side: "over", pct: 0.55, n: 80, grad
 
 describe("earned", () => {
   it("needs 3.5 points over break-even across 60+ games", () => {
-    expect(earned(call({ pct: 0.56 }))).toBe(true);
-    expect(earned(call({ pct: 0.54 }))).toBe(false);
-    expect(earned(call({ pct: 0.6, n: 40 }))).toBe(false);
+    expect(earned(call({ pct: 0.56 }), "nfl", "total")).toBe(true);
+    expect(earned(call({ pct: 0.54 }), "nfl", "total")).toBe(false);
+    expect(earned(call({ pct: 0.6, n: 40 }), "nfl", "total")).toBe(false);
     expect(earned(null)).toBe(false);
+  });
+  it("asks for 5 points outside NFL totals", () => {
+    expect(earned(call({ pct: 0.56 }), "nfl", "total")).toBe(true);
+    expect(earned(call({ pct: 0.56 }), "nba", "total")).toBe(false);
+    expect(earned(call({ pct: 0.58 }), "nba", "total")).toBe(true);
+    expect(earned(call({ pct: 0.56 }), "nfl", "spread")).toBe(false);
+    expect(earned(call({ pct: 0.55 }), "nba", "total")).toBe(false);
+    expect(earned(call({ pct: 0.55 }), "nfl", "spread")).toBe(false);
+    expect(earned(call({ pct: 0.55 }), "nfl", "total")).toBe(false);
   });
   it("always shows sweet spots and Buy 3 lines", () => {
     expect(earned(call({ grade: "sweet spot", pct: 0.5, n: 20 }))).toBe(true);

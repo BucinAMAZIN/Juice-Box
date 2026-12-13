@@ -70,10 +70,10 @@ export const leanLine = (c: Call | null, g: LineGame, kind: "total" | "spread"):
   c == null ? `${kind === "total" ? "Total" : "Spread"}: not enough similar games` : `${kind === "total" ? "Total" : c.note === "moneyline" ? "Moneyline" : "Spread"}: ${callText(c, g, kind)} · ${GRADE_TEXT[c.grade]} · ${pct(c.pct, 0)} of ${c.n} ${c.note && c.note !== "moneyline" ? `games (${c.note})` : "similar games"} (break-even ${pct(c.breakEven, 0)})`;
 type Tone = "sweet" | "lean" | "none";
 /** Only calls that cleared the bar show a colour; the rest read "No call", so a faint lean never looks like advice. */
-const toneOf = (c: Call | null): Tone => (c == null || !earned(c) ? "none" : c.grade === "sweet spot" ? "sweet" : "lean");
+const toneOf = (c: Call | null, league: string, kind: "total" | "spread"): Tone => (c == null || !earned(c, league, kind) ? "none" : c.grade === "sweet spot" ? "sweet" : "lean");
 const TAG: Record<Tone, string> = { sweet: "Sweet spot", lean: "History says", none: "No call" };
 /** How far a call sits above its break-even, for sorting. A sweet spot counts for more. */
-const strengthOf = (l: Lean): number => Math.max(...[l.total, l.spread].map((c) => (c == null || !earned(c) ? -1 : c.pct - c.breakEven + (c.grade === "sweet spot" ? 0.1 : c.grade === "lean" ? 0.03 : 0))));
+const strengthOf = (l: Lean, league: string): number => Math.max(...([["total", l.total], ["spread", l.spread]] as const).map(([k, c]) => (c == null || !earned(c, league, k) ? -1 : c.pct - c.breakEven + (c.grade === "sweet spot" ? 0.1 : c.grade === "lean" ? 0.03 : 0))));
 const barPos = (x: number): string => `${Math.max(0, Math.min(100, Math.round(((x - 0.4) / 0.3) * 100)))}%`;
 
 /** The ticked-games picker for a list of lines games, or nothing when there is a single game to pick from. */
@@ -81,12 +81,12 @@ const pickerFor = (games: Array<{ league: string; g: LineGame }>, redraw: () => 
   gamePicker([...games].sort((a, b) => a.g.start.localeCompare(b.g.start)).map(({ league, g }) => [matchKey(league, g.fav, g.dog), gameLabel(g.favHome ? g.dog : g.fav, g.favHome ? g.fav : g.dog, g.start)] as [string, string]), redraw);
 const inPick = (league: string, g: LineGame): boolean => gameSelected(matchKey(league, g.fav, g.dog));
 
-function callBox(kind: "total" | "spread", c: Call | null, g: LineGame, slot?: HTMLElement, bet?: HTMLElement | null): HTMLElement {
-  const tone = toneOf(c);
+function callBox(kind: "total" | "spread", c: Call | null, g: LineGame, league: string, slot?: HTMLElement, bet?: HTMLElement | null): HTMLElement {
+  const tone = toneOf(c, league, kind);
   const name = kind === "total" ? "Total" : c?.note === "moneyline" ? "Moneyline" : c?.note === "puckline" ? "Puck line" : "Spread";
   const head = h("div", { class: "cb-head" }, h("span", { class: "cb-name" }, name), h("span", { class: "cb-tag" }, c?.buy ? `Buy ${c.buy.dir} ${BUY}` : TAG[tone]));
   if (c == null) return h("div", { class: "callbox tone-none" }, head, h("div", { class: "cb-none" }, "Not enough similar games"));
-  if (!earned(c)) return h("div", { class: "callbox tone-none" }, head, h("div", { class: "cb-none" }, "History is too close to call"), h("div", { class: "cb-note" }, `Leans ${callText(c, g, kind).toLowerCase()} in ${pct(c.pct, 0)} of ${c.n} similar games, but ${pct(c.breakEven, 0)} is break-even and the gap is too small to trust.`), ...(slot ? [slot] : []));
+  if (!earned(c, league, kind)) return h("div", { class: "callbox tone-none" }, head, h("div", { class: "cb-none" }, "History is too close to call"), h("div", { class: "cb-note" }, `Leans ${callText(c, g, kind).toLowerCase()} in ${pct(c.pct, 0)} of ${c.n} similar games, but ${pct(c.breakEven, 0)} is break-even and the gap is too small to trust.`), ...(slot ? [slot] : []));
   return h(
     "div",
     { class: `callbox tone-${tone}` },
@@ -125,6 +125,7 @@ const notesFor = (g: LineGame): string[] => ctxNotes.get(g.id) ?? [];
 const noteGames = (league: string, g: LineGame, games: LineGame[]): void => { ctxNotes.set(g.id, contextFor(league, g, games, weatherNow)); };
 
 function gameCard(g: LineGame, lean: Lean, league?: string, extra = "", live?: { league: string; targets: ScoreTarget[]; ml: boolean }, listed: LineGame = g, bets: { spread?: HTMLElement | null; total?: HTMLElement | null } = {}): HTMLElement {
+  const lg = league ?? live?.league ?? "";
   const fav = `${listed.fav} ${listed.ml != null ? `-${listed.ml}` : listed.spread > 0 ? `-${listed.spread}` : "pick'em"}`;
   const liveBox = h("div", { class: "s-live", hidden: true });
   const spreadSlot = h("div", { class: "lane-live", hidden: true });
@@ -137,7 +138,7 @@ function gameCard(g: LineGame, lean: Lean, league?: string, extra = "", live?: {
         h("div", { class: "gc-meta" }, `Total ${listed.total}${g.favWin != null && g.dogWin != null ? ` · records ${pct(g.favWin, 0)} vs ${pct(g.dogWin, 0)}` : ""}${extra}`),
     ...(notesFor(g).length ? [h("div", { class: "gc-ctx", "aria-label": "Context, not part of the call" }, ...notesFor(g).map((n) => h("span", { class: "ctx-chip" }, n)))] : []),
     liveBox,
-    h("div", { class: "lanes" }, callBox("spread", lean.spread, g, spreadSlot, bets.spread), callBox("total", lean.total, g, totalSlot, bets.total), ...(lean.puck ? [callBox("spread", lean.puck, g, puckSlot)] : [])),
+    h("div", { class: "lanes" }, callBox("spread", lean.spread, g, lg, spreadSlot, bets.spread), callBox("total", lean.total, g, lg, totalSlot, bets.total), ...(lean.puck ? [callBox("spread", lean.puck, g, lg, puckSlot)] : [])),
   );
   if (live) {
     live.targets.push({
@@ -215,7 +216,7 @@ export function renderLeague(box: HTMLElement, id: string, all: LineGame[], trac
   const draw = () => {
     clear(list);
     targets.length = 0;
-    const sorted = [...items].sort((a, b) => (mode === "strength" ? strengthOf(b.lean) - strengthOf(a.lean) : 0) || a.g.start.localeCompare(b.g.start));
+    const sorted = [...items].sort((a, b) => (mode === "strength" ? strengthOf(b.lean, id) - strengthOf(a.lean, id) : 0) || a.g.start.localeCompare(b.g.start));
     for (const x of sorted.filter((y) => inPick(id, y.g))) list.append(gameCard(x.g, x.lean, undefined, x.extra, { league: id, targets, ml: s.ml }));
   };
   if (upcoming.length === 0) sec.append(h("p", { class: "empty" }, "No games with a line on the board right now."));
@@ -437,7 +438,7 @@ export function renderBoard(box: HTMLElement, data: Record<string, { all: LineGa
   const rows: Array<{ g: LineGame; id: string; ml: boolean }> = [];
   for (const [id, d] of Object.entries(data)) for (const g of d.tracked.filter((x) => x.status !== "post")) rows.push({ g, id, ml: d.all.some((x) => x.ml != null) });
   rows.sort((a, b) => a.g.start.localeCompare(b.g.start));
-  box.append(h("p", { class: "note" }, "Each game is compared with the finished games closest to it in spread and total. A call shows only when those games went one way by a clear margin: at least 3.5 points above break-even (52.4% at -110) over 60 or more games. Otherwise it says No call, because in our tests of the last 500 to 600 games per league, calls below that bar did no better than a coin flip. Sweet spot is a pattern that held up season by season. The small tags under a game (rest, weather) are plain facts, not part of the call."));
+  box.append(h("p", { class: "note" }, "Each game is compared with the finished games closest to it in spread and total. A call shows only when those games went one way by a clear margin over at least 60 games: 3.5 points above break-even (52.4% at -110) for NFL totals, 5 points for everything else. Otherwise it says No call, because in our tests of about 1,500 games per league, weaker calls did no better than a coin flip. NFL totals are the one place history held up (56% over 541 calls, four seasons out of five). Sweet spot is a pattern that held up season by season. The small tags under a game (rest, weather) are plain facts, not part of the call."));
   const sec = h("section", {}, h("h3", {}, `All games on the board (${rows.length})`));
   const list = h("div", {});
   const items = rows.map(({ g, id, ml }) => { noteGames(id, g, [...data[id]!.all, ...data[id]!.tracked]); return { g, id, lean: leanFor(g, data[id]!.all, id, ml) }; });
@@ -448,7 +449,7 @@ export function renderBoard(box: HTMLElement, data: Record<string, { all: LineGa
     clear(list);
     targets.length = 0;
     const rank = (id: string) => { const i = LEAGUES.findIndex((l) => l.id === id); return i < 0 ? 99 : i; };
-    const sorted = [...items].sort((x, y) => (mode === "league" ? rank(x.id) - rank(y.id) : 0) || (mode === "strength" ? strengthOf(y.lean) - strengthOf(x.lean) : 0) || x.g.start.localeCompare(y.g.start));
+    const sorted = [...items].sort((x, y) => (mode === "league" ? rank(x.id) - rank(y.id) : 0) || (mode === "strength" ? strengthOf(y.lean, y.id) - strengthOf(x.lean, x.id) : 0) || x.g.start.localeCompare(y.g.start));
     let lastLeague = "", lastDay = "";
     for (const x of sorted.filter((y) => inPick(y.id, y.g))) {
       if (mode === "league") {
