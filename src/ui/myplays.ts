@@ -41,10 +41,15 @@ export async function renderMyPlays(view: HTMLElement): Promise<void> {
   let tickets = loadTickets();
   let filter: "all" | "open" | "won" | "lost" = "all";
   let adding = false;
+  /** A slip picked with the big Add button, waiting for the add panel to read it. */
+  let pending: Blob | null = null;
   const body = h("div", {});
+  const quickPick = h("input", { type: "file", accept: "image/*", hidden: "", onchange: () => { const f = quickPick.files?.[0]; quickPick.value = ""; if (f) { pending = f; adding = true; void draw(); } } });
   view.append(h("h2", {}, "My plays"),
     h("p", { class: "muted" }, "The tickets you actually bet, kept on this phone and apart from everything else the app tracks. Add one from a picture of your Hard Rock slip."),
-    body);
+    h("button", { type: "button", class: "chip on tk-quick", onclick: () => quickPick.click() }, "Add a slip from Photos"),
+    h("p", { class: "muted tk-steps" }, "1. In Hard Rock tap Share, then Save Images. 2. Tap the button above and pick the newest picture. 3. Check the legs and save."),
+    quickPick, body);
 
   const resultOf = (t: Ticket, data: DayData) => (l: TicketLeg): LegResult | undefined => {
     const ref = l.pick ?? matchLeg(l, data.cands);
@@ -207,6 +212,7 @@ export async function renderMyPlays(view: HTMLElement): Promise<void> {
         } }, "Save ticket"));
     }
     drawForm();
+    if (pending) { const f = pending; pending = null; void readSlip(f); }
     panel.append(h("h3", {}, "Add a ticket"), h("label", {}, "Picture of your Hard Rock slip ", file), h("div", {}, paste), pasteBox, h("p", { class: "muted" }, "In Hard Rock tap Share, then Copy, then Paste slip here. The picture is read on your phone and is never uploaded. Or skip it and type the legs below."), status, form);
     return panel;
   }
