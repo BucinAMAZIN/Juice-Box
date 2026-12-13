@@ -543,3 +543,6 @@ input[hidden] { display: none !important; }
 
 .lg-head { margin: 14px 0 2px; font-family: var(--font-head); text-transform: uppercase; letter-spacing: .5px; }
 .lg-day { margin: 6px 0 -4px; font-size: 12px; font-weight: 700; color: var(--muted); text-transform: uppercase; }
+
+.gc-ctx { display: flex; flex-wrap: wrap; gap: 6px; margin: 6px 0 2px; }
+.ctx-chip { font-size: 12px; font-weight: 700; padding: 2px 8px; border: 2px solid var(--text); border-radius: 999px; background: #fff; }

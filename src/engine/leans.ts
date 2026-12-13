@@ -36,6 +36,12 @@ export const SPOTS: Array<{ id: string; league: string; label: string; side: Cal
 ];
 
 const BE = 110 / 210;
+
+/** A call is shown only when the games most like this one went its way at least this far above break-even, over at least MIN_GAMES. */
+export const MIN_EDGE = 0.035;
+export const MIN_GAMES = 60;
+/** Walk-forward tests (last 500 to 600 games per league) found no edge in calls below this bar, so below it the app says "No call". Sweet spots and Buy 3 lines are shown as before. */
+export const earned = (c: Call | null): boolean => c != null && (c.grade === "sweet spot" || c.buy != null || (c.n >= MIN_GAMES && c.pct - c.breakEven >= MIN_EDGE));
 const sd = (xs: number[]): number => {
   const m = xs.reduce((a, b) => a + b, 0) / xs.length;
   return Math.sqrt(xs.reduce((a, b) => a + (b - m) ** 2, 0) / xs.length) || 1;

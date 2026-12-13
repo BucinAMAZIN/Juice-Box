@@ -1,0 +1,34 @@
+import { describe, expect, it } from "vitest";
+import { contextFor, daysSince } from "../src/engine/context";
+import { earned, type Call } from "../src/engine/leans";
+import type { LineGame } from "../src/engine/lines";
+
+const g = (id: string, date: string, fav: string, dog: string): LineGame => ({ id, start: `${date}T23:00:00Z`, date, fav, dog, favHome: true, spread: 3, total: 220, status: "post" });
+const call = (o: Partial<Call>): Call => ({ side: "over", pct: 0.55, n: 80, grade: "lean", breakEven: 0.524, ...o });
+
+describe("earned", () => {
+  it("needs 3.5 points over break-even across 60+ games", () => {
+    expect(earned(call({ pct: 0.56 }))).toBe(true);
+    expect(earned(call({ pct: 0.54 }))).toBe(false);
+    expect(earned(call({ pct: 0.6, n: 40 }))).toBe(false);
+    expect(earned(null)).toBe(false);
+  });
+  it("always shows sweet spots and Buy 3 lines", () => {
+    expect(earned(call({ grade: "sweet spot", pct: 0.5, n: 20 }))).toBe(true);
+    expect(earned(call({ pct: 0.5, n: 20, buy: { dir: "up", was: "x" } }))).toBe(true);
+  });
+});
+
+describe("rest context", () => {
+  const games = [g("1", "2026-12-10", "BOS", "NYK"), g("2", "2026-12-12", "LAL", "BOS"), g("3", "2026-12-13", "BOS", "MIA")];
+  it("counts days since the previous game", () => {
+    expect(daysSince("BOS", games[2]!, games)).toBe(1);
+    expect(daysSince("MIA", games[2]!, games)).toBeNull();
+  });
+  it("flags a back-to-back", () => {
+    expect(contextFor("nba", games[2]!, games).join(" ")).toContain("BOS on the second night");
+  });
+  it("shows nothing for leagues without rest notes", () => {
+    expect(contextFor("nfl", games[2]!, games)).toEqual([]);
+  });
+});

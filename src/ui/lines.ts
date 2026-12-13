@@ -2,7 +2,9 @@ import { LEAGUES } from "../data/leagues";
 import { BREAK_EVEN, RULES, RULES_START, ruleRate } from "../engine/rules";
 import { type Cell, type LineGame, type LineRow, cellFor, coverRate, coverResult, fromRow, overRate, slice, totalResult, winRate, withMoneyline } from "../engine/lines";
 import { type LoggedLean, type Rec, recordBoard, sumRec, tallyLeans, tallyRate } from "../engine/leanlog";
-import { type Call, type Lean, callText, leanFor } from "../engine/leans";
+import { type Call, type Lean, callText, earned, leanFor } from "../engine/leans";
+import { contextFor } from "../engine/context";
+import type { WeatherFile } from "../engine/weather";
 import { BUY, type BuyPlan, type LoggedBuy, buyBoard, buyView, fairOdds, planBuy } from "../engine/buy3";
 import { hardRockUrl } from "../data/hardrock";
 import { type HrGame, betFor, findHrGame } from "../engine/hrlines";
@@ -63,14 +65,15 @@ export const dayLabel = (iso: string, now = new Date()): string => {
   return d.toLocaleDateString([], { weekday: "short", month: "short", day: "numeric" });
 };
 export const when = (iso: string, now = new Date()): string => `${dayLabel(iso, now)} ${new Date(iso).toLocaleTimeString([], { hour: "numeric", minute: "2-digit" })}`;
-const GRADE_TEXT: Record<Call["grade"], string> = { "sweet spot": "sweet spot", lean: "lean", slight: "slight lean" };
+const GRADE_TEXT: Record<Call["grade"], string> = { "sweet spot": "sweet spot", lean: "history says", slight: "not enough to call" };
 export const leanLine = (c: Call | null, g: LineGame, kind: "total" | "spread"): string =>
   c == null ? `${kind === "total" ? "Total" : "Spread"}: not enough similar games` : `${kind === "total" ? "Total" : c.note === "moneyline" ? "Moneyline" : "Spread"}: ${callText(c, g, kind)} · ${GRADE_TEXT[c.grade]} · ${pct(c.pct, 0)} of ${c.n} ${c.note && c.note !== "moneyline" ? `games (${c.note})` : "similar games"} (break-even ${pct(c.breakEven, 0)})`;
-type Tone = "sweet" | "lean" | "above" | "below" | "none";
-const toneOf = (c: Call | null): Tone => (c == null ? "none" : c.grade === "sweet spot" ? "sweet" : c.grade === "lean" ? "lean" : c.pct >= c.breakEven ? "above" : "below");
-const TAG: Record<Tone, string> = { sweet: "Sweet spot", lean: "Lean", above: "Slight", below: "Slight", none: "No call" };
+type Tone = "sweet" | "lean" | "none";
+/** Only calls that cleared the bar show a colour; the rest read "No call", so a faint lean never looks like advice. */
+const toneOf = (c: Call | null): Tone => (c == null || !earned(c) ? "none" : c.grade === "sweet spot" ? "sweet" : "lean");
+const TAG: Record<Tone, string> = { sweet: "Sweet spot", lean: "History says", none: "No call" };
 /** How far a call sits above its break-even, for sorting. A sweet spot counts for more. */
-const strengthOf = (l: Lean): number => Math.max(...[l.total, l.spread].map((c) => (c == null ? -1 : c.pct - c.breakEven + (c.grade === "sweet spot" ? 0.1 : c.grade === "lean" ? 0.03 : 0))));
+const strengthOf = (l: Lean): number => Math.max(...[l.total, l.spread].map((c) => (c == null || !earned(c) ? -1 : c.pct - c.breakEven + (c.grade === "sweet spot" ? 0.1 : c.grade === "lean" ? 0.03 : 0))));
 const barPos = (x: number): string => `${Math.max(0, Math.min(100, Math.round(((x - 0.4) / 0.3) * 100)))}%`;
 
 /** The ticked-games picker for a list of lines games, or nothing when there is a single game to pick from. */
@@ -83,6 +86,7 @@ function callBox(kind: "total" | "spread", c: Call | null, g: LineGame, slot?: H
   const name = kind === "total" ? "Total" : c?.note === "moneyline" ? "Moneyline" : c?.note === "puckline" ? "Puck line" : "Spread";
   const head = h("div", { class: "cb-head" }, h("span", { class: "cb-name" }, name), h("span", { class: "cb-tag" }, c?.buy ? `Buy ${c.buy.dir} ${BUY}` : TAG[tone]));
   if (c == null) return h("div", { class: "callbox tone-none" }, head, h("div", { class: "cb-none" }, "Not enough similar games"));
+  if (!earned(c)) return h("div", { class: "callbox tone-none" }, head, h("div", { class: "cb-none" }, "History is too close to call"), h("div", { class: "cb-note" }, `Leans ${callText(c, g, kind).toLowerCase()} in ${pct(c.pct, 0)} of ${c.n} similar games, but ${pct(c.breakEven, 0)} is break-even and the gap is too small to trust.`), ...(slot ? [slot] : []));
   return h(
     "div",
     { class: `callbox tone-${tone}` },
@@ -114,6 +118,12 @@ function drawLane(slot: HTMLElement, lane: LaneLive | null): void {
 
 /** One game: who is favored and when, then a box for the spread call and a box for the total call. */
 /** `listed` is the game as the book lists it, for the title; the calls and live bars use `g`, which Buy 3 moves to the bought lines. */
+/** Facts beside each game (rest, kickoff weather), filled in when a list is drawn. Context only: never part of a call. */
+const ctxNotes = new Map<string, string[]>();
+let weatherNow: WeatherFile | null = null;
+const notesFor = (g: LineGame): string[] => ctxNotes.get(g.id) ?? [];
+const noteGames = (league: string, g: LineGame, games: LineGame[]): void => { ctxNotes.set(g.id, contextFor(league, g, games, weatherNow)); };
+
 function gameCard(g: LineGame, lean: Lean, league?: string, extra = "", live?: { league: string; targets: ScoreTarget[]; ml: boolean }, listed: LineGame = g, bets: { spread?: HTMLElement | null; total?: HTMLElement | null } = {}): HTMLElement {
   const fav = `${listed.fav} ${listed.ml != null ? `-${listed.ml}` : listed.spread > 0 ? `-${listed.spread}` : "pick'em"}`;
   const liveBox = h("div", { class: "s-live", hidden: true });
@@ -124,7 +134,8 @@ function gameCard(g: LineGame, lean: Lean, league?: string, extra = "", live?: {
     "article",
     { class: "gamecard" },
     h("div", { class: "gc-top" }, h("h4", {}, `${league ? `${league.toUpperCase()} · ` : ""}${fav} vs ${listed.dog}`), h("span", { class: "gc-when" }, when(g.start))),
-    h("div", { class: "gc-meta" }, `Total ${listed.total}${g.favWin != null && g.dogWin != null ? ` · records ${pct(g.favWin, 0)} vs ${pct(g.dogWin, 0)}` : ""}${extra}`),
+        h("div", { class: "gc-meta" }, `Total ${listed.total}${g.favWin != null && g.dogWin != null ? ` · records ${pct(g.favWin, 0)} vs ${pct(g.dogWin, 0)}` : ""}${extra}`),
+    ...(notesFor(g).length ? [h("div", { class: "gc-ctx", "aria-label": "Context, not part of the call" }, ...notesFor(g).map((n) => h("span", { class: "ctx-chip" }, n)))] : []),
     liveBox,
     h("div", { class: "lanes" }, callBox("spread", lean.spread, g, spreadSlot, bets.spread), callBox("total", lean.total, g, totalSlot, bets.total), ...(lean.puck ? [callBox("spread", lean.puck, g, puckSlot)] : [])),
   );
@@ -164,7 +175,7 @@ const sortToggle = (get: () => SortMode, set: (m: SortMode) => void, modes: read
   return box;
 };
 
-const COLOUR_KEY = (): HTMLElement => h("div", { class: "tone-key", "aria-label": "Colour key" }, ...([["sweet", "Sweet spot"], ["lean", "Lean"], ["above", "Slight, above break-even"], ["below", "Slight, below break-even"], ["none", "No call"]] as const).map(([t, l]) => h("span", { class: `tone-${t}` }, l)));
+const COLOUR_KEY = (): HTMLElement => h("div", { class: "tone-key", "aria-label": "Colour key" }, ...([["sweet", "Sweet spot"], ["lean", "History says"], ["none", "No call"]] as const).map(([t, l]) => h("span", { class: `tone-${t}` }, l)));
 
 const PICK_TEXT: Record<NonNullable<Cell["pick"]>, string> = { over: "over", under: "under", favorite: "favorite covers", underdog: "underdog covers" };
 
@@ -195,6 +206,7 @@ export function renderLeague(box: HTMLElement, id: string, all: LineGame[], trac
   const sec = h("section", {}, h("h3", {}, `On the board (${upcoming.length})`));
   const list = h("div", {});
   const items = upcoming.map((g) => {
+    noteGames(id, g, [...all, ...tracked]);
     const c = cellFor(g, s);
     return { g, lean: leanFor(g, all, id, s.ml), extra: c?.pick ? ` · sweet spot: ${PICK_TEXT[c.pick]}` : "" };
   });
@@ -333,7 +345,7 @@ export function recordPanel(logged: Record<string, LoggedLean>, finals: Map<stri
     const n = all.wins + all.losses;
     const p = n ? all.wins / n : null;
     const tone = p == null ? "none" : p >= BREAK_EVEN ? "win" : p >= BREAK_EVEN - 0.03 ? "even" : "loss";
-    const by = (["sweet spot", "lean", "slight"] as const).map((g) => `${g === "sweet spot" ? "Sweet spot" : g === "lean" ? "Lean" : "Slight"} ${recText(tiers[g])}`).join(" · ");
+    const by = (["sweet spot", "lean", "slight"] as const).map((g) => `${g === "sweet spot" ? "Sweet spot" : g === "lean" ? "History says" : "Faint, not shown"} ${recText(tiers[g])}`).join(" · ");
     return h("div", { class: `rec-tile tone-${tone}` }, h("span", { class: "rec-name" }, name), h("strong", { class: "rec-big" }, p == null ? "–" : pct(p, 0)), h("span", { class: "rec-rec" }, p == null ? "no finished games yet" : `${recText(all)} · ${n} graded`), h("span", { class: "rec-by" }, by));
   };
   const extra = [b.puck.wins + b.puck.losses ? `Puck line ${recText(b.puck)}` : "", b.moneyline.wins + b.moneyline.losses ? `NHL moneyline ${recText(b.moneyline)}` : ""].filter(Boolean).join(" · ");
@@ -425,10 +437,10 @@ export function renderBoard(box: HTMLElement, data: Record<string, { all: LineGa
   const rows: Array<{ g: LineGame; id: string; ml: boolean }> = [];
   for (const [id, d] of Object.entries(data)) for (const g of d.tracked.filter((x) => x.status !== "post")) rows.push({ g, id, ml: d.all.some((x) => x.ml != null) });
   rows.sort((a, b) => a.g.start.localeCompare(b.g.start));
-  box.append(h("p", { class: "note" }, "Each game gets a lean on the total and the spread from the finished games closest to it in spread and total. Sweet spot means a pattern that held up season by season. Lean means the 95% range sits above 50%. Slight lean is just the better side of a near coin flip, and most closing lines are close to efficient, so treat a slight lean as a tiebreaker only. Break-even at -110 is 52.4%."));
+  box.append(h("p", { class: "note" }, "Each game is compared with the finished games closest to it in spread and total. A call shows only when those games went one way by a clear margin: at least 3.5 points above break-even (52.4% at -110) over 60 or more games. Otherwise it says No call, because in our tests of the last 500 to 600 games per league, calls below that bar did no better than a coin flip. Sweet spot is a pattern that held up season by season. The small tags under a game (rest, weather) are plain facts, not part of the call."));
   const sec = h("section", {}, h("h3", {}, `All games on the board (${rows.length})`));
   const list = h("div", {});
-  const items = rows.map(({ g, id, ml }) => ({ g, id, lean: leanFor(g, data[id]!.all, id, ml) }));
+  const items = rows.map(({ g, id, ml }) => { noteGames(id, g, [...data[id]!.all, ...data[id]!.tracked]); return { g, id, lean: leanFor(g, data[id]!.all, id, ml) }; });
   let mode: SortMode = "league";
   const targets: ScoreTarget[] = [];
   const mlOf = new Map(rows.map((r) => [r.id, r.ml]));
@@ -478,6 +490,8 @@ export function renderRules(box: HTMLElement, data: Record<string, { all: LineGa
 
 export async function renderLines(view: HTMLElement, _ledger?: unknown, source: LinesSource = linesSource): Promise<void> {
   clear(view);
+  // Kickoff weather is a small file; wait for it a moment, but never hold the screen up for it.
+  try { weatherNow = (await Promise.race([getJson<WeatherFile>("weather.json"), new Promise<null>((r) => setTimeout(() => r(null), 3000))])) ?? weatherNow; } catch { /* the weather notes are just left out */ }
   const chips = h("div", { class: "chips", role: "tablist", "aria-label": "Leagues" });
   const body = h("div", {});
   let current = BOARD_TAB;
