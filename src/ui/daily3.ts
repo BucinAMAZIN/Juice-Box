@@ -4,7 +4,7 @@ import type { DayGrades, GradedPick, HandedPick } from "../engine/types";
 import { clear, h } from "./dom";
 import { applyInjury, watchInjuries } from "./injuries";
 import { applyCached, showProp, watchProps } from "./live";
-import { detailPanel, miniBars } from "./detail";
+import { detailPanel } from "./detail";
 import { hitRateLine, loadMatchupData, matchupLine } from "./matchup";
 import { getJson } from "./picks";
 import { odds, propText } from "./streaks";
@@ -41,7 +41,7 @@ function leg(p: HandedPick, grade: GradedPick | undefined, now: Date): HTMLEleme
     h("div", { class: "s-live", hidden: "" }),
   );
   const more = detailPanel(p);
-  if (more) row.append(h("div", { class: "s-detail" }, miniBars(p), more.toggle, more.panel));
+  if (more) row.append(h("div", { class: "s-detail" }, more.panel));
   if (!grade) { applyCached(row, p); applyInjury(row, p); }
   // A settled leg keeps its progress bar: the final number against what the prop needed.
   else showProp(row, p, { status: { state: "post", detail: "Final", frac: 1 }, stat: () => grade.actual });

@@ -2,7 +2,7 @@
 import { describe, expect, it } from "vitest";
 import { buildRecent, lastN, seriesOf } from "../src/engine/gamelog";
 import { gapIndex, gapOf, gapStats } from "../src/engine/gap";
-import { detailPanel, miniBars } from "../src/ui/detail";
+import { detailPanel } from "../src/ui/detail";
 import { setGaps, setRecent } from "../src/ui/recent";
 import { setSeasonAvgs } from "../src/ui/seasonavg";
 
@@ -53,21 +53,19 @@ describe("gap to line", () => {
 
 describe("pick detail panel", () => {
   const pick = { sport: "nba", market: "points", player: "Tyrese Maxey", line: 22.5, side: "over" } as never;
-  it("shows the gap and a chart with a game switch, and the switch changes the bar count", () => {
+  it("is always open, shows the gap and a chart with a game switch, and the switch changes the bar count", () => {
     setSeasonAvgs({ nba: { "tyrese maxey": { points: 27.5, rebounds: 4, assists: 6, threes: 1 } } });
     setRecent(buildRecent(logs, "t"));
     setGaps(new Map());
     const d = detailPanel(pick)!;
-    document.body.append(d.toggle, d.panel);
-    expect(d.panel.hidden).toBe(true);
-    d.toggle.click();
+    document.body.append(d.panel);
     expect(d.panel.hidden).toBe(false);
     expect(d.panel.textContent).toContain("Gap +20%");
     expect(d.panel.querySelectorAll(".gc-bar").length).toBe(3); // only 3 games on file, so asking for 10 gives 3
     d.panel.querySelector<HTMLButtonElement>('button[data-n="3"]')!.click();
     expect(d.panel.querySelectorAll(".gc-bar").length).toBe(3);
     expect(d.panel.textContent).not.toContain("Only 3 games on file");
-    expect(miniBars(pick)).not.toBeNull();
+    expect(document.querySelectorAll(".gc.small").length).toBe(0);
   });
   it("shows nothing for a player we have no numbers on", () => {
     setSeasonAvgs({});

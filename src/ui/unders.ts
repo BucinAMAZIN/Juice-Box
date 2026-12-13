@@ -5,7 +5,7 @@ import { hitRateLine, loadMatchupData, matchupLine } from "./matchup";
 import { getJson } from "./picks";
 import { odds } from "./streaks";
 import { applyCached, showProp, watchProps } from "./live";
-import { detailPanel, miniBars } from "./detail";
+import { detailPanel } from "./detail";
 import type { HandedPick } from "../engine/types";
 
 export interface UndersSource {
@@ -61,7 +61,7 @@ function row(p: UnderPick, grade: GradedPick | undefined, now: Date): HTMLElemen
   );
   const dp = { sport: p.sport ?? "nhl", market: p.market, player: p.player, line: p.line, side: "under" } as Parameters<typeof detailPanel>[0];
   const more = detailPanel(dp);
-  if (more) el.append(h("div", { class: "s-detail" }, miniBars(dp), more.toggle, more.panel));
+  if (more) el.append(h("div", { class: "s-detail" }, more.panel));
   // Every under carries a tracker: the player's number so far against the line, or the final number once graded.
   if (!grade) applyCached(el, asPick);
   else showProp(el, asPick, { status: { state: "post", detail: "Final", frac: 1 }, stat: () => grade.actual });

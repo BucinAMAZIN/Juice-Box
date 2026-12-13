@@ -67,20 +67,9 @@ function chartBlock(p: DetailPick): HTMLElement | null {
   return h("div", { class: "gc-wrap" }, switchEl, holder, note);
 }
 
-/** A "Details" toggle and its panel, or null when there is nothing to show for this pick. */
-export function detailPanel(p: DetailPick): { toggle: HTMLElement; panel: HTMLElement } | null {
+/** The details for a pick, always open, or null when there is nothing to show for this pick. */
+export function detailPanel(p: DetailPick): { panel: HTMLElement } | null {
   const season = seasonAvgOf(p as HandedPick);
   const blocks = [gapBlock(p, season), chartBlock(p)].filter((b): b is HTMLElement => b != null);
-  if (blocks.length === 0) return null;
-  const panel = h("div", { class: "detail", hidden: true }, ...blocks);
-  const toggle = h("button", { type: "button", class: "more", "aria-expanded": "false", onclick: () => { panel.hidden = !panel.hidden; toggle.setAttribute("aria-expanded", String(!panel.hidden)); toggle.textContent = panel.hidden ? "Details ▾" : "Hide ▴"; } }, "Details ▾");
-  return { toggle, panel };
-}
-
-/** A small strip of the last ten games under a collapsed card. */
-export function miniBars(p: DetailPick): HTMLElement | null {
-  const games = recentFor(p.player);
-  const series = games && p.sport === "nba" ? seriesOf(games, p.market) : null;
-  if (!series || series.length < 3) return null;
-  return chartEl(lastN(series, 10), p.side === "under" ? p.line : p.line + 0.5, null, p.side === "under", true);
+  return blocks.length === 0 ? null : { panel: h("div", { class: "detail" }, ...blocks) };
 }

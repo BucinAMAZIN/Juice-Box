@@ -88,7 +88,7 @@ import { seasonAvgOf, setSeasonAvgs } from "./seasonavg";
 import { hitRateLine, loadMatchupData, matchupLine } from "./matchup";
 import { applyInjury, watchInjuries } from "./injuries";
 import { applyCached, watchProps } from "./live";
-import { detailPanel, miniBars } from "./detail";
+import { detailPanel } from "./detail";
 import { gapStats, type GapRow } from "../engine/gap";
 import { setGaps } from "./recent";
 
@@ -123,7 +123,7 @@ function row(p: HandedPick, state: StreakState, refresh: () => void): HTMLElemen
     h("div", { class: "s-live", hidden: "" }),
   );
   const more = detailPanel(p);
-  if (more) article.append(h("div", { class: "s-detail" }, miniBars(p), more.toggle, more.panel));
+  if (more) article.append(h("div", { class: "s-detail" }, more.panel));
   applyCached(article, p);
   applyInjury(article, p);
   return article;
