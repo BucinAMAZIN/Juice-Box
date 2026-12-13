@@ -512,9 +512,13 @@ body { padding-bottom: calc(72px + env(safe-area-inset-bottom)); }
 .tk-add .chip { align-self: flex-start; }
 .tk-add .muted, .tk-add p { margin: 0; }
 .tk-add [aria-live]:empty { display: none; }
-.tk-pastebox { min-height: 44px; border: 2px dashed var(--text); border-radius: 10px; padding: 10px; background: #fff; color: var(--muted); font-weight: 700; box-sizing: border-box; -webkit-user-select: text; user-select: text; }
-.tk-pastebox:empty::before { content: attr(data-hint); }
 
 /* The one-tap way to add a slip. */
 .tk-quick { width: 100%; min-height: 52px; font-size: 18px; justify-content: center; margin-top: 4px; }
 .tk-steps { margin: 4px 0 8px; }
+
+input[hidden] { display: none !important; }
+.tk-body { display: flex; flex-direction: column; gap: 14px; }
+.tk-body > .chip { align-self: flex-start; }
+.tk-body > .card, .tk-body > section, .tk-body > .chips { margin: 0; }
+.tk-quick { margin: 6px 0 0; }

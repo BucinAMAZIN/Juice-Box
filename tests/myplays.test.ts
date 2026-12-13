@@ -34,7 +34,7 @@ describe("my plays tab", () => {
     document.body.append(view);
     await renderMyPlays(view);
     const btn = (t: string) => [...view.querySelectorAll<HTMLButtonElement>("button")].find((b) => b.textContent === t)!;
-    btn("+ Add a ticket").click();
+    btn("Type a ticket by hand").click();
     await new Promise((r) => setTimeout(r, 20));
     btn("+ Add a leg").click();
     const set = (label: string, v: string) => { const el = view.querySelector<HTMLInputElement>(`[aria-label="${label}"]`)!; el.value = v; el.dispatchEvent(new Event("change", { bubbles: true })); };

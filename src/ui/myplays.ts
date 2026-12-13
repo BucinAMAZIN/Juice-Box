@@ -43,10 +43,10 @@ export async function renderMyPlays(view: HTMLElement): Promise<void> {
   let adding = false;
   /** A slip picked with the big Add button, waiting for the add panel to read it. */
   let pending: Blob | null = null;
-  const body = h("div", {});
+  const body = h("div", { class: "tk-body" });
   const quickPick = h("input", { type: "file", accept: "image/*", hidden: "", onchange: () => { const f = quickPick.files?.[0]; quickPick.value = ""; if (f) { pending = f; adding = true; void draw(); } } });
   view.append(h("h2", {}, "My plays"),
-    h("p", { class: "muted" }, "The tickets you actually bet, kept on this phone and apart from everything else the app tracks. Add one from a picture of your Hard Rock slip."),
+    h("p", { class: "muted" }, "The tickets you actually bet, kept on this phone and apart from everything else the app tracks. Add one from a picture of your Hard Rock slip. The picture is read on your phone and never uploaded."),
     h("button", { type: "button", class: "chip on tk-quick", onclick: () => quickPick.click() }, "Add a slip from Photos"),
     h("p", { class: "muted tk-steps" }, "1. In Hard Rock tap Share, then Save Images. 2. Tap the button above and pick the newest picture. 3. Check the legs and save."),
     quickPick, body);
@@ -66,7 +66,7 @@ export async function renderMyPlays(view: HTMLElement): Promise<void> {
       h("strong", {}, `Tickets ${rec.won}-${rec.lost}${rec.voided ? `-${rec.voided}` : ""}${rec.open ? ` · ${rec.open} open` : ""}`),
       h("div", { class: "d3-record" }, `Profit ${money(rec.profit)} · staked $${rec.staked.toFixed(2)} · ROI ${rec.staked ? `${rec.profit >= 0 ? "+" : ""}${Math.round((rec.profit / rec.staked) * 100)}%` : "–"} · ${rec.units >= 0 ? "+" : ""}${rec.units.toFixed(2)} units`),
       h("div", { class: "muted" }, "Counts finished tickets only. Units are profit divided by each ticket's own stake.")));
-    body.append(h("button", { type: "button", class: "chip", "aria-pressed": String(adding), onclick: () => { adding = !adding; void draw(); } }, adding ? "Close" : "+ Add a ticket"));
+    body.append(h("button", { type: "button", class: "chip", "aria-pressed": String(adding), onclick: () => { adding = !adding; void draw(); } }, adding ? "Close" : "Type a ticket by hand"));
     if (adding) body.append(addPanel());
     const chips = h("div", { class: "chips" });
     for (const [id, label] of [["all", "All"], ["open", "Open"], ["won", "Won"], ["lost", "Lost"]] as const) {
@@ -126,7 +126,7 @@ export async function renderMyPlays(view: HTMLElement): Promise<void> {
     const status = h("p", { class: "muted", "aria-live": "polite" });
     const form = h("div", { class: "tk-form" });
     let draft: Draft = { legs: [] };
-    /** Read a slip picture (from the file picker or the clipboard) and fill in the form. */
+    /** Read a slip picture (picked from Photos) and fill in the form. The picture is read on the phone and never uploaded. */
     const readSlip = async (f: Blob): Promise<void> => {
       status.textContent = "Reading the picture on your phone…";
       try {
@@ -143,29 +143,6 @@ export async function renderMyPlays(view: HTMLElement): Promise<void> {
       }
       drawForm();
     };
-    const file = h("input", { type: "file", accept: "image/*", onchange: () => { const f = file.files?.[0]; if (f) void readSlip(f); } });
-    /** Hard Rock's share sheet has a Copy button: copy the slip there, then paste it here. */
-    const paste = h("button", { type: "button", class: "chip", onclick: async () => {
-      try {
-        if (!navigator.clipboard?.read) { status.textContent = "This browser cannot paste pictures. Use Save Images in Hard Rock, then choose the picture above."; return; }
-        for (const item of await navigator.clipboard.read()) {
-          const type = item.types.find((t) => t.startsWith("image/"));
-          if (type) { await readSlip(await item.getType(type)); return; }
-        }
-        const held = (await navigator.clipboard.read()).flatMap((i) => i.types).join(", ") || "nothing";
-        status.textContent = /text\//.test(held) && !/image\//.test(held) ? "Hard Rock's Copy gives a link, not a picture. In its share sheet tap Save Images instead, then use Choose File above and pick the slip from Photos." : `The clipboard has no picture (it holds: ${held}). Use Save Images in Hard Rock, then Choose File above.`;
-      } catch {
-        status.textContent = "I could not read the clipboard. Tap Paste and allow it when your phone asks, or use the picture picker above.";
-      }
-    } }, "Paste slip from clipboard");
-    /** Fallback: touch and hold in this box and choose Paste; a pasted picture is read the same way. */
-    const pasteBox = h("div", { class: "tk-pastebox", contenteditable: "true", role: "textbox", "aria-label": "Touch and hold here, then choose Paste", "data-hint": "Or touch and hold here, then choose Paste" });
-    pasteBox.addEventListener("paste", (e) => {
-      const img = [...(e.clipboardData?.files ?? [])].find((f) => f.type.startsWith("image/"));
-      e.preventDefault();
-      if (img) void readSlip(img); else status.textContent = "That paste had no picture. In Hard Rock tap Share, then Copy, then paste here.";
-    });
-    pasteBox.addEventListener("beforeinput", (e) => { if ((e as InputEvent).inputType !== "insertFromPaste") e.preventDefault(); });
     const saveNote = h("p", { class: "tk-note", role: "alert" });
     const complain = (msg: string): void => { saveNote.textContent = msg; saveNote.scrollIntoView?.({ block: "center" }); };
     function drawForm(): void {
@@ -213,7 +190,7 @@ export async function renderMyPlays(view: HTMLElement): Promise<void> {
     }
     drawForm();
     if (pending) { const f = pending; pending = null; void readSlip(f); }
-    panel.append(h("h3", {}, "Add a ticket"), h("label", {}, "Picture of your Hard Rock slip ", file), h("div", {}, paste), pasteBox, h("p", { class: "muted" }, "In Hard Rock tap Share, then Copy, then Paste slip here. The picture is read on your phone and is never uploaded. Or skip it and type the legs below."), status, form);
+    panel.append(h("h3", {}, "Add a ticket"), status, form);
     return panel;
   }
   await draw();
