@@ -121,9 +121,8 @@ export async function renderMyPlays(view: HTMLElement): Promise<void> {
     const status = h("p", { class: "muted", "aria-live": "polite" });
     const form = h("div", {});
     let draft: Draft = { legs: [] };
-    const file = h("input", { type: "file", accept: "image/*", onchange: async () => {
-      const f = file.files?.[0];
-      if (!f) return;
+    /** Read a slip picture (from the file picker or the clipboard) and fill in the form. */
+    const readSlip = async (f: Blob): Promise<void> => {
       status.textContent = "Reading the picture on your phone…";
       try {
         const { createWorker } = await import("tesseract.js");
@@ -138,7 +137,21 @@ export async function renderMyPlays(view: HTMLElement): Promise<void> {
         status.textContent = `I could not read that picture (${err instanceof Error ? err.message : "unknown error"}). Type the legs in below instead.`;
       }
       drawForm();
-    } });
+    };
+    const file = h("input", { type: "file", accept: "image/*", onchange: () => { const f = file.files?.[0]; if (f) void readSlip(f); } });
+    /** Hard Rock's share sheet has a Copy button: copy the slip there, then paste it here. */
+    const paste = h("button", { type: "button", class: "chip", onclick: async () => {
+      try {
+        if (!navigator.clipboard?.read) { status.textContent = "This browser cannot paste pictures. Use Save Images in Hard Rock, then choose the picture above."; return; }
+        for (const item of await navigator.clipboard.read()) {
+          const type = item.types.find((t) => t.startsWith("image/"));
+          if (type) { await readSlip(await item.getType(type)); return; }
+        }
+        status.textContent = "There is no picture on the clipboard. In Hard Rock, tap Share, then Copy, then try again.";
+      } catch {
+        status.textContent = "I could not read the clipboard. Tap Paste and allow it when your phone asks, or use the picture picker above.";
+      }
+    } }, "Paste slip from clipboard");
     const saveNote = h("p", { class: "tk-note", role: "alert" });
     const complain = (msg: string): void => { saveNote.textContent = msg; saveNote.scrollIntoView?.({ block: "center" }); };
     function drawForm(): void {
@@ -185,7 +198,7 @@ export async function renderMyPlays(view: HTMLElement): Promise<void> {
         } }, "Save ticket"));
     }
     drawForm();
-    panel.append(h("h3", {}, "Add a ticket"), h("label", {}, "Picture of your Hard Rock slip ", file), h("p", { class: "muted" }, "The picture is read on your phone and is never uploaded. Or skip it and type the legs below."), status, form);
+    panel.append(h("h3", {}, "Add a ticket"), h("label", {}, "Picture of your Hard Rock slip ", file), h("div", {}, paste), h("p", { class: "muted" }, "In Hard Rock tap Share, then Copy, then Paste slip here. The picture is read on your phone and is never uploaded. Or skip it and type the legs below."), status, form);
     return panel;
   }
   await draw();
