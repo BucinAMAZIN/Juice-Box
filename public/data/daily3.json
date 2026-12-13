@@ -1169,8 +1169,248 @@
     },
     {
       "date": "2026-12-13",
+      "lockedAt": "2026-12-13T13:16:50.092Z",
+      "rule": 4,
+      "legs": [
+        {
+          "id": "2026-12-13-s-nba-401910098-j-randle-rebounds-4.5",
+          "createdAt": "2026-12-13T06:56:54.882Z",
+          "gameStart": "2026-12-13T20:00Z",
+          "gameId": 401910098,
+          "sport": "nba",
+          "kind": "streak",
+          "player": "Julius Randle",
+          "team": "BKN",
+          "opponent": "BOS",
+          "market": "rebounds",
+          "line": 4.5,
+          "side": "over",
+          "modelProb": 0.7333333333333333,
+          "limitOdds": -275,
+          "mean": 4.5,
+          "price": -275,
+          "book": "Hard Rock",
+          "streak": 7,
+          "home": true,
+          "alt": true,
+          "h2h": {
+            "games": 5,
+            "hits": 5
+          },
+          "split": {
+            "games": 19,
+            "hits": 16
+          },
+          "avg": 6.29,
+          "teamName": "Nets",
+          "sid": "2548827182271168912",
+          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/2548827182271168912",
+          "note": "Over 4.5 in 7 straight games.",
+          "seasonAvg": 6
+        },
+        {
+          "id": "2026-12-13-s-nba-401910103-d-acuff-threes-1.5",
+          "createdAt": "2026-12-13T06:56:54.882Z",
+          "gameStart": "2026-12-14T02:00Z",
+          "gameId": 401910103,
+          "sport": "nba",
+          "kind": "streak",
+          "player": "Darius Acuff",
+          "team": "SAC",
+          "opponent": "NOP",
+          "market": "threes",
+          "line": 1.5,
+          "side": "over",
+          "modelProb": 0.7777777777777779,
+          "limitOdds": -350,
+          "mean": 1.5,
+          "price": -426,
+          "book": "Hard Rock",
+          "streak": 6,
+          "home": true,
+          "alt": true,
+          "h2h": {
+            "games": 2,
+            "hits": 2
+          },
+          "split": {
+            "games": 14,
+            "hits": 13
+          },
+          "avg": 2.83,
+          "teamName": "Kings",
+          "sid": "3020245558639067525",
+          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/3020245558639067525",
+          "note": "Over 1.5 in 6 straight games.",
+          "seasonAvg": 2.9
+        },
+        {
+          "id": "2026-12-13-s-nba-401910099-s-barnes-points-19.5",
+          "createdAt": "2026-12-13T05:07:57.763Z",
+          "gameStart": "2026-12-13T20:30Z",
+          "gameId": 401910099,
+          "sport": "nba",
+          "kind": "streak",
+          "player": "Scottie Barnes",
+          "team": "TOR",
+          "opponent": "OKC",
+          "market": "points",
+          "line": 19.5,
+          "side": "over",
+          "modelProb": 0.8181818181818181,
+          "limitOdds": -450,
+          "mean": 19.5,
+          "price": -350,
+          "book": "Hard Rock",
+          "streak": 9,
+          "home": false,
+          "alt": true,
+          "split": {
+            "games": 6,
+            "hits": 5
+          },
+          "avg": 33.89,
+          "teamName": "Raptors",
+          "sid": "1189782939708293514",
+          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/1189782939708293514",
+          "note": "Over 19.5 in 9 straight games.",
+          "seasonAvg": 29,
+          "h2h": {
+            "games": 4,
+            "hits": 1
+          }
+        }
+      ],
+      "swapped": [
+        "Ausar Thompson 5+ assists",
+        "Jabari Smith 10+ points"
+      ]
+    },
+    {
+      "date": "2026-12-13",
+      "sport": "multi",
+      "lockedAt": "2026-12-13T13:16:50.092Z",
+      "rule": 4,
+      "legs": [
+        {
+          "id": "2026-12-13-s-nba-401910098-j-randle-rebounds-4.5",
+          "createdAt": "2026-12-13T06:56:54.882Z",
+          "gameStart": "2026-12-13T20:00Z",
+          "gameId": 401910098,
+          "sport": "nba",
+          "kind": "streak",
+          "player": "Julius Randle",
+          "team": "BKN",
+          "opponent": "BOS",
+          "market": "rebounds",
+          "line": 4.5,
+          "side": "over",
+          "modelProb": 0.7333333333333333,
+          "limitOdds": -275,
+          "mean": 4.5,
+          "price": -275,
+          "book": "Hard Rock",
+          "streak": 7,
+          "home": true,
+          "alt": true,
+          "h2h": {
+            "games": 5,
+            "hits": 5
+          },
+          "split": {
+            "games": 19,
+            "hits": 16
+          },
+          "avg": 6.29,
+          "teamName": "Nets",
+          "sid": "2548827182271168912",
+          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/2548827182271168912",
+          "note": "Over 4.5 in 7 straight games.",
+          "seasonAvg": 6
+        },
+        {
+          "id": "2026-12-13-s-nba-401910103-d-acuff-threes-1.5",
+          "createdAt": "2026-12-13T06:56:54.882Z",
+          "gameStart": "2026-12-14T02:00Z",
+          "gameId": 401910103,
+          "sport": "nba",
+          "kind": "streak",
+          "player": "Darius Acuff",
+          "team": "SAC",
+          "opponent": "NOP",
+          "market": "threes",
+          "line": 1.5,
+          "side": "over",
+          "modelProb": 0.7777777777777779,
+          "limitOdds": -350,
+          "mean": 1.5,
+          "price": -426,
+          "book": "Hard Rock",
+          "streak": 6,
+          "home": true,
+          "alt": true,
+          "h2h": {
+            "games": 2,
+            "hits": 2
+          },
+          "split": {
+            "games": 14,
+            "hits": 13
+          },
+          "avg": 2.83,
+          "teamName": "Kings",
+          "sid": "3020245558639067525",
+          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/3020245558639067525",
+          "note": "Over 1.5 in 6 straight games.",
+          "seasonAvg": 2.9
+        },
+        {
+          "id": "2026-12-13-s-nba-401910099-s-barnes-points-19.5",
+          "createdAt": "2026-12-13T05:07:57.763Z",
+          "gameStart": "2026-12-13T20:30Z",
+          "gameId": 401910099,
+          "sport": "nba",
+          "kind": "streak",
+          "player": "Scottie Barnes",
+          "team": "TOR",
+          "opponent": "OKC",
+          "market": "points",
+          "line": 19.5,
+          "side": "over",
+          "modelProb": 0.8181818181818181,
+          "limitOdds": -450,
+          "mean": 19.5,
+          "price": -350,
+          "book": "Hard Rock",
+          "streak": 9,
+          "home": false,
+          "alt": true,
+          "split": {
+            "games": 6,
+            "hits": 5
+          },
+          "avg": 33.89,
+          "teamName": "Raptors",
+          "sid": "1189782939708293514",
+          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/1189782939708293514",
+          "note": "Over 19.5 in 9 straight games.",
+          "seasonAvg": 29,
+          "h2h": {
+            "games": 4,
+            "hits": 1
+          }
+        }
+      ],
+      "swapped": [
+        "Ajay Mitchell 3+ assists",
+        "Ausar Thompson 5+ assists",
+        "Fraser Minten 1+ sog"
+      ]
+    },
+    {
+      "date": "2026-12-13",
       "sport": "nhl",
-      "lockedAt": "2026-12-13T07:46:17.593Z",
+      "lockedAt": "2026-12-13T13:16:50.092Z",
       "rule": 2,
       "legs": [
         {
@@ -1189,7 +1429,7 @@
           "modelProb": 0.8,
           "limitOdds": -400,
           "mean": 0.5,
-          "price": -375,
+          "price": -400,
           "book": "Hard Rock",
           "streak": 15,
           "home": false,
@@ -1284,246 +1524,6 @@
       ],
       "swapped": [
         "Darren Raddysh 2+ sog"
-      ]
-    },
-    {
-      "date": "2026-12-13",
-      "lockedAt": "2026-12-13T09:19:11.833Z",
-      "rule": 4,
-      "legs": [
-        {
-          "id": "2026-12-13-s-nba-401910098-j-randle-rebounds-4.5",
-          "createdAt": "2026-12-13T06:56:54.882Z",
-          "gameStart": "2026-12-13T20:00Z",
-          "gameId": 401910098,
-          "sport": "nba",
-          "kind": "streak",
-          "player": "Julius Randle",
-          "team": "BKN",
-          "opponent": "BOS",
-          "market": "rebounds",
-          "line": 4.5,
-          "side": "over",
-          "modelProb": 0.7333333333333333,
-          "limitOdds": -275,
-          "mean": 4.5,
-          "price": -275,
-          "book": "Hard Rock",
-          "streak": 7,
-          "home": true,
-          "alt": true,
-          "h2h": {
-            "games": 5,
-            "hits": 5
-          },
-          "split": {
-            "games": 19,
-            "hits": 16
-          },
-          "avg": 6.29,
-          "teamName": "Nets",
-          "sid": "2548827182271168912",
-          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/2548827182271168912",
-          "note": "Over 4.5 in 7 straight games.",
-          "seasonAvg": 6
-        },
-        {
-          "id": "2026-12-13-s-nba-401910099-s-barnes-points-19.5",
-          "createdAt": "2026-12-13T05:07:57.763Z",
-          "gameStart": "2026-12-13T20:30Z",
-          "gameId": 401910099,
-          "sport": "nba",
-          "kind": "streak",
-          "player": "Scottie Barnes",
-          "team": "TOR",
-          "opponent": "OKC",
-          "market": "points",
-          "line": 19.5,
-          "side": "over",
-          "modelProb": 0.8181818181818181,
-          "limitOdds": -450,
-          "mean": 19.5,
-          "price": -375,
-          "book": "Hard Rock",
-          "streak": 9,
-          "home": false,
-          "alt": true,
-          "split": {
-            "games": 6,
-            "hits": 5
-          },
-          "avg": 33.89,
-          "teamName": "Raptors",
-          "sid": "1189782939708293514",
-          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/1189782939708293514",
-          "note": "Over 19.5 in 9 straight games.",
-          "seasonAvg": 29,
-          "h2h": {
-            "games": 4,
-            "hits": 1
-          }
-        },
-        {
-          "id": "2026-12-13-s-nba-401910103-d-acuff-threes-1.5",
-          "createdAt": "2026-12-13T06:56:54.882Z",
-          "gameStart": "2026-12-14T02:00Z",
-          "gameId": 401910103,
-          "sport": "nba",
-          "kind": "streak",
-          "player": "Darius Acuff",
-          "team": "SAC",
-          "opponent": "NOP",
-          "market": "threes",
-          "line": 1.5,
-          "side": "over",
-          "modelProb": 0.7777777777777779,
-          "limitOdds": -350,
-          "mean": 1.5,
-          "price": -400,
-          "book": "Hard Rock",
-          "streak": 6,
-          "home": true,
-          "alt": true,
-          "h2h": {
-            "games": 2,
-            "hits": 2
-          },
-          "split": {
-            "games": 14,
-            "hits": 13
-          },
-          "avg": 2.83,
-          "teamName": "Kings",
-          "sid": "3020245558639067525",
-          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/3020245558639067525",
-          "note": "Over 1.5 in 6 straight games.",
-          "seasonAvg": 2.9
-        }
-      ],
-      "swapped": [
-        "Ausar Thompson 5+ assists",
-        "Jabari Smith 10+ points"
-      ]
-    },
-    {
-      "date": "2026-12-13",
-      "sport": "multi",
-      "lockedAt": "2026-12-13T09:19:11.833Z",
-      "rule": 4,
-      "legs": [
-        {
-          "id": "2026-12-13-s-nba-401910098-j-randle-rebounds-4.5",
-          "createdAt": "2026-12-13T06:56:54.882Z",
-          "gameStart": "2026-12-13T20:00Z",
-          "gameId": 401910098,
-          "sport": "nba",
-          "kind": "streak",
-          "player": "Julius Randle",
-          "team": "BKN",
-          "opponent": "BOS",
-          "market": "rebounds",
-          "line": 4.5,
-          "side": "over",
-          "modelProb": 0.7333333333333333,
-          "limitOdds": -275,
-          "mean": 4.5,
-          "price": -275,
-          "book": "Hard Rock",
-          "streak": 7,
-          "home": true,
-          "alt": true,
-          "h2h": {
-            "games": 5,
-            "hits": 5
-          },
-          "split": {
-            "games": 19,
-            "hits": 16
-          },
-          "avg": 6.29,
-          "teamName": "Nets",
-          "sid": "2548827182271168912",
-          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/2548827182271168912",
-          "note": "Over 4.5 in 7 straight games.",
-          "seasonAvg": 6
-        },
-        {
-          "id": "2026-12-13-s-nba-401910099-s-barnes-points-19.5",
-          "createdAt": "2026-12-13T05:07:57.763Z",
-          "gameStart": "2026-12-13T20:30Z",
-          "gameId": 401910099,
-          "sport": "nba",
-          "kind": "streak",
-          "player": "Scottie Barnes",
-          "team": "TOR",
-          "opponent": "OKC",
-          "market": "points",
-          "line": 19.5,
-          "side": "over",
-          "modelProb": 0.8181818181818181,
-          "limitOdds": -450,
-          "mean": 19.5,
-          "price": -375,
-          "book": "Hard Rock",
-          "streak": 9,
-          "home": false,
-          "alt": true,
-          "split": {
-            "games": 6,
-            "hits": 5
-          },
-          "avg": 33.89,
-          "teamName": "Raptors",
-          "sid": "1189782939708293514",
-          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/1189782939708293514",
-          "note": "Over 19.5 in 9 straight games.",
-          "seasonAvg": 29,
-          "h2h": {
-            "games": 4,
-            "hits": 1
-          }
-        },
-        {
-          "id": "2026-12-13-s-nba-401910103-d-acuff-threes-1.5",
-          "createdAt": "2026-12-13T06:56:54.882Z",
-          "gameStart": "2026-12-14T02:00Z",
-          "gameId": 401910103,
-          "sport": "nba",
-          "kind": "streak",
-          "player": "Darius Acuff",
-          "team": "SAC",
-          "opponent": "NOP",
-          "market": "threes",
-          "line": 1.5,
-          "side": "over",
-          "modelProb": 0.7777777777777779,
-          "limitOdds": -350,
-          "mean": 1.5,
-          "price": -400,
-          "book": "Hard Rock",
-          "streak": 6,
-          "home": true,
-          "alt": true,
-          "h2h": {
-            "games": 2,
-            "hits": 2
-          },
-          "split": {
-            "games": 14,
-            "hits": 13
-          },
-          "avg": 2.83,
-          "teamName": "Kings",
-          "sid": "3020245558639067525",
-          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/3020245558639067525",
-          "note": "Over 1.5 in 6 straight games.",
-          "seasonAvg": 2.9
-        }
-      ],
-      "swapped": [
-        "Ajay Mitchell 3+ assists",
-        "Ausar Thompson 5+ assists",
-        "Fraser Minten 1+ sog"
       ]
     }
   ]
