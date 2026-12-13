@@ -1,0 +1,180 @@
+/**
+ * My plays: the tickets the user actually bets, kept on their phone apart from everything the app tracks.
+ * A ticket is read from a Hard Rock slip picture (or typed in), each leg is matched to a tracked pick when one
+ * fits, and the app grades it from that pick's grade. A leg that is not a tracked pick is marked by hand.
+ */
+import { americanToDecimal, decimalToAmerican } from "../core/odds";
+import { fullNameKey } from "../data/names";
+import { boxNameKey } from "../data/linemate";
+
+export type LegResult = "win" | "loss" | "push";
+export type TicketState = "pending" | "win" | "loss" | "void";
+
+/** The parts of a tracked pick kept on a leg, enough to match it, grade it and track it live. */
+export interface PickRef {
+  id: string;
+  sport: "nba" | "nfl" | "nhl" | "mlb";
+  gameId: number;
+  team: string;
+  opponent: string;
+  gameStart: string;
+  /** "streak" picks grade in streak-grades, "under" picks in under-grades. */
+  source: "streak" | "under";
+}
+export interface TicketLeg {
+  player: string;
+  market: string;
+  /** Half-point line: 2.5 is "3+" as an over. */
+  line: number;
+  side: "over" | "under";
+  /** American price on the slip, when it was read or typed. */
+  price?: number;
+  pick?: PickRef;
+  /** Set by hand for a leg that is not a tracked pick. */
+  manual?: LegResult;
+}
+export interface Ticket {
+  id: string;
+  createdAt: string;
+  /** Eastern date of the games, which picks the day files the legs are matched in. */
+  date: string;
+  stake: number;
+  /** Profit if every leg wins. */
+  toWin: number;
+  legs: TicketLeg[];
+}
+
+export const MARKETS: Array<[string, string, RegExp]> = [
+  ["pra", "Points + Rebounds + Assists", /(pts?|points?)\s*\+\s*(reb|rebounds?)\s*\+\s*(ast|assists?)|\bpra\b/i],
+  ["pr", "Points + Rebounds", /(pts?|points?)\s*\+\s*(reb|rebounds?)|\bpr\b/i],
+  ["pa", "Points + Assists", /(pts?|points?)\s*\+\s*(ast|assists?)/i],
+  ["ra", "Rebounds + Assists", /(reb|rebounds?)\s*\+\s*(ast|assists?)/i],
+  ["rushRecYds", "Rush + Rec Yards", /rush(ing)?\s*\+\s*rec(eiving)?\s*yards?/i],
+  ["passYds", "Passing Yards", /pass(ing)?\s*yards?/i],
+  ["rushYds", "Rushing Yards", /rush(ing)?\s*yards?/i],
+  ["recYds", "Receiving Yards", /rec(eiving)?\s*yards?/i],
+  ["receptions", "Receptions", /receptions?/i],
+  ["threes", "Threes", /three|3\s*-?\s*(pt|point)|3pm/i],
+  ["sog", "Shots on Goal", /shots?(\s+on\s+goal)?|\bsog\b/i],
+  ["goals", "Goals", /\bgoals?\b/i],
+  ["rebounds", "Rebounds", /rebounds?/i],
+  ["assists", "Assists", /assists?/i],
+  ["points", "Points", /points?|\bpts\b/i],
+];
+export const MARKET_NAME: Record<string, string> = Object.fromEntries(MARKETS.map(([k, n]) => [k, n]));
+
+const WORDS = new Set(["over", "under", "to", "record", "total", "player", "shots", "shot", "points", "point", "assists", "rebounds", "parlay", "bet", "slip", "wager", "stake", "payout", "win", "odds", "hard", "rock", "the", "of", "on", "goal", "made", "pts", "reb", "ast", "pra"]);
+
+export const legLabel = (l: Pick<TicketLeg, "market" | "line" | "side">): string =>
+  `${l.side === "over" ? `${Math.floor(l.line) + 1}+` : `under ${l.line}`} ${MARKET_NAME[l.market] ?? l.market}`;
+
+export interface Draft { stake?: number; toWin?: number; legs: TicketLeg[] }
+
+const money = (s: string | undefined): number | undefined => {
+  const n = s == null ? NaN : Number(s.replace(/,/g, ""));
+  return Number.isFinite(n) && n > 0 ? n : undefined;
+};
+
+/** Best-effort read of the text a picture gave. The user checks and fixes everything before it is saved. */
+export function parseSlip(text: string): Draft {
+  const lines = text.split(/\r?\n/).map((l) => l.replace(/[|]/g, " ").trim()).filter(Boolean);
+  const legs: TicketLeg[] = [];
+  let name: string | undefined;
+  for (const line of lines) {
+    const market = MARKETS.find(([, , re]) => re.test(line));
+    const over = /(\d+(?:\.\d)?)\s*\+/.exec(line);
+    const ou = /\b(over|under|o|u)\s*(\d+(?:\.\d)?)/i.exec(line);
+    const nm = [...line.matchAll(/[A-Z][a-zA-Z'.-]+(?:\s+[A-Z][a-zA-Z'.-]+){1,3}/g)].map((m) => {
+      const w = m[0].split(/\s+/);
+      while (w.length && WORDS.has(w[0]!.toLowerCase())) w.shift();
+      while (w.length && WORDS.has(w[w.length - 1]!.toLowerCase())) w.pop();
+      return w.length >= 2 && w.length <= 3 ? w.join(" ") : "";
+    }).find(Boolean);
+    if (nm) name = nm;
+    if (!market || (!over && !ou)) continue;
+    const side: "over" | "under" = over ? "over" : /^(u|under)$/i.test(ou![1]!) ? "under" : "over";
+    const raw = over ? Number(over[1]) : Number(ou![2]);
+    const price = /(^|\s)([+-]\d{3,4})(\s|$)/.exec(line);
+    if (!name) continue;
+    legs.push({ player: name, market: market[0], line: over ? raw - 0.5 : raw, side, ...(price ? { price: Number(price[2]) } : {}) });
+  }
+  const stake = money(/(?:wager|stake|risk|bet)\D{0,14}\$?\s*(\d[\d,]*(?:\.\d{1,2})?)/i.exec(text)?.[1]);
+  const win = money(/to\s*win\D{0,10}\$?\s*(\d[\d,]*(?:\.\d{1,2})?)/i.exec(text)?.[1]);
+  const back = money(/(?:payout|returns?)\D{0,10}\$?\s*(\d[\d,]*(?:\.\d{1,2})?)/i.exec(text)?.[1]);
+  const toWin = win ?? (back != null && stake != null && back > stake ? Math.round((back - stake) * 100) / 100 : undefined);
+  return { ...(stake != null ? { stake } : {}), ...(toWin != null ? { toWin } : {}), legs };
+}
+
+/** American odds of the whole ticket from its stake and profit. */
+export const ticketOdds = (t: Pick<Ticket, "stake" | "toWin">): number => decimalToAmerican(1 + t.toWin / t.stake);
+/** Profit if every leg with a price wins, when the slip did not give one. */
+export const profitFromLegs = (stake: number, legs: TicketLeg[]): number | undefined =>
+  legs.length > 0 && legs.every((l) => l.price != null) ? Math.round(stake * (legs.reduce((d, l) => d * americanToDecimal(l.price!), 1) - 1) * 100) / 100 : undefined;
+
+const sameLine = (a: number, b: number): boolean => Math.abs(a - b) < 0.01;
+export interface Candidate { id: string; player: string; market: string; line: number; side: "over" | "under"; sport: PickRef["sport"]; gameId: number; team: string; opponent: string; gameStart: string; source: PickRef["source"] }
+
+/** The tracked pick a leg is, when exactly one fits: the same player, prop, side and line. */
+export function matchLeg(leg: TicketLeg, picks: Candidate[]): PickRef | undefined {
+  const full = fullNameKey(leg.player);
+  const same = picks.filter((p) => p.market === leg.market && p.side === leg.side && sameLine(p.line, leg.line));
+  let hit = same.filter((p) => fullNameKey(p.player) === full);
+  if (hit.length === 0) {
+    const short = boxNameKey(leg.player);
+    hit = same.filter((p) => boxNameKey(p.player) === short);
+  }
+  // The same prop can be tracked twice (a streak and an under never share a side, but two days' files might): take the first source.
+  const p = hit[0];
+  return p ? { id: p.id, sport: p.sport, gameId: p.gameId, team: p.team, opponent: p.opponent, gameStart: p.gameStart, source: p.source } : undefined;
+}
+
+export interface Settled { state: TicketState; profit: number; approx?: boolean }
+
+/** Grade a ticket. Any lost leg loses it; a pushed leg drops out and the rest still count, as a sportsbook settles it. */
+export function settleTicket(t: Ticket, result: (leg: TicketLeg) => LegResult | undefined): Settled {
+  const rs = t.legs.map((l) => ({ l, r: result(l) }));
+  if (rs.some((x) => x.r === "loss")) return { state: "loss", profit: -t.stake };
+  if (rs.some((x) => x.r == null)) return { state: "pending", profit: 0 };
+  const won = rs.filter((x) => x.r === "win");
+  if (won.length === 0) return { state: "void", profit: 0 };
+  if (won.length === rs.length) return { state: "win", profit: t.toWin };
+  const p = profitFromLegs(t.stake, won.map((x) => x.l));
+  return { state: "win", profit: p ?? t.toWin, ...(p == null ? { approx: true } : {}) };
+}
+
+export interface TicketRecord { won: number; lost: number; voided: number; open: number; staked: number; profit: number; units: number }
+export function recordOf(list: Array<{ ticket: Ticket; settled: Settled }>): TicketRecord {
+  const r: TicketRecord = { won: 0, lost: 0, voided: 0, open: 0, staked: 0, profit: 0, units: 0 };
+  for (const { ticket, settled } of list) {
+    if (settled.state === "pending") { r.open++; continue; }
+    if (settled.state === "void") { r.voided++; continue; }
+    if (settled.state === "win") r.won++; else r.lost++;
+    r.staked += ticket.stake;
+    r.profit += settled.profit;
+    r.units += settled.profit / ticket.stake;
+  }
+  r.profit = Math.round(r.profit * 100) / 100;
+  return r;
+}
+
+const KEY = "juicebox.tickets.v1";
+export function loadTickets(store: Pick<Storage, "getItem"> = localStorage): Ticket[] {
+  try {
+    const list = JSON.parse(store.getItem(KEY) ?? "[]") as unknown;
+    return Array.isArray(list) ? (list as Ticket[]).filter((t) => t && Array.isArray(t.legs) && t.stake > 0) : [];
+  } catch {
+    return [];
+  }
+}
+export function saveTickets(list: Ticket[], store: Pick<Storage, "setItem"> = localStorage): void {
+  try { store.setItem(KEY, JSON.stringify(list)); } catch { /* storage full or blocked */ }
+}
+/** A backup file's text back into tickets, or null when it is not one. */
+export function parseBackup(text: string): Ticket[] | null {
+  try {
+    const d = JSON.parse(text) as { tickets?: Ticket[] };
+    return Array.isArray(d.tickets) ? d.tickets.filter((t) => t && Array.isArray(t.legs) && t.stake > 0) : null;
+  } catch {
+    return null;
+  }
+}

@@ -3,6 +3,7 @@ import { Ledger } from "./data/ledger";
 import { daily3TestSource, renderDaily3 } from "./ui/daily3";
 import { h } from "./ui/dom";
 import { renderLines } from "./ui/lines";
+import { renderMyPlays } from "./ui/myplays";
 import { renderRecords } from "./ui/records";
 import { renderResults } from "./ui/results";
 import { renderStreaks } from "./ui/streaks";
@@ -19,6 +20,7 @@ const TABS = [
   ["results", "Results", renderResults],
   ["records", "Records", renderRecords],
   ["lines", "Lines", renderLines],
+  ["myplays", "My plays", renderMyPlays],
 ] as const;
 
 const view = h("main", { class: "view" });

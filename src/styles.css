@@ -386,3 +386,22 @@ html, body { max-width: 100%; overflow-x: hidden; -webkit-text-size-adjust: 100%
 .hr-leg { display: inline-block; padding: 3px 9px; border: 2px solid var(--text); border-radius: 999px; background: var(--sun); color: var(--text); font-size: 0.7rem; font-weight: 800; text-transform: uppercase; text-decoration: none; }
 .d3-picks { display: flex; gap: 10px; flex-wrap: wrap; }
 .d3-picks .d3-sport { flex: 1 1 130px; }
+
+/* My plays */
+.tk { border: 3px solid var(--text); border-radius: 14px; background: #fff; box-shadow: 4px 4px 0 var(--text); padding: 10px 12px; margin: 10px 0; display: flex; flex-direction: column; gap: 6px; }
+.tk.win { background: #e3f8e6; } .tk.loss { background: #fbe3df; }
+.tk-leg { display: flex; flex-direction: column; gap: 4px; padding: 4px 0; border-top: 2px dashed var(--text); }
+.tk-top { display: flex; justify-content: space-between; align-items: center; gap: 8px; }
+.tk-manual { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; }
+.tk-add { display: flex; flex-direction: column; gap: 8px; }
+.tk-add input, .tk-add select { font: inherit; padding: 8px; border: 2px solid var(--text); border-radius: 10px; background: #fff; min-width: 0; max-width: 100%; box-sizing: border-box; }
+.tk-edit { display: flex; flex-direction: column; gap: 6px; border-top: 2px dashed var(--text); padding: 8px 0; }
+.tk-edit input[type="text"] { width: 100%; }
+.tk-row { display: flex; flex-wrap: wrap; gap: 6px; }
+.tk-row input[type="number"] { width: 90px; }
+.tk-backup { margin: 16px 0 24px; display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+.tk-backup p { flex-basis: 100%; }
+/* Eight tabs no longer fit one row on a phone: the bar scrolls sideways instead of squeezing them together. */
+.tabs { overflow-x: auto; scrollbar-width: none; -webkit-overflow-scrolling: touch; }
+.tabs::-webkit-scrollbar { display: none; }
+.tab { flex: 1 0 auto; padding-left: 10px; padding-right: 10px; }
