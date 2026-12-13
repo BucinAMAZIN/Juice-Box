@@ -134,6 +134,11 @@ jobs:
         continue-on-error: true
         run: npm run nba-logs
 
+      - name: NHL and NFL game logs
+        if: steps.task.outputs.task == 'picks' || steps.task.outputs.task == 'grade'
+        continue-on-error: true
+        run: npm run game-logs
+
       # Kickoff weather for each NFL game, for the details on a pick. Display only.
       - name: NFL weather
         if: steps.task.outputs.task == 'picks' || steps.task.outputs.task == 'grade'
@@ -248,6 +253,7 @@ jobs:
             npm run buy3 || true
             npm run hr-lines || true
             npm run nba-logs || true
+            npm run game-logs || true
             npm run weather || true
             npm run allowed || true
             npm run hitrates || true

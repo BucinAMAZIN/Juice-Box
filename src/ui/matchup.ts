@@ -34,6 +34,7 @@ export function loadMatchupData(): Promise<void> {
     };
     const [avgs, allow, rates, mins, recent, weather] = await Promise.all([get<Parameters<typeof setSeasonAvgs>[0]>("season-avgs.json"), get<AllowedFile>("allowed.json"), get<HitRateFile>("hitrates.json"), get<{ minutes?: Record<string, number> }>("nba-minutes.json"), get<Parameters<typeof setRecent>[0]>("recent-games.json"), get<Parameters<typeof setWeather>[0]>("weather.json")]);
     setRecent(recent);
+    void Promise.all([get<Parameters<typeof setRecent>[0]>("nhl-recent-games.json"), get<Parameters<typeof setRecent>[0]>("nfl-recent-games.json")]).then(([nhl, nfl]) => { setRecent(nhl, "nhl"); setRecent(nfl, "nfl"); });
     setWeather(weather);
     if (avgs) setSeasonAvgs(avgs);
     if (allow) setAllowed(allow);

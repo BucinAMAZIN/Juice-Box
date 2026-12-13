@@ -95,7 +95,7 @@ import { stateOf, watchSigns } from "../engine/watch";
 
 /** The streak badge, with the per-game average under it. It turns amber (one warning sign) or red (two or more) from the game logs. */
 function badge(p: HandedPick): HTMLElement {
-  const signs = p.sport === "nba" ? watchSigns(recentFor(p.player), p.market, seasonAvgOf(p), new Date(p.gameStart).toLocaleDateString("en-CA", { timeZone: "America/New_York" })) : [];
+  const signs = p.sport === "nba" || p.sport === "nhl" ? watchSigns(recentFor(p.player, p.sport), p.market, seasonAvgOf(p), new Date(p.gameStart).toLocaleDateString("en-CA", { timeZone: "America/New_York" })) : [];
   const state = stateOf(signs);
   const avg = seasonAvgOf(p);
   const crack = state === "ok" ? null : h("span", { class: `crack ${state}`, "aria-hidden": "true" });

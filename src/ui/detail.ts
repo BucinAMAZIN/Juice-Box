@@ -73,7 +73,7 @@ function gapBlock(p: DetailPick, season: number | null): HTMLElement | null {
 }
 
 /** Minutes per game under the chart. The last 3 turn amber when they dropped 10%+ below the games before them. */
-function drawStrip(box: HTMLElement, games: Array<{ min: number }>): void {
+function drawStrip(box: HTMLElement, games: Array<{ min: number }>, label: string): void {
   const mins = games.map((g) => g.min);
   const base = mins.length >= 6 ? mins.slice(0, -3).reduce((a, b) => a + b, 0) / (mins.length - 3) : null;
   const top = Math.max(...mins, 1);
@@ -84,12 +84,12 @@ function drawStrip(box: HTMLElement, games: Array<{ min: number }>): void {
     const low = drop && base != null && i >= mins.length - 3 && m < base * 0.9;
     bars.append(h("div", { class: "ms-col" }, h("span", { class: "ms-n" }, String(Math.round(m))), h("div", { class: low ? "ms-bar low" : "ms-bar", style: `height:${Math.max(4, Math.round((m / top) * 100))}%` })));
   });
-  box.replaceChildren(h("div", { class: "ms-label" }, "MINUTES, per game"), bars, h("div", { class: drop ? "ms-note low" : "ms-note" }, drop ? `Minutes down ${Math.round((1 - t!.recent / t!.before) * 100)}% over the last 3 games (${Math.round(t!.before)} to ${Math.round(t!.recent)}).` : "Steady. Amber bars mean the last 3 games dropped 10%+."));
+  box.replaceChildren(h("div", { class: "ms-label" }, `${label}, per game`), bars, h("div", { class: drop ? "ms-note low" : "ms-note" }, drop ? `Minutes down ${Math.round((1 - t!.recent / t!.before) * 100)}% over the last 3 games (${Math.round(t!.before)} to ${Math.round(t!.recent)}).` : "Steady. Amber bars mean the last 3 games dropped 10%+."));
 }
 
 function chartBlock(p: DetailPick): HTMLElement | null {
-  const games = recentFor(p.player);
-  const series = games && p.sport === "nba" ? seriesOf(games, p.market) : null;
+  const games = recentFor(p.player, p.sport);
+  const series = games ? seriesOf(games, p.market) : null;
   if (!series || series.length === 0) return null;
   const under = p.side === "under";
   const need = under ? p.line : p.line + 0.5; // over: needs line+0.5 or more; under: stays below the line
@@ -102,7 +102,8 @@ function chartBlock(p: DetailPick): HTMLElement | null {
   const draw = () => {
     const vals = lastN(series, win);
     holder.replaceChildren(chartEl(vals, need, season, under));
-    drawStrip(strip, lastN(games!, win));
+    const shown = lastN(games!, win);
+    if (p.sport !== "nfl" && shown.every((g) => g.min > 0)) { strip.hidden = false; drawStrip(strip, shown, p.sport === "nhl" ? "TIME ON ICE" : "MINUTES"); } else strip.hidden = true;
     note.textContent = vals.length < win ? `Only ${series.length} games on file, so ${vals.length} bars. Dashed = line, orange = season average.` : "Oldest to newest. Dashed = line, orange = season average.";
     for (const b of switchEl.querySelectorAll("button")) b.setAttribute("aria-pressed", String(Number((b as HTMLElement).dataset.n) === win));
   };
