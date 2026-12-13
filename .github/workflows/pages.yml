@@ -128,6 +128,12 @@ jobs:
         continue-on-error: true
         run: npm run hr-lines
 
+      # Older games for each team, so a player's chart can reach back 20 games. Display only.
+      - name: Game backfill list
+        if: steps.task.outputs.task == 'picks' || steps.task.outputs.task == 'grade'
+        continue-on-error: true
+        run: npm run game-backfill
+
       # Starters and minutes for finished games, kept for later study.
       - name: NBA game logs
         if: steps.task.outputs.task == 'picks' || steps.task.outputs.task == 'grade'
@@ -252,6 +258,7 @@ jobs:
             npm run leans || true
             npm run buy3 || true
             npm run hr-lines || true
+            npm run game-backfill || true
             npm run nba-logs || true
             npm run game-logs || true
             npm run weather || true

@@ -18,6 +18,7 @@
     "grade-streaks": "tsx scripts/run-grade-streaks.ts",
     "break-watch": "tsx scripts/run-break-watch.ts",
     "daily3": "tsx scripts/run-daily3.ts",
+    "game-backfill": "tsx scripts/run-backfill.ts",
     "nba-logs": "tsx scripts/run-nba-logs.ts",
     "game-logs": "tsx scripts/run-game-logs.ts",
     "weather": "tsx scripts/run-weather.ts",

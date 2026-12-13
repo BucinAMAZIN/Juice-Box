@@ -3,7 +3,7 @@
  * have done, and his last games against the line with a 3 / 5 / 10 / 20 game switch. Display only.
  */
 import { GAP_LABELS, gapIndex, gapOf } from "../engine/gap";
-import { lastN, seriesOf, WINDOWS } from "../engine/gamelog";
+import { gameMarks, lastN, seriesOf, WINDOWS } from "../engine/gamelog";
 import { minutesTrend, watchSigns } from "../engine/watch";
 import type { HandedPick } from "../engine/types";
 
@@ -19,14 +19,20 @@ const KEY = "juicebox.chart.window";
 const remembered = (): number => { try { const n = Number(localStorage.getItem(KEY)); return (WINDOWS as readonly number[]).includes(n) ? n : 10; } catch { return 10; } };
 
 /** The bars. Green is a game that cleared the line, red is one that did not. Under picks flip that. */
-export function chartEl(vals: number[], need: number, avg: number | null, under: boolean, small = false): HTMLElement {
+/** Where a team's logo lives. ESPN's own image host, keyed by the same short code the logs use. */
+export const teamLogo = (sport: string, code: string): string => `https://a.espncdn.com/i/teamlogos/${sport}/500/${code.toLowerCase()}.png`;
+
+export function chartEl(vals: number[], need: number, avg: number | null, under: boolean, small = false, marks: Array<{ old: boolean; other?: string; sport?: string }> = []): HTMLElement {
   const top = Math.max(...vals, need, avg ?? 0, 1) * 1.15;
   const box = h("div", { class: small ? "gc small" : "gc", role: "img", "aria-label": `Last ${vals.length} games: ${vals.join(", ")}` });
   const bars = h("div", { class: "gc-bars" });
-  for (const v of vals) {
+  vals.forEach((v, i) => {
     const hit = under ? v < need : v >= need;
-    bars.append(h("div", { class: "gc-col" }, small ? null : h("span", { class: "gc-n" }, String(v)), h("div", { class: hit ? "gc-bar hit" : "gc-bar miss", style: `height:${Math.max(3, Math.round((v / top) * 100))}%` })));
-  }
+    const m = marks[i];
+    const logo = m?.other && m.sport ? h("img", { class: "gc-logo", src: teamLogo(m.sport, m.other), alt: m.other, loading: "lazy", onerror: (e: Event) => (e.target as HTMLElement).remove() }) : null;
+    bars.append(h("div", { class: "gc-col" }, small ? null : h("span", { class: "gc-n" }, String(v)), h("div", { class: `${hit ? "gc-bar hit" : "gc-bar miss"}${m?.old ? " old" : ""}`, style: `height:${Math.max(3, Math.round((v / top) * 100))}%` }), logo));
+  });
+  if (marks.some((m) => m.other)) box.classList.add("logos");
   box.append(bars);
   if (!small) {
     box.append(h("div", { class: "gc-line need", style: `bottom:${(need / top) * 100}%` }));
@@ -101,10 +107,12 @@ function chartBlock(p: DetailPick): HTMLElement | null {
   const switchEl = h("div", { class: "gc-switch", role: "group", "aria-label": "How many games" }, h("small", {}, "GAMES"));
   const draw = () => {
     const vals = lastN(series, win);
-    holder.replaceChildren(chartEl(vals, need, season, under));
     const shown = lastN(games!, win);
+    const marks = gameMarks(shown, p.sport).map((m) => ({ ...m, sport: p.sport }));
+    holder.replaceChildren(chartEl(vals, need, season, under, false, marks));
     if (p.sport !== "nfl" && shown.every((g) => g.min > 0)) { strip.hidden = false; drawStrip(strip, shown, p.sport === "nhl" ? "TIME ON ICE" : "MINUTES"); } else strip.hidden = true;
-    note.textContent = vals.length < win ? `Only ${series.length} games on file, so ${vals.length} bars. Dashed = line, orange = season average.` : "Oldest to newest. Dashed = line, orange = season average.";
+    const extra = `${marks.some((m) => m.old) ? " Purple bars are from last season." : ""}${marks.some((m) => m.other) ? " A logo means he played for that team then." : ""}`;
+    note.textContent = (vals.length < win ? `Only ${series.length} games on file, so ${vals.length} bars. Dashed = line, orange = season average.` : "Oldest to newest. Dashed = line, orange = season average.") + extra;
     for (const b of switchEl.querySelectorAll("button")) b.setAttribute("aria-pressed", String(Number((b as HTMLElement).dataset.n) === win));
   };
   for (const n of WINDOWS) switchEl.append(h("button", { type: "button", class: "chip", "data-n": String(n), onclick: () => { win = n; try { localStorage.setItem(KEY, String(n)); window.dispatchEvent(new Event("jb-changed")); } catch { /* the choice is just not remembered */ } draw(); } }, String(n)));

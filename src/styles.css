@@ -526,3 +526,10 @@ input[hidden] { display: none !important; }
 /* Keep the header clear of the iPhone status bar and Dynamic Island blur. */
 .bar { padding-top: calc(env(safe-area-inset-top) + 28px); }
 .ver { top: calc(env(safe-area-inset-top) + 32px); }
+
+/* Chart: last season's games are purple; a game for another team carries that team's logo under its bar. */
+.gc-bar.old.hit { background: #8f7dff; }
+.gc-bar.old.miss { background: #d9d2ff; }
+.gc-col { position: relative; }
+.gc.logos { margin-bottom: 20px; }
+.gc-logo { position: absolute; bottom: -19px; left: 50%; transform: translateX(-50%); width: 16px; height: 16px; object-fit: contain; }

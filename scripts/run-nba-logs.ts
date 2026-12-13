@@ -10,7 +10,11 @@ const DATA = "public/data";
 const PER_RUN = 40;
 const dry = process.argv.includes("--dry-run");
 const read = <T>(path: string, fallback: T): T => (existsSync(path) ? (JSON.parse(readFileSync(path, "utf8")) as T) : fallback);
-const tracked = read<{ games: Array<{ id: string; date: string; status: string }> }>(`${DATA}/lines/nba/tracked.json`, { games: [] });
+type G = { id: string; date: string; status: string };
+const tracked = read<{ games: G[] }>(`${DATA}/lines/nba/tracked.json`, { games: [] });
+// Tracked games first, then the older games listed by the backfill step so every chart can reach back 20 games.
+const backfill = read<{ games: G[] }>(`${DATA}/backfill/nba.json`, { games: [] });
+tracked.games = [...new Map([...tracked.games, ...backfill.games].map((g) => [g.id, g])).values()];
 
 type Log = { games: Record<string, unknown[]> };
 const logs = new Map<string, Log>();

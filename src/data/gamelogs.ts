@@ -17,6 +17,7 @@ export function parseNhlLog(json: unknown): { final: boolean; rows: SportRow[] }
   const type = isObj(header) && isObj(header.status) && isObj(header.status.type) ? header.status.type : null;
   const rows: SportRow[] = [];
   for (const t of arr(json.boxscore.players).filter(isObj)) {
+    const team = isObj(t.team) && typeof t.team.abbreviation === "string" ? t.team.abbreviation : undefined;
     for (const g of arr(t.statistics).filter(isObj)) {
       if (g.name !== "forwards" && g.name !== "defenses") continue;
       const keys = arr(g.keys).map(String);
@@ -30,7 +31,7 @@ export function parseNhlLog(json: unknown): { final: boolean; rows: SportRow[] }
         const goals = n("goals"), assists = n("assists");
         const name = String(a.athlete.displayName ?? "");
         if (!name) continue;
-        rows.push({ name, minutes: toiAt >= 0 ? toiToMinutes(stats[toiAt]) : 0, sog: n("shotsTotal"), goals, assists, points: goals + assists });
+        rows.push({ name, ...(team ? { team } : {}), minutes: toiAt >= 0 ? toiToMinutes(stats[toiAt]) : 0, sog: n("shotsTotal"), goals, assists, points: goals + assists });
       }
     }
   }
@@ -41,5 +42,5 @@ export function parseNhlLog(json: unknown): { final: boolean; rows: SportRow[] }
 export function parseNflLog(json: unknown): { final: boolean; rows: SportRow[] } | null {
   const box = parseNflBox(json, 0);
   if (!box) return null;
-  return { final: box.final, rows: box.players.map((p) => ({ name: p.name, passYds: p.passYds, rushYds: p.rushYds, recYds: p.recYds, receptions: p.receptions })) };
+  return { final: box.final, rows: box.players.map((p) => ({ name: p.name, ...(p.team ? { team: p.team } : {}), passYds: p.passYds, rushYds: p.rushYds, recYds: p.recYds, receptions: p.receptions })) };
 }

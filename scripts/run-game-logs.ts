@@ -21,7 +21,9 @@ for (const sp of SPORTS) {
   const dir = `${DATA}/${sp.id}-logs`;
   const logs: SportLogs = {};
   if (existsSync(dir)) for (const f of readdirSync(dir).filter((n) => /^\d{4}-\d\d-\d\d\.json$/.test(n))) logs[f.slice(0, 10)] = read(`${dir}/${f}`, { games: {} });
-  const missing = tracked.games.filter((g) => g.status === "post" && !logs[g.date]?.games[g.id]);
+  const backfill = read<{ games: Array<{ id: string; date: string; status: string }> }>(`${DATA}/backfill/${sp.id}.json`, { games: [] });
+  const all = [...new Map([...tracked.games, ...backfill.games].map((g) => [g.id, g])).values()];
+  const missing = all.filter((g) => g.status === "post" && !logs[g.date]?.games[g.id]);
   const changed = new Set<string>();
   for (const g of missing.slice(0, dry ? 1 : PER_RUN)) {
     try {

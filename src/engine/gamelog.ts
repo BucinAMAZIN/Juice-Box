@@ -4,10 +4,12 @@
  */
 import { fullNameKey } from "../data/names";
 
-export interface BoxRow { name: string; minutes: number; points: number; rebounds: number; assists: number; threes: number }
+export interface BoxRow { name: string; team?: string; minutes: number; points: number; rebounds: number; assists: number; threes: number }
 export type LogFiles = Record<string, { games: Record<string, BoxRow[]> }>;
 export interface RecentGame {
   d: string;
+  /** The team he played for that night (ESPN's short code), when the log has it. */
+  tm?: string;
   /** Minutes (NBA) or time on ice (NHL). 0 when the sport has no such number on file. */
   min: number;
   points: number; rebounds: number; assists: number; threes: number;
@@ -15,7 +17,7 @@ export interface RecentGame {
   sog?: number; goals?: number; passYds?: number; rushYds?: number; recYds?: number; receptions?: number;
 }
 /** One player's line in any sport's log: his name, minutes or ice time when there is one, and the stats we chart. */
-export type SportRow = { name: string; minutes?: number } & Partial<Record<"points" | "rebounds" | "assists" | "threes" | "sog" | "goals" | "passYds" | "rushYds" | "recYds" | "receptions", number>>;
+export type SportRow = { name: string; team?: string; minutes?: number } & Partial<Record<"points" | "rebounds" | "assists" | "threes" | "sog" | "goals" | "passYds" | "rushYds" | "recYds" | "receptions", number>>;
 export type SportLogs = Record<string, { games: Record<string, SportRow[]> }>;
 
 /** Same as buildRecent for hockey and football, whose players have no minutes filter: everyone listed in a box score played. */
@@ -25,6 +27,7 @@ export function buildRecentSport(logs: SportLogs, updatedAt: string, keep = KEEP
     for (const rows of Object.values(logs[date]!.games)) {
       for (const r of rows) {
         const g: RecentGame = { d: date, min: r.minutes ?? 0, points: r.points ?? 0, rebounds: 0, assists: r.assists ?? 0, threes: 0 };
+        if (r.team) g.tm = r.team;
         for (const k of ["sog", "goals", "passYds", "rushYds", "recYds", "receptions"] as const) if (r[k] != null) g[k] = r[k]!;
         (players[fullNameKey(r.name)] ??= []).push(g);
       }
@@ -46,7 +49,7 @@ export function buildRecent(logs: LogFiles, updatedAt: string, keep = KEEP): Rec
     for (const rows of Object.values(logs[date]!.games)) {
       for (const r of rows) {
         if (!(r.minutes > 0)) continue;
-        (players[fullNameKey(r.name)] ??= []).push({ d: date, min: r.minutes, points: r.points, rebounds: r.rebounds, assists: r.assists, threes: r.threes });
+        (players[fullNameKey(r.name)] ??= []).push({ d: date, ...(r.team ? { tm: r.team } : {}), min: r.minutes, points: r.points, rebounds: r.rebounds, assists: r.assists, threes: r.threes });
       }
     }
   }
@@ -73,3 +76,18 @@ export function seriesOf(games: RecentGame[], market: string): number[] | null {
 
 /** The last n games. Asking for more than were played just returns what exists. */
 export const lastN = <T>(vals: T[], n: number): T[] => vals.slice(-n);
+
+/** The first day of the season a game on `latest` belongs to: NBA and NHL start in October, the NFL in August. */
+export function seasonStart(sport: string, latest: string): string {
+  const y = Number(latest.slice(0, 4)), m = Number(latest.slice(5, 7));
+  const [month, day] = sport === "nfl" ? [8, "08-01"] as const : [10, "10-01"] as const;
+  return `${m >= month ? y : y - 1}-${day}`;
+}
+
+/** For each game: is it from an earlier season than the newest game, and did he play for a different team than in the newest game. */
+export function gameMarks(games: RecentGame[], sport: string): Array<{ old: boolean; other?: string }> {
+  const last = games[games.length - 1];
+  if (!last) return [];
+  const start = seasonStart(sport, last.d);
+  return games.map((g) => ({ old: g.d < start, ...(g.tm && last.tm && g.tm !== last.tm ? { other: g.tm } : {}) }));
+}
