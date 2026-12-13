@@ -7,6 +7,7 @@ import { breakEven, hitRateFor, type HitRateFile } from "../engine/hitrate";
 import { lookupByName } from "../data/names";
 import type { HandedPick } from "../engine/types";
 import { h } from "./dom";
+import { setRecent } from "./recent";
 import { seasonAvgOf, setSeasonAvgs } from "./seasonavg";
 
 let allowed: AllowedFile | null = null;
@@ -31,7 +32,8 @@ export function loadMatchupData(): Promise<void> {
     const get = async <T>(path: string): Promise<T | null> => {
       try { const r = await fetch(`${base}data/${path}`); return r.ok ? ((await r.json()) as T) : null; } catch { return null; }
     };
-    const [avgs, allow, rates, mins] = await Promise.all([get<Parameters<typeof setSeasonAvgs>[0]>("season-avgs.json"), get<AllowedFile>("allowed.json"), get<HitRateFile>("hitrates.json"), get<{ minutes?: Record<string, number> }>("nba-minutes.json")]);
+    const [avgs, allow, rates, mins, recent] = await Promise.all([get<Parameters<typeof setSeasonAvgs>[0]>("season-avgs.json"), get<AllowedFile>("allowed.json"), get<HitRateFile>("hitrates.json"), get<{ minutes?: Record<string, number> }>("nba-minutes.json"), get<Parameters<typeof setRecent>[0]>("recent-games.json")]);
+    setRecent(recent);
     if (avgs) setSeasonAvgs(avgs);
     if (allow) setAllowed(allow);
     if (rates) setHitRates(rates, mins?.minutes);

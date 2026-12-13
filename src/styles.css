@@ -401,13 +401,51 @@ html, body { max-width: 100%; overflow-x: hidden; -webkit-text-size-adjust: 100%
 .tk-row input[type="number"] { width: 90px; }
 .tk-backup { margin: 16px 0 24px; display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
 .tk-backup p { flex-basis: 100%; }
-/* Eight tabs: two rows of four, so every tab is on screen instead of hiding past the edge. */
-.tabs { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); overflow: visible; }
-.tab { padding: 9px 2px calc(9px + env(safe-area-inset-bottom)); font-size: 12px; white-space: nowrap; }
-.tabs .tab:nth-child(-n+4) { padding-bottom: 9px; border-bottom: 2px solid var(--text); }
-body { padding-bottom: calc(104px + env(safe-area-inset-bottom)); }
+/* Five tabs in one row. */
+.tabs { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); overflow: visible; }
+.tab { padding: 12px 2px calc(12px + env(safe-area-inset-bottom)); font-size: 13px; white-space: nowrap; }
+body { padding-bottom: calc(72px + env(safe-area-inset-bottom)); }
 .tk-legrow { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 6px; }
 .tk-legrow input, .tk-legrow select { width: 100%; }
 .tk-add input[type="date"] { width: 100%; }
 .tk-note { color: #b3261e; font-weight: 700; margin: 0; }
 .tk-note:empty { display: none; }
+
+/* Expandable pick details: gap to the line and the last-games chart. */
+.s-detail { grid-column: 1 / -1; }
+.more { margin: 6px 0 0; padding: 4px 12px; border: 2px solid var(--text); border-radius: 999px; background: #fff; font: inherit; font-size: 12px; font-weight: 700; cursor: pointer; }
+.detail { margin-top: 8px; display: flex; flex-direction: column; gap: 10px; }
+.gap { border: 2px solid var(--text); border-radius: 12px; padding: 8px 10px; background: #fff; }
+.gap-top { display: flex; justify-content: space-between; gap: 8px; font-size: 13px; font-weight: 600; }
+.gap-strip { display: flex; margin: 14px 0 2px; }
+.gap-seg { flex: 1; height: 14px; border: 2px solid var(--text); margin-left: -2px; position: relative; }
+.gap-seg small { position: absolute; top: 14px; left: 0; right: 0; text-align: center; font-size: 10px; font-weight: 700; color: var(--muted); }
+.gap-seg.g0 { background: #f28b82; border-radius: 8px 0 0 8px; }
+.gap-seg.g1 { background: var(--accent); }
+.gap-seg.g2 { background: #c6f36b; }
+.gap-seg.g3 { background: #5ad17a; border-radius: 0 8px 8px 0; }
+.gap-seg.on::before { content: ""; position: absolute; left: 50%; top: -11px; transform: translateX(-50%); border-left: 7px solid transparent; border-right: 7px solid transparent; border-top: 9px solid var(--text); }
+.gap-note { font-size: 11px; margin-top: 18px; }
+.gc-wrap .gap-note { margin-top: 6px; }
+.gc-switch { display: flex; align-items: center; gap: 5px; margin-bottom: 8px; }
+.gc-switch small { font-size: 11px; font-weight: 700; color: var(--muted); margin-right: 2px; }
+.gc-switch .chip { padding: 2px 10px; font-size: 12px; }
+.gc-switch .chip[aria-pressed="true"] { background: var(--accent); }
+.gc { position: relative; height: 96px; }
+.gc.small { height: 26px; margin-top: 6px; }
+.gc-bars { display: flex; align-items: flex-end; gap: 4px; height: 100%; position: relative; z-index: 1; }
+.gc-col { flex: 1; min-width: 0; height: 100%; display: flex; flex-direction: column; align-items: center; justify-content: flex-end; }
+.gc-n { font-size: 10px; font-weight: 700; margin-bottom: 1px; }
+.gc-bar { width: 100%; border: 2px solid var(--text); border-radius: 5px 5px 2px 2px; box-sizing: border-box; }
+.gc-bar.hit { background: #5ad17a; }
+.gc-bar.miss { background: #f28b82; }
+.gc-line { position: absolute; left: 0; right: 0; z-index: 2; pointer-events: none; }
+.gc-line.need { border-top: 3px dashed var(--text); }
+.gc-line.avg { border-top: 3px solid var(--accent); }
+.gc.small .gc-bars { gap: 3px; }
+
+/* Sub-switch under the five main tabs (Picks: Today / Results / Records; Beta: Unders / D3 test). */
+.subs { display: flex; gap: 4px; background: #fff; border: 3px solid var(--text); border-radius: 999px; padding: 4px; margin: 10px 0; font-size: 14px; font-weight: 700; }
+.subs a { flex: 1; text-align: center; padding: 6px 0; border-radius: 999px; color: var(--text); text-decoration: none; }
+.subs a.on { background: var(--good); color: #fff; }
+.beta-badge { display: inline-block; margin-left: 6px; padding: 1px 8px; border-radius: 999px; background: var(--grape); color: #fff; font-size: 11px; font-weight: 700; vertical-align: middle; }

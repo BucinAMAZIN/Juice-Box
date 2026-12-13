@@ -2,7 +2,8 @@
  * Who started and how many minutes everyone played, for every finished NBA game, one file per day.
  * Missing days are filled in a few games at a time, so it catches up on its own.
  */
-import { existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
+import { existsSync, mkdirSync, readdirSync, readFileSync, writeFileSync } from "node:fs";
+import { buildRecent, type LogFiles } from "../src/engine/gamelog";
 import { loadNbaBox } from "../src/data/espn";
 
 const DATA = "public/data";
@@ -31,3 +32,8 @@ console.log(`NBA game logs: ${changed.size} day(s) updated, ${missing.length} ga
 if (dry) process.exit(0);
 mkdirSync(`${DATA}/nba-logs`, { recursive: true });
 for (const date of changed) writeFileSync(`${DATA}/nba-logs/${date}.json`, JSON.stringify(logs.get(date)) + "\n");
+
+// Every player's last 20 games in one small file, for the chart on a pick's detail panel.
+const all: LogFiles = {};
+for (const f of readdirSync(`${DATA}/nba-logs`).filter((n) => /^\d{4}-\d\d-\d\d\.json$/.test(n))) all[f.slice(0, 10)] = read(`${DATA}/nba-logs/${f}`, { games: {} }) as LogFiles[string];
+writeFileSync(`${DATA}/recent-games.json`, JSON.stringify(buildRecent(all, new Date().toISOString())) + "\n");

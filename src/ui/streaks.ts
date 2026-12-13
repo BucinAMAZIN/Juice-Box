@@ -88,6 +88,9 @@ import { seasonAvgOf, setSeasonAvgs } from "./seasonavg";
 import { hitRateLine, loadMatchupData, matchupLine } from "./matchup";
 import { applyInjury, watchInjuries } from "./injuries";
 import { applyCached, watchProps } from "./live";
+import { detailPanel, miniBars } from "./detail";
+import { gapStats, type GapRow } from "../engine/gap";
+import { setGaps } from "./recent";
 
 function row(p: HandedPick, state: StreakState, refresh: () => void): HTMLElement {
   const started = Date.parse(p.gameStart) <= Date.now();
@@ -119,6 +122,8 @@ function row(p: HandedPick, state: StreakState, refresh: () => void): HTMLElemen
     ),
     h("div", { class: "s-live", hidden: "" }),
   );
+  const more = detailPanel(p);
+  if (more) article.append(h("div", { class: "s-detail" }, miniBars(p), more.toggle, more.panel));
   applyCached(article, p);
   applyInjury(article, p);
   return article;
@@ -243,7 +248,11 @@ export async function renderStreaks(view: HTMLElement, _ledger?: unknown, source
   }
   const body = h("div", {});
   const loadBlow = async () => ({ tracked: await blow.load("tracked").catch(() => null), history: await blow.load("history").catch(() => null) });
-  const loadModels = async () => fit(gradedRows(await loadHistory(source).catch(() => [])));
+  const loadModels = async () => {
+    const rows = gradedRows(await loadHistory(source).catch(() => []));
+    setGaps(gapStats(rows.flatMap((r): GapRow[] => (r.pick.seasonAvg == null || r.pick.price == null ? [] : [{ sport: r.pick.sport, line: r.pick.line, seasonAvg: r.pick.seasonAvg, price: r.pick.price, won: r.won }]))));
+    return fit(rows);
+  };
   try { const r = await fetch(`${import.meta.env.BASE_URL}data/nba-minutes.json`); if (r.ok) { const j = (await r.json()) as { minutes: Record<string, number>; nhl?: Record<string, number> }; setMinutes(new Map(Object.entries(j.minutes)), new Map(Object.entries(j.nhl ?? {}))); } } catch { /* the filter then treats every NBA player as unknown */ }
   try { const r = await fetch(`${import.meta.env.BASE_URL}data/season-avgs.json`); if (r.ok) setSeasonAvgs((await r.json()) as Parameters<typeof setSeasonAvgs>[0]); } catch { /* rows just omit the season average */ }
   await loadMatchupData();
