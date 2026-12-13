@@ -494,3 +494,23 @@ body { padding-bottom: calc(72px + env(safe-area-inset-bottom)); }
 .tk-code { display: flex; gap: 8px; }
 .tk-code input { flex: 1; min-width: 0; padding: 8px; border: 2px solid var(--text); border-radius: 10px; font: inherit; }
 .tk-codetext { display: block; padding: 8px; border: 2px dashed var(--text); border-radius: 10px; background: #fff; word-break: break-all; font-size: 15px; font-weight: 700; user-select: all; }
+
+/* Add-a-ticket form: room between fields, nothing wider than its card. */
+.tk-add { gap: 12px; padding: 16px; }
+.tk-add h3 { margin: 0; }
+.tk-add > label, .tk-form label { display: flex; flex-direction: column; gap: 4px; font-weight: 700; }
+.tk-form { display: flex; flex-direction: column; gap: 12px; }
+.tk-form > p { margin: 0; }
+.tk-add input[type="date"] { display: block; width: 100%; max-width: 100%; min-width: 0; box-sizing: border-box; -webkit-appearance: none; appearance: none; text-align: left; min-height: 44px; }
+.tk-add input[type="file"] { width: 100%; }
+.tk-row { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.tk-row label:last-child { grid-column: 1 / -1; }
+.tk-row input[type="number"] { width: 100%; box-sizing: border-box; min-height: 44px; }
+.tk-edit { gap: 8px; padding: 12px 0; }
+.tk-edit input, .tk-edit select { min-height: 44px; }
+.tk-legrow { gap: 8px; }
+.tk-add .chip { align-self: flex-start; }
+.tk-add .muted, .tk-add p { margin: 0; }
+.tk-add [aria-live]:empty { display: none; }
+.tk-pastebox { min-height: 44px; border: 2px dashed var(--text); border-radius: 10px; padding: 10px; background: #fff; color: var(--muted); font-weight: 700; box-sizing: border-box; -webkit-user-select: text; user-select: text; }
+.tk-pastebox:empty::before { content: attr(data-hint); }

@@ -119,7 +119,7 @@ export async function renderMyPlays(view: HTMLElement): Promise<void> {
   function addPanel(): HTMLElement {
     const panel = h("section", { class: "card tk-add" });
     const status = h("p", { class: "muted", "aria-live": "polite" });
-    const form = h("div", {});
+    const form = h("div", { class: "tk-form" });
     let draft: Draft = { legs: [] };
     /** Read a slip picture (from the file picker or the clipboard) and fill in the form. */
     const readSlip = async (f: Blob): Promise<void> => {
@@ -147,11 +147,20 @@ export async function renderMyPlays(view: HTMLElement): Promise<void> {
           const type = item.types.find((t) => t.startsWith("image/"));
           if (type) { await readSlip(await item.getType(type)); return; }
         }
-        status.textContent = "There is no picture on the clipboard. In Hard Rock, tap Share, then Copy, then try again.";
+        const held = (await navigator.clipboard.read()).flatMap((i) => i.types).join(", ") || "nothing";
+        status.textContent = `The clipboard has no picture (it holds: ${held}). In Hard Rock tap Share, then Copy. If that keeps happening, use the box below: touch and hold it, then choose Paste.`;
       } catch {
         status.textContent = "I could not read the clipboard. Tap Paste and allow it when your phone asks, or use the picture picker above.";
       }
     } }, "Paste slip from clipboard");
+    /** Fallback: touch and hold in this box and choose Paste; a pasted picture is read the same way. */
+    const pasteBox = h("div", { class: "tk-pastebox", contenteditable: "true", role: "textbox", "aria-label": "Touch and hold here, then choose Paste", "data-hint": "Or touch and hold here, then choose Paste" });
+    pasteBox.addEventListener("paste", (e) => {
+      const img = [...(e.clipboardData?.files ?? [])].find((f) => f.type.startsWith("image/"));
+      e.preventDefault();
+      if (img) void readSlip(img); else status.textContent = "That paste had no picture. In Hard Rock tap Share, then Copy, then paste here.";
+    });
+    pasteBox.addEventListener("beforeinput", (e) => { if ((e as InputEvent).inputType !== "insertFromPaste") e.preventDefault(); });
     const saveNote = h("p", { class: "tk-note", role: "alert" });
     const complain = (msg: string): void => { saveNote.textContent = msg; saveNote.scrollIntoView?.({ block: "center" }); };
     function drawForm(): void {
@@ -198,7 +207,7 @@ export async function renderMyPlays(view: HTMLElement): Promise<void> {
         } }, "Save ticket"));
     }
     drawForm();
-    panel.append(h("h3", {}, "Add a ticket"), h("label", {}, "Picture of your Hard Rock slip ", file), h("div", {}, paste), h("p", { class: "muted" }, "In Hard Rock tap Share, then Copy, then Paste slip here. The picture is read on your phone and is never uploaded. Or skip it and type the legs below."), status, form);
+    panel.append(h("h3", {}, "Add a ticket"), h("label", {}, "Picture of your Hard Rock slip ", file), h("div", {}, paste), pasteBox, h("p", { class: "muted" }, "In Hard Rock tap Share, then Copy, then Paste slip here. The picture is read on your phone and is never uploaded. Or skip it and type the legs below."), status, form);
     return panel;
   }
   await draw();
