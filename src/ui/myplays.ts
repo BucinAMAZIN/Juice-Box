@@ -44,7 +44,7 @@ export async function renderMyPlays(view: HTMLElement): Promise<void> {
   /** A slip picked with the big Add button, waiting for the add panel to read it. */
   let pending: Blob | null = null;
   const body = h("div", { class: "tk-body" });
-  const quickPick = h("input", { type: "file", accept: "image/*", hidden: "", onchange: () => { const f = quickPick.files?.[0]; quickPick.value = ""; if (f) { pending = f; adding = true; void draw(); } } });
+  const quickPick = h("input", { type: "file", accept: "image/*", hidden: true, onchange: () => { const f = quickPick.files?.[0]; quickPick.value = ""; if (f) { pending = f; adding = true; void draw(); } } });
   view.append(h("h2", {}, "My plays"),
     h("p", { class: "muted" }, "The tickets you actually bet, kept on this phone and apart from everything else the app tracks. Add one from a picture of your Hard Rock slip. The picture is read on your phone and never uploaded."),
     h("button", { type: "button", class: "chip on tk-quick", onclick: () => quickPick.click() }, "Add a slip from Photos"),
@@ -85,7 +85,7 @@ export async function renderMyPlays(view: HTMLElement): Promise<void> {
         const r = res(l);
         const open = r == null;
         if (ref && open && settled.state === "pending") livePicks.push({ ...ref, player: l.player, market: l.market, line: l.line, side: l.side, kind: "streak", createdAt: "", modelProb: 0, limitOdds: 0, mean: 0 } as unknown as HandedPick);
-        const live = h("div", { class: "s-live", hidden: "" });
+        const live = h("div", { class: "s-live", hidden: true });
         const el = h("div", { class: "tk-leg", "data-pick-id": ref?.id ?? "" },
           h("div", { class: "tk-top" }, h("span", {}, `${l.player} ${legLabel(l)}${SPORT_OF(l) ? ` · ${SPORT_OF(l)}` : ""}${l.price != null ? ` · ${odds(l.price)}` : ""}`),
             h("span", { class: `badge ${r === "win" ? "win" : r === "loss" ? "loss" : "open"}` }, r === "win" ? "Hit" : r === "loss" ? "Missed" : r === "push" ? "Push" : "Open")),
@@ -108,7 +108,7 @@ export async function renderMyPlays(view: HTMLElement): Promise<void> {
         const a = h("a", { href: URL.createObjectURL(new Blob([JSON.stringify({ tickets }, null, 1)], { type: "application/json" })), download: `juice-box-tickets-${easternDate(new Date().toISOString())}.json` });
         a.click();
       } }, "Export backup"),
-      h("label", { class: "chip" }, "Import backup", h("input", { type: "file", accept: "application/json,.json", hidden: "", onchange: async (e: Event) => {
+      h("label", { class: "chip" }, "Import backup", h("input", { type: "file", accept: "application/json,.json", hidden: true, onchange: async (e: Event) => {
         const f = (e.target as HTMLInputElement).files?.[0];
         const got = f ? parseBackup(await f.text()) : null;
         if (!got) { alert("That file is not a Juice Box ticket backup."); return; }

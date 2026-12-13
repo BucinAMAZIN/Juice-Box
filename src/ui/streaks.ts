@@ -132,7 +132,7 @@ function row(p: HandedPick, state: StreakState, refresh: () => void): HTMLElemen
     h("div", { class: "s-grades", title: mode === "linemate" ? "Linemate's grade: what its own numbers say at face value." : "Our grade: learned from our graded win-loss results." }, mode === "linemate" ? h("span", {}, `${letter(lm)} ${Math.round(lm * 100)}%`) : h("span", {}, ours != null ? `${letter(ours)} ${Math.round(ours * 100)}%` : "No data yet")),
     badge(p),
     ),
-    h("div", { class: "s-live", hidden: "" }),
+    h("div", { class: "s-live", hidden: true }),
   );
   const more = detailPanel(p);
   if (more) article.append(h("div", { class: "s-detail" }, more.panel));

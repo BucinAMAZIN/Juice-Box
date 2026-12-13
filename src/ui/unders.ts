@@ -57,7 +57,7 @@ function row(p: UnderPick, grade: GradedPick | undefined, now: Date): HTMLElemen
       grade ? h("div", { class: "signals" }, `${grade.outcome === "win" ? "Hit" : grade.outcome === "loss" ? "Missed" : "Push"}: ${grade.actual}`) : null),
     h("div", { class: "s-side" }, h("span", { class: "s-odds" }, odds(p.price)),
       open && p.url ? h("a", { class: "hr-leg", href: p.url, target: "_blank", rel: "noopener" }, "Hard Rock") : null),
-    h("div", { class: "s-live", hidden: "" }),
+    h("div", { class: "s-live", hidden: true }),
   );
   const dp = { sport: p.sport ?? "nhl", market: p.market, player: p.player, line: p.line, side: "under" } as Parameters<typeof detailPanel>[0];
   const more = detailPanel(dp);

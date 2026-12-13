@@ -38,7 +38,7 @@ function leg(p: HandedPick, grade: GradedPick | undefined, now: Date): HTMLEleme
       grade ? h("div", { class: "signals" }, `${grade.outcome === "win" ? "Hit" : grade.outcome === "loss" ? "Missed" : "Push"}: ${grade.actual}`) : null),
     h("div", { class: "s-side" }, h("span", { class: "s-odds" }, odds(p.price ?? 0)),
       open && url ? h("a", { class: "hr-leg", href: url, target: "_blank", rel: "noopener" }, "Hard Rock") : null),
-    h("div", { class: "s-live", hidden: "" }),
+    h("div", { class: "s-live", hidden: true }),
   );
   const more = detailPanel(p);
   if (more) row.append(h("div", { class: "s-detail" }, more.panel));

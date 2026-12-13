@@ -108,10 +108,10 @@ function drawLane(slot: HTMLElement, lane: LaneLive | null): void {
 /** `listed` is the game as the book lists it, for the title; the calls and live bars use `g`, which Buy 3 moves to the bought lines. */
 function gameCard(g: LineGame, lean: Lean, league?: string, extra = "", live?: { league: string; targets: ScoreTarget[]; ml: boolean }, listed: LineGame = g, bets: { spread?: HTMLElement | null; total?: HTMLElement | null } = {}): HTMLElement {
   const fav = `${listed.fav} ${listed.ml != null ? `-${listed.ml}` : listed.spread > 0 ? `-${listed.spread}` : "pick'em"}`;
-  const liveBox = h("div", { class: "s-live", hidden: "" });
-  const spreadSlot = h("div", { class: "lane-live", hidden: "" });
-  const totalSlot = h("div", { class: "lane-live", hidden: "" });
-  const puckSlot = h("div", { class: "lane-live", hidden: "" });
+  const liveBox = h("div", { class: "s-live", hidden: true });
+  const spreadSlot = h("div", { class: "lane-live", hidden: true });
+  const totalSlot = h("div", { class: "lane-live", hidden: true });
+  const puckSlot = h("div", { class: "lane-live", hidden: true });
   const card = h(
     "article",
     { class: "gamecard" },
@@ -255,7 +255,7 @@ export function renderTeamTrends(box: HTMLElement, trends: Array<TeamTrend & { o
     for (const { t, p } of shown.slice(0, 60)) {
       const hr = t.book === "Hard Rock" && t.sid;
       const price = t.price == null ? null : hr ? h("a", { class: "hr s-odds", href: hardRockUrl([t.sid!]), target: "_blank", rel: "noopener" }, odds(t.price)) : h("span", { class: "s-odds off", title: "Hard Rock may still offer this line: check the Hard Rock app." }, odds(t.price), h("small", {}, `${t.book ?? "other"} · check HR`));
-      const liveBox = h("div", { class: "s-live", hidden: "" });
+      const liveBox = h("div", { class: "s-live", hidden: true });
       const row = h("article", { class: "streak heat", style: `--heat:${heatHue(p)}` }, h("div", { class: "s-main" }, h("strong", {}, trendName(t)), h("div", { class: "muted" }, `${MARKET_TEXT[t.market]} · ${t.sport.toUpperCase()} · ${t.team} vs ${t.opponent} · ${when(t.start)}`), h("div", { class: "signals" }, `${t.hits} of last ${t.games}${t.h2h ? ` · vs ${t.opponent} ${t.h2h.hits}/${t.h2h.games}` : ""}${t.split ? ` · ${t.home ? "home" : "away"} ${t.split.hits}/${t.split.games}` : ""}`), liveBox), price, h("div", { class: "s-grades" }, h("span", {}, `${letter(p)} ${Math.round(p * 100)}%`)));
       list.append(row);
       targets.push({
@@ -375,7 +375,7 @@ export function renderBuy3(box: HTMLElement, all: LineGame[], tracked: LineGame[
   const list = h("div", {});
   const targets: ScoreTarget[] = [];
   const chosen = new Map<string, string>();
-  const bar = h("div", { class: "slipbar", hidden: "" });
+  const bar = h("div", { class: "slipbar", hidden: true });
   const refresh = () => {
     clear(bar);
     bar.hidden = chosen.size === 0;
