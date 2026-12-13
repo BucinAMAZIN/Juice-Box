@@ -1,5 +1,6 @@
 import "./styles.css";
 import { Ledger } from "./data/ledger";
+import { startSync } from "./data/sync";
 import { daily3TestSource, renderDaily3 } from "./ui/daily3";
 import { h } from "./ui/dom";
 import { renderLines } from "./ui/lines";
@@ -52,3 +53,5 @@ function draw(): void {
 root.append(h("header", { class: "bar" }, h("h1", {}, "Juice Box"), h("span", { class: "tag" }, "streaks, priced at Hard Rock"), h("span", { class: "ver", title: "Site version" }, __APP_VERSION__)), view, nav);
 window.addEventListener("hashchange", draw);
 draw();
+// Cloud sync, when a sync code is set (My plays). Redraw when another device changed something.
+startSync(() => draw());

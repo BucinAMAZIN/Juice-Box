@@ -203,7 +203,7 @@ export function loadTickets(store: Pick<Storage, "getItem"> = localStorage): Tic
   }
 }
 export function saveTickets(list: Ticket[], store: Pick<Storage, "setItem"> = localStorage): void {
-  try { store.setItem(KEY, JSON.stringify(list)); } catch { /* storage full or blocked */ }
+  try { store.setItem(KEY, JSON.stringify(list)); if (typeof window !== "undefined") window.dispatchEvent(new Event("jb-changed")); } catch { /* storage full or blocked */ }
 }
 /** A backup file's text back into tickets, or null when it is not one. */
 export function parseBackup(text: string): Ticket[] | null {

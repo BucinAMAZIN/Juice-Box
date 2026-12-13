@@ -90,6 +90,7 @@ export function loadFilters(): Filters {
 export function saveFilters(f: Filters): void {
   try {
     localStorage.setItem("jb-filters", JSON.stringify({ ...f, off: [...f.off] }));
+    window.dispatchEvent(new Event("jb-changed"));
   } catch {
     /* ignore */
   }

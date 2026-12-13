@@ -66,7 +66,7 @@ export async function renderDaily3(view: HTMLElement, _ledger?: unknown, source:
   }
   const count = (s: Daily3Result["state"]) => settled.filter((x) => x.result.state === s).length;
   const units = settled.reduce((sum, x) => sum + x.result.units, 0);
-  const pick = h("select", { "aria-label": "Sport", class: "d3-sport", onchange: () => { try { localStorage.setItem(KEY, pick.value); } catch { /* the choice just is not remembered */ } void renderDaily3(view, _ledger, source, now, pick.value as Daily3Sport, undefined, kind); } },
+  const pick = h("select", { "aria-label": "Sport", class: "d3-sport", onchange: () => { try { localStorage.setItem(KEY, pick.value); window.dispatchEvent(new Event("jb-changed")); } catch { /* the choice just is not remembered */ } void renderDaily3(view, _ledger, source, now, pick.value as Daily3Sport, undefined, kind); } },
     ...DAILY3_SPORTS.map(([id, text]) => h("option", { value: id, selected: id === sport }, text)));
   const shown = date && days.some((d) => d.date === date) ? date : days[0]?.date;
   const dates = h("select", { "aria-label": "Pick a day", class: "d3-sport d3-date", onchange: () => void renderDaily3(view, _ledger, source, now, sport, dates.value, kind) },

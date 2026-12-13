@@ -6,6 +6,7 @@ import { clear, h } from "./dom";
 import { applyCached, watchProps } from "./live";
 import { getJson } from "./picks";
 import { odds } from "./streaks";
+import { syncPanel } from "./syncpanel";
 
 interface DayData { cands: Candidate[]; grades: Map<string, LegResult> }
 const dayCache = new Map<string, Promise<DayData>>();
@@ -111,7 +112,8 @@ export async function renderMyPlays(view: HTMLElement): Promise<void> {
         saveTickets(tickets);
         void draw();
       } })),
-      h("p", { class: "muted" }, "Tickets are saved in this browser only. Export a backup now and then: clearing Safari's website data erases them.")));
+      h("p", { class: "muted" }, "Without cloud sync, tickets are saved in this browser only. Export a backup now and then: clearing Safari's website data erases them.")),
+    syncPanel(() => { tickets = loadTickets(); void draw(); }));
   }
 
   function addPanel(): HTMLElement {

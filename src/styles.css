@@ -488,3 +488,9 @@ body { padding-bottom: calc(72px + env(safe-area-inset-bottom)); }
 /* The bottom tab bar stays above everything that scrolls under it, such as the charts. */
 .tabs { z-index: 50; }
 .gc { isolation: isolate; }
+
+/* Cloud sync box on My plays. */
+.tk-sync { display: grid; gap: 8px; }
+.tk-code { display: flex; gap: 8px; }
+.tk-code input { flex: 1; min-width: 0; padding: 8px; border: 2px solid var(--text); border-radius: 10px; font: inherit; }
+.tk-codetext { display: block; padding: 8px; border: 2px dashed var(--text); border-radius: 10px; background: #fff; word-break: break-all; font-size: 15px; font-weight: 700; user-select: all; }

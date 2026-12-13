@@ -107,7 +107,7 @@ function chartBlock(p: DetailPick): HTMLElement | null {
     note.textContent = vals.length < win ? `Only ${series.length} games on file, so ${vals.length} bars. Dashed = line, orange = season average.` : "Oldest to newest. Dashed = line, orange = season average.";
     for (const b of switchEl.querySelectorAll("button")) b.setAttribute("aria-pressed", String(Number((b as HTMLElement).dataset.n) === win));
   };
-  for (const n of WINDOWS) switchEl.append(h("button", { type: "button", class: "chip", "data-n": String(n), onclick: () => { win = n; try { localStorage.setItem(KEY, String(n)); } catch { /* the choice is just not remembered */ } draw(); } }, String(n)));
+  for (const n of WINDOWS) switchEl.append(h("button", { type: "button", class: "chip", "data-n": String(n), onclick: () => { win = n; try { localStorage.setItem(KEY, String(n)); window.dispatchEvent(new Event("jb-changed")); } catch { /* the choice is just not remembered */ } draw(); } }, String(n)));
   draw();
   return h("div", { class: "gc-wrap" }, switchEl, holder, note, strip);
 }
