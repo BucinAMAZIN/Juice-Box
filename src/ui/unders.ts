@@ -22,6 +22,7 @@ export const undersSource: UndersSource = {
 const STAT: Record<UnderPick["market"], string> = {
   sog: "shots on goal", points: "points", assists: "assists", rebounds: "rebounds", threes: "threes",
   pr: "points + rebounds", pa: "points + assists", ra: "rebounds + assists", pra: "points + rebounds + assists",
+  passYds: "passing yards", rushYds: "rushing yards", recYds: "receiving yards", receptions: "catches", rushRecYds: "rushing + receiving yards",
 };
 
 export interface UnderRecord { won: number; lost: number; push: number; units: number }
@@ -79,7 +80,7 @@ export async function renderUnders(view: HTMLElement, _ledger?: unknown, source:
     for (const pick of day?.picks ?? []) all.push({ pick, grade: byId.get(pick.id), date: d });
   }
   view.append(h("h2", {}, "Unders"),
-    h("p", { class: "muted" }, "A separate test list, not part of the Daily 3, priced at Hard Rock. NHL: unders on 3+ shots on goal, 2+ points and 2+ assists, with lines above the player's season average listed first. NBA: unders only on lines above the player's season average. Expect to lose often."));
+    h("p", { class: "muted" }, "A separate test list, not part of the Daily 3, priced at Hard Rock. NHL: unders on 3+ shots on goal, 2+ points and 2+ assists, with lines above the player's season average listed first. NBA and NFL: unders only on lines above the player's season average (NFL yards and catches). Expect to lose often."));
   if (all.length === 0) {
     view.append(h("p", { class: "empty" }, "No unders listed yet."));
     return;
@@ -88,14 +89,15 @@ export async function renderUnders(view: HTMLElement, _ledger?: unknown, source:
   view.append(h("p", { class: "d3-record" }, recordText("All", underRecord(all)), h("br", {}),
     recordText("NHL", underRecord(all.filter((x) => sportOf(x) === "nhl"))), h("br", {}),
     recordText("NHL above season average", underRecord(all.filter((x) => sportOf(x) === "nhl" && x.pick.aboveAvg))), h("br", {}),
-    recordText("NBA", underRecord(all.filter((x) => sportOf(x) === "nba")))));
+    recordText("NBA", underRecord(all.filter((x) => sportOf(x) === "nba"))), h("br", {}),
+    recordText("NFL", underRecord(all.filter((x) => sportOf(x) === "nfl")))));
   const shown = date && dates.includes(date) ? date : dates[0]!;
   const again = (): void => void renderUnders(view, _ledger, source, now, pickDay.value, pickSport.value);
   const pickDay = h("select", { "aria-label": "Pick a day", class: "d3-sport d3-date", onchange: again },
     ...dates.map((d) => h("option", { value: d, selected: d === shown }, d)));
   const pickSport = h("select", { "aria-label": "Pick a sport", class: "d3-sport", onchange: again },
-    ...[["all", "All sports"], ["nhl", "NHL"], ["nba", "NBA"]].map(([v, l]) => h("option", { value: v!, selected: v === sport }, l!)));
-  const SPORT_ORDER: Record<string, number> = { nhl: 0, nba: 1 };
+    ...[["all", "All sports"], ["nhl", "NHL"], ["nba", "NBA"], ["nfl", "NFL"]].map(([v, l]) => h("option", { value: v!, selected: v === sport }, l!)));
+  const SPORT_ORDER: Record<string, number> = { nhl: 0, nba: 1, nfl: 2 };
   const day = all.filter((x) => x.date === shown && (sport === "all" || sportOf(x) === sport))
     .sort((a, b) => (SPORT_ORDER[sportOf(a)] ?? 9) - (SPORT_ORDER[sportOf(b)] ?? 9)
       || Number(!!b.pick.aboveAvg) - Number(!!a.pick.aboveAvg)

@@ -1,7 +1,7 @@
-// Unders: today's NHL unders on the higher lines and NBA unders on lines above the season average, priced at Hard Rock. Separate from the Daily 3.
+// Unders: today's NHL unders on the higher lines, plus NBA and NFL unders on lines above the season average, priced at Hard Rock. Separate from the Daily 3.
 import { existsSync, mkdirSync, readFileSync, readdirSync, writeFileSync } from "node:fs";
 import { easternDate } from "../src/data/autograde";
-import { loadNbaScoreboard } from "../src/data/espn";
+import { loadNbaScoreboard, loadNflWeek } from "../src/data/espn";
 import { loadRowOffers } from "../src/data/linemate";
 import { loadSchedule } from "../src/data/nhl";
 import { UNDER_MARKETS, appendUnders, buildUnders, type UnderDay, type UnderPick, type UnderSport } from "../src/engine/unders";
@@ -14,9 +14,9 @@ const date = easternDate(now.toISOString());
 
 const avgFile = `${DATA}/season-avgs.json`;
 const allAvgs = existsSync(avgFile) ? (JSON.parse(readFileSync(avgFile, "utf8")) as Partial<Record<UnderSport, Record<string, Partial<Record<string, number>>>>>) : {};
-const slates: Record<UnderSport, () => Promise<GameRef[]>> = { nhl: () => loadSchedule(date), nba: () => loadNbaScoreboard(date) };
+const slates: Record<UnderSport, () => Promise<GameRef[]>> = { nhl: () => loadSchedule(date), nba: () => loadNbaScoreboard(date), nfl: async () => (await loadNflWeek()).games };
 const picks: UnderPick[] = [];
-for (const sport of ["nhl", "nba"] as const) {
+for (const sport of ["nhl", "nba", "nfl"] as const) {
   try {
     const [offers, games] = await Promise.all([loadRowOffers(sport, Object.keys(UNDER_MARKETS[sport])), slates[sport]()]);
     const { picks: p, log } = buildUnders(offers, games, new Map(Object.entries(allAvgs[sport] ?? {})), now, date, sport);

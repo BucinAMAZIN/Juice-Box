@@ -124,3 +124,21 @@ describe("NBA unders", () => {
     expect(buildUnders([low], nbaGames, nbaAvgs, now, date, "nba").picks).toEqual([]);
   });
 });
+
+describe("NFL unders", () => {
+  const nflGames = [{ id: 9, startUtc: "2026-12-13T21:25:00Z", away: "NYG", home: "SEA", state: "FUT" }];
+  const nflRow = (price: Record<string, number>) => ({ ...raw(["Test", "Back"], "RUSHING_YARDS", price), gameId: "x", team: { code: "SEA", name: "Seahawks" }, opposingTeam: { code: "NYG" }, signals: [] });
+  const nflAvgs = new Map([["test back", { rushYds: 60.6, recYds: 20 }]]);
+  const day = "2026-12-13";
+  const at = new Date("2026-12-13T14:00:00Z");
+  it("lists the lowest under above the season average", () => {
+    const o = parseOffer(nflRow({ "50.5": 120, "64.5": -130, "70.5": -200 }), "nfl")!;
+    const { picks } = buildUnders([o], nflGames, nflAvgs, at, day, "nfl");
+    expect(picks).toHaveLength(1);
+    expect(picks[0]).toMatchObject({ sport: "nfl", market: "rushYds", line: 64.5, price: -130, aboveAvg: true });
+  });
+  it("skips a player with no season average", () => {
+    const o = parseOffer(nflRow({ "64.5": -130 }), "nfl")!;
+    expect(buildUnders([o], nflGames, new Map(), at, day, "nfl").picks).toEqual([]);
+  });
+});

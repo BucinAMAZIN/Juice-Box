@@ -17,14 +17,16 @@ import { lookupByName } from "../data/names";
 import { impliedProb } from "../core/odds";
 import { STREAK_MARKETS_LM, type GameRef } from "./streaks";
 
-export type UnderSport = "nhl" | "nba";
+export type UnderSport = "nhl" | "nba" | "nfl";
 export type NhlUnderMarket = "sog" | "points" | "assists";
 export type NbaUnderMarket = "points" | "rebounds" | "assists" | "threes" | "pr" | "pa" | "ra" | "pra";
-export type UnderMarket = NhlUnderMarket | NbaUnderMarket;
+export type NflUnderMarket = "passYds" | "rushYds" | "recYds" | "receptions" | "rushRecYds";
+export type UnderMarket = NhlUnderMarket | NbaUnderMarket | NflUnderMarket;
 /** Linemate market names per sport, mapped to ours. */
 export const UNDER_MARKETS: Record<UnderSport, Record<string, UnderMarket>> = {
   nhl: { SHOTS_ON_GOAL: "sog", POINTS: "points", ASSISTS: "assists" },
   nba: STREAK_MARKETS_LM.nba as Record<string, NbaUnderMarket>,
+  nfl: STREAK_MARKETS_LM.nfl as Record<string, NflUnderMarket>,
 };
 export const UNDER_MARKETS_LM = UNDER_MARKETS.nhl;
 /** NHL: lowest line an under is listed at, per market: 2.5 is "under 3 shots", 1.5 is "under 2 points or assists". */
@@ -37,6 +39,10 @@ const NBA_PARTS: Record<NbaUnderMarket, Array<"points" | "rebounds" | "assists" 
 export function seasonAvgFor(sport: UnderSport, market: UnderMarket, rec: Partial<Record<string, number>> | undefined): number | undefined {
   if (!rec) return undefined;
   if (sport === "nhl") return rec[market] ?? undefined;
+  if (sport === "nfl") {
+    if (market === "rushRecYds") return rec.rushYds != null && rec.recYds != null ? rec.rushYds + rec.recYds : undefined;
+    return rec[market] ?? undefined;
+  }
   const parts = NBA_PARTS[market as NbaUnderMarket].map((m) => rec[m]);
   return parts.some((v) => v == null) ? undefined : parts.reduce<number>((a, v) => a + v!, 0);
 }
@@ -102,7 +108,7 @@ export const underOrder = (a: UnderPick, b: UnderPick): number =>
 /**
  * One under per player and market, for a game today that has not started, priced inside the window.
  * NHL: the lowest Hard Rock under line at or above that market's minimum.
- * NBA: the lowest Hard Rock under line above the player's season average; no average, no pick.
+ * NBA and NFL: the lowest Hard Rock under line above the player's season average; no average, no pick.
  */
 export function buildUnders(
   offers: Offer[],
@@ -144,7 +150,7 @@ export function buildUnders(
   let noAvg = 0;
   for (const { first: o, market, under, streakAt, underAt } of groups.values()) {
     const avg = seasonAvgFor(sport, market, lookupByName(seasonAvgs, o.fullName));
-    if (sport === "nba" && avg == null) {
+    if (sport !== "nhl" && avg == null) {
       noAvg++;
       continue;
     }
@@ -199,7 +205,7 @@ export function buildUnders(
     });
   }
   out.sort(underOrder);
-  const log = [`${sport.toUpperCase()} unders: ${groups.size} player markets, ${sport === "nba" ? `${noAvg} without a season average, ${noLine} without a Hard Rock under above the season average` : `${noLine} without a Hard Rock under at the higher lines`}, ${noGame} without an open game, ${outOfRange} priced outside ${UNDER_PRICE_MIN} to +${UNDER_PRICE_MAX}, ${out.length} listed (${out.filter((p) => p.aboveAvg).length} above the season average, ${out.filter((p) => p.underStreak).length} on an under streak)`];
+  const log = [`${sport.toUpperCase()} unders: ${groups.size} player markets, ${sport !== "nhl" ? `${noAvg} without a season average, ${noLine} without a Hard Rock under above the season average` : `${noLine} without a Hard Rock under at the higher lines`}, ${noGame} without an open game, ${outOfRange} priced outside ${UNDER_PRICE_MIN} to +${UNDER_PRICE_MAX}, ${out.length} listed (${out.filter((p) => p.aboveAvg).length} above the season average, ${out.filter((p) => p.underStreak).length} on an under streak)`];
   return { picks: out, log };
 }
 
