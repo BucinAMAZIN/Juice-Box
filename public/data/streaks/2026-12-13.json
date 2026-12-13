@@ -31,7 +31,11 @@
       "avg": 15.83,
       "teamName": "Thunder",
       "note": "Over 11.5 in 18 straight games.",
-      "seasonAvg": 14.6
+      "seasonAvg": 14.6,
+      "h2h": {
+        "games": 3,
+        "hits": 1
+      }
     },
     {
       "id": "2026-12-13-s-nba-401910099-s-gilgeousalexander-pra-34.5",
@@ -131,7 +135,11 @@
       "avg": 42.5,
       "teamName": "Thunder",
       "note": "Over 35.5 in 14 straight games.",
-      "seasonAvg": 40.9
+      "seasonAvg": 40.9,
+      "h2h": {
+        "games": 3,
+        "hits": 1
+      }
     },
     {
       "id": "2026-12-13-s-nba-401910099-k-williams-pra-11.5",
@@ -2293,7 +2301,8 @@
       "h2h": {
         "games": 4,
         "hits": 0
-      }
+      },
+      "underPrice": -110
     },
     {
       "id": "2026-12-13-s-nba-401910099-s-barnes-points-24.5",
@@ -2391,7 +2400,8 @@
       "h2h": {
         "games": 4,
         "hits": 0
-      }
+      },
+      "underPrice": -110
     },
     {
       "id": "2026-12-13-s-nba-401910101-t-jones-pra-17.5",
@@ -2456,7 +2466,11 @@
       "avg": 48.86,
       "teamName": "Raptors",
       "note": "Over 36.5 in 7 straight games.",
-      "seasonAvg": 41.2
+      "seasonAvg": 41.2,
+      "h2h": {
+        "games": 4,
+        "hits": 0
+      }
     },
     {
       "id": "2026-12-13-s-nba-401910099-s-barnes-pr-30.5",
@@ -2486,7 +2500,11 @@
       "avg": 41.86,
       "teamName": "Raptors",
       "note": "Over 30.5 in 7 straight games.",
-      "seasonAvg": 35.6
+      "seasonAvg": 35.6,
+      "h2h": {
+        "games": 4,
+        "hits": 0
+      }
     },
     {
       "id": "2026-12-13-s-nba-401910099-s-barnes-points-23.5",
@@ -2513,7 +2531,15 @@
       "teamName": "Raptors",
       "note": "Over 23.5 in 7 straight games.",
       "seasonAvg": 29,
-      "watch": "hot"
+      "watch": "hot",
+      "h2h": {
+        "games": 4,
+        "hits": 0
+      },
+      "split": {
+        "games": 20,
+        "hits": 7
+      }
     },
     {
       "id": "2026-12-13-s-nba-401910099-s-barnes-pr-29.5",
@@ -2612,7 +2638,11 @@
       "avg": 48.86,
       "teamName": "Raptors",
       "note": "Over 35.5 in 7 straight games.",
-      "seasonAvg": 41.2
+      "seasonAvg": 41.2,
+      "h2h": {
+        "games": 4,
+        "hits": 0
+      }
     },
     {
       "id": "2026-12-13-s-nba-401910101-t-jones-pra-16.5",
@@ -2744,7 +2774,15 @@
       "teamName": "Raptors",
       "note": "Over 22.5 in 7 straight games.",
       "seasonAvg": 29,
-      "watch": "hot"
+      "watch": "hot",
+      "h2h": {
+        "games": 4,
+        "hits": 0
+      },
+      "split": {
+        "games": 20,
+        "hits": 7
+      }
     },
     {
       "id": "2026-12-13-s-nba-401910099-i-hartenstein-rebounds-8.5",
@@ -2916,7 +2954,11 @@
       "teamName": "Raptors",
       "note": "Over 21.5 in 7 straight games.",
       "seasonAvg": 29,
-      "watch": "hot"
+      "watch": "hot",
+      "h2h": {
+        "games": 4,
+        "hits": 0
+      }
     },
     {
       "id": "2026-12-13-s-nba-401910099-s-barnes-pr-28.5",
@@ -2946,7 +2988,11 @@
       "avg": 41.86,
       "teamName": "Raptors",
       "note": "Over 28.5 in 7 straight games.",
-      "seasonAvg": 35.6
+      "seasonAvg": 35.6,
+      "h2h": {
+        "games": 4,
+        "hits": 0
+      }
     },
     {
       "id": "2026-12-13-s-nba-401910101-t-jones-pra-15.5",
@@ -3074,7 +3120,11 @@
       "avg": 41.86,
       "teamName": "Raptors",
       "note": "Over 27.5 in 7 straight games.",
-      "seasonAvg": 35.6
+      "seasonAvg": 35.6,
+      "h2h": {
+        "games": 4,
+        "hits": 0
+      }
     },
     {
       "id": "2026-12-13-s-nba-401910101-m-smart-pra-7.5",
@@ -3615,7 +3665,8 @@
       "avg": 7.67,
       "teamName": "Clippers",
       "note": "Over 6.5 in 6 straight games.",
-      "seasonAvg": 6.7
+      "seasonAvg": 6.7,
+      "underPrice": 110
     },
     {
       "id": "2026-12-13-s-nba-401910099-i-hartenstein-ra-12.5",
@@ -3745,7 +3796,11 @@
       "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/8959191955684852100",
       "note": "Over 2.5 in 6 straight games.",
       "seasonAvg": 3,
-      "watch": "hot"
+      "watch": "hot",
+      "h2h": {
+        "games": 5,
+        "hits": 2
+      }
     },
     {
       "id": "2026-12-13-s-nba-401910099-a-mara-pr-15.5",
@@ -9518,7 +9573,11 @@
       "avg": 21.77,
       "teamName": "Celtics",
       "note": "Over 14.5 in 13 straight games.",
-      "seasonAvg": 19.7
+      "seasonAvg": 19.7,
+      "h2h": {
+        "games": 8,
+        "hits": 2
+      }
     },
     {
       "id": "2026-12-13-s-nba-401910098-j-randle-points-14.5",
@@ -10795,7 +10854,11 @@
       "avg": 48.86,
       "teamName": "Raptors",
       "note": "Over 32.5 in 7 straight games.",
-      "seasonAvg": 41.2
+      "seasonAvg": 41.2,
+      "h2h": {
+        "games": 4,
+        "hits": 0
+      }
     },
     {
       "id": "2026-12-13-s-nba-401910099-s-barnes-points-20.5",
@@ -10990,7 +11053,11 @@
       "avg": 41.86,
       "teamName": "Raptors",
       "note": "Over 26.5 in 7 straight games.",
-      "seasonAvg": 35.6
+      "seasonAvg": 35.6,
+      "h2h": {
+        "games": 4,
+        "hits": 0
+      }
     },
     {
       "id": "2026-12-13-s-nba-401910103-h-jones-rebounds-2.5",
@@ -11751,6 +11818,758 @@
       "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/867593072117154185",
       "note": "Over 1.5 in 7 straight games.",
       "watch": "nhl"
+    },
+    {
+      "id": "2026-12-13-s-nba-401910102-t-harris-rebounds-3.5",
+      "createdAt": "2026-12-13T09:17:11.202Z",
+      "gameStart": "2026-12-14T00:00Z",
+      "gameId": 401910102,
+      "sport": "nba",
+      "kind": "streak",
+      "player": "Tobias Harris",
+      "team": "SAS",
+      "opponent": "LAC",
+      "market": "rebounds",
+      "line": 3.5,
+      "side": "over",
+      "modelProb": 0.5348837209302326,
+      "limitOdds": -115,
+      "mean": 3.5,
+      "price": -115,
+      "book": "Hard Rock",
+      "streak": 18,
+      "home": true,
+      "alt": false,
+      "h2h": {
+        "games": 2,
+        "hits": 1
+      },
+      "split": {
+        "games": 9,
+        "hits": 9
+      },
+      "avg": 6.67,
+      "teamName": "Spurs",
+      "underPrice": -115,
+      "sid": "2352687905742389680",
+      "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/2352687905742389680",
+      "note": "Over 3.5 in 18 straight games."
+    },
+    {
+      "id": "2026-12-13-s-nba-401910102-t-harris-rebounds-2.5",
+      "createdAt": "2026-12-13T09:17:11.202Z",
+      "gameStart": "2026-12-14T00:00Z",
+      "gameId": 401910102,
+      "sport": "nba",
+      "kind": "streak",
+      "player": "Tobias Harris",
+      "team": "SAS",
+      "opponent": "LAC",
+      "market": "rebounds",
+      "line": 2.5,
+      "side": "over",
+      "modelProb": 0.7142857142857143,
+      "limitOdds": -250,
+      "mean": 2.5,
+      "price": -250,
+      "book": "Hard Rock",
+      "streak": 18,
+      "home": true,
+      "alt": true,
+      "h2h": {
+        "games": 2,
+        "hits": 1
+      },
+      "split": {
+        "games": 9,
+        "hits": 9
+      },
+      "avg": 6.67,
+      "teamName": "Spurs",
+      "sid": "979090019394388390",
+      "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/979090019394388390",
+      "note": "Over 2.5 in 18 straight games."
+    },
+    {
+      "id": "2026-12-13-s-nba-401910102-t-harris-pr-9.5",
+      "createdAt": "2026-12-13T09:17:11.202Z",
+      "gameStart": "2026-12-14T00:00Z",
+      "gameId": 401910102,
+      "sport": "nba",
+      "kind": "streak",
+      "player": "Tobias Harris",
+      "team": "SAS",
+      "opponent": "LAC",
+      "market": "pr",
+      "line": 9.5,
+      "side": "over",
+      "modelProb": 0.7474747474747475,
+      "limitOdds": -296,
+      "mean": 9.5,
+      "price": -296,
+      "book": "Fanduel",
+      "streak": 18,
+      "home": true,
+      "alt": true,
+      "h2h": {
+        "games": 2,
+        "hits": 1
+      },
+      "split": {
+        "games": 9,
+        "hits": 9
+      },
+      "avg": 24.11,
+      "teamName": "Spurs",
+      "note": "Over 9.5 in 18 straight games."
+    },
+    {
+      "id": "2026-12-13-s-nba-401910103-d-queen-points-6.5",
+      "createdAt": "2026-12-13T09:17:11.202Z",
+      "gameStart": "2026-12-14T02:00Z",
+      "gameId": 401910103,
+      "sport": "nba",
+      "kind": "streak",
+      "player": "Derik Queen",
+      "team": "NOP",
+      "opponent": "SAC",
+      "market": "points",
+      "line": 6.5,
+      "side": "over",
+      "modelProb": 0.8,
+      "limitOdds": -400,
+      "mean": 6.5,
+      "price": -400,
+      "book": "Neds",
+      "streak": 16,
+      "home": false,
+      "alt": true,
+      "h2h": {
+        "games": 5,
+        "hits": 5
+      },
+      "split": {
+        "games": 17,
+        "hits": 17
+      },
+      "avg": 11.81,
+      "teamName": "Pelicans",
+      "note": "Over 6.5 in 16 straight games.",
+      "seasonAvg": 12.1
+    },
+    {
+      "id": "2026-12-13-s-nba-401910102-t-harris-rebounds-4.5",
+      "createdAt": "2026-12-13T09:17:11.202Z",
+      "gameStart": "2026-12-14T00:00Z",
+      "gameId": 401910102,
+      "sport": "nba",
+      "kind": "streak",
+      "player": "Tobias Harris",
+      "team": "SAS",
+      "opponent": "LAC",
+      "market": "rebounds",
+      "line": 4.5,
+      "side": "over",
+      "modelProb": 0.37037037037037035,
+      "limitOdds": 170,
+      "mean": 4.5,
+      "price": 170,
+      "book": "Hard Rock",
+      "streak": 14,
+      "home": true,
+      "alt": true,
+      "h2h": {
+        "games": 2,
+        "hits": 1
+      },
+      "split": {
+        "games": 9,
+        "hits": 9
+      },
+      "avg": 7.21,
+      "teamName": "Spurs",
+      "sid": "9162130542326579629",
+      "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/9162130542326579629",
+      "note": "Over 4.5 in 14 straight games."
+    },
+    {
+      "id": "2026-12-13-s-nba-401910103-h-jones-pr-5.5",
+      "createdAt": "2026-12-13T09:17:11.202Z",
+      "gameStart": "2026-12-14T02:00Z",
+      "gameId": 401910103,
+      "sport": "nba",
+      "kind": "streak",
+      "player": "Herbert Jones",
+      "team": "NOP",
+      "opponent": "SAC",
+      "market": "pr",
+      "line": 5.5,
+      "side": "over",
+      "modelProb": 0.8,
+      "limitOdds": -400,
+      "mean": 5.5,
+      "price": -400,
+      "book": "Fanatics",
+      "streak": 11,
+      "home": false,
+      "alt": true,
+      "h2h": {
+        "games": 5,
+        "hits": 4
+      },
+      "split": {
+        "games": 6,
+        "hits": 6
+      },
+      "avg": 9.64,
+      "teamName": "Pelicans",
+      "note": "Over 5.5 in 11 straight games.",
+      "seasonAvg": 9.1
+    },
+    {
+      "id": "2026-12-13-s-nba-401910103-y-missi-rebounds-3.5",
+      "createdAt": "2026-12-13T09:17:11.202Z",
+      "gameStart": "2026-12-14T02:00Z",
+      "gameId": 401910103,
+      "sport": "nba",
+      "kind": "streak",
+      "player": "Yves Missi",
+      "team": "NOP",
+      "opponent": "SAC",
+      "market": "rebounds",
+      "line": 3.5,
+      "side": "over",
+      "modelProb": 0.8257839721254355,
+      "limitOdds": -474,
+      "mean": 3.5,
+      "price": -474,
+      "book": "Hard Rock",
+      "streak": 11,
+      "home": false,
+      "alt": true,
+      "h2h": {
+        "games": 7,
+        "hits": 5
+      },
+      "split": {
+        "games": 5,
+        "hits": 5
+      },
+      "avg": 8.45,
+      "teamName": "Pelicans",
+      "sid": "4081951578605617540",
+      "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/4081951578605617540",
+      "note": "Over 3.5 in 11 straight games."
+    },
+    {
+      "id": "2026-12-13-s-nba-401910101-j-smith-points-12.5",
+      "createdAt": "2026-12-13T09:17:11.202Z",
+      "gameStart": "2026-12-13T23:00Z",
+      "gameId": 401910101,
+      "sport": "nba",
+      "kind": "streak",
+      "player": "Jabari Smith",
+      "team": "HOU",
+      "opponent": "CHI",
+      "market": "points",
+      "line": 12.5,
+      "side": "over",
+      "modelProb": 0.6000000000000001,
+      "limitOdds": -150,
+      "mean": 12.5,
+      "price": -150,
+      "book": "Fanatics",
+      "streak": 9,
+      "home": false,
+      "alt": true,
+      "h2h": {
+        "games": 4,
+        "hits": 1
+      },
+      "split": {
+        "games": 18,
+        "hits": 15
+      },
+      "avg": 16.67,
+      "teamName": "Rockets",
+      "note": "Over 12.5 in 9 straight games.",
+      "seasonAvg": 15.8
+    },
+    {
+      "id": "2026-12-13-s-nba-401910099-s-barnes-points-26.5",
+      "createdAt": "2026-12-13T09:17:11.202Z",
+      "gameStart": "2026-12-13T20:30Z",
+      "gameId": 401910099,
+      "sport": "nba",
+      "kind": "streak",
+      "player": "Scottie Barnes",
+      "team": "TOR",
+      "opponent": "OKC",
+      "market": "points",
+      "line": 26.5,
+      "side": "over",
+      "modelProb": 0.4329004329004329,
+      "limitOdds": 131,
+      "mean": 26.5,
+      "price": 131,
+      "book": "Novig",
+      "streak": 7,
+      "home": false,
+      "alt": true,
+      "h2h": {
+        "games": 4,
+        "hits": 0
+      },
+      "split": {
+        "games": 20,
+        "hits": 5
+      },
+      "avg": 36.43,
+      "teamName": "Raptors",
+      "note": "Over 26.5 in 7 straight games.",
+      "seasonAvg": 29,
+      "watch": "hot"
+    },
+    {
+      "id": "2026-12-13-s-nba-401910099-s-barnes-pa-31.5",
+      "createdAt": "2026-12-13T09:17:11.202Z",
+      "gameStart": "2026-12-13T20:30Z",
+      "gameId": 401910099,
+      "sport": "nba",
+      "kind": "streak",
+      "player": "Scottie Barnes",
+      "team": "TOR",
+      "opponent": "OKC",
+      "market": "pa",
+      "line": 31.5,
+      "side": "over",
+      "modelProb": 0.5370370370370371,
+      "limitOdds": -116,
+      "mean": 31.5,
+      "price": -116,
+      "book": "Sleeper",
+      "streak": 7,
+      "home": false,
+      "alt": false,
+      "h2h": {
+        "games": 4,
+        "hits": 0
+      },
+      "split": {
+        "games": 20,
+        "hits": 5
+      },
+      "avg": 43.43,
+      "teamName": "Raptors",
+      "note": "Over 31.5 in 7 straight games.",
+      "seasonAvg": 34.6,
+      "watch": "hot"
+    },
+    {
+      "id": "2026-12-13-s-nba-401910102-m-strus-rebounds-2.5",
+      "createdAt": "2026-12-13T09:17:11.202Z",
+      "gameStart": "2026-12-14T00:00Z",
+      "gameId": 401910102,
+      "sport": "nba",
+      "kind": "streak",
+      "player": "Max Strus",
+      "team": "LAC",
+      "opponent": "SAS",
+      "market": "rebounds",
+      "line": 2.5,
+      "side": "over",
+      "modelProb": 0.7777777777777779,
+      "limitOdds": -350,
+      "mean": 2.5,
+      "price": -350,
+      "book": "Hard Rock",
+      "streak": 7,
+      "home": false,
+      "alt": true,
+      "h2h": {
+        "games": 3,
+        "hits": 3
+      },
+      "split": {
+        "games": 4,
+        "hits": 4
+      },
+      "avg": 4.71,
+      "teamName": "Clippers",
+      "sid": "8348158270353047978",
+      "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/8348158270353047978",
+      "note": "Over 2.5 in 7 straight games.",
+      "seasonAvg": 3.9
+    },
+    {
+      "id": "2026-12-13-s-nba-401910102-m-strus-ra-4.5",
+      "createdAt": "2026-12-13T09:17:11.202Z",
+      "gameStart": "2026-12-14T00:00Z",
+      "gameId": 401910102,
+      "sport": "nba",
+      "kind": "streak",
+      "player": "Max Strus",
+      "team": "LAC",
+      "opponent": "SAS",
+      "market": "ra",
+      "line": 4.5,
+      "side": "over",
+      "modelProb": 0.7811816192560176,
+      "limitOdds": -357,
+      "mean": 4.5,
+      "price": -357,
+      "book": "Betway",
+      "streak": 7,
+      "home": false,
+      "alt": true,
+      "h2h": {
+        "games": 3,
+        "hits": 3
+      },
+      "split": {
+        "games": 4,
+        "hits": 4
+      },
+      "avg": 7.57,
+      "teamName": "Clippers",
+      "note": "Over 4.5 in 7 straight games.",
+      "seasonAvg": 7
+    },
+    {
+      "id": "2026-12-13-s-nba-401910100-t-haliburton-points-9.5",
+      "createdAt": "2026-12-13T09:17:11.202Z",
+      "gameStart": "2026-12-13T22:00Z",
+      "gameId": 401910100,
+      "sport": "nba",
+      "kind": "streak",
+      "player": "Tyrese Haliburton",
+      "team": "IND",
+      "opponent": "DET",
+      "market": "points",
+      "line": 9.5,
+      "side": "over",
+      "modelProb": 0.8333333333333334,
+      "limitOdds": -500,
+      "mean": 9.5,
+      "price": -500,
+      "book": "Hard Rock",
+      "streak": 7,
+      "home": true,
+      "alt": true,
+      "h2h": {
+        "games": 4,
+        "hits": 4
+      },
+      "split": {
+        "games": 9,
+        "hits": 9
+      },
+      "avg": 20.86,
+      "teamName": "Pacers",
+      "sid": "3652069162016178567",
+      "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/3652069162016178567",
+      "note": "Over 9.5 in 7 straight games."
+    },
+    {
+      "id": "2026-12-13-s-nba-401910102-i-jackson-points-6.5",
+      "createdAt": "2026-12-13T09:17:11.202Z",
+      "gameStart": "2026-12-14T00:00Z",
+      "gameId": 401910102,
+      "sport": "nba",
+      "kind": "streak",
+      "player": "Isaiah Jackson",
+      "team": "LAC",
+      "opponent": "SAS",
+      "market": "points",
+      "line": 6.5,
+      "side": "over",
+      "modelProb": 0.6226415094339623,
+      "limitOdds": -165,
+      "mean": 6.5,
+      "price": -165,
+      "book": "Fanatics",
+      "streak": 6,
+      "home": false,
+      "alt": false,
+      "avg": 9.67,
+      "teamName": "Clippers",
+      "note": "Over 6.5 in 6 straight games.",
+      "seasonAvg": 7.9
+    },
+    {
+      "id": "2026-12-13-s-nba-401910102-d-jones-pr-11.5",
+      "createdAt": "2026-12-13T09:17:11.202Z",
+      "gameStart": "2026-12-14T00:00Z",
+      "gameId": 401910102,
+      "sport": "nba",
+      "kind": "streak",
+      "player": "Derrick Jones",
+      "team": "LAC",
+      "opponent": "SAS",
+      "market": "pr",
+      "line": 11.5,
+      "side": "over",
+      "modelProb": 0.6428571428571428,
+      "limitOdds": -180,
+      "mean": 11.5,
+      "price": -180,
+      "book": "Thescore",
+      "streak": 6,
+      "home": false,
+      "alt": true,
+      "h2h": {
+        "games": 8,
+        "hits": 5
+      },
+      "split": {
+        "games": 20,
+        "hits": 12
+      },
+      "avg": 18.67,
+      "teamName": "Clippers",
+      "note": "Over 11.5 in 6 straight games.",
+      "seasonAvg": 15.2
+    },
+    {
+      "id": "2026-12-13-s-nba-401910102-d-jones-pr-10.5",
+      "createdAt": "2026-12-13T09:17:11.202Z",
+      "gameStart": "2026-12-14T00:00Z",
+      "gameId": 401910102,
+      "sport": "nba",
+      "kind": "streak",
+      "player": "Derrick Jones",
+      "team": "LAC",
+      "opponent": "SAS",
+      "market": "pr",
+      "line": 10.5,
+      "side": "over",
+      "modelProb": 0.7101449275362319,
+      "limitOdds": -245,
+      "mean": 10.5,
+      "price": -245,
+      "book": "Onyxodds",
+      "streak": 6,
+      "home": false,
+      "alt": true,
+      "h2h": {
+        "games": 8,
+        "hits": 5
+      },
+      "split": {
+        "games": 13,
+        "hits": 11
+      },
+      "avg": 18.67,
+      "teamName": "Clippers",
+      "note": "Over 10.5 in 6 straight games.",
+      "seasonAvg": 15.2
+    },
+    {
+      "id": "2026-12-13-s-nba-401910102-i-jackson-points-5.5",
+      "createdAt": "2026-12-13T09:17:11.202Z",
+      "gameStart": "2026-12-14T00:00Z",
+      "gameId": 401910102,
+      "sport": "nba",
+      "kind": "streak",
+      "player": "Isaiah Jackson",
+      "team": "LAC",
+      "opponent": "SAS",
+      "market": "points",
+      "line": 5.5,
+      "side": "over",
+      "modelProb": 0.7142857142857143,
+      "limitOdds": -250,
+      "mean": 5.5,
+      "price": -250,
+      "book": "Neds",
+      "streak": 6,
+      "home": false,
+      "alt": true,
+      "h2h": {
+        "games": 3,
+        "hits": 2
+      },
+      "split": {
+        "games": 5,
+        "hits": 4
+      },
+      "avg": 9.67,
+      "teamName": "Clippers",
+      "note": "Over 5.5 in 6 straight games.",
+      "seasonAvg": 7.9
+    },
+    {
+      "id": "2026-12-13-s-nba-401910102-d-garland-ra-7.5",
+      "createdAt": "2026-12-13T09:17:11.202Z",
+      "gameStart": "2026-12-14T00:00Z",
+      "gameId": 401910102,
+      "sport": "nba",
+      "kind": "streak",
+      "player": "Darius Garland",
+      "team": "LAC",
+      "opponent": "SAS",
+      "market": "ra",
+      "line": 7.5,
+      "side": "over",
+      "modelProb": 0.7530864197530864,
+      "limitOdds": -305,
+      "mean": 7.5,
+      "price": -305,
+      "book": "Fliff",
+      "streak": 6,
+      "home": false,
+      "alt": true,
+      "h2h": {
+        "games": 6,
+        "hits": 4
+      },
+      "split": {
+        "games": 5,
+        "hits": 4
+      },
+      "avg": 9.5,
+      "teamName": "Clippers",
+      "note": "Over 7.5 in 6 straight games.",
+      "seasonAvg": 8.7
+    },
+    {
+      "id": "2026-12-13-s-nba-401910102-i-jackson-pr-9.5",
+      "createdAt": "2026-12-13T09:17:11.202Z",
+      "gameStart": "2026-12-14T00:00Z",
+      "gameId": 401910102,
+      "sport": "nba",
+      "kind": "streak",
+      "player": "Isaiah Jackson",
+      "team": "LAC",
+      "opponent": "SAS",
+      "market": "pr",
+      "line": 9.5,
+      "side": "over",
+      "modelProb": 0.7613365155131264,
+      "limitOdds": -319,
+      "mean": 9.5,
+      "price": -319,
+      "book": "Fliff",
+      "streak": 6,
+      "home": false,
+      "alt": true,
+      "h2h": {
+        "games": 3,
+        "hits": 3
+      },
+      "split": {
+        "games": 5,
+        "hits": 4
+      },
+      "avg": 14.17,
+      "teamName": "Clippers",
+      "note": "Over 9.5 in 6 straight games.",
+      "seasonAvg": 12.5
+    },
+    {
+      "id": "2026-12-13-s-nba-401910102-i-jackson-points-4.5",
+      "createdAt": "2026-12-13T09:17:11.202Z",
+      "gameStart": "2026-12-14T00:00Z",
+      "gameId": 401910102,
+      "sport": "nba",
+      "kind": "streak",
+      "player": "Isaiah Jackson",
+      "team": "LAC",
+      "opponent": "SAS",
+      "market": "points",
+      "line": 4.5,
+      "side": "over",
+      "modelProb": 0.7647058823529411,
+      "limitOdds": -325,
+      "mean": 4.5,
+      "price": -325,
+      "book": "Hard Rock",
+      "streak": 6,
+      "home": false,
+      "alt": true,
+      "h2h": {
+        "games": 3,
+        "hits": 3
+      },
+      "split": {
+        "games": 5,
+        "hits": 4
+      },
+      "avg": 9.67,
+      "teamName": "Clippers",
+      "sid": "7908875165711335841",
+      "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/7908875165711335841",
+      "note": "Over 4.5 in 6 straight games.",
+      "seasonAvg": 7.9
+    },
+    {
+      "id": "2026-12-13-s-nba-401910102-d-jones-points-5.5",
+      "createdAt": "2026-12-13T09:17:11.202Z",
+      "gameStart": "2026-12-14T00:00Z",
+      "gameId": 401910102,
+      "sport": "nba",
+      "kind": "streak",
+      "player": "Derrick Jones",
+      "team": "LAC",
+      "opponent": "SAS",
+      "market": "points",
+      "line": 5.5,
+      "side": "over",
+      "modelProb": 0.76905311778291,
+      "limitOdds": -333,
+      "mean": 5.5,
+      "price": -333,
+      "book": "Neds",
+      "streak": 6,
+      "home": false,
+      "alt": true,
+      "h2h": {
+        "games": 8,
+        "hits": 7
+      },
+      "split": {
+        "games": 15,
+        "hits": 13
+      },
+      "avg": 13.5,
+      "teamName": "Clippers",
+      "note": "Over 5.5 in 6 straight games.",
+      "seasonAvg": 10.7,
+      "watch": "hot"
+    },
+    {
+      "id": "2026-12-13-s-nba-401910102-d-jones-pr-9.5",
+      "createdAt": "2026-12-13T09:17:11.202Z",
+      "gameStart": "2026-12-14T00:00Z",
+      "gameId": 401910102,
+      "sport": "nba",
+      "kind": "streak",
+      "player": "Derrick Jones",
+      "team": "LAC",
+      "opponent": "SAS",
+      "market": "pr",
+      "line": 9.5,
+      "side": "over",
+      "modelProb": 0.76905311778291,
+      "limitOdds": -333,
+      "mean": 9.5,
+      "price": -333,
+      "book": "Betway",
+      "streak": 6,
+      "home": false,
+      "alt": true,
+      "h2h": {
+        "games": 6,
+        "hits": 5
+      },
+      "split": {
+        "games": 13,
+        "hits": 12
+      },
+      "avg": 18.67,
+      "teamName": "Clippers",
+      "note": "Over 9.5 in 6 straight games.",
+      "seasonAvg": 15.2
     }
   ],
   "tickets": [],
