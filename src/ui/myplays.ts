@@ -148,7 +148,7 @@ export async function renderMyPlays(view: HTMLElement): Promise<void> {
           if (type) { await readSlip(await item.getType(type)); return; }
         }
         const held = (await navigator.clipboard.read()).flatMap((i) => i.types).join(", ") || "nothing";
-        status.textContent = `The clipboard has no picture (it holds: ${held}). In Hard Rock tap Share, then Copy. If that keeps happening, use the box below: touch and hold it, then choose Paste.`;
+        status.textContent = /text\//.test(held) && !/image\//.test(held) ? "Hard Rock's Copy gives a link, not a picture. In its share sheet tap Save Images instead, then use Choose File above and pick the slip from Photos." : `The clipboard has no picture (it holds: ${held}). Use Save Images in Hard Rock, then Choose File above.`;
       } catch {
         status.textContent = "I could not read the clipboard. Tap Paste and allow it when your phone asks, or use the picture picker above.";
       }
