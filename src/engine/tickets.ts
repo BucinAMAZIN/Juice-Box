@@ -45,10 +45,11 @@ export interface Ticket {
 }
 
 export const MARKETS: Array<[string, string, RegExp]> = [
-  ["pra", "Points + Rebounds + Assists", /(pts?|points?)\s*\+\s*(reb|rebounds?)\s*\+\s*(ast|assists?)|\bpra\b/i],
-  ["pr", "Points + Rebounds", /(pts?|points?)\s*\+\s*(reb|rebounds?)|\bpr\b/i],
-  ["pa", "Points + Assists", /(pts?|points?)\s*\+\s*(ast|assists?)/i],
-  ["ra", "Rebounds + Assists", /(reb|rebounds?)\s*\+\s*(ast|assists?)/i],
+  // The stats of a combo can come in any order on a slip (Points + Assists + Rebounds is still PRA), so these look for each stat anywhere in the text.
+  ["pra", "Points + Rebounds + Assists", /^(?=.*\b(?:pts?|points?)\b)(?=.*\b(?:reb|rebs|rebounds?)\b)(?=.*\b(?:ast|asts|assists?)\b)|\bpra\b/i],
+  ["pr", "Points + Rebounds", /^(?=.*\b(?:pts?|points?)\b)(?=.*\b(?:reb|rebs|rebounds?)\b)|\bpr\b/i],
+  ["pa", "Points + Assists", /^(?=.*\b(?:pts?|points?)\b)(?=.*\b(?:ast|asts|assists?)\b)/i],
+  ["ra", "Rebounds + Assists", /^(?=.*\b(?:reb|rebs|rebounds?)\b)(?=.*\b(?:ast|asts|assists?)\b)/i],
   ["rushRecYds", "Rush + Rec Yards", /rush(ing)?\s*\+\s*rec(eiving)?\s*yards?/i],
   ["passYds", "Passing Yards", /pass(ing)?\s*yards?/i],
   ["rushYds", "Rushing Yards", /rush(ing)?\s*yards?/i],

@@ -53,3 +53,15 @@ describe("filterScore", () => {
     expect(r.hidden).toEqual({ wins: 0, losses: 1, pushes: 0 });
   });
 });
+
+import { parseSlip } from "../src/engine/tickets";
+describe("slip combo order", () => {
+  it("reads Points + Assists + Rebounds as PRA", () => {
+    for (const stat of ["POINTS + ASSISTS + REBOUNDS", "PTS + REB + AST", "REBOUNDS + POINTS + ASSISTS"]) {
+      const d = parseSlip(`Over 20.5 -325\nRJ BARRETT - TO RECORD 21+ ${stat}`);
+      expect(d.legs[0]?.market).toBe("pra");
+    }
+    expect(parseSlip("Over 20.5 -325\nRJ BARRETT - TO RECORD 21+ POINTS + ASSISTS").legs[0]?.market).toBe("pa");
+    expect(parseSlip("Over 5.5 -200\nJA MORANT - TO RECORD 6+ ASSISTS").legs[0]?.market).toBe("assists");
+  });
+});
