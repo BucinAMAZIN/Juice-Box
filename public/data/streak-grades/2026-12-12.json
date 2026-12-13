@@ -1,0 +1,102 @@
+{
+  "date": "2026-12-12",
+  "gradedAt": "2026-12-13T00:09:07.305Z",
+  "grades": [
+    {
+      "pickId": "2026-12-12-s-nhl-2026020514-n-hischier-sog-1.5",
+      "actual": 1,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-12-s-nhl-2026020514-n-hischier-points-0.5",
+      "actual": 1,
+      "outcome": "win",
+      "profitAtLimit": 0.7194244604316546
+    },
+    {
+      "pickId": "2026-12-12-s-nhl-2026020514-c-brown-points-0.5",
+      "actual": 0,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-12-s-nhl-2026020514-j-hughes-points-0.5",
+      "actual": 2,
+      "outcome": "win",
+      "profitAtLimit": 0.29940119760479034
+    },
+    {
+      "pickId": "2026-12-12-s-nhl-2026020516-j-guentzel-sog-1.5",
+      "actual": 0,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-12-s-nhl-2026020515-c-garland-sog-0.5",
+      "actual": 2,
+      "outcome": "win",
+      "profitAtLimit": 0.2857142857142856
+    },
+    {
+      "pickId": "2026-12-12-s-nhl-2026020514-j-hughes-assists-0.5",
+      "actual": 1,
+      "outcome": "win",
+      "profitAtLimit": 0.8403361344537816
+    },
+    {
+      "pickId": "2026-12-12-s-nhl-2026020514-l-evangelista-points-0.5",
+      "actual": 0,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-12-s-nhl-2026020514-c-brown-sog-1.5",
+      "actual": 1,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-12-s-nhl-2026020514-t-meier-points-0.5",
+      "actual": 2,
+      "outcome": "win",
+      "profitAtLimit": 0.78125
+    },
+    {
+      "pickId": "2026-12-12-s-nhl-2026020515-c-coyle-sog-1.5",
+      "actual": 0,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-12-s-nhl-2026020514-l-hughes-sog-1.5",
+      "actual": 4,
+      "outcome": "win",
+      "profitAtLimit": 0.5
+    },
+    {
+      "pickId": "2026-12-12-s-nhl-2026020516-k-letang-sog-0.5",
+      "actual": 2,
+      "outcome": "win",
+      "profitAtLimit": 0.2666666666666666
+    },
+    {
+      "pickId": "2026-12-12-s-nhl-2026020514-a-gritsyuk-sog-1.5",
+      "actual": 0,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-12-s-nhl-2026020517-b-brink-sog-0.5",
+      "actual": 1,
+      "outcome": "win",
+      "profitAtLimit": 0.25
+    },
+    {
+      "pickId": "2026-12-12-s-nhl-2026020514-m-poitras-sog-0.5",
+      "actual": 0,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    }
+  ]
+}
