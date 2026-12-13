@@ -77,13 +77,13 @@ function drawStrip(box: HTMLElement, games: Array<{ min: number }>): void {
   const mins = games.map((g) => g.min);
   const base = mins.length >= 6 ? mins.slice(0, -3).reduce((a, b) => a + b, 0) / (mins.length - 3) : null;
   const top = Math.max(...mins, 1);
+  const t = minutesTrend(games as never);
+  const drop = !!t && t.recent < t.before * 0.9;
   const bars = h("div", { class: "ms-bars" });
   mins.forEach((m, i) => {
-    const low = base != null && i >= mins.length - 3 && m < base * 0.9;
+    const low = drop && base != null && i >= mins.length - 3 && m < base * 0.9;
     bars.append(h("div", { class: "ms-col" }, h("span", { class: "ms-n" }, String(Math.round(m))), h("div", { class: low ? "ms-bar low" : "ms-bar", style: `height:${Math.max(4, Math.round((m / top) * 100))}%` })));
   });
-  const t = minutesTrend(games as never);
-  const drop = t && t.recent < t.before * 0.9;
   box.replaceChildren(h("div", { class: "ms-label" }, "MINUTES, per game"), bars, h("div", { class: drop ? "ms-note low" : "ms-note" }, drop ? `Minutes down ${Math.round((1 - t!.recent / t!.before) * 100)}% over the last 3 games (${Math.round(t!.before)} to ${Math.round(t!.recent)}).` : "Steady. Amber bars mean the last 3 games dropped 10%+."));
 }
 
