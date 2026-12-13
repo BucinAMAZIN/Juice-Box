@@ -15,7 +15,7 @@ describe("my plays tab", () => {
     document.body.append(view);
     await renderMyPlays(view);
     expect(view.textContent).toContain("Tickets 0-0 · 1 open");
-    const won = [...view.querySelectorAll(".tk-manual button")].find((b) => b.textContent === "Won")!;
+    const won = [...view.querySelectorAll<HTMLButtonElement>(".tk-manual button")].find((b) => b.textContent === "Won")!;
     won.click();
     await new Promise((r) => setTimeout(r, 20));
     expect(view.textContent).toContain("Tickets 1-0");
