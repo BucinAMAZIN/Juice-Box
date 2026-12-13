@@ -134,6 +134,12 @@ jobs:
         continue-on-error: true
         run: npm run nba-logs
 
+      # Kickoff weather for each NFL game, for the details on a pick. Display only.
+      - name: NFL weather
+        if: steps.task.outputs.task == 'picks' || steps.task.outputs.task == 'grade'
+        continue-on-error: true
+        run: npm run weather
+
       # One three-leg parlay a day, refreshed until its first game starts. Runs after the lines so it has today's spreads.
       # What each team allows per game, from final box scores, for the matchup line on every pick. Display only.
       - name: Opponent allowed stats
@@ -242,6 +248,7 @@ jobs:
             npm run buy3 || true
             npm run hr-lines || true
             npm run nba-logs || true
+            npm run weather || true
             npm run allowed || true
             npm run hitrates || true
             npm run daily3 || true

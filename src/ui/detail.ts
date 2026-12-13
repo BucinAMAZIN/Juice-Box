@@ -9,8 +9,10 @@ import type { HandedPick } from "../engine/types";
 
 /** A streak pick (over) or an under pick. */
 export type DetailPick = Pick<HandedPick, "sport" | "market" | "player" | "line"> & { side?: string };
+import { weatherFlag, weatherFor } from "../engine/weather";
 import { h } from "./dom";
-import { gapsFor, recentFor } from "./recent";
+import { allowedRows, ordinal } from "./matchup";
+import { gapsFor, recentFor, weatherFile } from "./recent";
 import { seasonAvgOf } from "./seasonavg";
 
 const KEY = "juicebox.chart.window";
@@ -31,6 +33,30 @@ export function chartEl(vals: number[], need: number, avg: number | null, under:
     if (avg != null) box.append(h("div", { class: "gc-line avg", style: `bottom:${(avg / top) * 100}%` }));
   }
   return box;
+}
+
+/** Kickoff weather for an NFL game: rain chance, temperature and wind, or a note that the game is indoors. */
+function weatherBlock(p: DetailPick & { team?: string; opponent?: string; home?: boolean; gameStart?: string }): HTMLElement | null {
+  if (p.sport !== "nfl" || !p.team || !p.opponent || !p.gameStart) return null;
+  const w = weatherFor(weatherFile(), p.home ? p.team : p.opponent, p.gameStart);
+  if (!w) return null;
+  if (w.roof === "dome") return h("div", { class: "wx" }, h("div", { class: "wx-top" }, h("strong", {}, "Weather")), h("div", { class: "muted" }, "Indoors: dome, so weather does not matter."));
+  if (w.tempF == null && w.precip == null && w.windMph == null) return null;
+  const tile = (value: string, label: string, hot = false) => h("div", { class: hot ? "wx-tile hot" : "wx-tile" }, h("span", {}, value), h("small", {}, label));
+  const flag = weatherFlag(w);
+  return h("div", { class: "wx" }, h("div", { class: "wx-top" }, h("strong", {}, "Weather at kickoff"), flag ? h("span", { class: "wx-flag" }, flag) : null),
+    h("div", { class: "wx-tiles" }, w.precip != null ? tile(`${w.precip}%`, "rain", w.precip >= 50) : null, w.tempF != null ? tile(`${w.tempF}°F`, "temp", w.tempF <= 32) : null, w.windMph != null ? tile(`${w.windMph} mph`, w.gustMph != null && w.gustMph > w.windMph ? `gusts ${w.gustMph}` : "wind", (w.gustMph ?? w.windMph) >= 20 || w.windMph >= 15) : null),
+    w.roof === "retractable" ? h("div", { class: "muted gap-note" }, "Retractable roof: it may be closed, in which case the weather does not apply.") : null);
+}
+
+/** What the opponent allows per game in each stat, with its rank, the prop's own stat highlighted. */
+function rankBlock(p: DetailPick & { opponent?: string }): HTMLElement | null {
+  if (p.sport !== "nfl" || !p.opponent) return null;
+  const rows = allowedRows({ sport: p.sport, opponent: p.opponent });
+  if (rows.length === 0) return null;
+  const mine = p.market === "rushRecYds" ? ["rushYds", "recYds"] : [p.market];
+  return h("div", { class: "rk" }, h("strong", {}, `${p.opponent} defense allows per game`),
+    ...rows.map((r) => h("div", { class: mine.includes(r.market) ? "rk-row on" : "rk-row" }, h("span", {}, r.label), h("span", {}, `${r.value}`), h("span", { class: "rk-rank" }, `${ordinal(r.rank)} most of ${r.of}`))));
 }
 
 function gapBlock(p: DetailPick, season: number | null): HTMLElement | null {
@@ -88,6 +114,6 @@ function chartBlock(p: DetailPick): HTMLElement | null {
 /** The details for a pick, always open, or null when there is nothing to show for this pick. */
 export function detailPanel(p: DetailPick): { panel: HTMLElement } | null {
   const season = seasonAvgOf(p as HandedPick);
-  const blocks = [gapBlock(p, season), chartBlock(p)].filter((b): b is HTMLElement => b != null);
+  const blocks = [weatherBlock(p as never), rankBlock(p as never), gapBlock(p, season), chartBlock(p)].filter((b): b is HTMLElement => b != null);
   return blocks.length === 0 ? null : { panel: h("div", { class: "detail" }, ...blocks) };
 }

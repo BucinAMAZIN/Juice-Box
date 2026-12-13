@@ -2,12 +2,12 @@
  * The matchup line under a pick: his season and recent averages, tonight's line, and what the opponent
  * allows per game in that stat. Display only.
  */
-import { opponentAllowed, type AllowedFile } from "../engine/allowed";
+import { ALLOWED_STATS, opponentAllowed, type AllowedFile } from "../engine/allowed";
 import { breakEven, hitRateFor, type HitRateFile } from "../engine/hitrate";
 import { lookupByName } from "../data/names";
 import type { HandedPick } from "../engine/types";
 import { h } from "./dom";
-import { setRecent } from "./recent";
+import { setRecent, setWeather } from "./recent";
 import { seasonAvgOf, setSeasonAvgs } from "./seasonavg";
 
 let allowed: AllowedFile | null = null;
@@ -32,8 +32,9 @@ export function loadMatchupData(): Promise<void> {
     const get = async <T>(path: string): Promise<T | null> => {
       try { const r = await fetch(`${base}data/${path}`); return r.ok ? ((await r.json()) as T) : null; } catch { return null; }
     };
-    const [avgs, allow, rates, mins, recent] = await Promise.all([get<Parameters<typeof setSeasonAvgs>[0]>("season-avgs.json"), get<AllowedFile>("allowed.json"), get<HitRateFile>("hitrates.json"), get<{ minutes?: Record<string, number> }>("nba-minutes.json"), get<Parameters<typeof setRecent>[0]>("recent-games.json")]);
+    const [avgs, allow, rates, mins, recent, weather] = await Promise.all([get<Parameters<typeof setSeasonAvgs>[0]>("season-avgs.json"), get<AllowedFile>("allowed.json"), get<HitRateFile>("hitrates.json"), get<{ minutes?: Record<string, number> }>("nba-minutes.json"), get<Parameters<typeof setRecent>[0]>("recent-games.json"), get<Parameters<typeof setWeather>[0]>("weather.json")]);
     setRecent(recent);
+    setWeather(weather);
     if (avgs) setSeasonAvgs(avgs);
     if (allow) setAllowed(allow);
     if (rates) setHitRates(rates, mins?.minutes);
@@ -95,3 +96,15 @@ export function hitRateLine(p: RatePick): HTMLElement | null {
   const note = hitRates && hitRates.savedOnDay < hitRates.rows ? " Days before Dec 12 use today's season averages, which flatters these a little." : "";
   return h("div", { class: "signals hitrate", title: `How often graded picks in the same category actually hit, ${hitRates?.from} to ${hitRates?.to}.${note}` }, text);
 }
+
+/** What the opponent allows in every stat the sport tracks, with its rank, for the table on a pick's details. */
+export function allowedRows(p: Pick<HandedPick, "sport" | "opponent">): Array<{ market: string; label: string; value: number; rank: number; of: number }> {
+  const stats = ALLOWED_STATS[p.sport as "nba" | "nhl" | "nfl"] ?? [];
+  const out: Array<{ market: string; label: string; value: number; rank: number; of: number }> = [];
+  for (const m of stats) {
+    const o = opponentAllowed(allowed?.[p.sport as "nba" | "nhl" | "nfl"], p.sport, m, p.opponent);
+    if (o) out.push({ market: m, label: ALLOW_WORD[m] ?? m, value: o.value, rank: o.rank, of: o.of });
+  }
+  return out;
+}
+export { ordinal };

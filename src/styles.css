@@ -469,3 +469,22 @@ body { padding-bottom: calc(72px + env(safe-area-inset-bottom)); }
 .ms-bar.low { background: #ffb020; }
 .ms-note { font-size: 11px; font-weight: 700; color: var(--muted); margin-top: 4px; }
 .ms-note.low { color: #b26a00; }
+
+/* NFL weather and opponent defense on a pick's details. */
+.wx, .rk { border: 2px solid var(--text); border-radius: 12px; padding: 8px 10px; background: #fff; }
+.wx-top { display: flex; justify-content: space-between; align-items: center; gap: 8px; font-size: 13px; }
+.wx-flag { padding: 1px 9px; border: 2px solid var(--text); border-radius: 999px; background: #ffb020; font-size: 11px; font-weight: 800; text-transform: uppercase; }
+.wx-tiles { display: flex; gap: 8px; margin-top: 8px; }
+.wx-tile { flex: 1; display: flex; flex-direction: column; align-items: center; padding: 6px 4px; border: 2px solid var(--text); border-radius: 12px; background: #f3f0fa; line-height: 1.1; }
+.wx-tile span { font-size: 18px; font-weight: 800; }
+.wx-tile small { font-size: 10px; font-weight: 700; text-transform: uppercase; color: var(--muted); }
+.wx-tile.hot { background: #ffb020; }
+.rk { font-size: 13px; }
+.rk-row { display: grid; grid-template-columns: 1.4fr 0.6fr 1.2fr; gap: 6px; padding: 5px 0; border-top: 2px dashed var(--text); }
+.rk-row:first-of-type { margin-top: 6px; }
+.rk-row.on { font-weight: 800; background: rgba(255, 225, 77, 0.5); }
+.rk-rank { text-align: right; color: var(--muted); }
+
+/* The bottom tab bar stays above everything that scrolls under it, such as the charts. */
+.tabs { z-index: 50; }
+.gc { isolation: isolate; }
