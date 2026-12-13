@@ -446,3 +446,26 @@ body { padding-bottom: calc(72px + env(safe-area-inset-bottom)); }
 .subs a { flex: 1; text-align: center; padding: 6px 0; border-radius: 999px; color: var(--text); text-decoration: none; }
 .subs a.on { background: var(--good); color: #fff; }
 .beta-badge { display: inline-block; margin-left: 6px; padding: 1px 8px; border-radius: 999px; background: var(--grape); color: #fff; font-size: 11px; font-weight: 700; vertical-align: middle; }
+
+/* Bigger streak badge, amber or red with a crack when a warning sign shows, and the per-game number under it. */
+.s-badgebox { display: flex; flex-direction: column; align-items: center; gap: 4px; }
+.s-side .s-streak { position: relative; display: flex; flex-direction: column; align-items: center; gap: 2px; min-width: 88px; padding: 8px 12px; border: 3px solid var(--text); border-radius: 16px; background: #fff; line-height: 1; }
+.s-side .s-streak span { font-size: 44px; display: block; }
+.s-side .s-streak small { font-size: 12px; font-weight: 800; letter-spacing: 0.06em; color: var(--text); }
+.s-side .s-streak.warn.watch { background: #ffb020; box-shadow: 0 0 0 4px rgba(255, 176, 32, 0.4); }
+.s-side .s-streak.warn.risky { background: #ff5470; box-shadow: 0 0 0 4px rgba(255, 84, 112, 0.4); }
+.s-streak em { font-style: normal; font-size: 10px; font-weight: 800; letter-spacing: 0.08em; text-transform: uppercase; padding: 1px 7px; margin-top: 2px; border: 2px solid var(--text); border-radius: 999px; background: #fff; }
+.crack { position: absolute; right: 6px; top: 0; bottom: 0; width: 14px; pointer-events: none; background: linear-gradient(var(--text), var(--text)) no-repeat; clip-path: polygon(40% 0, 20% 28%, 70% 45%, 25% 70%, 50% 100%, 60% 100%, 35% 70%, 85% 45%, 30% 28%, 50% 0); background-color: var(--text); }
+.crack.risky { clip-path: polygon(40% 0, 20% 28%, 70% 45%, 25% 70%, 50% 100%, 60% 100%, 35% 70%, 85% 45%, 30% 28%, 50% 0, 0 38%, 0 42%, 25% 36%); }
+.s-side .s-season { align-items: center; margin-top: 0; padding: 0; border: 0; background: transparent; }
+.s-side .s-season span { font-size: 24px; }
+/* Minutes strip under the chart. */
+.mstrip { margin-top: 10px; }
+.ms-label { font-size: 11px; font-weight: 700; color: var(--muted); margin-bottom: 4px; }
+.ms-bars { display: flex; align-items: flex-end; gap: 4px; height: 54px; }
+.ms-col { flex: 1; min-width: 0; height: 100%; display: flex; flex-direction: column; align-items: center; justify-content: flex-end; }
+.ms-n { font-size: 10px; font-weight: 700; }
+.ms-bar { width: 100%; border: 2px solid var(--text); border-radius: 4px; background: #cfc7e3; box-sizing: border-box; }
+.ms-bar.low { background: #ffb020; }
+.ms-note { font-size: 11px; font-weight: 700; color: var(--muted); margin-top: 4px; }
+.ms-note.low { color: #b26a00; }

@@ -4,6 +4,7 @@
  */
 import { GAP_LABELS, gapIndex, gapOf } from "../engine/gap";
 import { lastN, seriesOf, WINDOWS } from "../engine/gamelog";
+import { minutesTrend, watchSigns } from "../engine/watch";
 import type { HandedPick } from "../engine/types";
 
 /** A streak pick (over) or an under pick. */
@@ -45,6 +46,21 @@ function gapBlock(p: DetailPick, season: number | null): HTMLElement | null {
   return h("div", { class: "gap" }, h("div", { class: "gap-top" }, h("span", {}, `Season avg ${season} vs line ${need}+`), h("strong", {}, `Gap ${g >= 0 ? "+" : ""}${Math.round(g * 100)}%`)), strip, h("div", { class: "muted gap-note" }, words));
 }
 
+/** Minutes per game under the chart. The last 3 turn amber when they dropped 10%+ below the games before them. */
+function drawStrip(box: HTMLElement, games: Array<{ min: number }>): void {
+  const mins = games.map((g) => g.min);
+  const base = mins.length >= 6 ? mins.slice(0, -3).reduce((a, b) => a + b, 0) / (mins.length - 3) : null;
+  const top = Math.max(...mins, 1);
+  const bars = h("div", { class: "ms-bars" });
+  mins.forEach((m, i) => {
+    const low = base != null && i >= mins.length - 3 && m < base * 0.9;
+    bars.append(h("div", { class: "ms-col" }, h("span", { class: "ms-n" }, String(Math.round(m))), h("div", { class: low ? "ms-bar low" : "ms-bar", style: `height:${Math.max(4, Math.round((m / top) * 100))}%` })));
+  });
+  const t = minutesTrend(games as never);
+  const drop = t && t.recent < t.before * 0.9;
+  box.replaceChildren(h("div", { class: "ms-label" }, "MINUTES, per game"), bars, h("div", { class: drop ? "ms-note low" : "ms-note" }, drop ? `Minutes down ${Math.round((1 - t!.recent / t!.before) * 100)}% over the last 3 games (${Math.round(t!.before)} to ${Math.round(t!.recent)}).` : "Steady. Amber bars mean the last 3 games dropped 10%+."));
+}
+
 function chartBlock(p: DetailPick): HTMLElement | null {
   const games = recentFor(p.player);
   const series = games && p.sport === "nba" ? seriesOf(games, p.market) : null;
@@ -55,16 +71,18 @@ function chartBlock(p: DetailPick): HTMLElement | null {
   let win = remembered();
   const holder = h("div", {});
   const note = h("div", { class: "muted gap-note" });
+  const strip = h("div", { class: "mstrip" });
   const switchEl = h("div", { class: "gc-switch", role: "group", "aria-label": "How many games" }, h("small", {}, "GAMES"));
   const draw = () => {
     const vals = lastN(series, win);
     holder.replaceChildren(chartEl(vals, need, season, under));
+    drawStrip(strip, lastN(games!, win));
     note.textContent = vals.length < win ? `Only ${series.length} games on file, so ${vals.length} bars. Dashed = line, orange = season average.` : "Oldest to newest. Dashed = line, orange = season average.";
     for (const b of switchEl.querySelectorAll("button")) b.setAttribute("aria-pressed", String(Number((b as HTMLElement).dataset.n) === win));
   };
   for (const n of WINDOWS) switchEl.append(h("button", { type: "button", class: "chip", "data-n": String(n), onclick: () => { win = n; try { localStorage.setItem(KEY, String(n)); } catch { /* the choice is just not remembered */ } draw(); } }, String(n)));
   draw();
-  return h("div", { class: "gc-wrap" }, switchEl, holder, note);
+  return h("div", { class: "gc-wrap" }, switchEl, holder, note, strip);
 }
 
 /** The details for a pick, always open, or null when there is nothing to show for this pick. */
