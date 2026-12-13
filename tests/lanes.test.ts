@@ -46,3 +46,13 @@ describe("name keys ignore suffixes", () => {
     expect(boxNameKey("Michael Pittman Jr.")).toBe(playerKey("Michael", "Pittman"));
   });
 });
+
+import { when } from "../src/ui/lines";
+describe("kickoff label", () => {
+  it("says Today, Tomorrow, or the full date", () => {
+    const now = new Date(2026, 11, 13, 9, 0);
+    expect(when(new Date(2026, 11, 13, 13, 0).toISOString(), now)).toMatch(/^Today /);
+    expect(when(new Date(2026, 11, 14, 20, 15).toISOString(), now)).toMatch(/^Tomorrow /);
+    expect(when(new Date(2026, 11, 20, 13, 0).toISOString(), now)).toMatch(/Dec 20/);
+  });
+});

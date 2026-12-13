@@ -540,3 +540,6 @@ input[hidden] { display: none !important; }
 .gc-split { position: absolute; top: -16px; bottom: 0; border-left: 2px dotted var(--text); z-index: 2; pointer-events: none; }
 .gc-split span { position: absolute; top: 0; font-size: 9px; font-weight: 700; white-space: nowrap; }
 .gc-split .l { right: 4px; } .gc-split .r { left: 4px; }
+
+.lg-head { margin: 14px 0 2px; font-family: var(--font-head); text-transform: uppercase; letter-spacing: .5px; }
+.lg-day { margin: 6px 0 -4px; font-size: 12px; font-weight: 700; color: var(--muted); text-transform: uppercase; }

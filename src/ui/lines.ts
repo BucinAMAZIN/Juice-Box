@@ -54,7 +54,15 @@ export const linesSource: LinesSource = {
 };
 
 const rateText = (r: { n: number; pct: number | null }): string => (r.pct == null ? "none yet" : `${pct(r.pct, 0)} (n=${r.n})`);
-const when = (iso: string): string => new Date(iso).toLocaleString([], { weekday: "short", hour: "numeric", minute: "2-digit" });
+/** Kickoff as "Today 1:00 PM", "Tomorrow 8:15 PM" or "Sun Dec 20 1:00 PM", so next week's game is never mistaken for today's. */
+export const dayLabel = (iso: string, now = new Date()): string => {
+  const d = new Date(iso);
+  const day = (x: Date) => x.toLocaleDateString("en-CA");
+  if (day(d) === day(now)) return "Today";
+  if (day(d) === day(new Date(now.getTime() + 864e5))) return "Tomorrow";
+  return d.toLocaleDateString([], { weekday: "short", month: "short", day: "numeric" });
+};
+export const when = (iso: string, now = new Date()): string => `${dayLabel(iso, now)} ${new Date(iso).toLocaleTimeString([], { hour: "numeric", minute: "2-digit" })}`;
 const GRADE_TEXT: Record<Call["grade"], string> = { "sweet spot": "sweet spot", lean: "lean", slight: "slight lean" };
 export const leanLine = (c: Call | null, g: LineGame, kind: "total" | "spread"): string =>
   c == null ? `${kind === "total" ? "Total" : "Spread"}: not enough similar games` : `${kind === "total" ? "Total" : c.note === "moneyline" ? "Moneyline" : "Spread"}: ${callText(c, g, kind)} · ${GRADE_TEXT[c.grade]} · ${pct(c.pct, 0)} of ${c.n} ${c.note && c.note !== "moneyline" ? `games (${c.note})` : "similar games"} (break-even ${pct(c.breakEven, 0)})`;
@@ -144,10 +152,12 @@ function gameCard(g: LineGame, lean: Lean, league?: string, extra = "", live?: {
   return card;
 }
 
-type SortMode = "time" | "strength";
-const sortToggle = (get: () => SortMode, set: (m: SortMode) => void): HTMLElement => {
+type SortMode = "league" | "time" | "strength";
+const SORT_LABELS = { league: "League and date", time: "By time", strength: "Strongest first" } as const;
+const sortToggle = (get: () => SortMode, set: (m: SortMode) => void, modes: readonly SortMode[] = ["time", "strength"]): HTMLElement => {
   const box = h("div", { class: "chips", role: "group", "aria-label": "Sort games" });
-  for (const [id, label] of [["time", "By time"], ["strength", "Strongest first"]] as const) {
+  for (const id of modes) {
+    const label = SORT_LABELS[id];
     const b = h("button", { type: "button", class: "chip", "data-sort": id, "aria-pressed": String(get() === id), onclick: () => { set(id); for (const x of box.children) x.setAttribute("aria-pressed", String((x as HTMLElement).dataset.sort === id)); } }, label);
     box.append(b);
   }
@@ -419,17 +429,26 @@ export function renderBoard(box: HTMLElement, data: Record<string, { all: LineGa
   const sec = h("section", {}, h("h3", {}, `All games on the board (${rows.length})`));
   const list = h("div", {});
   const items = rows.map(({ g, id, ml }) => ({ g, id, lean: leanFor(g, data[id]!.all, id, ml) }));
-  let mode: SortMode = "time";
+  let mode: SortMode = "league";
   const targets: ScoreTarget[] = [];
   const mlOf = new Map(rows.map((r) => [r.id, r.ml]));
   const draw = () => {
     clear(list);
     targets.length = 0;
-    const sorted = [...items].sort((x, y) => (mode === "strength" ? strengthOf(y.lean) - strengthOf(x.lean) : 0) || x.g.start.localeCompare(y.g.start));
-    for (const x of sorted.filter((y) => inPick(y.id, y.g))) list.append(gameCard(x.g, x.lean, x.id, "", { league: x.id, targets, ml: mlOf.get(x.id) ?? false }));
+    const rank = (id: string) => { const i = LEAGUES.findIndex((l) => l.id === id); return i < 0 ? 99 : i; };
+    const sorted = [...items].sort((x, y) => (mode === "league" ? rank(x.id) - rank(y.id) : 0) || (mode === "strength" ? strengthOf(y.lean) - strengthOf(x.lean) : 0) || x.g.start.localeCompare(y.g.start));
+    let lastLeague = "", lastDay = "";
+    for (const x of sorted.filter((y) => inPick(y.id, y.g))) {
+      if (mode === "league") {
+        if (x.id !== lastLeague) { list.append(h("h3", { class: "lg-head" }, LEAGUES.find((l) => l.id === x.id)?.label ?? x.id.toUpperCase())); lastLeague = x.id; lastDay = ""; }
+        const d = dayLabel(x.g.start);
+        if (d !== lastDay) { list.append(h("div", { class: "lg-day" }, d)); lastDay = d; }
+      }
+      list.append(gameCard(x.g, x.lean, x.id, "", { league: x.id, targets, ml: mlOf.get(x.id) ?? false }));
+    }
   };
   if (rows.length === 0) sec.append(h("p", { class: "empty" }, "No games with a line on the board right now."));
-  else sec.append(pickerFor(items.map((x) => ({ league: x.id, g: x.g })), draw), COLOUR_KEY(), sortToggle(() => mode, (m) => { mode = m; draw(); }), list);
+  else sec.append(pickerFor(items.map((x) => ({ league: x.id, g: x.g })), draw), COLOUR_KEY(), sortToggle(() => mode, (m) => { mode = m; draw(); }, ["league", "time", "strength"]), list);
   draw();
   box.append(sec);
   watchScores(box, () => targets);
