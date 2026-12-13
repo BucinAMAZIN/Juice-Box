@@ -11,6 +11,8 @@ export const SYNC_KEY = "sb_publishable_TxENqxXXJBu3hIZ1andouQ_JhFLV_9Z";
 export const TICKETS_KEY = "juicebox.tickets.v1";
 /** The settings that follow you between installs. */
 export const SETTING_KEYS = ["jb-filters", "juicebox.chart.window", "juicebox.daily3.sport"] as const;
+/** This app has one user, so every install shares this code and syncs with no setup. It is in the page source, so it is private only as far as the site address is. */
+export const SYNC_CODE = "mrdp35avj3xnhr5gqa9evxvc";
 const CODE_KEY = "juicebox.sync.code";
 const BASE_KEY = "juicebox.sync.base";
 const LAST_KEY = "juicebox.sync.last";
@@ -63,12 +65,13 @@ export function stamp(base: Blob, tickets: Ticket[], settings: Record<string, st
 const store = (): Storage | null => { try { return localStorage; } catch { return null; } };
 const read = <T>(key: string, fallback: T): T => { try { const r = store()?.getItem(key); return r ? (JSON.parse(r) as T) : fallback; } catch { return fallback; } };
 
-export const syncCode = (): string | null => { try { return store()?.getItem(CODE_KEY) || null; } catch { return null; } };
+export const syncCode = (): string | null => SYNC_CODE;
 export const lastSynced = (): number | null => { try { const n = Number(store()?.getItem(LAST_KEY)); return n > 0 ? n : null; } catch { return null; } };
-export function setSyncCode(code: string | null): void {
+/** Forget what this install last synced (its stamps), so the next sync treats everything as new. */
+export function resetSyncState(): void {
   const s = store();
   if (!s) return;
-  if (code) s.setItem(CODE_KEY, code); else { s.removeItem(CODE_KEY); s.removeItem(BASE_KEY); s.removeItem(LAST_KEY); }
+  s.removeItem(CODE_KEY); s.removeItem(BASE_KEY); s.removeItem(LAST_KEY);
 }
 /** A long random code, 24 letters and digits with no look-alikes. */
 export function newCode(rand: (n: number) => Uint8Array = (n) => crypto.getRandomValues(new Uint8Array(n))): string {

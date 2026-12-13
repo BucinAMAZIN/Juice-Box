@@ -1,6 +1,6 @@
 // @vitest-environment jsdom
 import { beforeEach, describe, expect, it, vi } from "vitest";
-import { cleanCode, emptyBlob, mergeBlobs, newCode, setSyncCode, stamp, syncNow, TICKETS_KEY } from "../src/data/sync";
+import { cleanCode, emptyBlob, mergeBlobs, newCode, stamp, syncNow, SYNC_CODE, TICKETS_KEY } from "../src/data/sync";
 
 const tk = (id: string, stake = 10) => ({ id, createdAt: `2026-12-1${id.length}T00:00:00Z`, date: "2026-12-12", stake, toWin: 20, legs: [{ player: "A", market: "points", line: 10.5, side: "over" }] }) as never;
 
@@ -37,9 +37,8 @@ describe("sync merge", () => {
 
 describe("syncNow", () => {
   beforeEach(() => { localStorage.clear(); vi.restoreAllMocks(); });
-  it("does nothing without a code", async () => { expect(await syncNow()).toBeNull(); });
+  it("has a built-in code, so every install syncs with no setup", () => { expect(SYNC_CODE).toMatch(/^[a-z2-9]{24}$/); });
   it("pulls another device's ticket in and pushes ours up", async () => {
-    setSyncCode("abcdefghjkmnpqrstuvwxyz2");
     localStorage.setItem(TICKETS_KEY, JSON.stringify([tk("mine")]));
     let saved: { data: { tickets: Record<string, unknown> } } | null = null;
     vi.stubGlobal("fetch", vi.fn(async (_u: string, init?: { method?: string; body?: string }) => init?.method === "POST"
@@ -52,7 +51,6 @@ describe("syncNow", () => {
     expect(Object.keys(saved!.data.tickets).sort()).toEqual(["mine", "other"]);
   });
   it("leaves local data alone when the cloud cannot be read", async () => {
-    setSyncCode("abcdefghjkmnpqrstuvwxyz2");
     localStorage.setItem(TICKETS_KEY, JSON.stringify([tk("mine")]));
     vi.stubGlobal("fetch", vi.fn(async () => ({ ok: false, status: 500, json: async () => ({}) })));
     await expect(syncNow()).rejects.toThrow("Cloud read failed");

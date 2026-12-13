@@ -112,7 +112,7 @@ export async function renderMyPlays(view: HTMLElement): Promise<void> {
         saveTickets(tickets);
         void draw();
       } })),
-      h("p", { class: "muted" }, "Without cloud sync, tickets are saved in this browser only. Export a backup now and then: clearing Safari's website data erases them.")),
+      h("p", { class: "muted" }, "Tickets sync to the cloud automatically. You can still export a backup file now and then to keep your own copy.")),
     syncPanel(() => { tickets = loadTickets(); void draw(); }));
   }
 
