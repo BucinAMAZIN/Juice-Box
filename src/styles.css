@@ -522,3 +522,7 @@ input[hidden] { display: none !important; }
 .tk-body > .chip { align-self: flex-start; }
 .tk-body > .card, .tk-body > section, .tk-body > .chips { margin: 0; }
 .tk-quick { margin: 6px 0 0; }
+
+/* Keep the header clear of the iPhone status bar and Dynamic Island blur. */
+.bar { padding-top: calc(env(safe-area-inset-top) + 28px); }
+.ver { top: calc(env(safe-area-inset-top) + 32px); }
