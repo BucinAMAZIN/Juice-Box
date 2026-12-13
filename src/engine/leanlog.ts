@@ -1,4 +1,4 @@
-import type { Call, Grade, Lean } from "./leans";
+import { type Call, type Grade, type Lean, earned } from "./leans";
 import { type LineGame, coverResult, rate, totalResult } from "./lines";
 
 /** A lean frozen before the game, with the line it was made against. */
@@ -93,3 +93,20 @@ export function recordBoard(logged: Record<string, LoggedLean>, finals: Map<stri
 }
 
 export const sumRec = (r: Record<Grade, Rec>): Rec => Object.values(r).reduce((a, x) => ({ wins: a.wins + x.wins, losses: a.losses + x.losses, pushes: a.pushes + x.pushes }), blank());
+
+/** Calls the app shows against calls it now hides ("No call"), over the finished logged games. Priced near -110 only: moneylines and puck lines are left out. */
+export function filterScore(logged: Record<string, LoggedLean>, finals: Map<string, LineGame>): { shown: Rec; hidden: Rec } {
+  const out = { shown: { wins: 0, losses: 0, pushes: 0 }, hidden: { wins: 0, losses: 0, pushes: 0 } };
+  for (const [id, l] of Object.entries(logged)) {
+    const f = finals.get(id);
+    if (!f) continue;
+    for (const kind of ["total", "spread"] as const) {
+      const c = l.lean[kind];
+      const r = c && gradeLean(l, kind, f);
+      if (!c || !r || (c as { note?: string }).note === "moneyline") continue;
+      const t = earned({ ...c, breakEven: 110 / 210 } as Call, l.league, kind) ? out.shown : out.hidden;
+      if (r === "win") t.wins++; else if (r === "loss") t.losses++; else t.pushes++;
+    }
+  }
+  return out;
+}

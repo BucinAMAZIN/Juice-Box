@@ -1,7 +1,7 @@
 import { LEAGUES } from "../data/leagues";
 import { BREAK_EVEN, RULES, RULES_START, ruleRate } from "../engine/rules";
 import { type Cell, type LineGame, type LineRow, cellFor, coverRate, coverResult, fromRow, overRate, slice, totalResult, winRate, withMoneyline } from "../engine/lines";
-import { type LoggedLean, type Rec, recordBoard, sumRec, tallyLeans, tallyRate } from "../engine/leanlog";
+import { type LoggedLean, type Rec, filterScore, recordBoard, sumRec, tallyLeans, tallyRate } from "../engine/leanlog";
 import { type Call, type Lean, callText, earned, leanFor } from "../engine/leans";
 import { contextFor } from "../engine/context";
 import type { WeatherFile } from "../engine/weather";
@@ -349,8 +349,11 @@ export function recordPanel(logged: Record<string, LoggedLean>, finals: Map<stri
     const by = (["sweet spot", "lean", "slight"] as const).map((g) => `${g === "sweet spot" ? "Sweet spot" : g === "lean" ? "History says" : "Faint, not shown"} ${recText(tiers[g])}`).join(" · ");
     return h("div", { class: `rec-tile tone-${tone}` }, h("span", { class: "rec-name" }, name), h("strong", { class: "rec-big" }, p == null ? "–" : pct(p, 0)), h("span", { class: "rec-rec" }, p == null ? "no finished games yet" : `${recText(all)} · ${n} graded`), h("span", { class: "rec-by" }, by));
   };
+  const fs = filterScore(logged, finals);
+  const side = (name: string, r: Rec) => { const n = r.wins + r.losses; return `${name} ${recText(r)}${n ? ` (${pct(r.wins / n, 0)})` : ""}`; };
+  const scoreboard = fs.shown.wins + fs.shown.losses + fs.hidden.wins + fs.hidden.losses ? h("p", { class: "note" }, `Does the filter help? ${side("Calls we show", fs.shown)} · ${side("calls we hide", fs.hidden)}. If the hidden ones do as well as the shown ones, the bar is too high.`) : null;
   const extra = [b.puck.wins + b.puck.losses ? `Puck line ${recText(b.puck)}` : "", b.moneyline.wins + b.moneyline.losses ? `NHL moneyline ${recText(b.moneyline)}` : ""].filter(Boolean).join(" · ");
-  return h("section", { class: "rec-panel" }, h("h3", {}, league ? `Our record: ${league.toUpperCase()}` : "Our record on these calls"), h("div", { class: "rec-tiles" }, tile("Spread", b.spread), tile("Over/Under", b.total)), h("p", { class: "note" }, `A call has to win ${pct(BREAK_EVEN, 1)} to pay at -110. Every lean is saved before the game and graded at its own line.${extra ? ` Priced differently, so kept apart: ${extra}.` : ""}`));
+  return h("section", { class: "rec-panel" }, h("h3", {}, league ? `Our record: ${league.toUpperCase()}` : "Our record on these calls"), h("div", { class: "rec-tiles" }, tile("Spread", b.spread), tile("Over/Under", b.total)), ...(scoreboard ? [scoreboard] : []), h("p", { class: "note" }, `A call has to win ${pct(BREAK_EVEN, 1)} to pay at -110. Every lean is saved before the game and graded at its own line.${extra ? ` Priced differently, so kept apart: ${extra}.` : ""}`));
 }
 
 /** Leans and finished games for the record panel. Empty if either is missing. */

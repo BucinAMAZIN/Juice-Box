@@ -41,3 +41,15 @@ describe("rest context", () => {
     expect(contextFor("nfl", games[2]!, games)).toEqual([]);
   });
 });
+
+import { filterScore, type LoggedLean } from "../src/engine/leanlog";
+describe("filterScore", () => {
+  it("splits shown from hidden calls", () => {
+    const mk = (league: string, pct: number): LoggedLean => ({ league, date: "2026-12-13", fav: "A", dog: "B", spread: 3, total: 40, lean: { total: { side: "over", grade: "lean", pct, n: 100 }, spread: null } });
+    const logged = { a: mk("nfl", 0.58), b: mk("nba", 0.55) };
+    const finals = new Map([["a", { ...g("a", "2026-12-13", "A", "B"), favScore: 30, dogScore: 20 }], ["b", { ...g("b", "2026-12-13", "A", "B"), favScore: 10, dogScore: 20 }]]);
+    const r = filterScore(logged, finals);
+    expect(r.shown).toEqual({ wins: 1, losses: 0, pushes: 0 });
+    expect(r.hidden).toEqual({ wins: 0, losses: 1, pushes: 0 });
+  });
+});
