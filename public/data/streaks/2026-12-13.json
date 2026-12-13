@@ -11715,6 +11715,42 @@
       "teamName": "Pistons",
       "note": "Over 7.5 in 6 straight games.",
       "seasonAvg": 11.2
+    },
+    {
+      "id": "2026-12-13-s-nhl-2026020530-j-guentzel-sog-1.5",
+      "createdAt": "2026-12-13T07:44:27.732Z",
+      "gameStart": "2026-12-14T01:00:00Z",
+      "gameId": 2026020530,
+      "sport": "nhl",
+      "kind": "streak",
+      "player": "Jake Guentzel",
+      "team": "TBL",
+      "opponent": "STL",
+      "market": "sog",
+      "line": 1.5,
+      "side": "over",
+      "modelProb": 0.7894736842105263,
+      "limitOdds": -375,
+      "mean": 1.5,
+      "price": -375,
+      "book": "Hard Rock",
+      "streak": 7,
+      "home": false,
+      "alt": true,
+      "h2h": {
+        "games": 4,
+        "hits": 3
+      },
+      "split": {
+        "games": 4,
+        "hits": 4
+      },
+      "avg": 3.14,
+      "teamName": "Lightning",
+      "sid": "867593072117154185",
+      "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/867593072117154185",
+      "note": "Over 1.5 in 7 straight games.",
+      "watch": "nhl"
     }
   ],
   "tickets": [],

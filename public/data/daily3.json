@@ -1169,122 +1169,6 @@
     },
     {
       "date": "2026-12-13",
-      "sport": "nhl",
-      "lockedAt": "2026-12-13T05:10:48.098Z",
-      "rule": 2,
-      "legs": [
-        {
-          "id": "2026-12-13-s-nhl-2026020527-f-minten-sog-0.5",
-          "createdAt": "2026-12-13T05:07:57.763Z",
-          "gameStart": "2026-12-13T18:00:00Z",
-          "gameId": 2026020527,
-          "sport": "nhl",
-          "kind": "streak",
-          "player": "Fraser Minten",
-          "team": "BOS",
-          "opponent": "CAR",
-          "market": "sog",
-          "line": 0.5,
-          "side": "over",
-          "modelProb": 0.8,
-          "limitOdds": -400,
-          "mean": 0.5,
-          "price": -400,
-          "book": "Hard Rock",
-          "streak": 15,
-          "home": false,
-          "alt": true,
-          "h2h": {
-            "games": 4,
-            "hits": 3
-          },
-          "split": {
-            "games": 4,
-            "hits": 4
-          },
-          "avg": 1.73,
-          "teamName": "Bruins",
-          "sid": "3324514039532487053",
-          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/3324514039532487053",
-          "note": "Over 0.5 in 15 straight games.",
-          "watch": "nhl"
-        },
-        {
-          "id": "2026-12-13-s-nhl-2026020529-d-raddysh-sog-1.5",
-          "createdAt": "2026-12-13T05:07:57.763Z",
-          "gameStart": "2026-12-14T00:00:00Z",
-          "gameId": 2026020529,
-          "sport": "nhl",
-          "kind": "streak",
-          "player": "Darren Raddysh",
-          "team": "TOR",
-          "opponent": "ANA",
-          "market": "sog",
-          "line": 1.5,
-          "side": "over",
-          "modelProb": 0.7518610421836228,
-          "limitOdds": -303,
-          "mean": 1.5,
-          "price": -300,
-          "book": "Hard Rock",
-          "streak": 10,
-          "home": true,
-          "alt": true,
-          "h2h": {
-            "games": 3,
-            "hits": 3
-          },
-          "split": {
-            "games": 4,
-            "hits": 4
-          },
-          "avg": 3.6,
-          "teamName": "Maple Leafs",
-          "note": "Over 1.5 in 10 straight games.",
-          "watch": "nhl",
-          "sid": "940841441006059907",
-          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/940841441006059907"
-        },
-        {
-          "id": "2026-12-13-s-nhl-2026020527-s-jarvis-sog-1.5",
-          "createdAt": "2026-12-13T05:07:57.763Z",
-          "gameStart": "2026-12-13T18:00:00Z",
-          "gameId": 2026020527,
-          "sport": "nhl",
-          "kind": "streak",
-          "player": "Seth Jarvis",
-          "team": "CAR",
-          "opponent": "BOS",
-          "market": "sog",
-          "line": 1.5,
-          "side": "over",
-          "modelProb": 0.7142857142857143,
-          "limitOdds": -250,
-          "mean": 1.5,
-          "price": -250,
-          "book": "Hard Rock",
-          "streak": 9,
-          "home": true,
-          "alt": true,
-          "h2h": {
-            "games": 7,
-            "hits": 6
-          },
-          "split": {
-            "games": 6,
-            "hits": 6
-          },
-          "avg": 3.44,
-          "teamName": "Hurricanes",
-          "sid": "1660433977219088784",
-          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/1660433977219088784",
-          "note": "Over 1.5 in 9 straight games.",
-          "watch": "nhl"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-13",
       "lockedAt": "2026-12-13T06:59:03.937Z",
       "rule": 4,
       "legs": [
@@ -1521,6 +1405,125 @@
         "Ajay Mitchell 3+ assists",
         "Ausar Thompson 5+ assists",
         "Fraser Minten 1+ sog"
+      ]
+    },
+    {
+      "date": "2026-12-13",
+      "sport": "nhl",
+      "lockedAt": "2026-12-13T07:46:17.593Z",
+      "rule": 2,
+      "legs": [
+        {
+          "id": "2026-12-13-s-nhl-2026020527-f-minten-sog-0.5",
+          "createdAt": "2026-12-13T05:07:57.763Z",
+          "gameStart": "2026-12-13T18:00:00Z",
+          "gameId": 2026020527,
+          "sport": "nhl",
+          "kind": "streak",
+          "player": "Fraser Minten",
+          "team": "BOS",
+          "opponent": "CAR",
+          "market": "sog",
+          "line": 0.5,
+          "side": "over",
+          "modelProb": 0.8,
+          "limitOdds": -400,
+          "mean": 0.5,
+          "price": -375,
+          "book": "Hard Rock",
+          "streak": 15,
+          "home": false,
+          "alt": true,
+          "h2h": {
+            "games": 4,
+            "hits": 3
+          },
+          "split": {
+            "games": 4,
+            "hits": 4
+          },
+          "avg": 1.73,
+          "teamName": "Bruins",
+          "sid": "3324514039532487053",
+          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/3324514039532487053",
+          "note": "Over 0.5 in 15 straight games.",
+          "watch": "nhl"
+        },
+        {
+          "id": "2026-12-13-s-nhl-2026020530-j-guentzel-sog-1.5",
+          "createdAt": "2026-12-13T07:44:27.732Z",
+          "gameStart": "2026-12-14T01:00:00Z",
+          "gameId": 2026020530,
+          "sport": "nhl",
+          "kind": "streak",
+          "player": "Jake Guentzel",
+          "team": "TBL",
+          "opponent": "STL",
+          "market": "sog",
+          "line": 1.5,
+          "side": "over",
+          "modelProb": 0.7894736842105263,
+          "limitOdds": -375,
+          "mean": 1.5,
+          "price": -375,
+          "book": "Hard Rock",
+          "streak": 7,
+          "home": false,
+          "alt": true,
+          "h2h": {
+            "games": 4,
+            "hits": 3
+          },
+          "split": {
+            "games": 4,
+            "hits": 4
+          },
+          "avg": 3.14,
+          "teamName": "Lightning",
+          "sid": "867593072117154185",
+          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/867593072117154185",
+          "note": "Over 1.5 in 7 straight games.",
+          "watch": "nhl"
+        },
+        {
+          "id": "2026-12-13-s-nhl-2026020527-s-jarvis-sog-1.5",
+          "createdAt": "2026-12-13T05:07:57.763Z",
+          "gameStart": "2026-12-13T18:00:00Z",
+          "gameId": 2026020527,
+          "sport": "nhl",
+          "kind": "streak",
+          "player": "Seth Jarvis",
+          "team": "CAR",
+          "opponent": "BOS",
+          "market": "sog",
+          "line": 1.5,
+          "side": "over",
+          "modelProb": 0.7142857142857143,
+          "limitOdds": -250,
+          "mean": 1.5,
+          "price": -250,
+          "book": "Hard Rock",
+          "streak": 9,
+          "home": true,
+          "alt": true,
+          "h2h": {
+            "games": 7,
+            "hits": 6
+          },
+          "split": {
+            "games": 6,
+            "hits": 6
+          },
+          "avg": 3.44,
+          "teamName": "Hurricanes",
+          "sid": "1660433977219088784",
+          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/1660433977219088784",
+          "note": "Over 1.5 in 9 straight games.",
+          "watch": "nhl"
+        }
+      ],
+      "swapped": [
+        "Darren Raddysh 2+ sog"
       ]
     }
   ]
