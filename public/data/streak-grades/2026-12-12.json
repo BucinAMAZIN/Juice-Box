@@ -1,6 +1,6 @@
 {
   "date": "2026-12-12",
-  "gradedAt": "2026-12-13T01:06:45.971Z",
+  "gradedAt": "2026-12-13T06:51:18.353Z",
   "grades": [
     {
       "pickId": "2026-12-12-s-nhl-2026020514-n-hischier-sog-1.5",
@@ -301,6 +301,1236 @@
       "actual": 17,
       "outcome": "win",
       "profitAtLimit": 0.25
+    },
+    {
+      "pickId": "2026-12-12-s-nba-401910092-t-maxey-assists-3.5",
+      "actual": 2,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-12-s-nba-401910094-k-towns-rebounds-9.5",
+      "actual": 15,
+      "outcome": "win",
+      "profitAtLimit": 0.2666666666666666
+    },
+    {
+      "pickId": "2026-12-12-s-nba-401910092-a-black-ra-5.5",
+      "actual": 14,
+      "outcome": "win",
+      "profitAtLimit": 0.4545454545454546
+    },
+    {
+      "pickId": "2026-12-12-s-nba-401910092-a-black-ra-4.5",
+      "actual": 14,
+      "outcome": "win",
+      "profitAtLimit": 0.25
+    },
+    {
+      "pickId": "2026-12-12-s-nba-401910092-v-edgecombe-assists-2.5",
+      "actual": 6,
+      "outcome": "win",
+      "profitAtLimit": 0.3076923076923077
+    },
+    {
+      "pickId": "2026-12-12-s-nba-401910096-n-jokic-threes-0.5",
+      "actual": 0,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-12-s-nba-401910094-k-towns-ra-13.5",
+      "actual": 16,
+      "outcome": "win",
+      "profitAtLimit": 0.3134796238244515
+    },
+    {
+      "pickId": "2026-12-12-s-nba-401910091-m-diabate-assists-1.5",
+      "actual": 1,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-12-s-nba-401910093-d-mitchell-points-19.5",
+      "actual": 38,
+      "outcome": "win",
+      "profitAtLimit": 0.3076923076923077
+    },
+    {
+      "pickId": "2026-12-12-s-nba-401910094-l-shamet-points-6.5",
+      "actual": 3,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-12-s-nba-401910094-l-shamet-pr-8.5",
+      "actual": 5,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-12-s-nba-401910091-a-dybantsa-points-15.5",
+      "actual": 12,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-12-s-nba-401910092-f-wagner-assists-5.5",
+      "actual": 6,
+      "outcome": "win",
+      "profitAtLimit": 0.5128205128205128
+    },
+    {
+      "pickId": "2026-12-12-s-nba-401910091-a-dybantsa-points-14.5",
+      "actual": 12,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-12-s-nba-401910097-t-camara-rebounds-3.5",
+      "actual": 4,
+      "outcome": "win",
+      "profitAtLimit": 0.4347826086956521
+    },
+    {
+      "pickId": "2026-12-12-s-nba-401910091-a-dybantsa-pr-21.5",
+      "actual": 22,
+      "outcome": "win",
+      "profitAtLimit": 0.4347826086956521
+    },
+    {
+      "pickId": "2026-12-12-s-nba-401910091-a-dybantsa-points-13.5",
+      "actual": 12,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-12-s-nba-401910091-a-dybantsa-pra-23.5",
+      "actual": 23,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-12-s-nba-401910091-a-dybantsa-pr-20.5",
+      "actual": 22,
+      "outcome": "win",
+      "profitAtLimit": 0.33333333333333326
+    },
+    {
+      "pickId": "2026-12-12-s-nba-401910091-a-dybantsa-pr-19.5",
+      "actual": 22,
+      "outcome": "win",
+      "profitAtLimit": 0.29940119760479034
+    },
+    {
+      "pickId": "2026-12-12-s-nba-401910091-a-dybantsa-pra-22.5",
+      "actual": 23,
+      "outcome": "win",
+      "profitAtLimit": 0.2666666666666666
+    },
+    {
+      "pickId": "2026-12-12-s-nba-401910092-f-wagner-assists-4.5",
+      "actual": 6,
+      "outcome": "win",
+      "profitAtLimit": 0.25
+    },
+    {
+      "pickId": "2026-12-12-s-nba-401910091-m-diabate-ra-11.5",
+      "actual": 11,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-12-s-nba-401910091-a-dybantsa-pra-24.5",
+      "actual": 23,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-12-s-nba-401910091-k-george-pra-21.5",
+      "actual": 24,
+      "outcome": "win",
+      "profitAtLimit": 0.4545454545454546
+    },
+    {
+      "pickId": "2026-12-12-s-nba-401910091-m-diabate-pra-19.5",
+      "actual": 22,
+      "outcome": "win",
+      "profitAtLimit": 0.4366812227074237
+    },
+    {
+      "pickId": "2026-12-12-s-nba-401910096-c-braun-assists-1.5",
+      "actual": 2,
+      "outcome": "win",
+      "profitAtLimit": 0.41666666666666674
+    },
+    {
+      "pickId": "2026-12-12-s-nba-401910091-m-diabate-ra-10.5",
+      "actual": 11,
+      "outcome": "win",
+      "profitAtLimit": 0.3571428571428572
+    },
+    {
+      "pickId": "2026-12-12-s-nba-401910091-k-george-pra-20.5",
+      "actual": 24,
+      "outcome": "win",
+      "profitAtLimit": 0.3571428571428572
+    },
+    {
+      "pickId": "2026-12-12-s-nba-401910091-k-george-pr-16.5",
+      "actual": 19,
+      "outcome": "win",
+      "profitAtLimit": 0.33333333333333326
+    },
+    {
+      "pickId": "2026-12-12-s-nba-401910091-k-george-pra-19.5",
+      "actual": 24,
+      "outcome": "win",
+      "profitAtLimit": 0.31746031746031744
+    },
+    {
+      "pickId": "2026-12-12-s-nba-401910091-m-diabate-pra-18.5",
+      "actual": 22,
+      "outcome": "win",
+      "profitAtLimit": 0.2941176470588236
+    },
+    {
+      "pickId": "2026-12-12-s-nba-401910093-y-lendeborg-ra-8.5",
+      "actual": 16,
+      "outcome": "win",
+      "profitAtLimit": 0.2857142857142856
+    },
+    {
+      "pickId": "2026-12-12-s-nba-401910092-j-suggs-rebounds-2.5",
+      "actual": 5,
+      "outcome": "win",
+      "profitAtLimit": 0.2666666666666666
+    },
+    {
+      "pickId": "2026-12-12-s-nba-401910091-k-george-pr-15.5",
+      "actual": 19,
+      "outcome": "win",
+      "profitAtLimit": 0.25
+    },
+    {
+      "pickId": "2026-12-12-s-nba-401910091-m-diabate-ra-9.5",
+      "actual": 11,
+      "outcome": "win",
+      "profitAtLimit": 0.25
+    },
+    {
+      "pickId": "2026-12-12-s-nba-401910092-w-carter-ra-8.5",
+      "actual": 11,
+      "outcome": "win",
+      "profitAtLimit": 0.4545454545454546
+    },
+    {
+      "pickId": "2026-12-12-s-nba-401910091-a-dybantsa-ra-8.5",
+      "actual": 11,
+      "outcome": "win",
+      "profitAtLimit": 0.4347826086956521
+    },
+    {
+      "pickId": "2026-12-12-s-nba-401910096-k-george-rebounds-2.5",
+      "actual": 2,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-12-s-nba-401910091-a-dybantsa-rebounds-5.5",
+      "actual": 10,
+      "outcome": "win",
+      "profitAtLimit": 0.3999999999999999
+    },
+    {
+      "pickId": "2026-12-12-s-nba-401910093-c-bassey-points-6.5",
+      "actual": 12,
+      "outcome": "win",
+      "profitAtLimit": 0.37735849056603765
+    },
+    {
+      "pickId": "2026-12-12-s-nba-401910092-l-james-pr-19.5",
+      "actual": 20,
+      "outcome": "win",
+      "profitAtLimit": 0.37735849056603765
+    },
+    {
+      "pickId": "2026-12-12-s-nba-401910092-w-carter-pra-17.5",
+      "actual": 17,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-12-s-nba-401910092-w-carter-ra-7.5",
+      "actual": 11,
+      "outcome": "win",
+      "profitAtLimit": 0.303030303030303
+    },
+    {
+      "pickId": "2026-12-12-s-nba-401910095-r-gobert-points-6.5",
+      "actual": 12,
+      "outcome": "win",
+      "profitAtLimit": 0.3003003003003002
+    },
+    {
+      "pickId": "2026-12-12-s-nba-401910093-c-bassey-points-5.5",
+      "actual": 12,
+      "outcome": "win",
+      "profitAtLimit": 0.2857142857142856
+    },
+    {
+      "pickId": "2026-12-12-s-nba-401910092-w-carter-pr-14.5",
+      "actual": 16,
+      "outcome": "win",
+      "profitAtLimit": 0.2666666666666666
+    },
+    {
+      "pickId": "2026-12-12-s-nba-401910092-w-carter-pra-16.5",
+      "actual": 17,
+      "outcome": "win",
+      "profitAtLimit": 0.25
+    },
+    {
+      "pickId": "2026-12-12-s-nba-401910097-s-henderson-rebounds-2.5",
+      "actual": 3,
+      "outcome": "win",
+      "profitAtLimit": 0.625
+    },
+    {
+      "pickId": "2026-12-12-s-nba-401910093-y-lendeborg-rebounds-6.5",
+      "actual": 7,
+      "outcome": "win",
+      "profitAtLimit": 0.606060606060606
+    },
+    {
+      "pickId": "2026-12-12-s-nba-401910091-g-allen-pr-13.5",
+      "actual": 15,
+      "outcome": "win",
+      "profitAtLimit": 0.4545454545454546
+    },
+    {
+      "pickId": "2026-12-12-s-nba-401910097-s-henderson-ra-4.5",
+      "actual": 5,
+      "outcome": "win",
+      "profitAtLimit": 0.3999999999999999
+    },
+    {
+      "pickId": "2026-12-12-s-nba-401910091-g-allen-pra-16.5",
+      "actual": 16,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-12-s-nba-401910093-b-podziemski-points-11.5",
+      "actual": 24,
+      "outcome": "win",
+      "profitAtLimit": 0.3389830508474576
+    },
+    {
+      "pickId": "2026-12-12-s-nba-401910091-g-allen-threes-1.5",
+      "actual": 2,
+      "outcome": "win",
+      "profitAtLimit": 0.33333333333333326
+    },
+    {
+      "pickId": "2026-12-12-s-nba-401910091-g-allen-pr-12.5",
+      "actual": 15,
+      "outcome": "win",
+      "profitAtLimit": 0.33333333333333326
+    },
+    {
+      "pickId": "2026-12-12-s-nba-401910091-t-young-pra-22.5",
+      "actual": 21,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-12-s-nba-401910091-g-allen-pra-15.5",
+      "actual": 16,
+      "outcome": "win",
+      "profitAtLimit": 0.3134796238244515
+    },
+    {
+      "pickId": "2026-12-12-s-nba-401910093-b-podziemski-pra-19.5",
+      "actual": 36,
+      "outcome": "win",
+      "profitAtLimit": 0.3134796238244515
+    },
+    {
+      "pickId": "2026-12-12-s-nba-401910091-g-allen-points-9.5",
+      "actual": 10,
+      "outcome": "win",
+      "profitAtLimit": 0.3076923076923077
+    },
+    {
+      "pickId": "2026-12-12-s-nba-401910093-y-lendeborg-rebounds-5.5",
+      "actual": 7,
+      "outcome": "win",
+      "profitAtLimit": 0.3076923076923077
+    },
+    {
+      "pickId": "2026-12-12-s-nba-401910096-j-nurkic-points-4.5",
+      "actual": 15,
+      "outcome": "win",
+      "profitAtLimit": 0.2666666666666666
+    },
+    {
+      "pickId": "2026-12-12-s-nba-401910095-b-hyland-points-8.5",
+      "actual": 28,
+      "outcome": "win",
+      "profitAtLimit": 0.2666666666666666
+    },
+    {
+      "pickId": "2026-12-12-s-nba-401910091-a-davis-pr-28.5",
+      "actual": 23,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-12-s-nba-401910096-k-george-pr-17.5",
+      "actual": 14,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-12-s-nba-401910091-t-young-pra-21.5",
+      "actual": 21,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-12-s-nba-401910093-b-podziemski-points-10.5",
+      "actual": 24,
+      "outcome": "win",
+      "profitAtLimit": 0.25
+    },
+    {
+      "pickId": "2026-12-12-s-nba-401910091-t-young-pr-13.5",
+      "actual": 17,
+      "outcome": "win",
+      "profitAtLimit": 0.25
+    },
+    {
+      "pickId": "2026-12-12-s-nba-401910091-g-allen-pr-11.5",
+      "actual": 15,
+      "outcome": "win",
+      "profitAtLimit": 0.25
+    },
+    {
+      "pickId": "2026-12-12-s-nba-401910097-s-cissoko-ra-3.5",
+      "actual": 12,
+      "outcome": "win",
+      "profitAtLimit": 0.25
+    },
+    {
+      "pickId": "2026-12-12-s-nba-401910091-k-george-ra-6.5",
+      "actual": 12,
+      "outcome": "win",
+      "profitAtLimit": 0.25
+    },
+    {
+      "pickId": "2026-12-12-s-nba-401910093-b-podziemski-pra-18.5",
+      "actual": 36,
+      "outcome": "win",
+      "profitAtLimit": 0.25
+    },
+    {
+      "pickId": "2026-12-12-s-nba-401910093-b-podziemski-threes-2.5",
+      "actual": 4,
+      "outcome": "win",
+      "profitAtLimit": 1.0499999999999998
+    },
+    {
+      "pickId": "2026-12-12-s-nba-401910091-m-diabate-pa-12.5",
+      "actual": 12,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-12-s-nba-401910097-d-avdija-rebounds-6.5",
+      "actual": 8,
+      "outcome": "win",
+      "profitAtLimit": 0.5405405405405406
+    },
+    {
+      "pickId": "2026-12-12-s-nba-401910092-k-caldwellpope-threes-0.5",
+      "actual": 3,
+      "outcome": "win",
+      "profitAtLimit": 0.4545454545454546
+    },
+    {
+      "pickId": "2026-12-12-s-nba-401910091-k-george-points-12.5",
+      "actual": 12,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-12-s-nba-401910091-t-young-pra-23.5",
+      "actual": 21,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-12-s-nba-401910093-b-podziemski-pra-20.5",
+      "actual": 36,
+      "outcome": "win",
+      "profitAtLimit": 0.392156862745098
+    },
+    {
+      "pickId": "2026-12-12-s-nba-401910093-d-mitchell-pr-24.5",
+      "actual": 42,
+      "outcome": "win",
+      "profitAtLimit": 0.37735849056603765
+    },
+    {
+      "pickId": "2026-12-12-s-nba-401910093-b-podziemski-threes-1.5",
+      "actual": 4,
+      "outcome": "win",
+      "profitAtLimit": 0.36363636363636376
+    },
+    {
+      "pickId": "2026-12-12-s-nba-401910091-k-george-points-11.5",
+      "actual": 12,
+      "outcome": "win",
+      "profitAtLimit": 0.3389830508474576
+    },
+    {
+      "pickId": "2026-12-12-s-nba-401910092-d-barlow-points-5.5",
+      "actual": 6,
+      "outcome": "win",
+      "profitAtLimit": 0.3205128205128205
+    },
+    {
+      "pickId": "2026-12-12-s-nba-401910093-d-mitchell-pr-23.5",
+      "actual": 42,
+      "outcome": "win",
+      "profitAtLimit": 0.2941176470588236
+    },
+    {
+      "pickId": "2026-12-12-s-nba-401910097-d-avdija-rebounds-5.5",
+      "actual": 8,
+      "outcome": "win",
+      "profitAtLimit": 0.2857142857142856
+    },
+    {
+      "pickId": "2026-12-12-s-nba-401910091-t-young-assists-6.5",
+      "actual": 4,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-12-s-nba-401910094-m-bridges-ra-4.5",
+      "actual": 11,
+      "outcome": "win",
+      "profitAtLimit": 0.28011204481792706
+    },
+    {
+      "pickId": "2026-12-12-s-nba-401910091-m-diabate-points-6.5",
+      "actual": 11,
+      "outcome": "win",
+      "profitAtLimit": 0.2666666666666666
+    },
+    {
+      "pickId": "2026-12-12-s-nba-401910094-a-wiggins-pr-8.5",
+      "actual": 5,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-12-s-nba-401910091-t-young-ra-8.5",
+      "actual": 5,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-12-s-nba-401910095-b-hyland-pr-18.5",
+      "actual": 33,
+      "outcome": "win",
+      "profitAtLimit": 1.5499999999999998
+    },
+    {
+      "pickId": "2026-12-12-s-nba-401910095-b-hyland-pra-22.5",
+      "actual": 39,
+      "outcome": "win",
+      "profitAtLimit": 1.4
+    },
+    {
+      "pickId": "2026-12-12-s-nba-401910095-b-hyland-pr-17.5",
+      "actual": 33,
+      "outcome": "win",
+      "profitAtLimit": 1.2999999999999998
+    },
+    {
+      "pickId": "2026-12-12-s-nba-401910095-b-hyland-pra-21.5",
+      "actual": 39,
+      "outcome": "win",
+      "profitAtLimit": 1.2000000000000002
+    },
+    {
+      "pickId": "2026-12-12-s-nba-401910095-b-hyland-points-14.5",
+      "actual": 28,
+      "outcome": "win",
+      "profitAtLimit": 1.1
+    },
+    {
+      "pickId": "2026-12-12-s-nba-401910095-b-hyland-threes-2.5",
+      "actual": 7,
+      "outcome": "win",
+      "profitAtLimit": 0.9090909090909092
+    },
+    {
+      "pickId": "2026-12-12-s-nba-401910095-b-hyland-pra-19.5",
+      "actual": 39,
+      "outcome": "win",
+      "profitAtLimit": 0.847457627118644
+    },
+    {
+      "pickId": "2026-12-12-s-nba-401910095-b-hyland-pa-18.5",
+      "actual": 34,
+      "outcome": "win",
+      "profitAtLimit": 0.8403361344537816
+    },
+    {
+      "pickId": "2026-12-12-s-nba-401910095-b-hyland-points-13.5",
+      "actual": 28,
+      "outcome": "win",
+      "profitAtLimit": 0.8333333333333335
+    },
+    {
+      "pickId": "2026-12-12-s-nba-401910095-b-hyland-pr-15.5",
+      "actual": 33,
+      "outcome": "win",
+      "profitAtLimit": 0.8333333333333335
+    },
+    {
+      "pickId": "2026-12-12-s-nba-401910095-b-hyland-pr-16.5",
+      "actual": 33,
+      "outcome": "win",
+      "profitAtLimit": 0.8333333333333335
+    },
+    {
+      "pickId": "2026-12-12-s-nba-401910095-b-hyland-pra-20.5",
+      "actual": 39,
+      "outcome": "win",
+      "profitAtLimit": 0.8
+    },
+    {
+      "pickId": "2026-12-12-s-nba-401910096-k-george-pr-21.5",
+      "actual": 14,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-12-s-nba-401910095-b-hyland-pra-18.5",
+      "actual": 39,
+      "outcome": "win",
+      "profitAtLimit": 0.6666666666666665
+    },
+    {
+      "pickId": "2026-12-12-s-nba-401910095-b-hyland-points-12.5",
+      "actual": 28,
+      "outcome": "win",
+      "profitAtLimit": 0.6451612903225805
+    },
+    {
+      "pickId": "2026-12-12-s-nba-401910096-k-george-points-17.5",
+      "actual": 12,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-12-s-nba-401910095-b-hyland-points-11.5",
+      "actual": 28,
+      "outcome": "win",
+      "profitAtLimit": 0.5988023952095807
+    },
+    {
+      "pickId": "2026-12-12-s-nba-401910095-b-hyland-pr-14.5",
+      "actual": 33,
+      "outcome": "win",
+      "profitAtLimit": 0.5988023952095807
+    },
+    {
+      "pickId": "2026-12-12-s-nba-401910095-r-gobert-points-8.5",
+      "actual": 12,
+      "outcome": "win",
+      "profitAtLimit": 0.5882352941176472
+    },
+    {
+      "pickId": "2026-12-12-s-nba-401910096-k-george-pr-20.5",
+      "actual": 14,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-12-s-nba-401910095-b-hyland-pra-17.5",
+      "actual": 39,
+      "outcome": "win",
+      "profitAtLimit": 0.5555555555555556
+    },
+    {
+      "pickId": "2026-12-12-s-nba-401910095-b-hyland-pr-13.5",
+      "actual": 33,
+      "outcome": "win",
+      "profitAtLimit": 0.5405405405405406
+    },
+    {
+      "pickId": "2026-12-12-s-nba-401910094-k-thompson-ra-3.5",
+      "actual": 1,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-12-s-nba-401910096-k-george-points-16.5",
+      "actual": 12,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-12-s-nba-401910095-b-hyland-points-10.5",
+      "actual": 28,
+      "outcome": "win",
+      "profitAtLimit": 0.4761904761904763
+    },
+    {
+      "pickId": "2026-12-12-s-nba-401910095-b-hyland-pra-16.5",
+      "actual": 39,
+      "outcome": "win",
+      "profitAtLimit": 0.4545454545454546
+    },
+    {
+      "pickId": "2026-12-12-s-nba-401910095-r-gobert-points-7.5",
+      "actual": 12,
+      "outcome": "win",
+      "profitAtLimit": 0.44052863436123335
+    },
+    {
+      "pickId": "2026-12-12-s-nba-401910096-k-george-pr-19.5",
+      "actual": 14,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-12-s-nba-401910095-b-hyland-pr-12.5",
+      "actual": 33,
+      "outcome": "win",
+      "profitAtLimit": 0.40816326530612246
+    },
+    {
+      "pickId": "2026-12-12-s-nba-401910096-k-george-points-15.5",
+      "actual": 12,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-12-s-nba-401910095-m-bridges-points-10.5",
+      "actual": 26,
+      "outcome": "win",
+      "profitAtLimit": 0.37735849056603765
+    },
+    {
+      "pickId": "2026-12-12-s-nba-401910092-w-carter-rebounds-6.5",
+      "actual": 10,
+      "outcome": "win",
+      "profitAtLimit": 0.36363636363636376
+    },
+    {
+      "pickId": "2026-12-12-s-nba-401910095-b-hyland-rebounds-1.5",
+      "actual": 5,
+      "outcome": "win",
+      "profitAtLimit": 0.36363636363636376
+    },
+    {
+      "pickId": "2026-12-12-s-nba-401910095-b-hyland-threes-1.5",
+      "actual": 7,
+      "outcome": "win",
+      "profitAtLimit": 0.36363636363636376
+    },
+    {
+      "pickId": "2026-12-12-s-nba-401910095-b-hyland-pra-15.5",
+      "actual": 39,
+      "outcome": "win",
+      "profitAtLimit": 0.36363636363636376
+    },
+    {
+      "pickId": "2026-12-12-s-nba-401910092-f-wagner-pra-32.5",
+      "actual": 26,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-12-s-nba-401910092-w-carter-pr-15.5",
+      "actual": 16,
+      "outcome": "win",
+      "profitAtLimit": 0.33333333333333326
+    },
+    {
+      "pickId": "2026-12-12-s-nba-401910096-k-george-pr-18.5",
+      "actual": 14,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-12-s-nba-401910094-j-hart-pra-17.5",
+      "actual": 8,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-12-s-nba-401910095-b-hyland-pr-11.5",
+      "actual": 33,
+      "outcome": "win",
+      "profitAtLimit": 0.3134796238244515
+    },
+    {
+      "pickId": "2026-12-12-s-nba-401910095-m-bridges-points-9.5",
+      "actual": 26,
+      "outcome": "win",
+      "profitAtLimit": 0.3076923076923077
+    },
+    {
+      "pickId": "2026-12-12-s-nba-401910092-f-wagner-points-19.5",
+      "actual": 18,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-12-s-nba-401910096-k-george-points-14.5",
+      "actual": 12,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-12-s-nba-401910095-b-hyland-points-9.5",
+      "actual": 28,
+      "outcome": "win",
+      "profitAtLimit": 0.3076923076923077
+    },
+    {
+      "pickId": "2026-12-12-s-nba-401910094-a-wiggins-threes-0.5",
+      "actual": 1,
+      "outcome": "win",
+      "profitAtLimit": 0.3076923076923077
+    },
+    {
+      "pickId": "2026-12-12-s-nba-401910097-a-wiggins-points-10.5",
+      "actual": 12,
+      "outcome": "win",
+      "profitAtLimit": 0.2941176470588236
+    },
+    {
+      "pickId": "2026-12-12-s-nba-401910097-a-wiggins-threes-1.5",
+      "actual": 2,
+      "outcome": "win",
+      "profitAtLimit": 0.2857142857142856
+    },
+    {
+      "pickId": "2026-12-12-s-nba-401910096-k-george-pra-24.5",
+      "actual": 22,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-12-s-nba-401910092-f-wagner-pra-31.5",
+      "actual": 26,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-12-s-nba-401910091-t-young-points-11.5",
+      "actual": 16,
+      "outcome": "win",
+      "profitAtLimit": 0.2777777777777777
+    },
+    {
+      "pickId": "2026-12-12-s-nba-401910097-n-alexanderwalker-assists-1.5",
+      "actual": 2,
+      "outcome": "win",
+      "profitAtLimit": 0.2666666666666666
+    },
+    {
+      "pickId": "2026-12-12-s-nba-401910092-f-wagner-pr-25.5",
+      "actual": 20,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-12-s-nba-401910092-f-wagner-pr-24.5",
+      "actual": 20,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-12-s-nba-401910097-a-wiggins-points-9.5",
+      "actual": 12,
+      "outcome": "win",
+      "profitAtLimit": 0.25
+    },
+    {
+      "pickId": "2026-12-12-s-nba-401910097-s-henderson-assists-1.5",
+      "actual": 2,
+      "outcome": "win",
+      "profitAtLimit": 0.25
+    },
+    {
+      "pickId": "2026-12-12-s-nba-401910095-b-hyland-pr-10.5",
+      "actual": 33,
+      "outcome": "win",
+      "profitAtLimit": 0.25
+    },
+    {
+      "pickId": "2026-12-12-s-nba-401910094-j-hart-pr-12.5",
+      "actual": 7,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-12-s-nba-401910094-j-hart-pra-16.5",
+      "actual": 8,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-12-s-nba-401910095-m-bridges-threes-0.5",
+      "actual": 2,
+      "outcome": "win",
+      "profitAtLimit": 0.23474178403755874
+    },
+    {
+      "pickId": "2026-12-12-s-nba-401910092-l-james-threes-0.5",
+      "actual": 3,
+      "outcome": "win",
+      "profitAtLimit": 0.23474178403755874
+    },
+    {
+      "pickId": "2026-12-12-s-nba-401910095-j-kuminga-threes-0.5",
+      "actual": 5,
+      "outcome": "win",
+      "profitAtLimit": 0.23474178403755874
+    },
+    {
+      "pickId": "2026-12-12-s-nba-401910091-a-davis-ra-13.5",
+      "actual": 13,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-12-s-nba-401910093-b-podziemski-pr-19.5",
+      "actual": 30,
+      "outcome": "win",
+      "profitAtLimit": 0.8
+    },
+    {
+      "pickId": "2026-12-12-s-nba-401910091-c-white-threes-2.5",
+      "actual": 2,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-12-s-nba-401910091-a-davis-pra-35.5",
+      "actual": 25,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-12-s-nba-401910091-c-white-points-19.5",
+      "actual": 16,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-12-s-nba-401910094-b-portis-rebounds-4.5",
+      "actual": 7,
+      "outcome": "win",
+      "profitAtLimit": 0.6666666666666665
+    },
+    {
+      "pickId": "2026-12-12-s-nba-401910092-d-barlow-points-7.5",
+      "actual": 6,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-12-s-nba-401910092-d-barlow-pr-12.5",
+      "actual": 8,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-12-s-nba-401910093-b-podziemski-pr-18.5",
+      "actual": 30,
+      "outcome": "win",
+      "profitAtLimit": 0.606060606060606
+    },
+    {
+      "pickId": "2026-12-12-s-nba-401910095-d-brooks-threes-1.5",
+      "actual": 3,
+      "outcome": "win",
+      "profitAtLimit": 0.5882352941176472
+    },
+    {
+      "pickId": "2026-12-12-s-nba-401910091-a-davis-pra-34.5",
+      "actual": 25,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-12-s-nba-401910091-c-white-points-18.5",
+      "actual": 16,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-12-s-nba-401910096-a-bailey-points-12.5",
+      "actual": 8,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-12-s-nba-401910091-a-davis-ra-12.5",
+      "actual": 13,
+      "outcome": "win",
+      "profitAtLimit": 0.5555555555555556
+    },
+    {
+      "pickId": "2026-12-12-s-nhl-2026020524-a-lehkonen-sog-1.5",
+      "actual": 3,
+      "outcome": "win",
+      "profitAtLimit": 0.4545454545454546
+    },
+    {
+      "pickId": "2026-12-12-s-nhl-2026020523-w-johnston-sog-1.5",
+      "actual": 7,
+      "outcome": "win",
+      "profitAtLimit": 0.3134796238244515
+    },
+    {
+      "pickId": "2026-12-12-s-nhl-2026020519-d-raddysh-sog-1.5",
+      "actual": 1,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-12-s-nhl-2026020520-c-mcdavid-points-0.5",
+      "actual": 1,
+      "outcome": "win",
+      "profitAtLimit": 0.2597402597402598
+    },
+    {
+      "pickId": "2026-12-12-s-nhl-2026020524-c-hutson-points-0.5",
+      "actual": 1,
+      "outcome": "win",
+      "profitAtLimit": 0.6666666666666665
+    },
+    {
+      "pickId": "2026-12-12-s-nhl-2026020525-a-panarin-points-0.5",
+      "actual": 1,
+      "outcome": "win",
+      "profitAtLimit": 0.28985507246376807
+    },
+    {
+      "pickId": "2026-12-12-s-nhl-2026020523-m-rantanen-sog-1.5",
+      "actual": 2,
+      "outcome": "win",
+      "profitAtLimit": 0.4694835680751175
+    },
+    {
+      "pickId": "2026-12-12-s-nhl-2026020526-s-stamkos-points-0.5",
+      "actual": 2,
+      "outcome": "win",
+      "profitAtLimit": 0.4545454545454546
+    },
+    {
+      "pickId": "2026-12-12-s-nhl-2026020524-m-necas-sog-1.5",
+      "actual": 2,
+      "outcome": "win",
+      "profitAtLimit": 0.3508771929824561
+    },
+    {
+      "pickId": "2026-12-12-s-nhl-2026020520-l-draisaitl-points-0.5",
+      "actual": 0,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-12-s-nhl-2026020521-m-kasper-sog-1.5",
+      "actual": 0,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-12-s-nhl-2026020525-a-kempe-points-0.5",
+      "actual": 2,
+      "outcome": "win",
+      "profitAtLimit": 0.42553191489361697
+    },
+    {
+      "pickId": "2026-12-12-s-nhl-2026020523-m-rantanen-points-0.5",
+      "actual": 3,
+      "outcome": "win",
+      "profitAtLimit": 0.37735849056603765
+    },
+    {
+      "pickId": "2026-12-12-s-nhl-2026020524-m-necas-sog-2.5",
+      "actual": 2,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-12-s-nhl-2026020519-g-mckenna-points-0.5",
+      "actual": 1,
+      "outcome": "win",
+      "profitAtLimit": 1.23
+    },
+    {
+      "pickId": "2026-12-12-s-nhl-2026020521-m-seider-sog-1.5",
+      "actual": 6,
+      "outcome": "win",
+      "profitAtLimit": 0.7142857142857144
+    },
+    {
+      "pickId": "2026-12-12-s-nhl-2026020521-s-jones-points-0.5",
+      "actual": 1,
+      "outcome": "win",
+      "profitAtLimit": 0.7142857142857144
+    },
+    {
+      "pickId": "2026-12-12-s-nhl-2026020526-r-josi-points-0.5",
+      "actual": 0,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-12-s-nhl-2026020522-d-simashev-sog-1.5",
+      "actual": 1,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-12-s-nhl-2026020519-k-marchenko-sog-1.5",
+      "actual": 2,
+      "outcome": "win",
+      "profitAtLimit": 0.5
+    },
+    {
+      "pickId": "2026-12-12-s-nhl-2026020521-s-bennett-sog-1.5",
+      "actual": 0,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-12-s-nhl-2026020521-m-tkachuk-sog-1.5",
+      "actual": 0,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-12-s-nba-401910091-a-dybantsa-ra-7.5",
+      "actual": 11,
+      "outcome": "win",
+      "profitAtLimit": 0.25
+    },
+    {
+      "pickId": "2026-12-12-s-nba-401910097-s-henderson-rebounds-1.5",
+      "actual": 3,
+      "outcome": "win",
+      "profitAtLimit": 0.25
+    },
+    {
+      "pickId": "2026-12-12-s-nba-401910091-k-george-ra-7.5",
+      "actual": 12,
+      "outcome": "win",
+      "profitAtLimit": 0.42553191489361697
+    },
+    {
+      "pickId": "2026-12-12-s-nba-401910095-b-hyland-pra-14.5",
+      "actual": 39,
+      "outcome": "win",
+      "profitAtLimit": 0.2666666666666666
+    },
+    {
+      "pickId": "2026-12-12-s-nba-401910091-c-white-threes-3.5",
+      "actual": 2,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-12-s-nba-401910092-d-barlow-rebounds-4.5",
+      "actual": 2,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-12-s-nba-401910095-k-maluach-rebounds-6.5",
+      "actual": 5,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-12-s-nhl-2026020524-b-jenner-sog-1.5",
+      "actual": 2,
+      "outcome": "win",
+      "profitAtLimit": 0.7692307692307692
+    },
+    {
+      "pickId": "2026-12-12-s-nhl-2026020523-j-hryckowian-points-0.5",
+      "actual": 3,
+      "outcome": "win",
+      "profitAtLimit": 1.5499999999999998
+    },
+    {
+      "pickId": "2026-12-12-s-nhl-2026020524-n-kadri-points-0.5",
+      "actual": 0,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-12-s-nba-401910094-m-bridges-assists-1.5",
+      "actual": 4,
+      "outcome": "win",
+      "profitAtLimit": 0.21097046413502119
+    },
+    {
+      "pickId": "2026-12-12-s-nhl-2026020520-c-mcdavid-sog-1.5",
+      "actual": 2,
+      "outcome": "win",
+      "profitAtLimit": 0.18214936247723124
+    },
+    {
+      "pickId": "2026-12-12-s-nba-401910093-d-mitchell-points-18.5",
+      "actual": 38,
+      "outcome": "win",
+      "profitAtLimit": 0.2857142857142856
+    },
+    {
+      "pickId": "2026-12-12-s-nba-401910092-l-james-pr-18.5",
+      "actual": 20,
+      "outcome": "win",
+      "profitAtLimit": 0.25
+    },
+    {
+      "pickId": "2026-12-12-s-nba-401910096-j-strawther-rebounds-0.5",
+      "actual": 5,
+      "outcome": "win",
+      "profitAtLimit": 0.29940119760479034
+    },
+    {
+      "pickId": "2026-12-12-s-nba-401910094-j-hart-points-5.5",
+      "actual": 2,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-12-s-nba-401910091-a-davis-ra-13",
+      "actual": 13,
+      "outcome": "push",
+      "profitAtLimit": 0
+    },
+    {
+      "pickId": "2026-12-12-s-nba-401910091-a-davis-rebounds-9.5",
+      "actual": 11,
+      "outcome": "win",
+      "profitAtLimit": 0.606060606060606
     }
   ]
 }
