@@ -248,6 +248,8 @@ export function renderStreakDay(view: HTMLElement, day: DayFile, state: StreakSt
 
 export async function renderStreaks(view: HTMLElement, _ledger?: unknown, source: PicksSource = streakSource, blow: BlowoutSource = blowoutSource): Promise<void> {
   clear(view);
+  const loadingNote = h("p", { class: "muted loading-note" }, "Loading today's picks…");
+  view.append(loadingNote);
   let dates: string[];
   try {
     dates = (await source.loadIndex()).dates;
@@ -255,6 +257,7 @@ export async function renderStreaks(view: HTMLElement, _ledger?: unknown, source
     dates = [];
   }
   if (dates.length === 0) {
+    loadingNote.remove();
     view.append(h("p", { class: "empty" }, "No streaks yet. The first list appears after the next automatic run."));
     return;
   }
@@ -265,10 +268,12 @@ export async function renderStreaks(view: HTMLElement, _ledger?: unknown, source
     setGaps(gapStats(rows.flatMap((r): GapRow[] => (r.pick.seasonAvg == null || r.pick.price == null ? [] : [{ sport: r.pick.sport, line: r.pick.line, seasonAvg: r.pick.seasonAvg, price: r.pick.price, won: r.won }]))));
     return fit(rows);
   };
-  try { const r = await fetch(`${import.meta.env.BASE_URL}data/nba-minutes.json`); if (r.ok) { const j = (await r.json()) as { minutes: Record<string, number>; nhl?: Record<string, number> }; setMinutes(new Map(Object.entries(j.minutes)), new Map(Object.entries(j.nhl ?? {}))); } } catch { /* the filter then treats every NBA player as unknown */ }
-  try { const r = await fetch(`${import.meta.env.BASE_URL}data/season-avgs.json`); if (r.ok) setSeasonAvgs((await r.json()) as Parameters<typeof setSeasonAvgs>[0]); } catch { /* rows just omit the season average */ }
-  await loadMatchupData();
-  let state: StreakState = { chosen: new Map(), tab: "multi", filters: loadFilters(), blow: await loadBlow(), models: await loadModels(), grading: "ours" };
+  const loadMinutes = async (): Promise<void> => { try { const r = await fetch(`${import.meta.env.BASE_URL}data/nba-minutes.json`); if (r.ok) { const j = (await r.json()) as { minutes: Record<string, number>; nhl?: Record<string, number> }; setMinutes(new Map(Object.entries(j.minutes)), new Map(Object.entries(j.nhl ?? {}))); } } catch { /* the filter then treats every NBA player as unknown */ } };
+  const loadAvgs = async (): Promise<void> => { try { const r = await fetch(`${import.meta.env.BASE_URL}data/season-avgs.json`); if (r.ok) setSeasonAvgs((await r.json()) as Parameters<typeof setSeasonAvgs>[0]); } catch { /* rows just omit the season average */ } };
+  // Everything the first draw needs loads at once, so a slow connection waits for the slowest file, not the sum of them all.
+  const [, , , blowData, modelData] = await Promise.all([loadMinutes(), loadAvgs(), loadMatchupData(), loadBlow(), loadModels()]);
+  loadingNote.remove();
+  let state: StreakState = { chosen: new Map(), tab: "multi", filters: loadFilters(), blow: blowData, models: modelData, grading: "ours" };
   let shown = dates[dates.length - 1]!;
   let shownPicks: HandedPick[] = [];
   const load = async (date: string) => {

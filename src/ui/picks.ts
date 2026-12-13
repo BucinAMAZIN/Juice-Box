@@ -14,8 +14,15 @@ export interface PicksSource {
 const base = (): string => (import.meta as unknown as { env?: { BASE_URL?: string } }).env?.BASE_URL ?? "/";
 
 export async function getJson<T>(path: string): Promise<T | null> {
-  const res = await fetch(`${base()}data/${path}`, { cache: "no-store" });
-  return res.ok ? ((await res.json()) as T) : null;
+  // A stalled connection gives up after 25 seconds, so a screen never waits forever.
+  const ctl = new AbortController();
+  const timer = setTimeout(() => ctl.abort(), 25_000);
+  try {
+    const res = await fetch(`${base()}data/${path}`, { cache: "no-store", signal: ctl.signal });
+    return res.ok ? ((await res.json()) as T) : null;
+  } finally {
+    clearTimeout(timer);
+  }
 }
 
 export const liveSource: PicksSource = {
