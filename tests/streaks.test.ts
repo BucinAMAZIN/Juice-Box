@@ -160,5 +160,7 @@ describe("streak sort", () => {
     expect(ids(sortStreaks(rows, "price", chance))).toEqual(["c", "b", "a"]);
     expect(ids(sortStreaks(rows, "time", chance))).toEqual(["b", "c", "a"]);
     expect(ids(sortStreaks(rows, "grade", chance))).toEqual(["c", "a", "b"]);
+    const gaps: Record<string, number | null> = { a: 0.2, b: null, c: 0.9 };
+    expect(ids(sortStreaks(rows, "gap", chance, (p) => gaps[p.id] ?? null))).toEqual(["c", "a", "b"]);
   });
 });

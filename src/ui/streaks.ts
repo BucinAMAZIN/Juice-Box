@@ -52,16 +52,24 @@ export interface StreakState {
   sort?: SortKey;
 }
 
-export type SortKey = "streak" | "grade" | "price" | "time";
-export const SORT_LABEL: Record<SortKey, string> = { streak: "Streak", grade: "Grade", price: "Best payout", time: "Start time" };
+export type SortKey = "streak" | "grade" | "gap" | "price" | "time";
+export const SORT_LABEL: Record<SortKey, string> = { streak: "Streak", grade: "Grade", gap: "Gap", price: "Best payout", time: "Start time" };
 
 /** Orders streak rows by the chosen key. Ties fall back to streak length, then payout. */
-export function sortStreaks(list: HandedPick[], key: SortKey, chanceOf: (p: HandedPick) => number | null): HandedPick[] {
+/** How far the season average sits above what the over needs, or null when the pick has no average. Biggest gap sorts first. */
+const gapValue = (p: HandedPick): number | null => { const avg = seasonAvgOf(p); return avg == null ? null : gapOf(p.line, avg); };
+
+export function sortStreaks(list: HandedPick[], key: SortKey, chanceOf: (p: HandedPick) => number | null, gapFor: (p: HandedPick) => number | null = gapValue): HandedPick[] {
   const byStreak = (a: HandedPick, b: HandedPick) => (b.streak ?? 0) - (a.streak ?? 0) || (b.price ?? 0) - (a.price ?? 0);
   const primary = (a: HandedPick, b: HandedPick): number => {
     if (key === "grade") {
       const x = chanceOf(a), y = chanceOf(b);
       if (x == null || y == null) return x == null && y == null ? 0 : x == null ? 1 : -1; // ungraded rows go last
+      return y - x;
+    }
+    if (key === "gap") {
+      const x = gapFor(a), y = gapFor(b);
+      if (x == null || y == null) return x == null && y == null ? 0 : x == null ? 1 : -1; // rows with no season average go last
       return y - x;
     }
     if (key === "price") return (b.price ?? -Infinity) - (a.price ?? -Infinity);
@@ -89,7 +97,7 @@ import { hitRateLine, loadMatchupData, matchupLine } from "./matchup";
 import { applyInjury, watchInjuries } from "./injuries";
 import { applyCached, watchProps } from "./live";
 import { detailPanel } from "./detail";
-import { gapStats, type GapRow } from "../engine/gap";
+import { gapOf, gapStats, type GapRow } from "../engine/gap";
 import { recentFor, setGaps } from "./recent";
 import { stateOf, watchSigns } from "../engine/watch";
 
