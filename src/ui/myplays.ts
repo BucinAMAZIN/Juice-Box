@@ -1,5 +1,5 @@
 import { easternDate } from "../data/autograde";
-import { legLabel, loadTickets, MARKETS, matchLeg, parseBackup, parseSlip, profitFromLegs, recordOf, saveTickets, settleTicket, ticketOdds, type Candidate, type Draft, type LegResult, type Ticket, type TicketLeg } from "../engine/tickets";
+import { legLabel, loadTickets, MARKETS, matchLeg, parseBackup, parseSlip, profitAt, profitFromLegs, recordOf, saveTickets, settleTicket, ticketOdds, type Candidate, type Draft, type LegResult, type Ticket, type TicketLeg } from "../engine/tickets";
 import type { DayGrades, DayFile, HandedPick } from "../engine/types";
 import type { UnderDay } from "../engine/unders";
 import { clear, h } from "./dom";
@@ -125,13 +125,15 @@ export async function renderMyPlays(view: HTMLElement): Promise<void> {
       status.textContent = "Reading the picture on your phone…";
       try {
         const { createWorker } = await import("tesseract.js");
-        const worker = await createWorker("eng", 1, { logger: (m: { status?: string; progress?: number }) => { if (m.status === "recognizing text" && m.progress != null) status.textContent = `Reading the picture… ${Math.round(m.progress * 100)}%`; } });
+        // Everything the reader needs is served from this site, so it works offline and with no outside download.
+        const dir = new URL(`${(import.meta as unknown as { env?: { BASE_URL?: string } }).env?.BASE_URL ?? "/"}tess/`, location.href).href;
+        const worker = await createWorker("eng", 1, { workerPath: `${dir}worker.min.js`, corePath: dir, langPath: dir, gzip: true, logger: (m: { status?: string; progress?: number }) => { if (m.status === "recognizing text" && m.progress != null) status.textContent = `Reading the picture… ${Math.round(m.progress * 100)}%`; } });
         const { data } = await worker.recognize(f);
         await worker.terminate();
         draft = parseSlip(data.text);
         status.textContent = draft.legs.length ? `Read ${draft.legs.length} leg${draft.legs.length === 1 ? "" : "s"}. Check each one below.` : "I could not read any legs from that picture. Type them in below.";
-      } catch {
-        status.textContent = "Reading the picture needs a connection the first time. Type the legs in below instead.";
+      } catch (err) {
+        status.textContent = `I could not read that picture (${err instanceof Error ? err.message : "unknown error"}). Type the legs in below instead.`;
       }
       drawForm();
     } });
@@ -140,6 +142,7 @@ export async function renderMyPlays(view: HTMLElement): Promise<void> {
       const date = h("input", { type: "date", value: easternDate(new Date().toISOString()), "aria-label": "Game date" });
       const stake = h("input", { type: "number", inputMode: "decimal", step: "0.01", min: "0", placeholder: "10.00", value: draft.stake != null ? String(draft.stake) : "", "aria-label": "Stake" });
       const toWin = h("input", { type: "number", inputMode: "decimal", step: "0.01", min: "0", placeholder: "to win", value: draft.toWin != null ? String(draft.toWin) : "", "aria-label": "To win" });
+      const tOdds = h("input", { type: "number", inputMode: "numeric", step: "1", placeholder: "+178", value: draft.odds != null ? String(draft.odds) : "", "aria-label": "Ticket odds" });
       const legsBox = h("div", {});
       const drawLegs = (): void => {
         clear(legsBox);
@@ -156,13 +159,16 @@ export async function renderMyPlays(view: HTMLElement): Promise<void> {
       form.append(h("p", { class: "muted" }, "Line: 2.5 means 3+ for an over. Fix anything the picture got wrong before you save."),
         h("label", {}, "Game date ", date), legsBox,
         h("button", { type: "button", class: "chip", onclick: () => { draft.legs.push({ player: "", market: "points", line: 0.5, side: "over" }); drawLegs(); } }, "+ Add a leg"),
-        h("div", { class: "tk-row" }, h("label", {}, "Stake $ ", stake), h("label", {}, "To win $ ", toWin)),
+        h("div", { class: "tk-row" }, h("label", {}, "Stake $ ", stake), h("label", {}, "Ticket odds ", tOdds), h("label", {}, "To win $ ", toWin)),
+        h("p", { class: "muted" }, "Stake and odds are enough: To win is worked out from them if you leave it blank."),
         h("button", { type: "button", class: "chip on", onclick: async () => {
           const legs = draft.legs.filter((l) => l.player.trim());
           const st = Number(stake.value);
           let win = Number(toWin.value);
           if (legs.length === 0 || !(st > 0)) { status.textContent = "Add at least one leg and a stake."; return; }
-          if (!(win > 0)) { const p = profitFromLegs(st, legs); if (p == null) { status.textContent = "Add what it pays (To win), or a price on every leg."; return; } win = p; }
+          const od = Number(tOdds.value);
+          if (!(win > 0) && od && Math.abs(od) >= 100) win = profitAt(st, od);
+          if (!(win > 0)) { const p = profitFromLegs(st, legs); if (p == null) { status.textContent = "Add the ticket odds or what it pays (To win)."; return; } win = p; }
           const day = await getDay(date.value);
           const saved: Ticket = { id: `${Date.now().toString(36)}${Math.random().toString(36).slice(2, 6)}`, createdAt: new Date().toISOString(), date: date.value, stake: st, toWin: win,
             legs: legs.map((l) => { const pick = matchLeg(l, day.cands); return pick ? { ...l, pick } : { ...l }; }) };

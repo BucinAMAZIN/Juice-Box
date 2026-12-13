@@ -68,20 +68,43 @@ const WORDS = new Set(["over", "under", "to", "record", "total", "player", "shot
 export const legLabel = (l: Pick<TicketLeg, "market" | "line" | "side">): string =>
   `${l.side === "over" ? `${Math.floor(l.line) + 1}+` : `under ${l.line}`} ${MARKET_NAME[l.market] ?? l.market}`;
 
-export interface Draft { stake?: number; toWin?: number; legs: TicketLeg[] }
+export interface Draft { stake?: number; toWin?: number; /** American odds of the whole ticket, as printed on the slip. */ odds?: number; legs: TicketLeg[] }
 
 const money = (s: string | undefined): number | undefined => {
   const n = s == null ? NaN : Number(s.replace(/,/g, ""));
   return Number.isFinite(n) && n > 0 ? n : undefined;
 };
+const titleCase = (s: string): string => s.toLowerCase().replace(/(^|[\s'-])([a-z])/g, (_m, a: string, b: string) => a + b.toUpperCase());
+/** Profit on a stake at American odds. */
+export const profitAt = (stake: number, odds: number): number => Math.round(stake * (odds > 0 ? odds / 100 : 100 / -odds) * 100) / 100;
 
-/** Best-effort read of the text a picture gave. The user checks and fixes everything before it is saved. */
+/**
+ * Best-effort read of the text a picture gave. The user checks and fixes everything before it is saved.
+ * Hard Rock's slip prints each leg as "Over 1.5 -250" on one line and "PLAYER - TO RECORD 2+ SHOTS" under it.
+ */
 export function parseSlip(text: string): Draft {
   const lines = text.split(/\r?\n/).map((l) => l.replace(/[|]/g, " ").trim()).filter(Boolean);
   const legs: TicketLeg[] = [];
+  let pending: { side: "over" | "under"; line: number; price?: number } | undefined;
   let name: string | undefined;
   for (const line of lines) {
-    const market = MARKETS.find(([, , re]) => re.test(line));
+    const head = /^\W{0,3}\w{0,2}\W{0,2}\s*(over|under)\s*(\d+(?:\.\d)?)\s*([+-]\d{3,4})?\s*$/i.exec(line);
+    if (head) {
+      pending = { side: head[1]!.toLowerCase() === "under" ? "under" : "over", line: Number(head[2]), ...(head[3] ? { price: Number(head[3]) } : {}) };
+      continue;
+    }
+    const dash = /^(.+?)\s+[-–—]\s+(.+)$/.exec(line);
+    const rest = dash ? dash[2]! : line;
+    const market = MARKETS.find(([, , re]) => re.test(rest));
+    if (dash && market && /^[A-Za-z][A-Za-z .'-]+$/.test(dash[1]!.trim())) {
+      const plus = /(\d+(?:\.\d)?)\s*\+/.exec(rest);
+      const side = pending?.side ?? "over";
+      const lineNo = pending?.line ?? (plus ? Number(plus[1]) - 0.5 : undefined);
+      if (lineNo != null) legs.push({ player: titleCase(dash[1]!.trim()), market: market[0], line: lineNo, side, ...(pending?.price != null ? { price: pending.price } : {}) });
+      pending = undefined;
+      continue;
+    }
+    // Other layouts: the player on one line and the prop with its line on the next, or all on one line.
     const over = /(\d+(?:\.\d)?)\s*\+/.exec(line);
     const ou = /\b(over|under|o|u)\s*(\d+(?:\.\d)?)/i.exec(line);
     const nm = [...line.matchAll(/[A-Z][a-zA-Z'.-]+(?:\s+[A-Z][a-zA-Z'.-]+){1,3}/g)].map((m) => {
@@ -91,18 +114,31 @@ export function parseSlip(text: string): Draft {
       return w.length >= 2 && w.length <= 3 ? w.join(" ") : "";
     }).find(Boolean);
     if (nm) name = nm;
-    if (!market || (!over && !ou)) continue;
+    const mk = MARKETS.find(([, , re]) => re.test(line));
+    if (!mk || (!over && !ou) || !name) continue;
     const side: "over" | "under" = over ? "over" : /^(u|under)$/i.test(ou![1]!) ? "under" : "over";
     const raw = over ? Number(over[1]) : Number(ou![2]);
     const price = /(^|\s)([+-]\d{3,4})(\s|$)/.exec(line);
-    if (!name) continue;
-    legs.push({ player: name, market: market[0], line: over ? raw - 0.5 : raw, side, ...(price ? { price: Number(price[2]) } : {}) });
+    legs.push({ player: name, market: mk[0], line: over ? raw - 0.5 : raw, side, ...(price ? { price: Number(price[2]) } : {}) });
   }
-  const stake = money(/(?:wager|stake|risk|bet)\D{0,14}\$?\s*(\d[\d,]*(?:\.\d{1,2})?)/i.exec(text)?.[1]);
-  const win = money(/to\s*win\D{0,10}\$?\s*(\d[\d,]*(?:\.\d{1,2})?)/i.exec(text)?.[1]);
-  const back = money(/(?:payout|returns?)\D{0,10}\$?\s*(\d[\d,]*(?:\.\d{1,2})?)/i.exec(text)?.[1]);
-  const toWin = win ?? (back != null && stake != null && back > stake ? Math.round((back - stake) * 100) / 100 : undefined);
-  return { ...(stake != null ? { stake } : {}), ...(toWin != null ? { toWin } : {}), legs };
+  const odds = /(?:parlay|single)\s*([+-]\d{3,5})\b/i.exec(text)?.[1];
+  const amounts = [...(/wager([\s\S]{0,80})/i.exec(text)?.[1] ?? "").matchAll(/\$\s?(\d[\d,]*(?:\.\d{1,2})?)/g)].map((m) => money(m[1]));
+  const wonText = /won on hard rock bet/i.test(text);
+  const stake = money(/(?:wager|stake|risk)[^\d$\n]{0,20}\$\s?(\d[\d,]*(?:\.\d{1,2})?)/i.exec(text)?.[1]) ?? (wonText && amounts.length >= 2 ? amounts[0] : undefined);
+  const returned = wonText && amounts.length >= 2 ? amounts[1] : undefined;
+  const oddsNum = odds ? Number(odds) : undefined;
+  let toWin: number | undefined;
+  if (stake != null && oddsNum != null) {
+    toWin = profitAt(stake, oddsNum);
+    // The slip's own payout is exact when it was read cleanly; a lost decimal point ("2053" for 20.53) is put back.
+    for (const c of returned != null ? [returned, returned / 100] : []) if (Math.abs(c - stake * (1 + toWin / stake)) <= 0.02 * c) toWin = Math.round((c - stake) * 100) / 100;
+  } else if (stake != null && returned != null && returned > stake) toWin = Math.round((returned - stake) * 100) / 100;
+  else {
+    const win = money(/to\s*win\D{0,10}\$?\s*(\d[\d,]*(?:\.\d{1,2})?)/i.exec(text)?.[1]);
+    const back = money(/(?:payout|returns?)\D{0,10}\$?\s*(\d[\d,]*(?:\.\d{1,2})?)/i.exec(text)?.[1]);
+    toWin = win ?? (back != null && stake != null && back > stake ? Math.round((back - stake) * 100) / 100 : undefined);
+  }
+  return { ...(stake != null ? { stake } : {}), ...(toWin != null ? { toWin } : {}), ...(oddsNum != null ? { odds: oddsNum } : {}), legs };
 }
 
 /** American odds of the whole ticket from its stake and profit. */

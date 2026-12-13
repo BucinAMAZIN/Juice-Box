@@ -62,3 +62,39 @@ describe("matching and grading", () => {
     expect(parseBackup(JSON.stringify({ x: 1 }))).toBeNull();
   });
 });
+
+// Text exactly as the phone-side reader gave it for four real Hard Rock slip pictures (Dec 12).
+const SLIP_LOST = "Hard Rock\nSle) ¢§ 3-Bet Parlay +103\nWager Paid\n© EB) Spurs @ Grizzlies\n¥ SA 109 Final Score 91 MEM C)\n© Over 1.5\nDEVIN VASSELL - TO RECORD 2+ ASSISTS\n5\nttt tS)\n15\n© Over 2.5\nISAIAH STEWART - TO RECORD 3+ REBOUNDS\n6\nLe EC EG PG | Pm\n2.5\n® Over 0.5 -300\nZUBY EJIOFOR - TO RECORD 1+ ASSISTS\n0\n0.5";
+const SLIP_NHL = "Hard Rock\nNCJ\nHeird Rock\n3-Bet Parlay +178\nWager Won on Hard Rock Bet\nSS $13.88\n@ Over 1.5 -250\nNICO HISCHIER - TO RECORD 2+ SHOTS\n3\n| EASA TATA\n15\n@ Over 1.5 -275\nDARREN RADDYSH - TO RECORD 2+ SHOTS\n3\nEE\n15\n@ Over 0.5 -220\nADRIAN KEMPE - POINTS\n1\n| | EASA ATA\n05";
+const SLIP_NBA = "Hard Rock\nNCJ\nHaird Rock\n3-Bet Parlay +134\nWager Won on Hard Rock Bet\n$8.88 $20.76\n@ Over 3.5 -300\nTYRESE MAXEY - TO RECORD 4+ ASSISTS\n4\na pseu a)\n35\n@ Over 14.5 -275\nAJ DYBANTSA - TO RECORD 15+ POINTS\n16\nee\n14.5\n@ Over 0.5 -350\nNIKOLA JOKIC - TO RECORD 1+ THREES MADE\n2\na pseu a)\n05";
+const SLIP_SGP = "Hard Rock\nNCJ\nHeird Rock\nStig) g 3-Bet Parlay -110\nWager Won on Hard Rock Bet\n$10.76 $2053\n(] & Flames @ Flyers\nCGY o Final Score 4 PHI 3\n@ Over 0.5\nMORGAN FROST - TO RECORD 1+ SHOTS\n3\nEe RR ee a\n0.5\n@ Over 0.5\nADAM KLAPKA - TO RECORD 1+ SHOTS\n2\nCE RTE | [FRB BRST)\n0.5\n@ Over 1.5 -400\nSETH JARVIS - TO RECORD 2+ SHOTS\n3\nFE BE RT) [CSB BATES)\n15";
+
+describe("real Hard Rock slips", () => {
+  it("reads a lost slip: legs, odds, and a profit from the odds when the stake is missed", () => {
+    const d = parseSlip(SLIP_LOST);
+    expect(d.legs.map((l) => [l.player, l.market, l.line, l.side])).toEqual([["Devin Vassell", "assists", 1.5, "over"], ["Isaiah Stewart", "rebounds", 2.5, "over"], ["Zuby Ejiofor", "assists", 0.5, "over"]]);
+    expect(d.odds).toBe(103);
+    expect(d.stake).toBeUndefined();
+  });
+  it("reads the Kempe points leg, which has no N+ on its line, and a missed $5", () => {
+    const d = parseSlip(SLIP_NHL);
+    expect(d.legs.map((l) => [l.player, l.market, l.line, l.price])).toEqual([["Nico Hischier", "sog", 1.5, -250], ["Darren Raddysh", "sog", 1.5, -275], ["Adrian Kempe", "points", 0.5, -220]]);
+    expect(d.odds).toBe(178);
+  });
+  it("reads stake and payout when both were read, and threes made", () => {
+    const d = parseSlip(SLIP_NBA);
+    expect(d.legs.map((l) => [l.player, l.market, l.line])).toEqual([["Tyrese Maxey", "assists", 3.5], ["Aj Dybantsa", "points", 14.5], ["Nikola Jokic", "threes", 0.5]]);
+    expect(d.stake).toBe(8.88);
+    expect(d.toWin).toBeCloseTo(11.88, 1);
+    expect(d.odds).toBe(134);
+  });
+  it("puts back a payout's lost decimal point and keeps legs without a printed price", () => {
+    const d = parseSlip(SLIP_SGP);
+    expect(d.legs).toHaveLength(3);
+    expect(d.legs[0]).toMatchObject({ player: "Morgan Frost", market: "sog", line: 0.5 });
+    expect(d.legs[0]!.price).toBeUndefined();
+    expect(d.stake).toBe(10.76);
+    expect(d.toWin).toBeCloseTo(9.77, 2);
+    expect(d.odds).toBe(-110);
+  });
+});

@@ -28,4 +28,24 @@ describe("my plays tab", () => {
     await renderMyPlays(view);
     expect(view.textContent).toContain("No tickets yet");
   });
+  it("saves a typed-in ticket from stake and odds alone", async () => {
+    localStorage.clear();
+    const view = document.createElement("div");
+    document.body.append(view);
+    await renderMyPlays(view);
+    const btn = (t: string) => [...view.querySelectorAll<HTMLButtonElement>("button")].find((b) => b.textContent === t)!;
+    btn("+ Add a ticket").click();
+    await new Promise((r) => setTimeout(r, 20));
+    btn("+ Add a leg").click();
+    const set = (label: string, v: string) => { const el = view.querySelector<HTMLInputElement>(`[aria-label="${label}"]`)!; el.value = v; el.dispatchEvent(new Event("change", { bubbles: true })); };
+    set("Player", "Devin Vassell");
+    set("Line", "1.5");
+    set("Stake", "5");
+    set("Ticket odds", "103");
+    btn("Save ticket").click();
+    await new Promise((r) => setTimeout(r, 50));
+    expect(view.textContent).toContain("Single +103");
+    expect(view.textContent).toContain("$5.00 to win $5.15");
+    expect(JSON.parse(localStorage.getItem("juicebox.tickets.v1")!)).toHaveLength(1);
+  });
 });
