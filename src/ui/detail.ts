@@ -127,7 +127,7 @@ function chartBlock(p: DetailPick): HTMLElement | null {
     if (p.sport !== "nfl" && shown.every((g) => g.min > 0)) { strip.hidden = false; drawStrip(strip, shown, p.sport === "nhl" ? "TIME ON ICE" : "MINUTES"); } else strip.hidden = true;
     const extra = `${marks.some((m) => m.team && teamColor(p.sport, m.team)) ? " Solid bar = cleared the line, striped = missed." : ""}${marks.some((m) => m.old) ? " Lighter bars are last season." : ""}${marks.some((m) => m.other) ? " A logo means he played for that team then." : ""}`;
     const avgWord = marks.some((m) => m.team && teamColor(p.sport, m.team)) ? "purple" : "orange";
-    note.textContent = (vals.length < win ? `Only ${series.length} games on file, so ${vals.length} bars. Dashed = line, purple = season average.` : "Oldest to newest. Dashed = line, purple = season average.") + extra;
+    note.textContent = (vals.length < win ? `Only ${series.length} games on file, so ${vals.length} bars. Dashed = line, ${avgWord} = season average.` : `Oldest to newest. Dashed = line, ${avgWord} = season average.`) + extra;
     for (const b of switchEl.querySelectorAll("button")) b.setAttribute("aria-pressed", String(Number((b as HTMLElement).dataset.n) === win));
   };
   for (const n of WINDOWS) switchEl.append(h("button", { type: "button", class: "chip", "data-n": String(n), onclick: () => { win = n; try { localStorage.setItem(KEY, String(n)); window.dispatchEvent(new Event("jb-changed")); } catch { /* the choice is just not remembered */ } draw(); } }, String(n)));

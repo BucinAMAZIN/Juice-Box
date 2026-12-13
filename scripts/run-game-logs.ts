@@ -7,7 +7,7 @@ import { buildRecentSport, type SportLogs } from "../src/engine/gamelog";
 import { parseNhlLog, parseNflLog } from "../src/data/gamelogs";
 
 const DATA = "public/data";
-const PER_RUN = 40;
+const PER_RUN = 150;
 const dry = process.argv.includes("--dry-run");
 const read = <T>(path: string, fallback: T): T => (existsSync(path) ? (JSON.parse(readFileSync(path, "utf8")) as T) : fallback);
 
