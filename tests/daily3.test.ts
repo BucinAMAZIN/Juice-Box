@@ -94,7 +94,7 @@ describe("daily 3", () => {
     expect(view.querySelectorAll("article").length).toBe(3);
     expect(view.textContent).toContain("Record 0-0");
     // Each open leg links straight to its Hard Rock bet, and there is a link for the whole slip.
-    expect(view.querySelectorAll("article a.hr-leg").length).toBe(3);
+    expect(view.querySelectorAll("article a.hr-bar").length).toBe(3);
     expect(view.querySelectorAll("a.hr").length).toBe(1);
     expect(view.querySelectorAll("article .s-live").length).toBe(3);
     const select = view.querySelector<HTMLSelectElement>("select.d3-sport")!;

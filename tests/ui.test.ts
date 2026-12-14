@@ -150,7 +150,7 @@ describe("Streaks, Results and Records screens", () => {
     const root = document.createElement("div");
     document.body.append(root);
     await renderStreaks(root, undefined, source(false));
-    const rows = [...root.querySelectorAll(".streak strong")].map((e) => e.textContent);
+    const rows = [...root.querySelectorAll(".streak .s-main")].map((e) => `${e.querySelector("strong")?.textContent} ${e.querySelector(".s-prop")?.textContent}`);
     expect(rows[0]).toBe("P 2026-11-21-a 19+ Points");
     const boxes = [...root.querySelectorAll<HTMLInputElement>(".s-pick input")];
     boxes[0]!.click();
@@ -171,7 +171,7 @@ describe("Streaks, Results and Records screens", () => {
     const cats = [...root.querySelectorAll<HTMLButtonElement>(".cats .chip")].map((b) => b.textContent);
     expect(cats).toEqual(["All 3", "Rebounds 2", "Points 1"]);
     root.querySelector<HTMLButtonElement>('.cats [data-cat="rebounds"]')!.click();
-    expect([...root.querySelectorAll(".streak strong")].map((e) => e.textContent)).toEqual(["P r1 19+ Rebounds", "P r2 19+ Rebounds"]);
+    expect([...root.querySelectorAll(".streak .s-main")].map((e) => `${e.querySelector("strong")?.textContent} ${e.querySelector(".s-prop")?.textContent}`)).toEqual(["P r1 19+ Rebounds", "P r2 19+ Rebounds"]);
     root.querySelector<HTMLButtonElement>('.cats [data-cat="all"]')!.click();
     expect(root.querySelectorAll(".streak").length).toBe(3);
   });

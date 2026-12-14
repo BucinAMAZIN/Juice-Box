@@ -601,3 +601,14 @@ input[hidden] { display: none !important; }
 .mp-pill.win { background: #3ddc84; } .mp-pill.loss { background: #ff6b6b; } .mp-pill.push { background: #cfcfcf; }
 .mp-tk-foot { display: flex; justify-content: space-between; align-items: center; gap: 8px; font-size: 13px; font-weight: 600; }
 .mp-tk-foot .mp-del { background: #fff; min-height: 36px; padding: 0 12px; font-size: 13px; box-shadow: 2px 2px 0 var(--text); }
+
+/* Prop title: player on one line, the prop under it. */
+.s-prop { display: block; font-weight: 800; font-size: 0.85rem; margin-top: 1px; color: var(--text); opacity: .8; }
+/* Team logo under the streak and per-game numbers. */
+.s-team { display: flex; flex-direction: column; align-items: center; gap: 2px; margin-top: 4px; }
+.s-logo { width: 54px; height: 54px; object-fit: contain; display: block; }
+.s-team small { font-size: 0.6rem; font-weight: 800; letter-spacing: 0.05em; }
+/* Daily 3: one long split bar under the prop, yellow name and white price. */
+.hr-bar { grid-column: 1 / -1; display: flex; border: 3px solid var(--text); border-radius: 12px; overflow: hidden; font-weight: 800; color: var(--text); text-decoration: none; }
+.hr-bar-name { flex: 1; padding: 9px 12px; background: var(--sun); letter-spacing: 0.04em; font-size: 0.9rem; }
+.hr-bar-price { padding: 9px 14px; background: #fff; border-left: 3px solid var(--text); font-size: 1rem; }

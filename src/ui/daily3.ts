@@ -7,7 +7,7 @@ import { applyCached, showProp, watchProps } from "./live";
 import { detailPanel } from "./detail";
 import { hitRateLine, loadMatchupData, matchupLine } from "./matchup";
 import { getJson } from "./picks";
-import { odds, propText } from "./streaks";
+import { odds, propText, propTitle } from "./streaks";
 
 export interface Daily3Source {
   load(): Promise<Daily3File | null>;
@@ -31,13 +31,14 @@ function leg(p: HandedPick, grade: GradedPick | undefined, now: Date): HTMLEleme
   const url = p.sid ? hardRockUrl([p.sid]) : "";
   const open = Date.parse(p.gameStart) > now.getTime();
   const row = h("article", { class: "streak", "data-pick-id": p.id },
-    h("div", { class: "s-main" }, h("strong", {}, propText(p)),
+    h("div", { class: "s-main" }, ...propTitle(p),
       h("div", { class: "muted" }, `${p.teamName ?? p.team} vs ${p.opponent} · ${new Date(p.gameStart).toLocaleTimeString([], { hour: "numeric", minute: "2-digit" })} · streak ${p.streak}`),
       matchupLine(p),
       hitRateLine(p),
       grade ? h("div", { class: "signals" }, `${grade.outcome === "win" ? "Hit" : grade.outcome === "loss" ? "Missed" : "Push"}: ${grade.actual}`) : null),
-    h("div", { class: "s-side" }, h("span", { class: "s-odds" }, odds(p.price ?? 0)),
-      open && url ? h("a", { class: "hr-leg", href: url, target: "_blank", rel: "noopener" }, "Hard Rock") : null),
+    // Open and listed: the price lives in a long Hard Rock bar under the prop. Otherwise it is a plain price box.
+    ...(open && url ? [] : [h("div", { class: "s-side" }, h("span", { class: "s-odds" }, odds(p.price ?? 0)))]),
+    ...(open && url ? [h("a", { class: "hr-bar", href: url, target: "_blank", rel: "noopener", "aria-label": `Open ${propText(p)} at Hard Rock, ${odds(p.price ?? 0)}` }, h("span", { class: "hr-bar-name" }, "HARD ROCK"), h("span", { class: "hr-bar-price" }, odds(p.price ?? 0)))] : []),
     h("div", { class: "s-live", hidden: true }),
   );
   const more = detailPanel(p);
