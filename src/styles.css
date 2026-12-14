@@ -619,7 +619,6 @@ input[hidden] { display: none !important; }
 .team-code { display: inline-flex; align-items: center; justify-content: center; min-width: 44px; height: 30px; padding: 0 6px; border: 2px solid var(--text); border-radius: 8px; background: var(--sun, #ffe066); font-weight: 800; font-size: 0.8rem; letter-spacing: 0.04em; color: var(--text); }
 .hr-bar.off .hr-bar-name { background: #e4dfd0; opacity: .85; }
 .hr-bar.off .hr-bar-price { font-size: 0.85rem; }
-/* Hard Rock bar: narrower, centred in the card, text centred in each cell. */
-.hr-bar { justify-self: center; width: 100%; max-width: 300px; }
-.hr-bar-name { text-align: center; }
-.hr-bar-price { min-width: 86px; text-align: center; }
+/* Hard Rock bar: every bar the same size and always one line. Two fixed halves, text centred, never wraps. */
+.hr-bar { justify-self: center; width: 100%; max-width: 340px; display: grid; grid-template-columns: 1fr 1fr; align-items: stretch; }
+.hr-bar-name, .hr-bar-price, .hr-bar.off .hr-bar-name, .hr-bar.off .hr-bar-price { display: flex; align-items: center; justify-content: center; min-width: 0; padding: 10px 6px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; text-align: center; font-size: clamp(0.72rem, 3.4vw, 0.9rem); letter-spacing: 0.02em; }
