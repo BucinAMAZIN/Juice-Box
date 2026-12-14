@@ -1525,6 +1525,237 @@
       "swapped": [
         "Darren Raddysh 2+ sog"
       ]
+    },
+    {
+      "date": "2026-12-14",
+      "lockedAt": "2026-12-14T07:02:41.735Z",
+      "rule": 4,
+      "legs": [
+        {
+          "id": "2026-12-14-s-nba-401910106-v-edgecombe-assists-2.5",
+          "createdAt": "2026-12-14T05:19:11.132Z",
+          "gameStart": "2026-12-15T00:00Z",
+          "gameId": 401910106,
+          "sport": "nba",
+          "kind": "streak",
+          "player": "VJ Edgecombe",
+          "team": "PHI",
+          "opponent": "ORL",
+          "market": "assists",
+          "line": 2.5,
+          "side": "over",
+          "modelProb": 0.7894736842105263,
+          "limitOdds": -375,
+          "mean": 2.5,
+          "price": -375,
+          "book": "Hard Rock",
+          "streak": 16,
+          "home": false,
+          "alt": true,
+          "h2h": {
+            "games": 5,
+            "hits": 4
+          },
+          "split": {
+            "games": 6,
+            "hits": 6
+          },
+          "avg": 5.56,
+          "teamName": "76ers",
+          "sid": "6199491634546213264",
+          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/6199491634546213264",
+          "note": "Over 2.5 in 16 straight games.",
+          "seasonAvg": 4.6
+        },
+        {
+          "id": "2026-12-14-s-nba-401910110-y-lendeborg-rebounds-5.5",
+          "createdAt": "2026-12-14T05:19:11.132Z",
+          "gameStart": "2026-12-15T01:00Z",
+          "gameId": 401910110,
+          "sport": "nba",
+          "kind": "streak",
+          "player": "Yaxel Lendeborg",
+          "team": "GSW",
+          "opponent": "MEM",
+          "market": "rebounds",
+          "line": 5.5,
+          "side": "over",
+          "modelProb": 0.7409326424870467,
+          "limitOdds": -286,
+          "mean": 5.5,
+          "price": -275,
+          "book": "Hard Rock",
+          "streak": 9,
+          "home": false,
+          "alt": true,
+          "h2h": {
+            "games": 2,
+            "hits": 2
+          },
+          "split": {
+            "games": 4,
+            "hits": 4
+          },
+          "avg": 8,
+          "teamName": "Warriors",
+          "note": "Over 5.5 in 9 straight games.",
+          "seasonAvg": 7.5,
+          "sid": "256249647434170764",
+          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/256249647434170764"
+        },
+        {
+          "id": "2026-12-14-s-nba-401910106-d-bane-points-14.5",
+          "createdAt": "2026-12-14T05:19:11.132Z",
+          "gameStart": "2026-12-15T00:00Z",
+          "gameId": 401910106,
+          "sport": "nba",
+          "kind": "streak",
+          "player": "Desmond Bane",
+          "team": "ORL",
+          "opponent": "PHI",
+          "market": "points",
+          "line": 14.5,
+          "side": "over",
+          "modelProb": 0.8,
+          "limitOdds": -400,
+          "mean": 14.5,
+          "price": -400,
+          "book": "Hard Rock",
+          "streak": 5,
+          "home": true,
+          "alt": true,
+          "h2h": {
+            "games": 7,
+            "hits": 7
+          },
+          "split": {
+            "games": 6,
+            "hits": 6
+          },
+          "avg": 21.6,
+          "teamName": "Magic",
+          "sid": "1986425138633113993",
+          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/1986425138633113993",
+          "note": "Over 14.5 in 5 straight games.",
+          "seasonAvg": 18.8
+        }
+      ]
+    },
+    {
+      "date": "2026-12-14",
+      "sport": "multi",
+      "lockedAt": "2026-12-14T07:02:41.735Z",
+      "rule": 4,
+      "legs": [
+        {
+          "id": "2026-12-14-s-nba-401910106-v-edgecombe-assists-2.5",
+          "createdAt": "2026-12-14T05:19:11.132Z",
+          "gameStart": "2026-12-15T00:00Z",
+          "gameId": 401910106,
+          "sport": "nba",
+          "kind": "streak",
+          "player": "VJ Edgecombe",
+          "team": "PHI",
+          "opponent": "ORL",
+          "market": "assists",
+          "line": 2.5,
+          "side": "over",
+          "modelProb": 0.7894736842105263,
+          "limitOdds": -375,
+          "mean": 2.5,
+          "price": -375,
+          "book": "Hard Rock",
+          "streak": 16,
+          "home": false,
+          "alt": true,
+          "h2h": {
+            "games": 5,
+            "hits": 4
+          },
+          "split": {
+            "games": 6,
+            "hits": 6
+          },
+          "avg": 5.56,
+          "teamName": "76ers",
+          "sid": "6199491634546213264",
+          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/6199491634546213264",
+          "note": "Over 2.5 in 16 straight games.",
+          "seasonAvg": 4.6
+        },
+        {
+          "id": "2026-12-14-s-nba-401910110-y-lendeborg-rebounds-5.5",
+          "createdAt": "2026-12-14T05:19:11.132Z",
+          "gameStart": "2026-12-15T01:00Z",
+          "gameId": 401910110,
+          "sport": "nba",
+          "kind": "streak",
+          "player": "Yaxel Lendeborg",
+          "team": "GSW",
+          "opponent": "MEM",
+          "market": "rebounds",
+          "line": 5.5,
+          "side": "over",
+          "modelProb": 0.7409326424870467,
+          "limitOdds": -286,
+          "mean": 5.5,
+          "price": -275,
+          "book": "Hard Rock",
+          "streak": 9,
+          "home": false,
+          "alt": true,
+          "h2h": {
+            "games": 2,
+            "hits": 2
+          },
+          "split": {
+            "games": 4,
+            "hits": 4
+          },
+          "avg": 8,
+          "teamName": "Warriors",
+          "note": "Over 5.5 in 9 straight games.",
+          "seasonAvg": 7.5,
+          "sid": "256249647434170764",
+          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/256249647434170764"
+        },
+        {
+          "id": "2026-12-14-s-nhl-2026020533-c-mcdavid-sog-1.5",
+          "createdAt": "2026-12-14T05:19:11.132Z",
+          "gameStart": "2026-12-15T00:30:00Z",
+          "gameId": 2026020533,
+          "sport": "nhl",
+          "kind": "streak",
+          "player": "Connor McDavid",
+          "team": "EDM",
+          "opponent": "MTL",
+          "market": "sog",
+          "line": 1.5,
+          "side": "over",
+          "modelProb": 0.8459167950693375,
+          "limitOdds": -549,
+          "mean": 1.5,
+          "price": -549,
+          "book": "Hard Rock",
+          "streak": 10,
+          "home": false,
+          "alt": true,
+          "h2h": {
+            "games": 4,
+            "hits": 3
+          },
+          "split": {
+            "games": 6,
+            "hits": 6
+          },
+          "avg": 3,
+          "teamName": "Oilers",
+          "sid": "1069621860936843661",
+          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/1069621860936843661",
+          "note": "Over 1.5 in 10 straight games.",
+          "watch": "nhl"
+        }
+      ]
     }
   ]
 }

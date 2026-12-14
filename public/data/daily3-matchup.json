@@ -465,6 +465,233 @@
           "seasonAvg": 15.8
         }
       ]
+    },
+    {
+      "date": "2026-12-14",
+      "lockedAt": "2026-12-14T07:02:41.735Z",
+      "rule": 1,
+      "legs": [
+        {
+          "id": "2026-12-14-s-nba-401910106-l-james-threes-0.5",
+          "createdAt": "2026-12-14T05:19:11.132Z",
+          "gameStart": "2026-12-15T00:00Z",
+          "gameId": 401910106,
+          "sport": "nba",
+          "kind": "streak",
+          "player": "LeBron James",
+          "team": "PHI",
+          "opponent": "ORL",
+          "market": "threes",
+          "line": 0.5,
+          "side": "over",
+          "modelProb": 0.8,
+          "limitOdds": -400,
+          "mean": 0.5,
+          "price": -400,
+          "book": "Hard Rock",
+          "streak": 7,
+          "home": false,
+          "alt": true,
+          "h2h": {
+            "games": 4,
+            "hits": 3
+          },
+          "split": {
+            "games": 4,
+            "hits": 4
+          },
+          "avg": 3.14,
+          "teamName": "76ers",
+          "sid": "2443968623151284623",
+          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/2443968623151284623",
+          "note": "Over 0.5 in 7 straight games.",
+          "seasonAvg": 1.6,
+          "watch": "hot"
+        },
+        {
+          "id": "2026-12-14-s-nba-401910110-b-podziemski-threes-1.5",
+          "createdAt": "2026-12-14T05:19:11.132Z",
+          "gameStart": "2026-12-15T01:00Z",
+          "gameId": 401910110,
+          "sport": "nba",
+          "kind": "streak",
+          "player": "Brandin Podziemski",
+          "team": "GSW",
+          "opponent": "MEM",
+          "market": "threes",
+          "line": 1.5,
+          "side": "over",
+          "modelProb": 0.7245179063360881,
+          "limitOdds": -263,
+          "mean": 1.5,
+          "price": -275,
+          "book": "Hard Rock",
+          "streak": 8,
+          "home": false,
+          "alt": true,
+          "split": {
+            "games": 16,
+            "hits": 13
+          },
+          "avg": 3.5,
+          "teamName": "Warriors",
+          "note": "Over 1.5 in 8 straight games.",
+          "seasonAvg": 2.8,
+          "watch": "hot",
+          "sid": "6526949178594165124",
+          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/6526949178594165124"
+        },
+        {
+          "id": "2026-12-14-s-nba-401910106-d-bane-threes-2.5",
+          "createdAt": "2026-12-14T05:19:11.132Z",
+          "gameStart": "2026-12-15T00:00Z",
+          "gameId": 401910106,
+          "sport": "nba",
+          "kind": "streak",
+          "player": "Desmond Bane",
+          "team": "ORL",
+          "opponent": "PHI",
+          "market": "threes",
+          "line": 2.5,
+          "side": "over",
+          "modelProb": 0.7222222222222222,
+          "limitOdds": -260,
+          "mean": 2.5,
+          "price": -260,
+          "book": "Hard Rock",
+          "streak": 5,
+          "home": true,
+          "alt": true,
+          "h2h": {
+            "games": 7,
+            "hits": 4
+          },
+          "split": {
+            "games": 6,
+            "hits": 6
+          },
+          "avg": 4.6,
+          "teamName": "Magic",
+          "sid": "3217774532771316099",
+          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/3217774532771316099",
+          "note": "Over 2.5 in 5 straight games.",
+          "seasonAvg": 4.1
+        }
+      ]
+    },
+    {
+      "date": "2026-12-14",
+      "sport": "multi",
+      "lockedAt": "2026-12-14T07:02:41.735Z",
+      "rule": 1,
+      "legs": [
+        {
+          "id": "2026-12-14-s-nba-401910106-l-james-threes-0.5",
+          "createdAt": "2026-12-14T05:19:11.132Z",
+          "gameStart": "2026-12-15T00:00Z",
+          "gameId": 401910106,
+          "sport": "nba",
+          "kind": "streak",
+          "player": "LeBron James",
+          "team": "PHI",
+          "opponent": "ORL",
+          "market": "threes",
+          "line": 0.5,
+          "side": "over",
+          "modelProb": 0.8,
+          "limitOdds": -400,
+          "mean": 0.5,
+          "price": -400,
+          "book": "Hard Rock",
+          "streak": 7,
+          "home": false,
+          "alt": true,
+          "h2h": {
+            "games": 4,
+            "hits": 3
+          },
+          "split": {
+            "games": 4,
+            "hits": 4
+          },
+          "avg": 3.14,
+          "teamName": "76ers",
+          "sid": "2443968623151284623",
+          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/2443968623151284623",
+          "note": "Over 0.5 in 7 straight games.",
+          "seasonAvg": 1.6,
+          "watch": "hot"
+        },
+        {
+          "id": "2026-12-14-s-nba-401910110-b-podziemski-threes-1.5",
+          "createdAt": "2026-12-14T05:19:11.132Z",
+          "gameStart": "2026-12-15T01:00Z",
+          "gameId": 401910110,
+          "sport": "nba",
+          "kind": "streak",
+          "player": "Brandin Podziemski",
+          "team": "GSW",
+          "opponent": "MEM",
+          "market": "threes",
+          "line": 1.5,
+          "side": "over",
+          "modelProb": 0.7245179063360881,
+          "limitOdds": -263,
+          "mean": 1.5,
+          "price": -275,
+          "book": "Hard Rock",
+          "streak": 8,
+          "home": false,
+          "alt": true,
+          "split": {
+            "games": 16,
+            "hits": 13
+          },
+          "avg": 3.5,
+          "teamName": "Warriors",
+          "note": "Over 1.5 in 8 straight games.",
+          "seasonAvg": 2.8,
+          "watch": "hot",
+          "sid": "6526949178594165124",
+          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/6526949178594165124"
+        },
+        {
+          "id": "2026-12-14-s-nba-401910106-d-bane-threes-2.5",
+          "createdAt": "2026-12-14T05:19:11.132Z",
+          "gameStart": "2026-12-15T00:00Z",
+          "gameId": 401910106,
+          "sport": "nba",
+          "kind": "streak",
+          "player": "Desmond Bane",
+          "team": "ORL",
+          "opponent": "PHI",
+          "market": "threes",
+          "line": 2.5,
+          "side": "over",
+          "modelProb": 0.7222222222222222,
+          "limitOdds": -260,
+          "mean": 2.5,
+          "price": -260,
+          "book": "Hard Rock",
+          "streak": 5,
+          "home": true,
+          "alt": true,
+          "h2h": {
+            "games": 7,
+            "hits": 4
+          },
+          "split": {
+            "games": 6,
+            "hits": 6
+          },
+          "avg": 4.6,
+          "teamName": "Magic",
+          "sid": "3217774532771316099",
+          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/3217774532771316099",
+          "note": "Over 2.5 in 5 straight games.",
+          "seasonAvg": 4.1
+        }
+      ]
     }
   ]
 }
