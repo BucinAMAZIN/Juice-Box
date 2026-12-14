@@ -1,6 +1,6 @@
 {
   "date": "2026-12-13",
-  "gradedAt": "2026-12-13T23:50:51.050Z",
+  "gradedAt": "2026-12-14T00:48:40.966Z",
   "grades": [
     {
       "pickId": "2026-12-13-u-nba-401910099-k-williams-assists-1.5",
@@ -359,6 +359,114 @@
     {
       "pickId": "2026-12-13-u-nhl-2026020527-s-aho-sog-2.5",
       "actual": 3,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-13-u-nfl-401873118-o-hampton-receptions-1.5",
+      "actual": 1,
+      "outcome": "win",
+      "profitAtLimit": 0.625
+    },
+    {
+      "pickId": "2026-12-13-u-nfl-401873121-z-charbonnet-receptions-2.5",
+      "actual": 2,
+      "outcome": "win",
+      "profitAtLimit": 0.6666666666666665
+    },
+    {
+      "pickId": "2026-12-13-u-nfl-401873118-d-njoku-receptions-2.5",
+      "actual": 2,
+      "outcome": "win",
+      "profitAtLimit": 0.8
+    },
+    {
+      "pickId": "2026-12-13-u-nfl-401873118-l-mcconkey-receptions-4.5",
+      "actual": 6,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-13-u-nfl-401873118-m-washington-rushYds-30.5",
+      "actual": 58,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-13-u-nfl-401873118-o-hampton-recYds-7.5",
+      "actual": 7,
+      "outcome": "win",
+      "profitAtLimit": 0.8333333333333335
+    },
+    {
+      "pickId": "2026-12-13-u-nfl-401873118-a-jeanty-rushYds-43.5",
+      "actual": 54,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-13-u-nfl-401873118-f-mendoza-passYds-211.5",
+      "actual": 211,
+      "outcome": "win",
+      "profitAtLimit": 0.8695652173913042
+    },
+    {
+      "pickId": "2026-12-13-u-nfl-401873118-j-herbert-passYds-204.5",
+      "actual": 272,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-13-u-nfl-401873118-l-mcconkey-recYds-58.5",
+      "actual": 60,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-13-u-nfl-401873118-o-hampton-rushRecYds-82.5",
+      "actual": 59,
+      "outcome": "win",
+      "profitAtLimit": 0.8695652173913042
+    },
+    {
+      "pickId": "2026-12-13-u-nfl-401873118-o-hampton-rushYds-73.5",
+      "actual": 52,
+      "outcome": "win",
+      "profitAtLimit": 0.8695652173913042
+    },
+    {
+      "pickId": "2026-12-13-u-nfl-401873121-a-barner-recYds-23.5",
+      "actual": 10,
+      "outcome": "win",
+      "profitAtLimit": 0.8695652173913042
+    },
+    {
+      "pickId": "2026-12-13-u-nfl-401873121-s-darnold-passYds-216.5",
+      "actual": 234,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-13-u-nfl-401873121-z-charbonnet-rushRecYds-90.5",
+      "actual": 89,
+      "outcome": "win",
+      "profitAtLimit": 0.8695652173913042
+    },
+    {
+      "pickId": "2026-12-13-u-nfl-401873121-z-charbonnet-rushYds-74.5",
+      "actual": 65,
+      "outcome": "win",
+      "profitAtLimit": 0.8695652173913042
+    },
+    {
+      "pickId": "2026-12-13-u-nfl-401873118-f-mendoza-rushYds-17.5",
+      "actual": 19,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-13-u-nfl-401873121-z-charbonnet-recYds-12.5",
+      "actual": 24,
       "outcome": "loss",
       "profitAtLimit": -1
     }

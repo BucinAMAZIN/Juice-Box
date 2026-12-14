@@ -1,6 +1,6 @@
 {
   "date": "2026-12-13",
-  "gradedAt": "2026-12-13T23:48:40.074Z",
+  "gradedAt": "2026-12-14T00:46:27.359Z",
   "grades": [
     {
       "pickId": "2026-12-13-s-nba-401910099-s-gilgeousalexander-pra-34.5",
@@ -1297,6 +1297,78 @@
       "actual": 12,
       "outcome": "win",
       "profitAtLimit": 0.2857142857142856
+    },
+    {
+      "pickId": "2026-12-13-s-nfl-401873118-a-jeanty-receptions-2.5",
+      "actual": 4,
+      "outcome": "win",
+      "profitAtLimit": 0.4464285714285714
+    },
+    {
+      "pickId": "2026-12-13-s-nfl-401873121-m-fields-receptions-1.5",
+      "actual": 0,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-13-s-nfl-401873121-m-fields-recYds-14.5",
+      "actual": 0,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-13-s-nfl-401873118-t-harris-receptions-1.5",
+      "actual": 0,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-13-s-nfl-401873121-s-darnold-rushYds-4.5",
+      "actual": 0,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-13-s-nfl-401873121-j-mccarthy-passYds-124.5",
+      "actual": 166,
+      "outcome": "win",
+      "profitAtLimit": 0.25
+    },
+    {
+      "pickId": "2026-12-13-s-nfl-401873121-s-darnold-rushYds-7.5",
+      "actual": 0,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-13-s-nfl-401873121-s-darnold-rushYds-6.5",
+      "actual": 0,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-13-s-nfl-401873121-s-darnold-rushYds-5.5",
+      "actual": 0,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-13-s-nfl-401873121-i-likely-recYds-29.5",
+      "actual": 66,
+      "outcome": "win",
+      "profitAtLimit": 0.42553191489361697
+    },
+    {
+      "pickId": "2026-12-13-s-nfl-401873121-i-likely-recYds-24.5",
+      "actual": 66,
+      "outcome": "win",
+      "profitAtLimit": 0.2777777777777777
+    },
+    {
+      "pickId": "2026-12-13-s-nfl-401873121-m-fields-recYds-20.5",
+      "actual": 0,
+      "outcome": "loss",
+      "profitAtLimit": -1
     }
   ]
 }
