@@ -14,6 +14,10 @@ import type { HandedPick } from "./types";
 export const MATCHUP_RULE = 1;
 /** NHL test tickets drawn from the wider pool (every Hard Rock NHL 1+ shot and 1+ point line), from Dec 15. */
 export const MATCHUP_RULE_NHL_WIDE = 2;
+/** NHL test tickets with no +100 minimum on what the ticket pays (the user's pick, Dec 14). */
+export const MATCHUP_RULE_NHL_NO_MIN = 3;
+/** Sports whose test ticket has no +100 minimum. */
+export const NO_MINIMUM_SPORTS: ReadonlySet<Daily3Sport> = new Set(["nhl"]);
 /** The season average must clear what the leg needs by this share: 0.35 means 35% above. */
 export const MIN_CUSHION = 0.35;
 
@@ -23,6 +27,8 @@ export interface MatchupInputs extends Daily3Inputs {
   oppRank(p: HandedPick): number | undefined;
   /** Build after games have started: games that began up to LATE_HOURS ago still count. */
   late?: boolean;
+  /** No +100 minimum on what the ticket pays (the NHL test ticket, from Dec 14). */
+  noMinimum?: boolean;
 }
 /** A late ticket only uses games that began this recently, so a game already decided is not picked from. */
 export const LATE_HOURS = 3;
@@ -61,6 +67,7 @@ export function selectMatchupDaily3(picks: HandedPick[], x: MatchupInputs, keep:
     fill((p) => !legs.some((l) => l.team === p.team));
     fill(() => true);
     if (legs.length < LEGS) return null;
+    if (x.noMinimum) return legs;
     if (legs.reduce((d, p) => d * americanToDecimal(p.price!), 1) >= MIN_TICKET_DECIMAL - 1e-9) return legs;
     const steepest = legs.reduce((a, b) => (b.price! < a.price! ? b : a));
     pool = pool.filter((p) => p.id !== steepest.id);
@@ -79,12 +86,12 @@ export function refreshMatchupDays(days: Daily3Day[], date: string, current: Han
     if (saved && saved.legs.some((p) => Date.parse(p.gameStart) <= x.now.getTime())) continue;
     const more = extra[sport] ?? [];
     const pool = [...(sport === "multi" ? current : current.filter((p) => p.sport === sport)), ...more];
-    let legs = pool.length ? selectMatchupDaily3(pool, { ...x, sport }, new Set((saved?.legs ?? []).map((p) => p.id))) : null;
+    let legs = pool.length ? selectMatchupDaily3(pool, { ...x, sport, noMinimum: NO_MINIMUM_SPORTS.has(sport) }, new Set((saved?.legs ?? []).map((p) => p.id))) : null;
     // No ticket yet and the day is under way: build it late from the rows saved before the games, and say so.
     let late = false;
     if (!legs && !saved) {
       const rows = saved_rows.filter((p) => sport === "multi" || p.sport === sport);
-      legs = rows.length ? selectMatchupDaily3(rows, { ...x, sport, late: true }) : null;
+      legs = rows.length ? selectMatchupDaily3(rows, { ...x, sport, late: true, noMinimum: NO_MINIMUM_SPORTS.has(sport) }) : null;
       late = legs != null;
     }
     if (!legs) {
@@ -96,7 +103,7 @@ export function refreshMatchupDays(days: Daily3Day[], date: string, current: Han
     const kept = new Set(legs.map((p) => p.id));
     const swapped = [...(saved?.swapped ?? []), ...(saved?.legs ?? []).filter((p) => !kept.has(p.id)).map((p) => `${p.player} ${p.line + 0.5}+ ${p.market}`)];
     out = out.filter((d) => d !== saved);
-    out.push({ date, ...(sport === "nba" ? {} : { sport }), lockedAt: x.now.toISOString(), rule: more.length ? MATCHUP_RULE_NHL_WIDE : MATCHUP_RULE, ...(late ? { late: true } : {}), legs, ...(swapped.length ? { swapped: [...new Set(swapped)] } : {}) });
+    out.push({ date, ...(sport === "nba" ? {} : { sport }), lockedAt: x.now.toISOString(), rule: NO_MINIMUM_SPORTS.has(sport) ? MATCHUP_RULE_NHL_NO_MIN : more.length ? MATCHUP_RULE_NHL_WIDE : MATCHUP_RULE, ...(late ? { late: true } : {}), legs, ...(swapped.length ? { swapped: [...new Set(swapped)] } : {}) });
     log.push(`Test Daily 3 ${sport} ${date}: ${legs.map((p) => `${p.player} ${p.line + 0.5}+ ${p.market} ${p.price}`).join(", ")} = ${parlayOdds(legs)}`);
   }
   return { days: out, log };

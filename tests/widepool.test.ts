@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { MATCHUP_RULE, MATCHUP_RULE_NHL_WIDE, refreshMatchupDays, type MatchupInputs } from "../src/engine/daily3matchup";
+import { MATCHUP_RULE, MATCHUP_RULE_NHL_NO_MIN, MATCHUP_RULE_NHL_WIDE, refreshMatchupDays, type MatchupInputs } from "../src/engine/daily3matchup";
 import { nhlWidePool } from "../src/engine/widepool";
 import type { Offer } from "../src/data/linemate";
 import type { HandedPick } from "../src/engine/types";
@@ -42,8 +42,18 @@ describe("wider NHL pool for the test Daily 3", () => {
     expect(refreshMatchupDays([], "2026-12-15", [], ["nhl"], x).days).toHaveLength(0);
     const { days } = refreshMatchupDays([], "2026-12-15", [], ["nhl"], x, [], { nhl: wide });
     expect(days).toHaveLength(1);
-    expect(days[0]!.rule).toBe(MATCHUP_RULE_NHL_WIDE);
+    expect(days[0]!.rule).toBe(MATCHUP_RULE_NHL_NO_MIN);
     expect(days[0]!.legs.map((p) => p.player).sort()).toEqual(["Ann Alpha", "Ben Beta", "Cal Gamma"]);
     expect(MATCHUP_RULE).not.toBe(MATCHUP_RULE_NHL_WIDE);
+  });
+  it("builds an NHL test ticket that pays under +100, but keeps the minimum for other sports", () => {
+    const steep = (n: string, t: string, o: string) => offer(n, t, o, "SHOTS_ON_GOAL", { hr: [{ value: 0.5, american: -500, book: "Hard Rock", sid: "s9" }] });
+    const wide = nhlWidePool([steep("Ann Alpha", "BOS", "TOR"), steep("Ben Beta", "PHI", "NYR"), steep("Cal Gamma", "EDM", "VAN")], games, "2026-12-15", now);
+    const x: Omit<MatchupInputs, "sport"> = { minutes: new Map(), spreads: new Map(), listed: () => false, now, seasonAvg: () => 3, oppRank: () => undefined };
+    const { days } = refreshMatchupDays([], "2026-12-15", [], ["nhl"], x, [], { nhl: wide });
+    expect(days).toHaveLength(1);
+    expect(days[0]!.legs).toHaveLength(3);
+    const nba = wide.map((p) => ({ ...p, sport: "nba" as const, id: p.id + "b" }));
+    expect(refreshMatchupDays([], "2026-12-15", [], ["nba"], { ...x, minutes: new Map([["ann alpha", 35], ["ben beta", 35], ["cal gamma", 35]]) }, [], { nba }).days).toHaveLength(0);
   });
 });
