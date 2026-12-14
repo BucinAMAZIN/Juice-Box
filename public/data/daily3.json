@@ -1528,7 +1528,7 @@
     },
     {
       "date": "2026-12-14",
-      "lockedAt": "2026-12-14T21:59:18.575Z",
+      "lockedAt": "2026-12-14T23:33:43.283Z",
       "rule": 4,
       "legs": [
         {
@@ -1583,7 +1583,7 @@
           "modelProb": 0.7142857142857143,
           "limitOdds": -250,
           "mean": 5.5,
-          "price": -300,
+          "price": -275,
           "book": "Hard Rock",
           "streak": 10,
           "home": false,
@@ -1619,7 +1619,7 @@
           "modelProb": 0.7142857142857143,
           "limitOdds": -250,
           "mean": 5.5,
-          "price": -260,
+          "price": -250,
           "book": "Hard Rock",
           "streak": 6,
           "home": true,
@@ -1648,7 +1648,7 @@
     {
       "date": "2026-12-14",
       "sport": "multi",
-      "lockedAt": "2026-12-14T21:59:18.575Z",
+      "lockedAt": "2026-12-14T23:33:43.283Z",
       "rule": 4,
       "legs": [
         {
@@ -1703,7 +1703,7 @@
           "modelProb": 0.7142857142857143,
           "limitOdds": -250,
           "mean": 5.5,
-          "price": -300,
+          "price": -275,
           "book": "Hard Rock",
           "streak": 10,
           "home": false,
@@ -1739,7 +1739,7 @@
           "modelProb": 0.7142857142857143,
           "limitOdds": -250,
           "mean": 5.5,
-          "price": -260,
+          "price": -250,
           "book": "Hard Rock",
           "streak": 6,
           "home": true,
