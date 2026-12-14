@@ -116,6 +116,15 @@ function badge(p: HandedPick): HTMLElement {
   );
 }
 
+/** The long Hard Rock bar under a streak: a link when Hard Rock lists the line, otherwise a grey bar showing the price we have and where it is from. */
+export function hrBar(p: HandedPick, started: boolean): HTMLElement {
+  const price = p.price != null ? odds(p.price) : "–";
+  if (p.url && !started) return h("a", { class: "hr-bar", href: p.url, target: "_blank", rel: "noopener", "aria-label": `Open ${propText(p)} at Hard Rock, ${price}` }, h("span", { class: "hr-bar-name" }, "HARD ROCK"), h("span", { class: "hr-bar-price" }, price));
+  const name = started ? "STARTED" : "CHECK HARD ROCK";
+  const note = p.book && p.book !== "Hard Rock" ? `${price} · ${p.book}` : price;
+  return h("div", { class: "hr-bar off", title: started ? "This game has started." : `Linemate has no Hard Rock price for this line, so this is ${p.book ?? "another book"}'s price. Hard Rock may still offer it: check the Hard Rock app.` }, h("span", { class: "hr-bar-name" }, name), h("span", { class: "hr-bar-price" }, note));
+}
+
 function row(p: HandedPick, state: StreakState, refresh: () => void): HTMLElement {
   const started = Date.parse(p.gameStart) <= Date.now();
   const sid = p.sid ?? "";
@@ -139,10 +148,10 @@ function row(p: HandedPick, state: StreakState, refresh: () => void): HTMLElemen
     pick,
     h("div", { class: "s-main" }, ...propTitle(p), h("div", { class: "muted" }, `${p.teamName ?? p.team} vs ${p.opponent} · ${SPORT[p.sport] ?? p.sport.toUpperCase()} · ${started ? "started" : startTime(p.gameStart)}`), signalLine(p), matchupLine({ ...p, avg: undefined }), hitRateLine(p), mode === "ours" ? (ours != null ? h("div", { class: "signals" }, `Our results: ${evidence(p, state.models ?? new Map()).join(" · ") || "too few in each slice"}`) : h("div", { class: "signals" }, `No graded ${SPORT[p.sport] ?? p.sport.toUpperCase()} results yet, so no colour. Grading starts at 30.`)) : null),
     h("div", { class: "s-side" },
-    p.url && !started ? h("a", { class: "hr s-odds", href: p.url, target: "_blank", rel: "noopener" }, odds(p.price ?? 0)) : h("span", { class: "s-odds off", title: `Linemate has no Hard Rock price for this line, so this is ${p.book ?? "another book"}'s price. Hard Rock may still offer it: check the Hard Rock app.` }, p.price != null ? odds(p.price) : "–", h("small", {}, p.book && p.book !== "Hard Rock" ? `${p.book} · check HR` : "started")),
     h("div", { class: "s-grades", title: mode === "linemate" ? "Linemate's grade: what its own numbers say at face value." : "Our grade: learned from our graded win-loss results." }, mode === "linemate" ? h("span", {}, `${letter(lm)} ${Math.round(lm * 100)}%`) : h("span", {}, ours != null ? `${letter(ours)} ${Math.round(ours * 100)}%` : "No data yet")),
     badge(p),
     ),
+    hrBar(p, started),
     h("div", { class: "s-live", hidden: true }),
   );
   const more = detailPanel(p);
