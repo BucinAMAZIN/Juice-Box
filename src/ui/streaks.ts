@@ -120,7 +120,7 @@ function badge(p: HandedPick): HTMLElement {
 export function hrBar(p: HandedPick, started: boolean): HTMLElement {
   const price = p.price != null ? odds(p.price) : "–";
   if (p.url && !started) return h("a", { class: "hr-bar", href: p.url, target: "_blank", rel: "noopener", "aria-label": `Open ${propText(p)} at Hard Rock, ${price}` }, h("span", { class: "hr-bar-name" }, "HARD ROCK"), h("span", { class: "hr-bar-price" }, price));
-  const name = started ? "STARTED" : "FIND AT HARD ROCK";
+  const name = "HARD ROCK";
   const note = p.book && p.book !== "Hard Rock" ? `${price} · ${p.book}` : price;
   return h("div", { class: "hr-bar off", title: started ? "This game has started." : `Linemate has no Hard Rock price for this line, so this is ${p.book ?? "another book"}'s price. Hard Rock may still offer it: check the Hard Rock app.` }, h("span", { class: "hr-bar-name" }, name), h("span", { class: "hr-bar-price" }, note));
 }
