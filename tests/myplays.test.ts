@@ -14,12 +14,14 @@ describe("my plays tab", () => {
     const view = document.createElement("div");
     document.body.append(view);
     await renderMyPlays(view);
-    expect(view.textContent).toContain("Tickets 0-0 · 1 open");
+    expect(view.textContent).toContain("0–0");
+    expect(view.textContent).toContain("1 ticket still live");
     const won = [...view.querySelectorAll<HTMLButtonElement>(".tk-manual button")].find((b) => b.textContent === "Won")!;
     won.click();
     await new Promise((r) => setTimeout(r, 20));
-    expect(view.textContent).toContain("Tickets 1-0");
-    expect(view.textContent).toContain("Profit +$26.20");
+    expect(view.textContent).toContain("1–0");
+    expect(view.textContent).toContain("+$26.20");
+    expect(view.textContent).toContain("100% of tickets cashed");
   });
   it("starts empty with a prompt to add a ticket", async () => {
     localStorage.clear();
@@ -34,7 +36,7 @@ describe("my plays tab", () => {
     document.body.append(view);
     await renderMyPlays(view);
     const btn = (t: string) => [...view.querySelectorAll<HTMLButtonElement>("button")].find((b) => b.textContent === t)!;
-    btn("Type a ticket by hand").click();
+    btn("Type by hand").click();
     await new Promise((r) => setTimeout(r, 20));
     btn("+ Add a leg").click();
     const set = (label: string, v: string) => { const el = view.querySelector<HTMLInputElement>(`[aria-label="${label}"]`)!; el.value = v; el.dispatchEvent(new Event("change", { bubbles: true })); };
@@ -44,7 +46,8 @@ describe("my plays tab", () => {
     set("Ticket odds", "103");
     btn("Save ticket").click();
     await new Promise((r) => setTimeout(r, 50));
-    expect(view.textContent).toContain("Single +103");
+    expect(view.querySelector(".mp-tk-kind")?.textContent).toBe("Single");
+    expect(view.querySelector(".mp-tk-odds")?.textContent).toBe("+103");
     expect(view.textContent).toContain("$5.00 to win $5.15");
     expect(JSON.parse(localStorage.getItem("juicebox.tickets.v1")!)).toHaveLength(1);
   });

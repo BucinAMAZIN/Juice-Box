@@ -33,6 +33,9 @@ const getDay = (date: string): Promise<DayData> => {
 };
 
 const money = (n: number): string => `${n < 0 ? "-" : n > 0 ? "+" : ""}$${Math.abs(n).toFixed(2)}`;
+const MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
+/** 2026-12-13 → Dec 13, 2026 */
+const niceDate = (d: string): string => { const [y, m, day] = d.split("-").map(Number); return y && m && day ? `${MONTHS[m - 1]} ${day}, ${y}` : d; };
 const SPORT_OF = (l: TicketLeg): string => l.pick?.sport.toUpperCase() ?? "";
 
 export async function renderMyPlays(view: HTMLElement): Promise<void> {
@@ -45,11 +48,8 @@ export async function renderMyPlays(view: HTMLElement): Promise<void> {
   let pending: Blob | null = null;
   const body = h("div", { class: "tk-body" });
   const quickPick = h("input", { type: "file", accept: "image/*", hidden: true, onchange: () => { const f = quickPick.files?.[0]; quickPick.value = ""; if (f) { pending = f; adding = true; void draw(); } } });
-  view.append(h("h2", {}, "My plays"),
-    h("p", { class: "muted" }, "The tickets you actually bet, kept on this phone and apart from everything else the app tracks. Add one from a picture of your Hard Rock slip. The picture is read on your phone and never uploaded."),
-    h("button", { type: "button", class: "chip on tk-quick", onclick: () => quickPick.click() }, "Add a slip from Photos"),
-    h("p", { class: "muted tk-steps" }, "1. In Hard Rock tap Share, then Save Images. 2. Tap the button above and pick the newest picture. 3. Check the legs and save."),
-    quickPick, body);
+  const liveNote = h("span", { class: "mp-live" });
+  view.append(h("div", { class: "mp-head" }, h("h2", {}, "My plays"), liveNote), quickPick, body);
 
   const resultOf = (t: Ticket, data: DayData) => (l: TicketLeg): LegResult | undefined => {
     const ref = l.pick ?? matchLeg(l, data.cands);
@@ -62,20 +62,34 @@ export async function renderMyPlays(view: HTMLElement): Promise<void> {
     const rows = tickets.map((ticket) => ({ ticket, settled: settleTicket(ticket, resultOf(ticket, data.get(ticket.date)!)) }));
     const rec = recordOf(rows);
     clear(body);
-    body.append(h("div", { class: "card" },
-      h("strong", {}, `Tickets ${rec.won}-${rec.lost}${rec.voided ? `-${rec.voided}` : ""}${rec.open ? ` · ${rec.open} open` : ""}`),
-      h("div", { class: "d3-record" }, `Profit ${money(rec.profit)} · staked $${rec.staked.toFixed(2)} · ROI ${rec.staked ? `${rec.profit >= 0 ? "+" : ""}${Math.round((rec.profit / rec.staked) * 100)}%` : "–"} · ${rec.units >= 0 ? "+" : ""}${rec.units.toFixed(2)} units`),
-      h("div", { class: "muted" }, "Counts finished tickets only. Units are profit divided by each ticket's own stake.")));
-    body.append(h("button", { type: "button", class: "chip", "aria-pressed": String(adding), onclick: () => { adding = !adding; void draw(); } }, adding ? "Close" : "Type a ticket by hand"));
+    const roi = rec.staked ? `${rec.profit >= 0 ? "+" : ""}${Math.round((rec.profit / rec.staked) * 100)}%` : "–";
+    const done = rec.won + rec.lost;
+    const hitPct = done ? Math.round((rec.won / done) * 100) : null;
+    liveNote.textContent = rec.open ? `${rec.open} ticket${rec.open === 1 ? "" : "s"} still live` : "";
+    const sticker = (cls: string, label: string, big: string, small: string): HTMLElement =>
+      h("div", { class: `mp-sticker ${cls}` }, h("div", { class: "mp-st-label" }, label), h("div", { class: "mp-st-big" }, big), h("div", { class: "mp-st-small" }, small));
+    body.append(h("div", { class: "mp-stickers" },
+      sticker("profit", "Profit", money(rec.profit), `on $${rec.staked.toFixed(2)} staked`),
+      sticker("record", "Record", `${rec.won}–${rec.lost}${rec.voided ? `–${rec.voided}` : ""}`, hitPct == null ? "no finished tickets yet" : `${hitPct}% of tickets cashed`),
+      sticker("roi", "ROI", roi, "return on stake"),
+      sticker("units", "Units", `${rec.units >= 0 ? "+" : ""}${rec.units.toFixed(2)}u`, "profit ÷ each stake")));
+    body.append(h("div", { class: "mp-split" },
+      h("div", { class: "mp-split-top" }, h("span", {}, `Won ${rec.won}`), h("span", {}, `Lost ${rec.lost}`)),
+      h("div", { class: "mp-split-bar", role: "img", "aria-label": `${rec.won} won, ${rec.lost} lost` },
+        done ? h("div", { class: "w", style: `width:${(rec.won / done) * 100}%` }) : null,
+        done ? h("div", { class: "l", style: `width:${(rec.lost / done) * 100}%` }) : null)));
+    body.append(h("div", { class: "mp-actions" },
+      h("button", { type: "button", class: "mp-add", onclick: () => quickPick.click() }, "Add slip from photo"),
+      h("button", { type: "button", class: "mp-type", "aria-pressed": String(adding), onclick: () => { adding = !adding; void draw(); } }, adding ? "Close" : "Type by hand")));
     if (adding) body.append(addPanel());
-    const chips = h("div", { class: "chips" });
+    const chips = h("div", { class: "mp-seg" });
     for (const [id, label] of [["all", "All"], ["open", "Open"], ["won", "Won"], ["lost", "Lost"]] as const) {
-      chips.append(h("button", { type: "button", class: "chip", "aria-pressed": String(filter === id), onclick: () => { filter = id; void draw(); } }, label));
+      chips.append(h("button", { type: "button", class: `mp-seg-${id}`, "aria-pressed": String(filter === id), onclick: () => { filter = id; void draw(); } }, label));
     }
     body.append(chips);
     const shown = rows.filter((r) => filter === "all" || (filter === "open" ? r.settled.state === "pending" : filter === "won" ? r.settled.state === "win" : r.settled.state === "loss"))
       .sort((a, b) => b.ticket.date.localeCompare(a.ticket.date) || b.ticket.createdAt.localeCompare(a.ticket.createdAt));
-    if (shown.length === 0) body.append(h("p", { class: "empty" }, tickets.length ? "No tickets in this filter." : "No tickets yet. Tap Add a ticket."));
+    if (shown.length === 0) body.append(h("p", { class: "empty" }, tickets.length ? "No tickets in this filter." : "No tickets yet. Tap Add slip from photo."));
     const livePicks: HandedPick[] = [];
     for (const { ticket, settled } of shown) {
       const d = data.get(ticket.date)!;
@@ -86,21 +100,26 @@ export async function renderMyPlays(view: HTMLElement): Promise<void> {
         const open = r == null;
         if (ref && open && settled.state === "pending") livePicks.push({ ...ref, player: l.player, market: l.market, line: l.line, side: l.side, kind: "streak", createdAt: "", modelProb: 0, limitOdds: 0, mean: 0 } as unknown as HandedPick);
         const live = h("div", { class: "s-live", hidden: true });
-        const el = h("div", { class: "tk-leg", "data-pick-id": ref?.id ?? "" },
-          h("div", { class: "tk-top" }, h("span", {}, `${l.player} ${legLabel(l)}${SPORT_OF(l) ? ` · ${SPORT_OF(l)}` : ""}${l.price != null ? ` · ${odds(l.price)}` : ""}`),
-            h("span", { class: `badge ${r === "win" ? "win" : r === "loss" ? "loss" : "open"}` }, r === "win" ? "Hit" : r === "loss" ? "Missed" : r === "push" ? "Push" : "Open")),
+        const meta = [SPORT_OF(l), l.price != null ? odds(l.price) : ""].filter(Boolean).join(" · ");
+        const el = h("div", { class: "tk-leg mp-leg", "data-pick-id": ref?.id ?? "" },
+          h("div", { class: "tk-top" }, h("div", {}, h("div", { class: "mp-leg-name" }, `${l.player} ${legLabel(l)}`), meta ? h("div", { class: "mp-leg-meta" }, meta) : null),
+            h("span", { class: `mp-pill ${r ?? "open"}` }, r === "win" ? "HIT" : r === "loss" ? "MISSED" : r === "push" ? "PUSH" : "OPEN")),
           live,
           !ref && open && settled.state === "pending" ? h("div", { class: "tk-manual" }, h("span", { class: "muted" }, "Not a tracked pick: mark it yourself"),
             ...(["win", "loss", "push"] as const).map((v) => h("button", { type: "button", class: "chip", onclick: () => { l.manual = v; saveTickets(tickets); void draw(); } }, v === "win" ? "Won" : v === "loss" ? "Lost" : "Push"))) : null);
         if (ref && open && settled.state === "pending") applyCached(el, { ...ref, player: l.player, market: l.market, line: l.line, side: l.side } as unknown as HandedPick);
-        return el;
+        return { el, r };
       });
-      body.append(h("article", { class: `tk ${settled.state}` },
-        h("div", { class: "pick-top" }, h("strong", {}, `${ticket.date} · ${ticket.legs.length === 1 ? "Single" : `${ticket.legs.length}-leg parlay`} ${odds(ticketOdds(ticket))}`),
-          h("span", { class: `badge ${settled.state === "win" ? "win" : settled.state === "loss" ? "loss" : "open"}` }, settled.state === "pending" ? "Open" : settled.state === "void" ? "Void" : `${money(settled.profit)}`)),
-        ...legRows,
-        h("div", { class: "muted" }, `$${ticket.stake.toFixed(2)} to win $${ticket.toWin.toFixed(2)}${settled.approx ? " · payout estimated after a pushed leg" : ""}`),
-        h("button", { type: "button", class: "chip", onclick: () => { if (confirm("Delete this ticket?")) { tickets = tickets.filter((t) => t.id !== ticket.id); saveTickets(tickets); void draw(); } } }, "Delete")));
+      const kind = ticket.legs.length === 1 ? "Single" : `${ticket.legs.length}-leg parlay`;
+      const status = settled.state === "pending" ? "OPEN" : settled.state === "void" ? "VOID" : money(settled.profit);
+      body.append(h("article", { class: `tk mp-tk ${settled.state}` },
+        h("div", { class: "mp-tk-head" },
+          h("div", {}, h("div", { class: "mp-tk-kind" }, kind), h("div", { class: "mp-tk-date" }, niceDate(ticket.date))),
+          h("div", { class: "mp-tk-right" }, h("div", { class: "mp-tk-odds" }, odds(ticketOdds(ticket))), h("div", { class: "mp-tk-status" }, status))),
+        h("div", { class: "mp-strip", "aria-hidden": "true" }, ...legRows.map(({ r }) => h("div", { class: r ?? "open" }))),
+        ...legRows.map(({ el }) => el),
+        h("div", { class: "mp-tk-foot" }, h("span", {}, `$${ticket.stake.toFixed(2)} to win $${ticket.toWin.toFixed(2)}${settled.approx ? " · payout estimated after a pushed leg" : ""}`),
+          h("button", { type: "button", class: "mp-del", onclick: () => { if (confirm("Delete this ticket?")) { tickets = tickets.filter((t) => t.id !== ticket.id); saveTickets(tickets); void draw(); } } }, "Delete"))));
     }
     watchProps(view, () => livePicks);
     body.append(h("div", { class: "tk-backup" },
