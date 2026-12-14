@@ -1,5 +1,6 @@
 import { loadInjuries } from "../data/injuries";
-import { type Injury, injuryLevel, injuryText } from "../engine/injury";
+import { type Injury, USAGE_MARKETS, USAGE_NOTE, injuryLevel, injuryText, isStar } from "../engine/injury";
+import { recentFor } from "./recent";
 import { lookupByName } from "../data/names";
 import { normalizeTeam } from "../data/linemate";
 import { teamLogo } from "./detail";
@@ -35,11 +36,14 @@ function injuryStrip(row: HTMLElement, p: HandedPick): void {
   const all = [...mine, ...other];
   if (!all.length) { old?.remove(); return; }
   const outs = all.filter((i) => injuryLevel(i.status) === "out").length;
-  const group = (label: string, code: string, list: Injury[]) => list.length ? [h("div", { class: "inj-team" }, h("img", { class: "inj-logo", src: teamLogo(p.sport, code), alt: "", loading: "lazy", onerror: (e: Event) => (e.target as HTMLElement).remove() }), label), h("div", { class: "inj-list" }, ...list.map((i) => h("span", { class: `s-inj inj-${injuryLevel(i.status)}` }, `${i.name} · ${i.status}${i.reason ? ` · ${i.reason}` : ""}`)))] : [];
+  // A star teammate who is OUT may free up usage for this prop (NBA points, rebounds and assists only).
+  const helps = (i: Injury): boolean => p.sport === "nba" && USAGE_MARKETS.has(p.market) && injuryLevel(i.status) === "out" && !!i.name && normalizeTeam(i.team ?? "") === p.team && isStar(recentFor(i.name, "nba"));
+  const helper = mine.filter(helps);
+  const group = (label: string, code: string, list: Injury[]) => list.length ? [h("div", { class: "inj-team" }, h("img", { class: "inj-logo", src: teamLogo(p.sport, code), alt: "", loading: "lazy", onerror: (e: Event) => (e.target as HTMLElement).remove() }), label), h("div", { class: "inj-list" }, ...list.map((i) => h("span", { class: `s-inj inj-${injuryLevel(i.status)}${helps(i) ? " inj-help" : ""}` }, `${helps(i) ? "↑ " : ""}${i.name} · ${i.status}${i.reason ? ` · ${i.reason}` : ""}`)))] : [];
   const otherCode = other.map((i) => i.team && normalizeTeam(i.team)).find(Boolean) || p.opponent;
   const strip = h("details", { class: "inj-strip" },
-    h("summary", {}, h("span", { class: `inj-count ${outs ? "has-out" : "flag"}` }, outs ? `${outs} OUT` : "!"), h("span", {}, `Injuries in this game · ${all.length}`)),
-    h("div", { class: "inj-body" }, ...group(p.teamName ?? p.team, p.team, mine), ...group(String(otherCode), String(otherCode), other)),
+    h("summary", {}, h("span", { class: `inj-count ${outs ? "has-out" : "flag"}` }, outs ? `${outs} OUT` : "!"), h("span", {}, `Injuries in this game · ${all.length}`), ...(helper.length ? [h("span", { class: "inj-may" }, "↑ may help")] : [])),
+    h("div", { class: "inj-body" }, ...group(p.teamName ?? p.team, p.team, mine), ...group(String(otherCode), String(otherCode), other), ...(helper.length ? [h("div", { class: "inj-note" }, `↑ ${helper.map((i) => i.name).join(", ")} ${helper.length > 1 ? "are" : "is"} out. ${USAGE_NOTE}`)] : [])),
   ) as HTMLDetailsElement;
   if (old) { strip.open = old.open; old.replaceWith(strip); return; }
   const anchor = row.querySelector(".hr-bar");

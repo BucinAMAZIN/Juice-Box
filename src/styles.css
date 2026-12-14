@@ -637,3 +637,6 @@ input[hidden] { display: none !important; }
 .inj-logo { width: 20px; height: 20px; object-fit: contain; }
 .inj-list { display: flex; flex-wrap: wrap; gap: 4px 6px; margin-top: 3px; }
 .inj-list .s-inj { margin-top: 0; }
+.inj-may { font-size: 0.72rem; font-weight: 800; background: #b8e986; border: 2px solid var(--text); border-radius: 999px; padding: 0 7px; margin-left: 4px; }
+.inj-note { margin-top: 8px; font-size: 0.75rem; background: #f1f9e4; border-radius: 8px; padding: 6px 8px; line-height: 1.35; }
+.inj-list .s-inj.inj-help { box-shadow: 0 0 0 2px #7ec850; }
