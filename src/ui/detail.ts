@@ -20,8 +20,34 @@ const KEY = "juicebox.chart.window";
 const remembered = (): number => { try { const n = Number(localStorage.getItem(KEY)); return (WINDOWS as readonly number[]).includes(n) ? n : 10; } catch { return 10; } };
 
 /** The bars. Green is a game that cleared the line, red is one that did not. Under picks flip that. */
-/** Where a team's logo lives. ESPN's own image host, keyed by the same short code the logs use. */
-export const teamLogo = (sport: string, code: string): string => `https://a.espncdn.com/i/teamlogos/${sport}/500/${code.toLowerCase()}.png`;
+/** Feed codes that ESPN spells differently (Linemate and the NBA/NHL feeds say SAS, NJD, TBL...; ESPN says sa, nj, tb). */
+const ESPN_CODE: Record<string, Record<string, string>> = {
+  nba: { GSW: "gs", NOP: "no", NYK: "ny", SAS: "sa", UTA: "utah", WAS: "wsh" },
+  nhl: { LAK: "la", NJD: "nj", SJS: "sj", TBL: "tb", UTA: "utah", WAS: "wsh" },
+  nfl: { LA: "lar", NOP: "no", WAS: "wsh" },
+};
+/** Sports ESPN hosts team logos for, by short code. */
+const LOGO_SPORTS = new Set(["nba", "nhl", "nfl", "mlb", "wnba"]);
+/** Where a team's logo lives. ESPN's own image host, keyed by ESPN's short code. */
+export const teamLogo = (sport: string, code: string): string =>
+  `https://a.espncdn.com/i/teamlogos/${sport}/500/${ESPN_CODE[sport]?.[code.toUpperCase()] ?? code.toLowerCase()}.png`;
+
+/** A small team-code badge: what a card shows when there is no logo to load. */
+const codeBadge = (code: string): HTMLElement => h("span", { class: "team-code" }, code.toUpperCase().slice(0, 4));
+
+/**
+ * The player's team logo for the top-right corner of a pick card. If the logo cannot be loaded (or the sport has
+ * none), the team's short code shows in a badge instead, so a card never carries a broken picture. Display only.
+ */
+export function teamMark(sport: string | undefined, team: string | undefined, name?: string): HTMLElement | null {
+  if (!team) return null;
+  const s = (sport ?? "").toLowerCase();
+  const box = h("div", { class: "team-mark", title: name ?? team });
+  if (!LOGO_SPORTS.has(s)) { box.append(codeBadge(team)); return box; }
+  box.append(h("img", { class: "team-logo", src: teamLogo(s, team), alt: name ?? team, loading: "lazy", decoding: "async",
+    onerror: (e: Event) => (e.target as HTMLElement).replaceWith(codeBadge(team)) }));
+  return box;
+}
 
 export function chartEl(vals: number[], need: number, avg: number | null, under: boolean, small = false, marks: Array<{ old: boolean; team?: string; other?: string; sport?: string }> = []): HTMLElement {
   const top = Math.max(...vals, need, avg ?? 0, 1) * 1.15;

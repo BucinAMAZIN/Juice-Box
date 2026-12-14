@@ -5,7 +5,7 @@ import { hitRateLine, loadMatchupData, matchupLine } from "./matchup";
 import { getJson } from "./picks";
 import { odds } from "./streaks";
 import { applyCached, showProp, watchProps } from "./live";
-import { detailPanel } from "./detail";
+import { detailPanel, teamMark } from "./detail";
 import type { HandedPick } from "../engine/types";
 
 export interface UndersSource {
@@ -56,7 +56,7 @@ function row(p: UnderPick, grade: GradedPick | undefined, now: Date): HTMLElemen
       hitRateLine(p),
       p.aboveAvg ? h("div", { class: "signals" }, "Line above his season average") : null,
       grade ? h("div", { class: "signals" }, `${grade.outcome === "win" ? "Hit" : grade.outcome === "loss" ? "Missed" : "Push"}: ${grade.actual}`) : null),
-    h("div", { class: "s-side" }, h("span", { class: "s-odds" }, odds(p.price)),
+    h("div", { class: "s-side" }, teamMark(p.sport ?? "nhl", p.team, p.teamName), h("span", { class: "s-odds" }, odds(p.price)),
       open && p.url ? h("a", { class: "hr-leg", href: p.url, target: "_blank", rel: "noopener" }, "Hard Rock") : null),
     h("div", { class: "s-live", hidden: true }),
   );
