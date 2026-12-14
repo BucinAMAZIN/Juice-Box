@@ -640,3 +640,10 @@ input[hidden] { display: none !important; }
 .inj-may { font-size: 0.72rem; font-weight: 800; background: #b8e986; border: 2px solid var(--text); border-radius: 999px; padding: 0 7px; margin-left: 4px; }
 .inj-note { margin-top: 8px; font-size: 0.75rem; background: #f1f9e4; border-radius: 8px; padding: 6px 8px; line-height: 1.35; }
 .inj-list .s-inj.inj-help { box-shadow: 0 0 0 2px #7ec850; }
+
+/* Slip bar floats at the top of the screen once a prop is ticked, so the ticket can be sent from anywhere on the board. */
+.slipbar { position: fixed; top: calc(env(safe-area-inset-top) + 8px); left: 50%; transform: translateX(-50%); width: calc(100% - 24px); max-width: 696px; margin: 0; z-index: 50; display: grid; grid-template-columns: 1fr auto auto; align-items: center; gap: 6px 8px; }
+.slipbar .slip-title { grid-column: 1 / -1; font-size: 0.85rem; }
+.slipbar ul { grid-column: 1 / -1; margin: 0; max-height: 18vh; overflow-y: auto; }
+.slipbar .hr { grid-column: 1 / 3; text-align: center; padding: 10px; border: 2px solid var(--text); border-radius: 10px; font-weight: 800; text-decoration: none; }
+.slipbar .clear { margin: 0; align-self: stretch; padding: 10px 12px; border: 2px solid var(--text); border-radius: 10px; font-weight: 800; }
