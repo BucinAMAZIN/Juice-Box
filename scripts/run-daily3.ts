@@ -7,7 +7,7 @@ import { fullNameKey, lookupByName } from "../src/data/names";
 import { DAILY3_SPORTS, ruleFor, daySport, parlayOdds, selectDaily3, type Daily3Day, type Daily3File } from "../src/engine/daily3";
 import { STREAK_MARKETS_LM } from "../src/engine/streaks";
 import { opponentAllowed, type AllowedFile } from "../src/engine/allowed";
-import { refreshMatchupDays } from "../src/engine/daily3matchup";
+import { MIN_CUSHION, cushion, refreshMatchupDays } from "../src/engine/daily3matchup";
 import { WIDE_NHL_MARKETS, nhlWidePool } from "../src/engine/widepool";
 import { loadSchedule } from "../src/data/nhl";
 import { seasonAvgOfPick } from "../src/engine/snapshot";
@@ -122,6 +122,14 @@ try {
     oppRank: (p) => opponentAllowed(allowed?.[p.sport as "nba" | "nhl" | "nfl"], p.sport, p.market, p.opponent)?.rank,
   }, day?.picks ?? [], { nhl: wide });
   for (const l of log) console.log(l);
+  // Why wider-pool NHL legs did or didn't make it: price window, a season average, then the 35% bar.
+  if (wide.length) {
+    const inPrice = wide.filter((p) => p.price! >= -550 && p.price! <= -250);
+    const withAvg = inPrice.filter((p) => seasonAvgOfPick(p, avgCtx) != null);
+    const clear = withAvg.filter((p) => (cushion(p, seasonAvgOfPick(p, avgCtx)) ?? -1) >= MIN_CUSHION);
+    const prices = wide.map((p) => p.price!).sort((a, b) => a - b);
+    console.log(`Test Daily 3 nhl wider pool: ${wide.length} lines (prices ${prices[0]} to ${prices[prices.length - 1]}), ${inPrice.length} priced -250 to -550, ${withAvg.length} with a season average, ${clear.length} clear 35% across ${new Set(clear.map((p) => p.gameId)).size} games: ${clear.map((p) => `${p.player} ${p.market} ${p.price}`).join(", ")}`);
+  }
   matchupDays = next;
   if (!dry) writeFileSync(testPath, JSON.stringify({ days: next }, null, 2) + "\n");
   // Legs from the wider pool are not on the streak list, so keep them for their own grading.
