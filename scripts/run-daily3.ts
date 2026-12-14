@@ -8,6 +8,8 @@ import { DAILY3_SPORTS, ruleFor, daySport, parlayOdds, selectDaily3, type Daily3
 import { STREAK_MARKETS_LM } from "../src/engine/streaks";
 import { opponentAllowed, type AllowedFile } from "../src/engine/allowed";
 import { refreshMatchupDays } from "../src/engine/daily3matchup";
+import { WIDE_NHL_MARKETS, nhlWidePool } from "../src/engine/widepool";
+import { loadSchedule } from "../src/data/nhl";
 import { seasonAvgOfPick } from "../src/engine/snapshot";
 import type { Injury } from "../src/engine/injury";
 import type { DayFile, HandedPick } from "../src/engine/types";
@@ -101,6 +103,15 @@ try {
   const testPath = `${DATA}/daily3-matchup.json`;
   const seasonAvgs = read(`${DATA}/season-avgs.json`, {});
   const allowed = read<AllowedFile | null>(`${DATA}/allowed.json`, null);
+  // NHL only: every Hard Rock 1+ shot and 1+ point line tonight joins the test pool, not just streak picks.
+  let wide: HandedPick[] = [];
+  try {
+    const [offers, games] = await Promise.all([loadRowOffers("nhl", Object.keys(WIDE_NHL_MARKETS)), loadSchedule(date)]);
+    wide = nhlWidePool(offers, games, date, now, current);
+    console.log(`Test Daily 3 nhl: ${wide.length} more Hard Rock 1+ lines in the wider pool.`);
+  } catch (err) {
+    console.log(`Test Daily 3 nhl: wider pool could not be read (${err instanceof Error ? err.message : err}); streak picks only.`);
+  }
   const avgCtx = { seasonAvgs, minutes: { nba: minutes, nhl: new Map<string, number>() }, allowed, games: {} };
   const { days: next, log } = refreshMatchupDays(read<Daily3File>(testPath, { days: [] }).days, date, current, DAILY3_SPORTS.map(([s]) => s), {
     minutes,
@@ -109,10 +120,20 @@ try {
     now,
     seasonAvg: (p) => seasonAvgOfPick(p, avgCtx),
     oppRank: (p) => opponentAllowed(allowed?.[p.sport as "nba" | "nhl" | "nfl"], p.sport, p.market, p.opponent)?.rank,
-  }, day?.picks ?? []);
+  }, day?.picks ?? [], { nhl: wide });
   for (const l of log) console.log(l);
   matchupDays = next;
   if (!dry) writeFileSync(testPath, JSON.stringify({ days: next }, null, 2) + "\n");
+  // Legs from the wider pool are not on the streak list, so keep them for their own grading.
+  const used = next.filter((d) => d.date === date).flatMap((d) => d.legs).filter((p) => p.id.includes("-w-nhl-"));
+  if (used.length && !dry) {
+    mkdirSync(`${DATA}/test-legs`, { recursive: true });
+    const legPath = `${DATA}/test-legs/${date}.json`;
+    const kept = read<{ date: string; picks: HandedPick[] }>(legPath, { date, picks: [] });
+    const ids = new Set(kept.picks.map((p) => p.id));
+    for (const p of used) if (!ids.has(p.id)) kept.picks.push(p);
+    writeFileSync(legPath, JSON.stringify(kept, null, 2) + "\n");
+  }
 } catch (err) {
   console.log(`Test Daily 3: skipped (${err instanceof Error ? err.message : err})`);
 }

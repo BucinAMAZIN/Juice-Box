@@ -20,10 +20,16 @@ export const daily3Source: Daily3Source = {
 /** The test Daily 3 picked by season average against the line: its own file, graded like the live one. */
 export const daily3TestSource: Daily3Source = {
   load: () => getJson<Daily3File>("daily3-matchup.json"),
-  grades: (date) => getJson<DayGrades>(`streak-grades/${date}.json`),
+  // Streak legs grade with the streak list; legs from the wider NHL pool have their own grades file.
+  grades: async (date) => {
+    const [streak, wide] = await Promise.all([getJson<DayGrades>(`streak-grades/${date}.json`), getJson<DayGrades>(`test-leg-grades/${date}.json`).catch(() => null)]);
+    if (!wide) return streak;
+    if (!streak) return wide;
+    return { ...streak, grades: [...streak.grades, ...wide.grades] };
+  },
 };
 export type Daily3Kind = "live" | "test";
-const TEST_ABOUT = "A test beside the live Daily 3, tracked and graded but changing nothing there. Legs are picked by the numbers: the player's season average has to be at least 35% above what the leg needs, the biggest cushion goes first, then the opponent that allows the most of that stat, then the streak. Same limits as the live ticket: legs priced -250 to -550, NBA players averaging 28+ minutes, NHL shots only at 1+, injury lists checked, and the ticket must pay +100 or more. Expect to lose often.";
+const TEST_ABOUT = "A test beside the live Daily 3, tracked and graded but changing nothing there. Legs are picked by the numbers: the player's season average has to be at least 35% above what the leg needs, the biggest cushion goes first, then the opponent that allows the most of that stat, then the streak. NBA legs come from the streak list; NHL legs come from every Hard Rock NHL 1+ shot and 1+ point line tonight (from Dec 15), so more hockey tickets can build. Same limits as the live ticket: legs priced -250 to -550, NBA players averaging 28+ minutes, NHL shots only at 1+, injury lists checked, and the ticket must pay +100 or more. Expect to lose often.";
 
 const WORD: Record<Daily3Result["state"], string> = { pending: "Waiting", win: "Won", loss: "Lost", void: "Void" };
 
@@ -33,7 +39,7 @@ function leg(p: HandedPick, grade: GradedPick | undefined, now: Date): HTMLEleme
   const row = h("article", { class: "streak", "data-pick-id": p.id },
     h("div", { class: "s-pick" }),
     h("div", { class: "s-main" }, ...propTitle(p),
-      h("div", { class: "muted" }, `${p.teamName ?? p.team} vs ${p.opponent} · ${new Date(p.gameStart).toLocaleTimeString([], { hour: "numeric", minute: "2-digit" })} · streak ${p.streak}`),
+      h("div", { class: "muted" }, `${p.teamName ?? p.team} vs ${p.opponent} · ${new Date(p.gameStart).toLocaleTimeString([], { hour: "numeric", minute: "2-digit" })}${p.streak ? ` · streak ${p.streak}` : ""}`),
       matchupLine(p),
       hitRateLine(p),
       grade ? h("div", { class: "signals" }, `${grade.outcome === "win" ? "Hit" : grade.outcome === "loss" ? "Missed" : "Push"}: ${grade.actual}`) : null),

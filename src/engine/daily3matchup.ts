@@ -12,6 +12,8 @@ import { LEGS, MIN_MINUTES, MIN_TICKET_DECIMAL, NHL_SOG_MAX_LINE, PRICE_LONGEST,
 import type { HandedPick } from "./types";
 
 export const MATCHUP_RULE = 1;
+/** NHL test tickets drawn from the wider pool (every Hard Rock NHL 1+ shot and 1+ point line), from Dec 15. */
+export const MATCHUP_RULE_NHL_WIDE = 2;
 /** The season average must clear what the leg needs by this share: 0.35 means 35% above. */
 export const MIN_CUSHION = 0.35;
 
@@ -69,13 +71,14 @@ export function selectMatchupDaily3(picks: HandedPick[], x: MatchupInputs, keep:
  * Rebuild today's test tickets the way the live Daily 3 is refreshed: a ticket whose first game has started
  * is final; otherwise it is rebuilt from the current prices, keeping legs that still qualify.
  */
-export function refreshMatchupDays(days: Daily3Day[], date: string, current: HandedPick[], sports: Daily3Sport[], x: Omit<MatchupInputs, "sport">, saved_rows: HandedPick[] = []): { days: Daily3Day[]; log: string[] } {
+export function refreshMatchupDays(days: Daily3Day[], date: string, current: HandedPick[], sports: Daily3Sport[], x: Omit<MatchupInputs, "sport">, saved_rows: HandedPick[] = [], extra: Partial<Record<Daily3Sport, HandedPick[]>> = {}): { days: Daily3Day[]; log: string[] } {
   const log: string[] = [];
   let out = [...days];
   for (const sport of sports) {
     const saved = out.find((d) => d.date === date && daySport(d) === sport);
     if (saved && saved.legs.some((p) => Date.parse(p.gameStart) <= x.now.getTime())) continue;
-    const pool = sport === "multi" ? current : current.filter((p) => p.sport === sport);
+    const more = extra[sport] ?? [];
+    const pool = [...(sport === "multi" ? current : current.filter((p) => p.sport === sport)), ...more];
     let legs = pool.length ? selectMatchupDaily3(pool, { ...x, sport }, new Set((saved?.legs ?? []).map((p) => p.id))) : null;
     // No ticket yet and the day is under way: build it late from the rows saved before the games, and say so.
     let late = false;
@@ -93,7 +96,7 @@ export function refreshMatchupDays(days: Daily3Day[], date: string, current: Han
     const kept = new Set(legs.map((p) => p.id));
     const swapped = [...(saved?.swapped ?? []), ...(saved?.legs ?? []).filter((p) => !kept.has(p.id)).map((p) => `${p.player} ${p.line + 0.5}+ ${p.market}`)];
     out = out.filter((d) => d !== saved);
-    out.push({ date, ...(sport === "nba" ? {} : { sport }), lockedAt: x.now.toISOString(), rule: MATCHUP_RULE, ...(late ? { late: true } : {}), legs, ...(swapped.length ? { swapped: [...new Set(swapped)] } : {}) });
+    out.push({ date, ...(sport === "nba" ? {} : { sport }), lockedAt: x.now.toISOString(), rule: more.length ? MATCHUP_RULE_NHL_WIDE : MATCHUP_RULE, ...(late ? { late: true } : {}), legs, ...(swapped.length ? { swapped: [...new Set(swapped)] } : {}) });
     log.push(`Test Daily 3 ${sport} ${date}: ${legs.map((p) => `${p.player} ${p.line + 0.5}+ ${p.market} ${p.price}`).join(", ")} = ${parlayOdds(legs)}`);
   }
   return { days: out, log };
