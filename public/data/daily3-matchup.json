@@ -468,7 +468,7 @@
     },
     {
       "date": "2026-12-14",
-      "lockedAt": "2026-12-14T07:02:41.735Z",
+      "lockedAt": "2026-12-14T07:07:30.462Z",
       "rule": 1,
       "legs": [
         {
@@ -538,51 +538,58 @@
           "note": "Over 1.5 in 8 straight games.",
           "seasonAvg": 2.8,
           "watch": "hot",
+          "h2h": {
+            "games": 9,
+            "hits": 4
+          },
           "sid": "6526949178594165124",
           "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/6526949178594165124"
         },
         {
-          "id": "2026-12-14-s-nba-401910106-d-bane-threes-2.5",
-          "createdAt": "2026-12-14T05:19:11.132Z",
-          "gameStart": "2026-12-15T00:00Z",
-          "gameId": 401910106,
+          "id": "2026-12-14-s-nba-401910112-m-bridges-threes-0.5",
+          "createdAt": "2026-12-14T07:06:42.693Z",
+          "gameStart": "2026-12-15T02:00Z",
+          "gameId": 401910112,
           "sport": "nba",
           "kind": "streak",
-          "player": "Desmond Bane",
-          "team": "ORL",
-          "opponent": "PHI",
+          "player": "Miles Bridges",
+          "team": "PHX",
+          "opponent": "ATL",
           "market": "threes",
-          "line": 2.5,
+          "line": 0.5,
           "side": "over",
-          "modelProb": 0.7222222222222222,
-          "limitOdds": -260,
-          "mean": 2.5,
-          "price": -260,
+          "modelProb": 0.7894736842105263,
+          "limitOdds": -375,
+          "mean": 0.5,
+          "price": -375,
           "book": "Hard Rock",
-          "streak": 5,
+          "streak": 7,
           "home": true,
           "alt": true,
           "h2h": {
-            "games": 7,
-            "hits": 4
+            "games": 5,
+            "hits": 5
           },
           "split": {
             "games": 6,
             "hits": 6
           },
-          "avg": 4.6,
-          "teamName": "Magic",
-          "sid": "3217774532771316099",
-          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/3217774532771316099",
-          "note": "Over 2.5 in 5 straight games.",
-          "seasonAvg": 4.1
+          "avg": 1.71,
+          "teamName": "Suns",
+          "sid": "302850141380018588",
+          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/302850141380018588",
+          "note": "Over 0.5 in 7 straight games.",
+          "seasonAvg": 1.6
         }
+      ],
+      "swapped": [
+        "Desmond Bane 3+ threes"
       ]
     },
     {
       "date": "2026-12-14",
       "sport": "multi",
-      "lockedAt": "2026-12-14T07:02:41.735Z",
+      "lockedAt": "2026-12-14T07:07:30.462Z",
       "rule": 1,
       "legs": [
         {
@@ -652,45 +659,52 @@
           "note": "Over 1.5 in 8 straight games.",
           "seasonAvg": 2.8,
           "watch": "hot",
+          "h2h": {
+            "games": 9,
+            "hits": 4
+          },
           "sid": "6526949178594165124",
           "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/6526949178594165124"
         },
         {
-          "id": "2026-12-14-s-nba-401910106-d-bane-threes-2.5",
-          "createdAt": "2026-12-14T05:19:11.132Z",
-          "gameStart": "2026-12-15T00:00Z",
-          "gameId": 401910106,
+          "id": "2026-12-14-s-nba-401910112-m-bridges-threes-0.5",
+          "createdAt": "2026-12-14T07:06:42.693Z",
+          "gameStart": "2026-12-15T02:00Z",
+          "gameId": 401910112,
           "sport": "nba",
           "kind": "streak",
-          "player": "Desmond Bane",
-          "team": "ORL",
-          "opponent": "PHI",
+          "player": "Miles Bridges",
+          "team": "PHX",
+          "opponent": "ATL",
           "market": "threes",
-          "line": 2.5,
+          "line": 0.5,
           "side": "over",
-          "modelProb": 0.7222222222222222,
-          "limitOdds": -260,
-          "mean": 2.5,
-          "price": -260,
+          "modelProb": 0.7894736842105263,
+          "limitOdds": -375,
+          "mean": 0.5,
+          "price": -375,
           "book": "Hard Rock",
-          "streak": 5,
+          "streak": 7,
           "home": true,
           "alt": true,
           "h2h": {
-            "games": 7,
-            "hits": 4
+            "games": 5,
+            "hits": 5
           },
           "split": {
             "games": 6,
             "hits": 6
           },
-          "avg": 4.6,
-          "teamName": "Magic",
-          "sid": "3217774532771316099",
-          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/3217774532771316099",
-          "note": "Over 2.5 in 5 straight games.",
-          "seasonAvg": 4.1
+          "avg": 1.71,
+          "teamName": "Suns",
+          "sid": "302850141380018588",
+          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/302850141380018588",
+          "note": "Over 0.5 in 7 straight games.",
+          "seasonAvg": 1.6
         }
+      ],
+      "swapped": [
+        "Desmond Bane 3+ threes"
       ]
     }
   ]
