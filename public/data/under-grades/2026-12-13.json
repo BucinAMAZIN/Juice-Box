@@ -1,6 +1,6 @@
 {
   "date": "2026-12-13",
-  "gradedAt": "2026-12-14T04:42:24.268Z",
+  "gradedAt": "2026-12-14T05:21:13.294Z",
   "grades": [
     {
       "pickId": "2026-12-13-u-nba-401910099-k-williams-assists-1.5",
@@ -1267,6 +1267,144 @@
       "actual": 3,
       "outcome": "win",
       "profitAtLimit": 1
+    },
+    {
+      "pickId": "2026-12-13-u-nba-401910103-d-sabonis-threes-0.5",
+      "actual": 0,
+      "outcome": "win",
+      "profitAtLimit": 0.2666666666666666
+    },
+    {
+      "pickId": "2026-12-13-u-nba-401910103-d-acuff-assists-7.5",
+      "actual": 5,
+      "outcome": "win",
+      "profitAtLimit": 0.7692307692307692
+    },
+    {
+      "pickId": "2026-12-13-u-nba-401910103-z-williamson-ra-9.5",
+      "actual": 6,
+      "outcome": "win",
+      "profitAtLimit": 0.7692307692307692
+    },
+    {
+      "pickId": "2026-12-13-u-nba-401910103-j-fears-threes-1.5",
+      "actual": 2,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-13-u-nba-401910103-m-porter-assists-2.5",
+      "actual": 1,
+      "outcome": "win",
+      "profitAtLimit": 0.5882352941176472
+    },
+    {
+      "pickId": "2026-12-13-u-nba-401910103-z-williamson-assists-3.5",
+      "actual": 3,
+      "outcome": "win",
+      "profitAtLimit": 0.7407407407407407
+    },
+    {
+      "pickId": "2026-12-13-u-nba-401910103-d-acuff-ra-11.5",
+      "actual": 10,
+      "outcome": "win",
+      "profitAtLimit": 0.7692307692307692
+    },
+    {
+      "pickId": "2026-12-13-u-nba-401910103-h-jones-points-6.5",
+      "actual": 8,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-13-u-nba-401910103-h-jones-pr-9.5",
+      "actual": 11,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-13-u-nba-401910103-d-hunter-points-15.5",
+      "actual": 14,
+      "outcome": "win",
+      "profitAtLimit": 0.8
+    },
+    {
+      "pickId": "2026-12-13-u-nba-401910103-d-sabonis-pra-32.5",
+      "actual": 14,
+      "outcome": "win",
+      "profitAtLimit": 0.8
+    },
+    {
+      "pickId": "2026-12-13-u-nba-401910103-j-green-pr-18.5",
+      "actual": 7,
+      "outcome": "win",
+      "profitAtLimit": 0.8
+    },
+    {
+      "pickId": "2026-12-13-u-nba-401910103-j-green-pra-21.5",
+      "actual": 9,
+      "outcome": "win",
+      "profitAtLimit": 0.8
+    },
+    {
+      "pickId": "2026-12-13-u-nba-401910103-d-acuff-pra-36.5",
+      "actual": 46,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-13-u-nba-401910103-j-green-points-14.5",
+      "actual": 4,
+      "outcome": "win",
+      "profitAtLimit": 0.8333333333333335
+    },
+    {
+      "pickId": "2026-12-13-u-nba-401910103-j-green-threes-1.5",
+      "actual": 0,
+      "outcome": "win",
+      "profitAtLimit": 0.8333333333333335
+    },
+    {
+      "pickId": "2026-12-13-u-nba-401910103-z-williamson-points-23.5",
+      "actual": 23,
+      "outcome": "win",
+      "profitAtLimit": 0.8333333333333335
+    },
+    {
+      "pickId": "2026-12-13-u-nba-401910103-z-williamson-pr-29.5",
+      "actual": 26,
+      "outcome": "win",
+      "profitAtLimit": 0.8333333333333335
+    },
+    {
+      "pickId": "2026-12-13-u-nba-401910103-d-sabonis-points-14.5",
+      "actual": 6,
+      "outcome": "win",
+      "profitAtLimit": 0.8695652173913042
+    },
+    {
+      "pickId": "2026-12-13-u-nba-401910103-j-green-pr-17.5",
+      "actual": 7,
+      "outcome": "win",
+      "profitAtLimit": 0.8695652173913042
+    },
+    {
+      "pickId": "2026-12-13-u-nba-401910103-j-green-pra-20.5",
+      "actual": 9,
+      "outcome": "win",
+      "profitAtLimit": 0.8695652173913042
+    },
+    {
+      "pickId": "2026-12-13-u-nba-401910103-j-green-points-13.5",
+      "actual": 4,
+      "outcome": "win",
+      "profitAtLimit": 0.9523809523809523
+    },
+    {
+      "pickId": "2026-12-13-u-nba-401910103-z-williamson-pra-32.5",
+      "actual": 29,
+      "outcome": "win",
+      "profitAtLimit": 0.9523809523809523
     }
   ]
 }
