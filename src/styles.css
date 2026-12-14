@@ -622,3 +622,18 @@ input[hidden] { display: none !important; }
 /* Hard Rock bar: every bar the same size and always one line. Two fixed halves, text centred, never wraps. */
 .hr-bar { justify-self: center; width: 100%; max-width: 340px; display: grid; grid-template-columns: 1fr 1fr; align-items: stretch; }
 .hr-bar-name, .hr-bar-price, .hr-bar.off .hr-bar-name, .hr-bar.off .hr-bar-price { display: flex; align-items: center; justify-content: center; min-width: 0; padding: 10px 6px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; text-align: center; font-size: clamp(0.72rem, 3.4vw, 0.9rem); letter-spacing: 0.02em; }
+
+/* Injuries in this game: a strip under the Hard Rock bar. */
+.inj-strip { grid-column: 1 / -1; border: 3px solid var(--text); border-radius: 12px; background: #fff3f0; margin-top: 2px; }
+.inj-strip summary { display: flex; align-items: center; gap: 8px; padding: 8px 10px; font-weight: 800; font-size: 0.85rem; cursor: pointer; list-style: none; }
+.inj-strip summary::-webkit-details-marker { display: none; }
+.inj-strip summary::after { content: "\25BE"; margin-left: auto; }
+.inj-strip[open] summary::after { content: "\25B4"; }
+.inj-count { border: 2px solid var(--text); border-radius: 999px; padding: 0 8px; font-weight: 800; }
+.inj-count.has-out { background: #c8341c; color: #fff; }
+.inj-count.flag { background: #ffd23f; color: #111; }
+.inj-body { border-top: 2px dashed var(--text); padding: 8px 10px; }
+.inj-team { display: flex; align-items: center; gap: 6px; font-weight: 800; font-size: 0.8rem; margin-top: 6px; }
+.inj-logo { width: 20px; height: 20px; object-fit: contain; }
+.inj-list { display: flex; flex-wrap: wrap; gap: 4px 6px; margin-top: 3px; }
+.inj-list .s-inj { margin-top: 0; }

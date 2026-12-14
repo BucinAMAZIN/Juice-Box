@@ -6,6 +6,8 @@ export interface Injury {
   reason: string;
   /** Team code, when the feed gives it. */
   team?: string;
+  /** The player's name as the feed spells it. */
+  name?: string;
 }
 
 export type InjuryLevel = "out" | "flag" | null;
