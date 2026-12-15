@@ -654,3 +654,4 @@ input[hidden] { display: none !important; }
 
 /* Hide the bottom bar while typing so the iPhone keyboard cannot push it over the page. */
 .typing .tabs { display: none; }
+.d3-record { display: grid; gap: 14px; }

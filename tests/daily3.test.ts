@@ -92,7 +92,7 @@ describe("daily 3", () => {
     expect(view.textContent).toContain("No NBA Daily 3 for today yet");
     await renderDaily3(view, null, { load: async () => ({ days: [{ date: "2026-12-08", lockedAt: "", legs: [leg("a", 1), leg("b", 2), leg("c", 3)] }] }), grades: async () => null }, now);
     expect(view.querySelectorAll("article").length).toBe(3);
-    expect(view.textContent).toContain("Record 0-0");
+    expect(view.textContent).toContain("Record0–0");
     // Each open leg links straight to its Hard Rock bet, and there is a link for the whole slip.
     expect(view.querySelectorAll("article a.hr-bar").length).toBe(3);
     expect(view.querySelectorAll("a.hr").length).toBe(1);

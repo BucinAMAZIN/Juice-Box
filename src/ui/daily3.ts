@@ -7,6 +7,7 @@ import { applyCached, showProp, watchProps } from "./live";
 import { detailPanel, teamMark } from "./detail";
 import { hitRateLine, loadMatchupData, matchupLine } from "./matchup";
 import { getJson } from "./picks";
+import { sticker, splitBar } from "./stickers";
 import { odds, propText, propTitle } from "./streaks";
 
 export interface Daily3Source {
@@ -57,6 +58,27 @@ function leg(p: HandedPick, grade: GradedPick | undefined, now: Date): HTMLEleme
   return row;
 }
 
+/** Record tiles for the days graded so far: units, record, return on stake and the last ten days. One unit is staked each day. */
+function recordTiles(results: Daily3Result[], _noun: string): HTMLElement {
+  const graded = results.filter((r) => r.state === "win" || r.state === "loss");
+  const won = graded.filter((r) => r.state === "win").length;
+  const lost = graded.length - won;
+  const voided = results.filter((r) => r.state === "void").length;
+  const units = graded.reduce((sum, r) => sum + r.units, 0);
+  const sign = (n: number, d = 2) => `${n >= 0 ? "+" : ""}${n.toFixed(d)}`;
+  // results arrive newest first, so the first ten graded ones are the last ten days
+  const last = graded.slice(0, 10);
+  const lw = last.filter((r) => r.state === "win").length;
+  const lu = last.reduce((sum, r) => sum + r.units, 0);
+  return h("div", { class: "d3-record" },
+    h("div", { class: "mp-stickers" },
+      sticker("profit", "Units", `${sign(units)}u`, "1 unit staked a day"),
+      sticker("record", "Record", `${won}–${lost}${voided ? `–${voided}` : ""}`, graded.length ? `${Math.round((won / graded.length) * 100)}% of days cashed` : "no finished days yet"),
+      sticker("roi", "ROI", graded.length ? `${sign((units / graded.length) * 100, 0)}%` : "–", "return on stake"),
+      sticker("units", "Last 10", last.length ? `${lw}–${last.length - lw}` : "–", last.length ? `${sign(lu)}u over ${last.length} days` : "no finished days yet")),
+    splitBar(won, lost, "Won", "Lost"));
+}
+
 const KEY = "juicebox.daily3.sport";
 const remembered = (): Daily3Sport => {
   try { const v = localStorage.getItem(KEY); return DAILY3_SPORTS.some(([id]) => id === v) ? (v as Daily3Sport) : "nba"; } catch { return "nba"; }
@@ -81,7 +103,7 @@ export async function renderDaily3(view: HTMLElement, _ledger?: unknown, source:
   const dates = h("select", { "aria-label": "Pick a day", class: "d3-sport d3-date", onchange: () => void renderDaily3(view, _ledger, source, now, sport, dates.value, kind) },
     ...days.map((d) => h("option", { value: d.date, selected: d.date === shown }, d.date)));
   view.append(h("h2", {}, kind === "test" ? "Daily 3 test: by the numbers" : "Daily 3"), h("div", { class: "d3-picks" }, pick, days.length ? dates : ""),
-    h("p", {}, `Record ${count("win")}-${count("loss")} · ${units >= 0 ? "+" : ""}${units.toFixed(2)} units at 1 a day`),
+    recordTiles(settled.map((x) => x.result), kind === "test" ? "days" : "days"),
     h("p", { class: "muted" }, kind === "test" ? TEST_ABOUT : "A test, not a sure thing. One 3-leg parlay a day for the sport you pick; Multi draws from every sport. NBA legs need players averaging 28+ minutes, 34+ first, and their assists and rebounds before anything else; NHL has its own original rules: legs priced -250 to -450, 2+ shots allowed, no minimum on what the ticket pays; every other sport prices legs -250 to -550 and the ticket must pay +100 or more; NFL and NBA legs are checked against injury lists, hockey is not. Updates through the day (about 9am, 12:30 and 4:30 Eastern) until the first leg starts, and the record counts that last version. Expect to lose often."));
   const today = now.toLocaleDateString("en-CA", { timeZone: "America/New_York" });
   if (days[0]?.date !== today) view.append(h("p", { class: "empty" }, `No ${label(sport)} ${kind === "test" ? "test " : ""}Daily 3 for today yet. It needs qualifying legs from at least two ${sport === "multi" ? "" : `${label(sport)} `}games.`));
