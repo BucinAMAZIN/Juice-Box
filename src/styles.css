@@ -651,3 +651,6 @@ input[hidden] { display: none !important; }
 /* Search box on the Picks list. */
 .pick-search { display: block; width: 100%; box-sizing: border-box; margin: 10px 0; padding: 12px 14px; font: inherit; font-weight: 700; border: 3px solid var(--text); border-radius: 14px; background: #fff; color: var(--text); }
 .pick-search::placeholder { color: #6b6585; font-weight: 600; }
+
+/* Hide the bottom bar while typing so the iPhone keyboard cannot push it over the page. */
+.typing .tabs { display: none; }

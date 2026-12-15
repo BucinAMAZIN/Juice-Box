@@ -1,3 +1,4 @@
+import { hideBarWhileTyping } from "./ui/typing";
 import "./styles.css";
 import { Ledger } from "./data/ledger";
 import { startSync } from "./data/sync";
@@ -28,6 +29,8 @@ const LEGACY: Record<string, string> = { streaks: "picks", results: "picks/resul
 
 const view = h("main", { class: "view" });
 const nav = h("nav", { class: "tabs", "aria-label": "Sections" });
+
+hideBarWhileTyping();
 
 export function route(hash: string): { section: Section; sub: number } {
   const raw = hash.replace("#", "");
