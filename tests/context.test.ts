@@ -65,3 +65,16 @@ describe("slip combo order", () => {
     expect(parseSlip("Over 5.5 -200\nJA MORANT - TO RECORD 6+ ASSISTS").legs[0]?.market).toBe("assists");
   });
 });
+
+import { matchesSearch } from "../src/ui/streaks";
+import type { HandedPick } from "../src/engine/types";
+describe("prop search", () => {
+  const p = { sport: "nfl", player: "Michael Pittman", team: "PIT", teamName: "Steelers", opponent: "JAX", market: "receivingYards", line: 4.5, gameStart: "2026-12-15T01:15:00Z", url: "x" } as unknown as HandedPick;
+  it("matches any word in the prop, any order, any case", () => {
+    for (const q of ["pittman", "STEELERS", "jax", "pit receiving", "5+", "nfl yards", "8:15", "hard rock", ""]) expect(matchesSearch(p, q), q).toBe(true);
+  });
+  it("needs every word to match", () => {
+    expect(matchesSearch(p, "pittman rebounds")).toBe(false);
+    expect(matchesSearch(p, "lakers")).toBe(false);
+  });
+});

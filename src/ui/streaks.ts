@@ -55,6 +55,22 @@ export interface StreakState {
 }
 
 export type SortKey = "streak" | "grade" | "gap" | "price" | "time";
+/** Everything a prop shows, as one lowercase string to search: player, team, opponent, sport, prop type, line, time. */
+export function searchText(p: HandedPick): string {
+  const time = new Date(p.gameStart).toLocaleTimeString("en-US", { hour: "numeric", minute: "2-digit", timeZone: "America/New_York" });
+  return [p.player, p.team, p.teamName, p.opponent, SPORT[p.sport] ?? p.sport, p.sport, MARKET_LABEL[p.market], SHORT_LABEL[p.market], p.market, `${p.line + 0.5}+`, propText(p), p.alt ? "alt" : "main", p.book, time, p.url ? "hard rock" : ""]
+    .filter(Boolean).join(" ").normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
+}
+/** Every word typed has to appear somewhere in the prop. Empty search matches everything. */
+export function matchesSearch(p: HandedPick, query: string): boolean {
+  const words = query.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().split(/\s+/).filter(Boolean);
+  if (!words.length) return true;
+  const hay = searchText(p);
+  return words.every((w) => hay.includes(w));
+}
+/** The search box text, kept when you change day or tab. */
+let searchQuery = "";
+
 export const SORT_LABEL: Record<SortKey, string> = { streak: "Streak", grade: "Grade", gap: "Gap", price: "Best payout", time: "Start time" };
 
 /** Orders streak rows by the chosen key. Ties fall back to streak length, then payout. */
@@ -228,7 +244,7 @@ export function renderStreakDay(view: HTMLElement, day: DayFile, state: StreakSt
       return;
     }
     const f = state.filters;
-    const inTab = day.picks.filter((p) => state.tab === "multi" || p.sport === state.tab);
+    const inTab = day.picks.filter((p) => (state.tab === "multi" || p.sport === state.tab) && matchesSearch(p, searchQuery));
     const counts = new Map<string, number>();
     for (const p of inTab.filter((q) => passes(q, f))) counts.set(p.market, (counts.get(p.market) ?? 0) + 1);
     if (state.category && state.category !== "all" && !counts.has(state.category)) state.category = "all";
@@ -242,8 +258,8 @@ export function renderStreakDay(view: HTMLElement, day: DayFile, state: StreakSt
     const mode = state.grading ?? "ours";
     const sorted = sortStreaks(list, state.sort ?? "streak", (p) => (mode === "linemate" ? linemateChance(p) : ourChance(p, state.models ?? new Map())));
     count.textContent = activeCount(f) ? `Filters (${activeCount(f)})` : "Filters";
-    shownNote.textContent = activeCount(f) || cat !== "all" ? `Showing ${list.length} of ${inTab.length}` : "";
-    if (list.length === 0) content.append(h("p", { class: "empty" }, inTab.length ? "Nothing matches these filters." : "No streaks of 5+ with a Hard Rock price for this day yet."));
+    shownNote.textContent = activeCount(f) || cat !== "all" || searchQuery.trim() ? `Showing ${list.length} of ${inTab.length}` : "";
+    if (list.length === 0) content.append(h("p", { class: "empty" }, inTab.length ? searchQuery.trim() ? `Nothing matches "${searchQuery.trim()}".` : "Nothing matches these filters." : "No streaks of 5+ with a Hard Rock price for this day yet."));
     for (const p of sorted) content.append(row(p, state, refreshBar));
   };
   for (const [id, label] of [...(sports.length > 1 ? [["multi", "Multi-sport"]] : []), ...sports.map((s) => [s, SPORT[s] ?? s.toUpperCase()]), ["ncaa", "NCAA"]] as Array<[string, string]>) {
@@ -261,7 +277,10 @@ export function renderStreakDay(view: HTMLElement, day: DayFile, state: StreakSt
   for (const [id, label] of [["ours", "Ours (our results)"], ["linemate", "Linemate (their data)"]] as const) {
     modes.append(h("button", { type: "button", role: "tab", class: "chip", "data-grading": id, "aria-selected": String((state.grading ?? "ours") === id), onclick: () => { state.grading = id; for (const b of modes.children) b.setAttribute("aria-selected", String((b as HTMLElement).dataset.grading === id)); legendText.textContent = legendFor(); draw(); } }, label));
   }
-  view.append(modes, legend, cats, sortBar, panel, shownNote, bar, content);
+  const search = h("input", { type: "search", class: "pick-search", placeholder: "Search player, team, prop…", "aria-label": "Search props by player, team or prop", autocomplete: "off", autocapitalize: "off", spellcheck: false }) as HTMLInputElement;
+  search.value = searchQuery;
+  search.addEventListener("input", () => { searchQuery = search.value; draw(); });
+  view.append(modes, legend, cats, sortBar, search, panel, shownNote, bar, content);
   draw();
   refreshBar();
 }
