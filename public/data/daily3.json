@@ -1767,7 +1767,7 @@
     },
     {
       "date": "2026-12-15",
-      "lockedAt": "2026-12-15T14:27:35.580Z",
+      "lockedAt": "2026-12-15T15:41:42.032Z",
       "rule": 4,
       "legs": [
         {
@@ -1786,7 +1786,7 @@
           "modelProb": 0.75,
           "limitOdds": -300,
           "mean": 5.5,
-          "price": -300,
+          "price": -325,
           "book": "Hard Rock",
           "streak": 8,
           "home": true,
@@ -1887,9 +1887,46 @@
     {
       "date": "2026-12-15",
       "sport": "multi",
-      "lockedAt": "2026-12-15T14:27:35.580Z",
+      "lockedAt": "2026-12-15T15:41:42.032Z",
       "rule": 4,
       "legs": [
+        {
+          "id": "2026-12-15-s-nba-401910116-d-avdija-rebounds-5.5",
+          "createdAt": "2026-12-15T11:00:33.852Z",
+          "gameStart": "2026-12-16T04:00Z",
+          "gameId": 401910116,
+          "sport": "nba",
+          "kind": "streak",
+          "player": "Deni Avdija",
+          "team": "POR",
+          "opponent": "DEN",
+          "market": "rebounds",
+          "line": 5.5,
+          "side": "over",
+          "modelProb": 0.75,
+          "limitOdds": -300,
+          "mean": 5.5,
+          "price": -325,
+          "book": "Hard Rock",
+          "streak": 8,
+          "home": true,
+          "alt": true,
+          "h2h": {
+            "games": 9,
+            "hits": 4
+          },
+          "split": {
+            "games": 7,
+            "hits": 7
+          },
+          "avg": 9.38,
+          "teamName": "Trail Blazers",
+          "sid": "3230217920074350986",
+          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/3230217920074350986",
+          "note": "Over 5.5 in 8 straight games.",
+          "seasonAvg": 7.3,
+          "watch": "hot"
+        },
         {
           "id": "2026-12-15-s-nba-401910115-d-mitchell-points-19.5",
           "createdAt": "2026-12-15T11:00:33.852Z",
@@ -1942,7 +1979,7 @@
           "modelProb": 0.7777777777777779,
           "limitOdds": -350,
           "mean": 1.5,
-          "price": -300,
+          "price": -325,
           "book": "Hard Rock",
           "streak": 13,
           "home": false,
@@ -1961,43 +1998,6 @@
           "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/7273686297886196116",
           "note": "Over 1.5 in 13 straight games.",
           "watch": "nhl"
-        },
-        {
-          "id": "2026-12-15-s-nba-401910116-d-avdija-rebounds-5.5",
-          "createdAt": "2026-12-15T11:00:33.852Z",
-          "gameStart": "2026-12-16T04:00Z",
-          "gameId": 401910116,
-          "sport": "nba",
-          "kind": "streak",
-          "player": "Deni Avdija",
-          "team": "POR",
-          "opponent": "DEN",
-          "market": "rebounds",
-          "line": 5.5,
-          "side": "over",
-          "modelProb": 0.75,
-          "limitOdds": -300,
-          "mean": 5.5,
-          "price": -300,
-          "book": "Hard Rock",
-          "streak": 8,
-          "home": true,
-          "alt": true,
-          "h2h": {
-            "games": 9,
-            "hits": 4
-          },
-          "split": {
-            "games": 7,
-            "hits": 7
-          },
-          "avg": 9.38,
-          "teamName": "Trail Blazers",
-          "sid": "3230217920074350986",
-          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/3230217920074350986",
-          "note": "Over 5.5 in 8 straight games.",
-          "seasonAvg": 7.3,
-          "watch": "hot"
         }
       ],
       "swapped": [
@@ -2008,7 +2008,7 @@
     {
       "date": "2026-12-15",
       "sport": "nhl",
-      "lockedAt": "2026-12-15T14:27:35.580Z",
+      "lockedAt": "2026-12-15T15:41:42.032Z",
       "rule": 2,
       "legs": [
         {
@@ -2027,7 +2027,7 @@
           "modelProb": 0.7777777777777779,
           "limitOdds": -350,
           "mean": 1.5,
-          "price": -300,
+          "price": -325,
           "book": "Hard Rock",
           "streak": 13,
           "home": false,
