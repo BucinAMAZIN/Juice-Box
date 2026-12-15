@@ -1,6 +1,6 @@
 {
   "date": "2026-12-14",
-  "gradedAt": "2026-12-15T05:09:03.093Z",
+  "gradedAt": "2026-12-15T06:31:39.162Z",
   "grades": [
     {
       "pickId": "2026-12-14-w-nhl-2026020532-t-zegras-sog-0.5",
@@ -13,6 +13,12 @@
       "actual": 0,
       "outcome": "loss",
       "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-14-w-nhl-2026020535-l-karlsson-sog-0.5",
+      "actual": 3,
+      "outcome": "win",
+      "profitAtLimit": 0.1901140684410647
     }
   ]
 }

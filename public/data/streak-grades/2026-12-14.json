@@ -1,6 +1,6 @@
 {
   "date": "2026-12-14",
-  "gradedAt": "2026-12-15T05:08:21.756Z",
+  "gradedAt": "2026-12-15T06:31:19.400Z",
   "grades": [
     {
       "pickId": "2026-12-14-s-nba-401910106-v-edgecombe-assists-2.5",
@@ -1429,6 +1429,102 @@
       "actual": 3,
       "outcome": "win",
       "profitAtLimit": 0.25575447570332477
+    },
+    {
+      "pickId": "2026-12-14-s-nhl-2026020535-i-stenberg-points-0.5",
+      "actual": 2,
+      "outcome": "win",
+      "profitAtLimit": 0.5714285714285714
+    },
+    {
+      "pickId": "2026-12-14-s-nba-401910114-y-missi-rebounds-4.5",
+      "actual": 8,
+      "outcome": "win",
+      "profitAtLimit": 0.41666666666666674
+    },
+    {
+      "pickId": "2026-12-14-s-nba-401910114-z-williamson-pra-27.5",
+      "actual": 32,
+      "outcome": "win",
+      "profitAtLimit": 0.3571428571428572
+    },
+    {
+      "pickId": "2026-12-14-s-nba-401910114-z-williamson-points-17.5",
+      "actual": 24,
+      "outcome": "win",
+      "profitAtLimit": 0.33003300330033003
+    },
+    {
+      "pickId": "2026-12-14-s-nba-401910114-z-williamson-pra-26.5",
+      "actual": 32,
+      "outcome": "win",
+      "profitAtLimit": 0.2857142857142856
+    },
+    {
+      "pickId": "2026-12-14-s-nba-401910114-z-williamson-pr-22.5",
+      "actual": 29,
+      "outcome": "win",
+      "profitAtLimit": 0.2666666666666666
+    },
+    {
+      "pickId": "2026-12-14-s-nba-401910114-w-kessler-rebounds-9.5",
+      "actual": 10,
+      "outcome": "win",
+      "profitAtLimit": 0.33333333333333326
+    },
+    {
+      "pickId": "2026-12-14-s-nba-401910114-z-williams-rebounds-1.5",
+      "actual": 3,
+      "outcome": "win",
+      "profitAtLimit": 0.2857142857142856
+    },
+    {
+      "pickId": "2026-12-14-s-nba-401910114-m-porter-threes-2.5",
+      "actual": 3,
+      "outcome": "win",
+      "profitAtLimit": 0.6896551724137931
+    },
+    {
+      "pickId": "2026-12-14-s-nba-401910114-m-porter-points-16.5",
+      "actual": 13,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-14-s-nba-401910114-m-porter-points-15.5",
+      "actual": 13,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-14-s-nba-401910114-m-porter-points-14.5",
+      "actual": 13,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-14-s-nba-401910114-m-porter-points-20.5",
+      "actual": 13,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-14-s-nba-401910114-m-porter-pr-26.5",
+      "actual": 15,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-14-s-nba-401910114-m-porter-points-19.5",
+      "actual": 13,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-14-s-nba-401910114-m-porter-threes-1.5",
+      "actual": 3,
+      "outcome": "win",
+      "profitAtLimit": 0.23474178403755874
     }
   ]
 }
