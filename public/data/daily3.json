@@ -1767,7 +1767,7 @@
     },
     {
       "date": "2026-12-15",
-      "lockedAt": "2026-12-15T15:41:42.032Z",
+      "lockedAt": "2026-12-15T19:30:03.821Z",
       "rule": 4,
       "legs": [
         {
@@ -1823,7 +1823,7 @@
           "modelProb": 0.7647058823529411,
           "limitOdds": -325,
           "mean": 19.5,
-          "price": -325,
+          "price": -375,
           "book": "Hard Rock",
           "streak": 13,
           "home": true,
@@ -1887,7 +1887,7 @@
     {
       "date": "2026-12-15",
       "sport": "multi",
-      "lockedAt": "2026-12-15T15:41:42.032Z",
+      "lockedAt": "2026-12-15T19:30:03.821Z",
       "rule": 4,
       "legs": [
         {
@@ -1943,7 +1943,7 @@
           "modelProb": 0.7647058823529411,
           "limitOdds": -325,
           "mean": 19.5,
-          "price": -325,
+          "price": -375,
           "book": "Hard Rock",
           "streak": 13,
           "home": true,
@@ -1979,7 +1979,7 @@
           "modelProb": 0.7777777777777779,
           "limitOdds": -350,
           "mean": 1.5,
-          "price": -325,
+          "price": -350,
           "book": "Hard Rock",
           "streak": 13,
           "home": false,
@@ -2008,7 +2008,7 @@
     {
       "date": "2026-12-15",
       "sport": "nhl",
-      "lockedAt": "2026-12-15T15:41:42.032Z",
+      "lockedAt": "2026-12-15T19:30:03.821Z",
       "rule": 2,
       "legs": [
         {
@@ -2027,7 +2027,7 @@
           "modelProb": 0.7777777777777779,
           "limitOdds": -350,
           "mean": 1.5,
-          "price": -325,
+          "price": -350,
           "book": "Hard Rock",
           "streak": 13,
           "home": false,
@@ -2048,42 +2048,6 @@
           "watch": "nhl"
         },
         {
-          "id": "2026-12-15-s-nhl-2026020541-s-jarvis-sog-1.5",
-          "createdAt": "2026-12-15T13:22:52.727Z",
-          "gameStart": "2026-12-16T00:00:00Z",
-          "gameId": 2026020541,
-          "sport": "nhl",
-          "kind": "streak",
-          "player": "Seth Jarvis",
-          "team": "CAR",
-          "opponent": "CBJ",
-          "market": "sog",
-          "line": 1.5,
-          "side": "over",
-          "modelProb": 0.7333333333333333,
-          "limitOdds": -275,
-          "mean": 1.5,
-          "price": -325,
-          "book": "Hard Rock",
-          "streak": 10,
-          "home": false,
-          "alt": true,
-          "h2h": {
-            "games": 9,
-            "hits": 7
-          },
-          "split": {
-            "games": 20,
-            "hits": 13
-          },
-          "avg": 3.4,
-          "teamName": "Hurricanes",
-          "sid": "8603202976370262443",
-          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/8603202976370262443",
-          "note": "Over 1.5 in 10 straight games.",
-          "watch": "nhl"
-        },
-        {
           "id": "2026-12-15-s-nhl-2026020546-m-rantanen-sog-1.5",
           "createdAt": "2026-12-15T13:22:52.727Z",
           "gameStart": "2026-12-16T02:30:00Z",
@@ -2099,7 +2063,7 @@
           "modelProb": 0.7333333333333333,
           "limitOdds": -275,
           "mean": 1.5,
-          "price": -275,
+          "price": -250,
           "book": "Hard Rock",
           "streak": 8,
           "home": true,
@@ -2118,7 +2082,46 @@
           "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/3868570529797636493",
           "note": "Over 1.5 in 8 straight games.",
           "watch": "nhl"
+        },
+        {
+          "id": "2026-12-15-s-nhl-2026020539-l-hughes-sog-1.5",
+          "createdAt": "2026-12-15T13:22:52.727Z",
+          "gameStart": "2026-12-16T00:00:00Z",
+          "gameId": 2026020539,
+          "sport": "nhl",
+          "kind": "streak",
+          "player": "Luke Hughes",
+          "team": "NJD",
+          "opponent": "NYR",
+          "market": "sog",
+          "line": 1.5,
+          "side": "over",
+          "modelProb": 0.7142857142857143,
+          "limitOdds": -250,
+          "mean": 1.5,
+          "price": -250,
+          "book": "Hard Rock",
+          "streak": 6,
+          "home": true,
+          "alt": true,
+          "h2h": {
+            "games": 6,
+            "hits": 6
+          },
+          "split": {
+            "games": 4,
+            "hits": 3
+          },
+          "avg": 3,
+          "teamName": "Devils",
+          "sid": "6775167313535697284",
+          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/6775167313535697284",
+          "note": "Over 1.5 in 6 straight games.",
+          "watch": "nhl"
         }
+      ],
+      "swapped": [
+        "Seth Jarvis 2+ sog"
       ]
     }
   ]
