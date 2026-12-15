@@ -1,0 +1,18 @@
+{
+  "date": "2026-12-14",
+  "gradedAt": "2026-12-15T05:09:03.093Z",
+  "grades": [
+    {
+      "pickId": "2026-12-14-w-nhl-2026020532-t-zegras-sog-0.5",
+      "actual": 3,
+      "outcome": "win",
+      "profitAtLimit": 0.19999999999999996
+    },
+    {
+      "pickId": "2026-12-14-w-nhl-2026020533-c-dach-sog-0.5",
+      "actual": 0,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    }
+  ]
+}
