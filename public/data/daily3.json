@@ -1767,44 +1767,45 @@
     },
     {
       "date": "2026-12-15",
-      "lockedAt": "2026-12-15T11:00:54.687Z",
+      "lockedAt": "2026-12-15T14:27:35.580Z",
       "rule": 4,
       "legs": [
         {
-          "id": "2026-12-15-s-nba-401910116-c-braun-assists-1.5",
+          "id": "2026-12-15-s-nba-401910116-d-avdija-rebounds-5.5",
           "createdAt": "2026-12-15T11:00:33.852Z",
           "gameStart": "2026-12-16T04:00Z",
           "gameId": 401910116,
           "sport": "nba",
           "kind": "streak",
-          "player": "Christian Braun",
-          "team": "DEN",
-          "opponent": "POR",
-          "market": "assists",
-          "line": 1.5,
+          "player": "Deni Avdija",
+          "team": "POR",
+          "opponent": "DEN",
+          "market": "rebounds",
+          "line": 5.5,
           "side": "over",
-          "modelProb": 0.7142857142857143,
-          "limitOdds": -250,
-          "mean": 1.5,
-          "price": -250,
+          "modelProb": 0.75,
+          "limitOdds": -300,
+          "mean": 5.5,
+          "price": -300,
           "book": "Hard Rock",
-          "streak": 11,
-          "home": false,
-          "alt": false,
+          "streak": 8,
+          "home": true,
+          "alt": true,
           "h2h": {
-            "games": 8,
-            "hits": 6
+            "games": 9,
+            "hits": 4
           },
           "split": {
-            "games": 6,
-            "hits": 6
+            "games": 7,
+            "hits": 7
           },
-          "avg": 3,
-          "teamName": "Nuggets",
-          "sid": "5991856929052426630",
-          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/5991856929052426630",
-          "note": "Over 1.5 in 11 straight games.",
-          "seasonAvg": 2.6
+          "avg": 9.38,
+          "teamName": "Trail Blazers",
+          "sid": "3230217920074350986",
+          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/3230217920074350986",
+          "note": "Over 5.5 in 8 straight games.",
+          "seasonAvg": 7.3,
+          "watch": "hot"
         },
         {
           "id": "2026-12-15-s-nba-401910115-d-mitchell-points-19.5",
@@ -1841,6 +1842,125 @@
           "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/7100560710259835279",
           "note": "Over 19.5 in 13 straight games.",
           "seasonAvg": 25.6
+        },
+        {
+          "id": "2026-12-15-s-nba-401910115-j-harden-threes-1.5",
+          "createdAt": "2026-12-15T11:00:33.852Z",
+          "gameStart": "2026-12-16T01:00Z",
+          "gameId": 401910115,
+          "sport": "nba",
+          "kind": "streak",
+          "player": "James Harden",
+          "team": "CLE",
+          "opponent": "SAS",
+          "market": "threes",
+          "line": 1.5,
+          "side": "over",
+          "modelProb": 0.7142857142857143,
+          "limitOdds": -250,
+          "mean": 1.5,
+          "price": -250,
+          "book": "Hard Rock",
+          "streak": 5,
+          "home": true,
+          "alt": true,
+          "h2h": {
+            "games": 4,
+            "hits": 4
+          },
+          "split": {
+            "games": 6,
+            "hits": 6
+          },
+          "avg": 3,
+          "teamName": "Cavaliers",
+          "sid": "6086853234748686733",
+          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/6086853234748686733",
+          "note": "Over 1.5 in 5 straight games.",
+          "seasonAvg": 2.8
+        }
+      ],
+      "swapped": [
+        "Christian Braun 2+ assists"
+      ]
+    },
+    {
+      "date": "2026-12-15",
+      "sport": "multi",
+      "lockedAt": "2026-12-15T14:27:35.580Z",
+      "rule": 4,
+      "legs": [
+        {
+          "id": "2026-12-15-s-nba-401910115-d-mitchell-points-19.5",
+          "createdAt": "2026-12-15T11:00:33.852Z",
+          "gameStart": "2026-12-16T01:00Z",
+          "gameId": 401910115,
+          "sport": "nba",
+          "kind": "streak",
+          "player": "Donovan Mitchell",
+          "team": "CLE",
+          "opponent": "SAS",
+          "market": "points",
+          "line": 19.5,
+          "side": "over",
+          "modelProb": 0.7647058823529411,
+          "limitOdds": -325,
+          "mean": 19.5,
+          "price": -325,
+          "book": "Hard Rock",
+          "streak": 13,
+          "home": true,
+          "alt": true,
+          "h2h": {
+            "games": 4,
+            "hits": 3
+          },
+          "split": {
+            "games": 9,
+            "hits": 9
+          },
+          "avg": 28,
+          "teamName": "Cavaliers",
+          "sid": "7100560710259835279",
+          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/7100560710259835279",
+          "note": "Over 19.5 in 13 straight games.",
+          "seasonAvg": 25.6
+        },
+        {
+          "id": "2026-12-15-s-nhl-2026020538-a-laferriere-sog-1.5",
+          "createdAt": "2026-12-15T13:22:52.727Z",
+          "gameStart": "2026-12-16T00:30:00Z",
+          "gameId": 2026020538,
+          "sport": "nhl",
+          "kind": "streak",
+          "player": "Alex Laferriere",
+          "team": "LAK",
+          "opponent": "DET",
+          "market": "sog",
+          "line": 1.5,
+          "side": "over",
+          "modelProb": 0.7777777777777779,
+          "limitOdds": -350,
+          "mean": 1.5,
+          "price": -300,
+          "book": "Hard Rock",
+          "streak": 13,
+          "home": false,
+          "alt": true,
+          "h2h": {
+            "games": 4,
+            "hits": 2
+          },
+          "split": {
+            "games": 8,
+            "hits": 8
+          },
+          "avg": 3.77,
+          "teamName": "Kings",
+          "sid": "7273686297886196116",
+          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/7273686297886196116",
+          "note": "Over 1.5 in 13 straight games.",
+          "watch": "nhl"
         },
         {
           "id": "2026-12-15-s-nba-401910116-d-avdija-rebounds-5.5",
@@ -1879,131 +1999,16 @@
           "seasonAvg": 7.3,
           "watch": "hot"
         }
-      ]
-    },
-    {
-      "date": "2026-12-15",
-      "sport": "multi",
-      "lockedAt": "2026-12-15T13:23:28.755Z",
-      "rule": 4,
-      "legs": [
-        {
-          "id": "2026-12-15-s-nba-401910116-c-braun-assists-1.5",
-          "createdAt": "2026-12-15T11:00:33.852Z",
-          "gameStart": "2026-12-16T04:00Z",
-          "gameId": 401910116,
-          "sport": "nba",
-          "kind": "streak",
-          "player": "Christian Braun",
-          "team": "DEN",
-          "opponent": "POR",
-          "market": "assists",
-          "line": 1.5,
-          "side": "over",
-          "modelProb": 0.7142857142857143,
-          "limitOdds": -250,
-          "mean": 1.5,
-          "price": -250,
-          "book": "Hard Rock",
-          "streak": 11,
-          "home": false,
-          "alt": false,
-          "h2h": {
-            "games": 8,
-            "hits": 6
-          },
-          "split": {
-            "games": 6,
-            "hits": 6
-          },
-          "avg": 3,
-          "teamName": "Nuggets",
-          "sid": "5991856929052426630",
-          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/5991856929052426630",
-          "note": "Over 1.5 in 11 straight games.",
-          "seasonAvg": 2.6
-        },
-        {
-          "id": "2026-12-15-s-nba-401910115-d-mitchell-points-19.5",
-          "createdAt": "2026-12-15T11:00:33.852Z",
-          "gameStart": "2026-12-16T01:00Z",
-          "gameId": 401910115,
-          "sport": "nba",
-          "kind": "streak",
-          "player": "Donovan Mitchell",
-          "team": "CLE",
-          "opponent": "SAS",
-          "market": "points",
-          "line": 19.5,
-          "side": "over",
-          "modelProb": 0.7647058823529411,
-          "limitOdds": -325,
-          "mean": 19.5,
-          "price": -325,
-          "book": "Hard Rock",
-          "streak": 13,
-          "home": true,
-          "alt": true,
-          "h2h": {
-            "games": 4,
-            "hits": 3
-          },
-          "split": {
-            "games": 9,
-            "hits": 9
-          },
-          "avg": 28,
-          "teamName": "Cavaliers",
-          "sid": "7100560710259835279",
-          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/7100560710259835279",
-          "note": "Over 19.5 in 13 straight games.",
-          "seasonAvg": 25.6
-        },
-        {
-          "id": "2026-12-15-s-nhl-2026020538-a-laferriere-sog-1.5",
-          "createdAt": "2026-12-15T13:22:52.727Z",
-          "gameStart": "2026-12-16T00:30:00Z",
-          "gameId": 2026020538,
-          "sport": "nhl",
-          "kind": "streak",
-          "player": "Alex Laferriere",
-          "team": "LAK",
-          "opponent": "DET",
-          "market": "sog",
-          "line": 1.5,
-          "side": "over",
-          "modelProb": 0.7777777777777779,
-          "limitOdds": -350,
-          "mean": 1.5,
-          "price": -350,
-          "book": "Hard Rock",
-          "streak": 13,
-          "home": false,
-          "alt": true,
-          "h2h": {
-            "games": 4,
-            "hits": 2
-          },
-          "split": {
-            "games": 8,
-            "hits": 8
-          },
-          "avg": 3.77,
-          "teamName": "Kings",
-          "sid": "7273686297886196116",
-          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/7273686297886196116",
-          "note": "Over 1.5 in 13 straight games.",
-          "watch": "nhl"
-        }
       ],
       "swapped": [
-        "Deni Avdija 6+ rebounds"
+        "Deni Avdija 6+ rebounds",
+        "Christian Braun 2+ assists"
       ]
     },
     {
       "date": "2026-12-15",
       "sport": "nhl",
-      "lockedAt": "2026-12-15T13:23:28.755Z",
+      "lockedAt": "2026-12-15T14:27:35.580Z",
       "rule": 2,
       "legs": [
         {
@@ -2022,7 +2027,7 @@
           "modelProb": 0.7777777777777779,
           "limitOdds": -350,
           "mean": 1.5,
-          "price": -350,
+          "price": -300,
           "book": "Hard Rock",
           "streak": 13,
           "home": false,
@@ -2058,7 +2063,7 @@
           "modelProb": 0.7333333333333333,
           "limitOdds": -275,
           "mean": 1.5,
-          "price": -275,
+          "price": -325,
           "book": "Hard Rock",
           "streak": 10,
           "home": false,

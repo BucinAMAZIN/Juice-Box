@@ -784,12 +784,12 @@
     {
       "date": "2026-12-15",
       "sport": "nhl",
-      "lockedAt": "2026-12-15T13:17:54.941Z",
+      "lockedAt": "2026-12-15T14:27:35.580Z",
       "rule": 3,
       "legs": [
         {
           "id": "2026-12-15-w-nhl-2026020544-j-roslovic-sog-0.5",
-          "createdAt": "2026-12-15T13:17:54.941Z",
+          "createdAt": "2026-12-15T14:27:35.580Z",
           "gameStart": "2026-12-16T01:00:00Z",
           "gameId": 2026020544,
           "sport": "nhl",
@@ -813,7 +813,7 @@
         },
         {
           "id": "2026-12-15-w-nhl-2026020539-a-fox-sog-0.5",
-          "createdAt": "2026-12-15T13:17:54.941Z",
+          "createdAt": "2026-12-15T14:27:35.580Z",
           "gameStart": "2026-12-16T00:00:00Z",
           "gameId": 2026020539,
           "sport": "nhl",
@@ -837,7 +837,7 @@
         },
         {
           "id": "2026-12-15-w-nhl-2026020541-j-staal-sog-0.5",
-          "createdAt": "2026-12-15T13:17:54.941Z",
+          "createdAt": "2026-12-15T14:27:35.580Z",
           "gameStart": "2026-12-16T00:00:00Z",
           "gameId": 2026020541,
           "sport": "nhl",
@@ -848,10 +848,10 @@
           "market": "sog",
           "line": 0.5,
           "side": "over",
-          "modelProb": 0.7894736842105263,
-          "limitOdds": -375,
+          "modelProb": 0.8,
+          "limitOdds": -400,
           "mean": 0.5,
-          "price": -375,
+          "price": -400,
           "book": "Hard Rock",
           "sid": "1138064381538599330",
           "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/1138064381538599330",

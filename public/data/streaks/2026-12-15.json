@@ -2251,7 +2251,8 @@
       "avg": 1.4,
       "teamName": "Kings",
       "note": "Over 0.5 in 10 straight games.",
-      "watch": "nhl"
+      "watch": "nhl",
+      "underPrice": 175
     },
     {
       "id": "2026-12-15-s-nhl-2026020541-j-blake-points-0.5",
@@ -3563,6 +3564,74 @@
       "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/3743576261245665698",
       "note": "Over 0.5 in 5 straight games.",
       "watch": "nhl"
+    },
+    {
+      "id": "2026-12-15-s-nba-401910115-v-wembanyama-pra-39.5",
+      "createdAt": "2026-12-15T14:26:16.347Z",
+      "gameStart": "2026-12-16T01:00Z",
+      "gameId": 401910115,
+      "sport": "nba",
+      "kind": "streak",
+      "player": "Victor Wembanyama",
+      "team": "SAS",
+      "opponent": "CLE",
+      "market": "pra",
+      "line": 39.5,
+      "side": "over",
+      "modelProb": 0.8,
+      "limitOdds": -400,
+      "mean": 39.5,
+      "price": -400,
+      "book": "Novig",
+      "streak": 12,
+      "home": false,
+      "alt": true,
+      "h2h": {
+        "games": 1,
+        "hits": 1
+      },
+      "split": {
+        "games": 7,
+        "hits": 7
+      },
+      "avg": 52.08,
+      "teamName": "Spurs",
+      "note": "Over 39.5 in 12 straight games.",
+      "seasonAvg": 47.9
+    },
+    {
+      "id": "2026-12-15-s-nba-401910115-j-harden-points-11.5",
+      "createdAt": "2026-12-15T14:26:16.347Z",
+      "gameStart": "2026-12-16T01:00Z",
+      "gameId": 401910115,
+      "sport": "nba",
+      "kind": "streak",
+      "player": "James Harden",
+      "team": "CLE",
+      "opponent": "SAS",
+      "market": "points",
+      "line": 11.5,
+      "side": "over",
+      "modelProb": 0.8,
+      "limitOdds": -400,
+      "mean": 11.5,
+      "price": -400,
+      "book": "Unibet",
+      "streak": 9,
+      "home": true,
+      "alt": true,
+      "h2h": {
+        "games": 4,
+        "hits": 4
+      },
+      "split": {
+        "games": 5,
+        "hits": 5
+      },
+      "avg": 22.33,
+      "teamName": "Cavaliers",
+      "note": "Over 11.5 in 9 straight games.",
+      "seasonAvg": 18.7
     }
   ],
   "tickets": [],
