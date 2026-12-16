@@ -53,7 +53,7 @@ export function nhlStatus(json: unknown): GameStatus {
 
 const NHL_SITE = "https://site.api.espn.com/apis/site/v2/sports/hockey/nhl";
 /** Team codes differ between the NHL's feed, Linemate and ESPN; compare them in one form. */
-const NHL_CODE: Record<string, string> = { TBL: "TB", NJD: "NJ", SJS: "SJ", LAK: "LA", UTA: "UTAH", VGK: "VGK", WSH: "WSH", MTL: "MTL" };
+const NHL_CODE: Record<string, string> = { TBL: "TB", NJD: "NJ", SJS: "SJ", LAK: "LA", UTA: "UTAH", VGK: "VGK", WSH: "WSH", WAS: "WSH", WPJ: "WPG", FLO: "FLA", CLB: "CBJ", MTL: "MTL" };
 const code = (c: string): string => NHL_CODE[c.toUpperCase()] ?? c.toUpperCase();
 
 /** What we know about a game that lets us find it in another feed. */
