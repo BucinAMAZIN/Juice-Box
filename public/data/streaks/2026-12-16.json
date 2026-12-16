@@ -6254,7 +6254,11 @@
       "avg": 49.17,
       "teamName": "Spurs",
       "note": "Over 42.5 in 6 straight games.",
-      "seasonAvg": 44.6
+      "seasonAvg": 44.6,
+      "h2h": {
+        "games": 3,
+        "hits": 1
+      }
     },
     {
       "id": "2026-12-16-s-nba-401910119-d-brooks-pra-21.5",
@@ -11506,6 +11510,41 @@
       "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/1839400001430749616",
       "note": "Over 1.5 in 5 straight games.",
       "watch": "nhl"
+    },
+    {
+      "id": "2026-12-16-s-nba-401910129-b-hyland-pra-18.5",
+      "createdAt": "2026-12-16T22:20:59.940Z",
+      "gameStart": "2026-12-17T02:30Z",
+      "gameId": 401910129,
+      "sport": "nba",
+      "kind": "streak",
+      "player": "Bones Hyland",
+      "team": "MIN",
+      "opponent": "LAL",
+      "market": "pra",
+      "line": 18.5,
+      "side": "over",
+      "modelProb": 0.5192307692307692,
+      "limitOdds": -108,
+      "mean": 18.5,
+      "price": -108,
+      "book": "Betano",
+      "streak": 8,
+      "home": true,
+      "alt": false,
+      "h2h": {
+        "games": 4,
+        "hits": 0
+      },
+      "split": {
+        "games": 20,
+        "hits": 6
+      },
+      "avg": 29.5,
+      "teamName": "Timberwolves",
+      "note": "Over 18.5 in 8 straight games.",
+      "seasonAvg": 18.6,
+      "watch": "hot"
     }
   ],
   "tickets": [],

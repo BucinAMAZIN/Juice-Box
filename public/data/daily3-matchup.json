@@ -1098,12 +1098,12 @@
     {
       "date": "2026-12-16",
       "sport": "nhl",
-      "lockedAt": "2026-12-16T21:59:52.583Z",
+      "lockedAt": "2026-12-16T22:23:46.256Z",
       "rule": 3,
       "legs": [
         {
           "id": "2026-12-16-w-nhl-2026020550-m-marchment-sog-0.5",
-          "createdAt": "2026-12-16T21:59:52.583Z",
+          "createdAt": "2026-12-16T22:23:46.256Z",
           "gameStart": "2026-12-17T03:00:00Z",
           "gameId": 2026020550,
           "sport": "nhl",
@@ -1114,10 +1114,10 @@
           "market": "sog",
           "line": 0.5,
           "side": "over",
-          "modelProb": 0.8402555910543131,
-          "limitOdds": -526,
+          "modelProb": 0.8459167950693375,
+          "limitOdds": -549,
           "mean": 0.5,
-          "price": -526,
+          "price": -549,
           "book": "Hard Rock",
           "sid": "2547074547247612306",
           "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/2547074547247612306",
@@ -1127,7 +1127,7 @@
         },
         {
           "id": "2026-12-16-w-nhl-2026020549-i-moore-sog-0.5",
-          "createdAt": "2026-12-16T21:59:52.583Z",
+          "createdAt": "2026-12-16T22:23:46.256Z",
           "gameStart": "2026-12-17T02:00:00Z",
           "gameId": 2026020549,
           "sport": "nhl",
