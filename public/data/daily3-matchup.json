@@ -1098,36 +1098,12 @@
     {
       "date": "2026-12-16",
       "sport": "nhl",
-      "lockedAt": "2026-12-16T22:23:46.256Z",
+      "lockedAt": "2026-12-16T23:27:24.281Z",
       "rule": 3,
       "legs": [
         {
-          "id": "2026-12-16-w-nhl-2026020550-m-marchment-sog-0.5",
-          "createdAt": "2026-12-16T22:23:46.256Z",
-          "gameStart": "2026-12-17T03:00:00Z",
-          "gameId": 2026020550,
-          "sport": "nhl",
-          "kind": "streak",
-          "player": "Mason Marchment",
-          "team": "SJS",
-          "opponent": "VGK",
-          "market": "sog",
-          "line": 0.5,
-          "side": "over",
-          "modelProb": 0.8459167950693375,
-          "limitOdds": -549,
-          "mean": 0.5,
-          "price": -549,
-          "book": "Hard Rock",
-          "sid": "2547074547247612306",
-          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/2547074547247612306",
-          "teamName": "Sharks",
-          "home": false,
-          "note": "Hard Rock line from the wider NHL pool (not on a streak list)."
-        },
-        {
           "id": "2026-12-16-w-nhl-2026020549-i-moore-sog-0.5",
-          "createdAt": "2026-12-16T22:23:46.256Z",
+          "createdAt": "2026-12-16T23:27:24.281Z",
           "gameStart": "2026-12-17T02:00:00Z",
           "gameId": 2026020549,
           "sport": "nhl",
@@ -1184,11 +1160,36 @@
           "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/3773133091432956327",
           "note": "Over 0.5 in 8 straight games.",
           "watch": "nhl"
+        },
+        {
+          "id": "2026-12-16-w-nhl-2026020550-l-cagnoni-sog-0.5",
+          "createdAt": "2026-12-16T23:27:24.281Z",
+          "gameStart": "2026-12-17T03:00:00Z",
+          "gameId": 2026020550,
+          "sport": "nhl",
+          "kind": "streak",
+          "player": "Luca Cagnoni",
+          "team": "SJS",
+          "opponent": "VGK",
+          "market": "sog",
+          "line": 0.5,
+          "side": "over",
+          "modelProb": 0.8,
+          "limitOdds": -400,
+          "mean": 0.5,
+          "price": -400,
+          "book": "Hard Rock",
+          "sid": "4536821157615239575",
+          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/4536821157615239575",
+          "teamName": "Sharks",
+          "home": false,
+          "note": "Hard Rock line from the wider NHL pool (not on a streak list)."
         }
       ],
       "swapped": [
         "Tye Kartye 1+ sog",
-        "Linus Karlsson 1+ sog"
+        "Linus Karlsson 1+ sog",
+        "Mason Marchment 1+ sog"
       ]
     }
   ]
