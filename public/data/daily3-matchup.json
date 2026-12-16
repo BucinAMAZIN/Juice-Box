@@ -940,6 +940,122 @@
           "note": "Hard Rock line from the wider NHL pool (not on a streak list)."
         }
       ]
+    },
+    {
+      "date": "2026-12-16",
+      "sport": "multi",
+      "lockedAt": "2026-12-16T09:38:59.603Z",
+      "rule": 1,
+      "legs": [
+        {
+          "id": "2026-12-16-s-nba-401910129-j-kuminga-threes-0.5",
+          "createdAt": "2026-12-16T06:48:46.010Z",
+          "gameStart": "2026-12-17T02:30Z",
+          "gameId": 401910129,
+          "sport": "nba",
+          "kind": "streak",
+          "player": "Jonathan Kuminga",
+          "team": "MIN",
+          "opponent": "LAL",
+          "market": "threes",
+          "line": 0.5,
+          "side": "over",
+          "modelProb": 0.7938144329896907,
+          "limitOdds": -385,
+          "mean": 0.5,
+          "price": -375,
+          "book": "Hard Rock",
+          "streak": 8,
+          "home": true,
+          "alt": true,
+          "h2h": {
+            "games": 3,
+            "hits": 2
+          },
+          "split": {
+            "games": 6,
+            "hits": 6
+          },
+          "avg": 1.88,
+          "teamName": "Timberwolves",
+          "note": "Over 0.5 in 8 straight games.",
+          "seasonAvg": 1.6,
+          "sid": "8446559337754788248",
+          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/8446559337754788248"
+        },
+        {
+          "id": "2026-12-16-s-nba-401910118-d-jones-rebounds-2.5",
+          "createdAt": "2026-12-16T06:48:46.010Z",
+          "gameStart": "2026-12-17T00:00Z",
+          "gameId": 401910118,
+          "sport": "nba",
+          "kind": "streak",
+          "player": "Derrick Jones",
+          "team": "LAC",
+          "opponent": "CHA",
+          "market": "rebounds",
+          "line": 2.5,
+          "side": "over",
+          "modelProb": 0.7894736842105263,
+          "limitOdds": -375,
+          "mean": 2.5,
+          "price": -375,
+          "book": "Hard Rock",
+          "streak": 7,
+          "home": false,
+          "alt": true,
+          "h2h": {
+            "games": 3,
+            "hits": 3
+          },
+          "split": {
+            "games": 4,
+            "hits": 4
+          },
+          "avg": 4.86,
+          "teamName": "Clippers",
+          "sid": "1706339449289441694",
+          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/1706339449289441694",
+          "note": "Over 2.5 in 7 straight games.",
+          "seasonAvg": 4.5
+        },
+        {
+          "id": "2026-12-16-s-nhl-2026020548-e-heineman-sog-0.5",
+          "createdAt": "2026-12-16T06:48:46.010Z",
+          "gameStart": "2026-12-17T02:00:00Z",
+          "gameId": 2026020548,
+          "sport": "nhl",
+          "kind": "streak",
+          "player": "Emil Heineman",
+          "team": "NYI",
+          "opponent": "COL",
+          "market": "sog",
+          "line": 0.5,
+          "side": "over",
+          "modelProb": 0.8,
+          "limitOdds": -400,
+          "mean": 0.5,
+          "price": -400,
+          "book": "Hard Rock",
+          "streak": 6,
+          "home": false,
+          "alt": true,
+          "h2h": {
+            "games": 5,
+            "hits": 4
+          },
+          "split": {
+            "games": 10,
+            "hits": 8
+          },
+          "avg": 2,
+          "teamName": "Islanders",
+          "sid": "3118422295603970479",
+          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/3118422295603970479",
+          "note": "Over 0.5 in 6 straight games.",
+          "watch": "nhl"
+        }
+      ]
     }
   ]
 }
