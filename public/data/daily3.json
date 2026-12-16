@@ -2123,6 +2123,237 @@
       "swapped": [
         "Seth Jarvis 2+ sog"
       ]
+    },
+    {
+      "date": "2026-12-16",
+      "lockedAt": "2026-12-16T06:50:17.188Z",
+      "rule": 4,
+      "legs": [
+        {
+          "id": "2026-12-16-s-nba-401910122-c-flagg-rebounds-4.5",
+          "createdAt": "2026-12-16T06:48:46.010Z",
+          "gameStart": "2026-12-17T00:30Z",
+          "gameId": 401910122,
+          "sport": "nba",
+          "kind": "streak",
+          "player": "Cooper Flagg",
+          "team": "DAL",
+          "opponent": "BKN",
+          "market": "rebounds",
+          "line": 4.5,
+          "side": "over",
+          "modelProb": 0.8,
+          "limitOdds": -400,
+          "mean": 4.5,
+          "price": -400,
+          "book": "Hard Rock",
+          "streak": 7,
+          "home": false,
+          "alt": true,
+          "h2h": {
+            "games": 3,
+            "hits": 3
+          },
+          "split": {
+            "games": 14,
+            "hits": 12
+          },
+          "avg": 7.14,
+          "teamName": "Mavericks",
+          "sid": "4181812660010090887",
+          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/4181812660010090887",
+          "note": "Over 4.5 in 7 straight games.",
+          "seasonAvg": 6.6
+        },
+        {
+          "id": "2026-12-16-s-nba-401910117-a-davis-rebounds-8.5",
+          "createdAt": "2026-12-16T06:48:46.010Z",
+          "gameStart": "2026-12-17T00:00Z",
+          "gameId": 401910117,
+          "sport": "nba",
+          "kind": "streak",
+          "player": "Anthony Davis",
+          "team": "WAS",
+          "opponent": "BOS",
+          "market": "rebounds",
+          "line": 8.5,
+          "side": "over",
+          "modelProb": 0.75,
+          "limitOdds": -300,
+          "mean": 8.5,
+          "price": -300,
+          "book": "Hard Rock",
+          "streak": 7,
+          "home": false,
+          "alt": true,
+          "h2h": {
+            "games": 3,
+            "hits": 2
+          },
+          "split": {
+            "games": 9,
+            "hits": 9
+          },
+          "avg": 13,
+          "teamName": "Wizards",
+          "sid": "791242288295707034",
+          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/791242288295707034",
+          "note": "Over 8.5 in 7 straight games.",
+          "seasonAvg": 10.9
+        },
+        {
+          "id": "2026-12-16-s-nba-401910118-d-garland-assists-5.5",
+          "createdAt": "2026-12-16T06:48:46.010Z",
+          "gameStart": "2026-12-17T00:00Z",
+          "gameId": 401910118,
+          "sport": "nba",
+          "kind": "streak",
+          "player": "Darius Garland",
+          "team": "LAC",
+          "opponent": "CHA",
+          "market": "assists",
+          "line": 5.5,
+          "side": "over",
+          "modelProb": 0.7222222222222222,
+          "limitOdds": -260,
+          "mean": 5.5,
+          "price": -260,
+          "book": "Hard Rock",
+          "streak": 7,
+          "home": false,
+          "alt": true,
+          "h2h": {
+            "games": 7,
+            "hits": 4
+          },
+          "split": {
+            "games": 4,
+            "hits": 4
+          },
+          "avg": 7.57,
+          "teamName": "Clippers",
+          "sid": "5985072318666375583",
+          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/5985072318666375583",
+          "note": "Over 5.5 in 7 straight games.",
+          "seasonAvg": 6.8
+        }
+      ]
+    },
+    {
+      "date": "2026-12-16",
+      "sport": "multi",
+      "lockedAt": "2026-12-16T06:50:17.188Z",
+      "rule": 4,
+      "legs": [
+        {
+          "id": "2026-12-16-s-nba-401910122-c-flagg-rebounds-4.5",
+          "createdAt": "2026-12-16T06:48:46.010Z",
+          "gameStart": "2026-12-17T00:30Z",
+          "gameId": 401910122,
+          "sport": "nba",
+          "kind": "streak",
+          "player": "Cooper Flagg",
+          "team": "DAL",
+          "opponent": "BKN",
+          "market": "rebounds",
+          "line": 4.5,
+          "side": "over",
+          "modelProb": 0.8,
+          "limitOdds": -400,
+          "mean": 4.5,
+          "price": -400,
+          "book": "Hard Rock",
+          "streak": 7,
+          "home": false,
+          "alt": true,
+          "h2h": {
+            "games": 3,
+            "hits": 3
+          },
+          "split": {
+            "games": 14,
+            "hits": 12
+          },
+          "avg": 7.14,
+          "teamName": "Mavericks",
+          "sid": "4181812660010090887",
+          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/4181812660010090887",
+          "note": "Over 4.5 in 7 straight games.",
+          "seasonAvg": 6.6
+        },
+        {
+          "id": "2026-12-16-s-nba-401910117-a-davis-rebounds-8.5",
+          "createdAt": "2026-12-16T06:48:46.010Z",
+          "gameStart": "2026-12-17T00:00Z",
+          "gameId": 401910117,
+          "sport": "nba",
+          "kind": "streak",
+          "player": "Anthony Davis",
+          "team": "WAS",
+          "opponent": "BOS",
+          "market": "rebounds",
+          "line": 8.5,
+          "side": "over",
+          "modelProb": 0.75,
+          "limitOdds": -300,
+          "mean": 8.5,
+          "price": -300,
+          "book": "Hard Rock",
+          "streak": 7,
+          "home": false,
+          "alt": true,
+          "h2h": {
+            "games": 3,
+            "hits": 2
+          },
+          "split": {
+            "games": 9,
+            "hits": 9
+          },
+          "avg": 13,
+          "teamName": "Wizards",
+          "sid": "791242288295707034",
+          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/791242288295707034",
+          "note": "Over 8.5 in 7 straight games.",
+          "seasonAvg": 10.9
+        },
+        {
+          "id": "2026-12-16-s-nba-401910118-d-garland-assists-5.5",
+          "createdAt": "2026-12-16T06:48:46.010Z",
+          "gameStart": "2026-12-17T00:00Z",
+          "gameId": 401910118,
+          "sport": "nba",
+          "kind": "streak",
+          "player": "Darius Garland",
+          "team": "LAC",
+          "opponent": "CHA",
+          "market": "assists",
+          "line": 5.5,
+          "side": "over",
+          "modelProb": 0.7222222222222222,
+          "limitOdds": -260,
+          "mean": 5.5,
+          "price": -260,
+          "book": "Hard Rock",
+          "streak": 7,
+          "home": false,
+          "alt": true,
+          "h2h": {
+            "games": 7,
+            "hits": 4
+          },
+          "split": {
+            "games": 4,
+            "hits": 4
+          },
+          "avg": 7.57,
+          "teamName": "Clippers",
+          "sid": "5985072318666375583",
+          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/5985072318666375583",
+          "note": "Over 5.5 in 7 straight games.",
+          "seasonAvg": 6.8
+        }
+      ]
     }
   ]
 }

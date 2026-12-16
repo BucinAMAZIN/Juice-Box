@@ -1,6 +1,6 @@
 {
   "date": "2026-12-15",
-  "gradedAt": "2026-12-16T04:18:46.301Z",
+  "gradedAt": "2026-12-16T06:50:54.887Z",
   "grades": [
     {
       "pickId": "2026-12-15-u-nhl-2026020537-t-thompson-sog-3.5",
@@ -562,6 +562,78 @@
     },
     {
       "pickId": "2026-12-15-u-nhl-2026020544-a-matthews-sog-2.5",
+      "actual": 2,
+      "outcome": "win",
+      "profitAtLimit": 1.2000000000000002
+    },
+    {
+      "pickId": "2026-12-15-u-nhl-2026020545-l-cooley-sog-2.5",
+      "actual": 3,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-15-u-nhl-2026020545-m-schaefer-sog-3.5",
+      "actual": 3,
+      "outcome": "win",
+      "profitAtLimit": 0.5714285714285714
+    },
+    {
+      "pickId": "2026-12-15-u-nhl-2026020546-j-robertson-sog-3.5",
+      "actual": 5,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-15-u-nhl-2026020546-m-rantanen-sog-2.5",
+      "actual": 3,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-15-u-nhl-2026020545-c-keller-sog-2.5",
+      "actual": 1,
+      "outcome": "win",
+      "profitAtLimit": 0.7407407407407407
+    },
+    {
+      "pickId": "2026-12-15-u-nhl-2026020545-m-barzal-sog-2.5",
+      "actual": 0,
+      "outcome": "win",
+      "profitAtLimit": 0.5405405405405406
+    },
+    {
+      "pickId": "2026-12-15-u-nhl-2026020546-r-leonard-sog-2.5",
+      "actual": 1,
+      "outcome": "win",
+      "profitAtLimit": 0.5405405405405406
+    },
+    {
+      "pickId": "2026-12-15-u-nhl-2026020546-a-tuch-sog-2.5",
+      "actual": 4,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-15-u-nhl-2026020545-n-schmaltz-sog-2.5",
+      "actual": 3,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-15-u-nhl-2026020545-b-horvat-sog-2.5",
+      "actual": 2,
+      "outcome": "win",
+      "profitAtLimit": 1.0499999999999998
+    },
+    {
+      "pickId": "2026-12-15-u-nhl-2026020545-d-guenther-sog-2.5",
+      "actual": 4,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-15-u-nhl-2026020546-w-johnston-sog-2.5",
       "actual": 2,
       "outcome": "win",
       "profitAtLimit": 1.2000000000000002
