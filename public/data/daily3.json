@@ -2126,7 +2126,7 @@
     },
     {
       "date": "2026-12-16",
-      "lockedAt": "2026-12-16T08:51:54.138Z",
+      "lockedAt": "2026-12-16T11:43:24.247Z",
       "rule": 4,
       "legs": [
         {
@@ -2202,46 +2202,51 @@
           "seasonAvg": 10.9
         },
         {
-          "id": "2026-12-16-s-nba-401910120-y-lendeborg-rebounds-5.5",
+          "id": "2026-12-16-s-nba-401910127-d-acuff-points-19.5",
           "createdAt": "2026-12-16T06:48:46.010Z",
-          "gameStart": "2026-12-17T00:00Z",
-          "gameId": 401910120,
+          "gameStart": "2026-12-17T01:00Z",
+          "gameId": 401910127,
           "sport": "nba",
           "kind": "streak",
-          "player": "Yaxel Lendeborg",
-          "team": "GSW",
-          "opponent": "IND",
-          "market": "rebounds",
-          "line": 5.5,
+          "player": "Darius Acuff",
+          "team": "SAC",
+          "opponent": "OKC",
+          "market": "points",
+          "line": 19.5,
           "side": "over",
-          "modelProb": 0.7572815533980582,
-          "limitOdds": -312,
-          "mean": 5.5,
-          "price": -300,
+          "modelProb": 0.7894736842105263,
+          "limitOdds": -375,
+          "mean": 19.5,
+          "price": -325,
           "book": "Hard Rock",
-          "streak": 10,
+          "streak": 7,
           "home": false,
           "alt": true,
-          "split": {
-            "games": 5,
-            "hits": 5
+          "h2h": {
+            "games": 1,
+            "hits": 1
           },
-          "avg": 8,
-          "teamName": "Warriors",
-          "note": "Over 5.5 in 10 straight games.",
-          "seasonAvg": 7.6,
-          "sid": "4237427925238022578",
-          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/4237427925238022578"
+          "split": {
+            "games": 7,
+            "hits": 6
+          },
+          "avg": 27.86,
+          "teamName": "Kings",
+          "note": "Over 19.5 in 7 straight games.",
+          "seasonAvg": 25.5,
+          "sid": "7412229797962711452",
+          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/7412229797962711452"
         }
       ],
       "swapped": [
-        "Darius Garland 6+ assists"
+        "Darius Garland 6+ assists",
+        "Yaxel Lendeborg 6+ rebounds"
       ]
     },
     {
       "date": "2026-12-16",
       "sport": "multi",
-      "lockedAt": "2026-12-16T08:51:54.138Z",
+      "lockedAt": "2026-12-16T11:43:24.247Z",
       "rule": 4,
       "legs": [
         {
@@ -2317,40 +2322,45 @@
           "seasonAvg": 10.9
         },
         {
-          "id": "2026-12-16-s-nba-401910120-y-lendeborg-rebounds-5.5",
+          "id": "2026-12-16-s-nba-401910127-d-acuff-points-19.5",
           "createdAt": "2026-12-16T06:48:46.010Z",
-          "gameStart": "2026-12-17T00:00Z",
-          "gameId": 401910120,
+          "gameStart": "2026-12-17T01:00Z",
+          "gameId": 401910127,
           "sport": "nba",
           "kind": "streak",
-          "player": "Yaxel Lendeborg",
-          "team": "GSW",
-          "opponent": "IND",
-          "market": "rebounds",
-          "line": 5.5,
+          "player": "Darius Acuff",
+          "team": "SAC",
+          "opponent": "OKC",
+          "market": "points",
+          "line": 19.5,
           "side": "over",
-          "modelProb": 0.7572815533980582,
-          "limitOdds": -312,
-          "mean": 5.5,
-          "price": -300,
+          "modelProb": 0.7894736842105263,
+          "limitOdds": -375,
+          "mean": 19.5,
+          "price": -325,
           "book": "Hard Rock",
-          "streak": 10,
+          "streak": 7,
           "home": false,
           "alt": true,
-          "split": {
-            "games": 5,
-            "hits": 5
+          "h2h": {
+            "games": 1,
+            "hits": 1
           },
-          "avg": 8,
-          "teamName": "Warriors",
-          "note": "Over 5.5 in 10 straight games.",
-          "seasonAvg": 7.6,
-          "sid": "4237427925238022578",
-          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/4237427925238022578"
+          "split": {
+            "games": 7,
+            "hits": 6
+          },
+          "avg": 27.86,
+          "teamName": "Kings",
+          "note": "Over 19.5 in 7 straight games.",
+          "seasonAvg": 25.5,
+          "sid": "7412229797962711452",
+          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/7412229797962711452"
         }
       ],
       "swapped": [
-        "Darius Garland 6+ assists"
+        "Darius Garland 6+ assists",
+        "Yaxel Lendeborg 6+ rebounds"
       ]
     }
   ]
