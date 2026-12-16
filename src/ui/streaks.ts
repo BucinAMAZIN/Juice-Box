@@ -1,6 +1,6 @@
 import { americanToDecimal, decimalToAmerican } from "../core/odds";
 import { hardRockUrl } from "../data/hardrock";
-import type { DayFile, DayGrades, HandedPick } from "../engine/types";
+import type { DayFile, DayGrades, GradedPick, HandedPick } from "../engine/types";
 import { type BlowoutSource, blowoutSource, renderBlowoutPanel } from "./blowouts";
 import type { BlowoutGame } from "../engine/blowouts";
 import { clear, h } from "./dom";
@@ -52,6 +52,8 @@ export interface StreakState {
   grading?: "linemate" | "ours";
   /** How the list is ordered. Streak length is the default. */
   sort?: SortKey;
+  /** Final results for the day on show, by pick id. Empty while its games are still open. */
+  results?: Map<string, GradedPick>;
 }
 
 export type SortKey = "streak" | "grade" | "gap" | "price" | "time";
@@ -113,7 +115,7 @@ import { loadHistory } from "./results";
 import { seasonAvgOf, setSeasonAvgs } from "./seasonavg";
 import { hitRateLine, loadMatchupData, matchupLine } from "./matchup";
 import { applyInjury, watchInjuries } from "./injuries";
-import { applyCached, watchProps } from "./live";
+import { applyCached, showProp, watchProps } from "./live";
 import { detailPanel, teamLogo } from "./detail";
 import { gapOf, gapStats, type GapRow } from "../engine/gap";
 import { recentFor, setGaps } from "./recent";
@@ -172,6 +174,12 @@ function row(p: HandedPick, state: StreakState, refresh: () => void): HTMLElemen
   );
   const more = detailPanel(p);
   if (more) article.append(h("div", { class: "s-detail" }, more.panel));
+  const result = state.results?.get(p.id);
+  if (result) {
+    // A settled prop keeps its progress bar: the final number against what it needed.
+    showProp(article, p, { status: { state: "post", detail: "Final", frac: 1 }, stat: () => result.actual });
+    return article;
+  }
   applyCached(article, p);
   applyInjury(article, p);
   return article;
@@ -320,6 +328,8 @@ export async function renderStreaks(view: HTMLElement, _ledger?: unknown, source
     shown = date;
     try {
       const day = await source.loadDay(date);
+      const graded = await source.loadGrades(date).catch(() => null);
+      state.results = new Map((graded?.grades ?? []).map((g) => [g.pickId, g]));
       shownPicks = day.picks;
       clear(body);
       renderStreakDay(body, day, state);
