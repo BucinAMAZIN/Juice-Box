@@ -2126,7 +2126,7 @@
     },
     {
       "date": "2026-12-16",
-      "lockedAt": "2026-12-16T06:50:17.188Z",
+      "lockedAt": "2026-12-16T08:51:54.138Z",
       "rule": 4,
       "legs": [
         {
@@ -2145,7 +2145,7 @@
           "modelProb": 0.8,
           "limitOdds": -400,
           "mean": 4.5,
-          "price": -400,
+          "price": -375,
           "book": "Hard Rock",
           "streak": 7,
           "home": false,
@@ -2181,7 +2181,7 @@
           "modelProb": 0.75,
           "limitOdds": -300,
           "mean": 8.5,
-          "price": -300,
+          "price": -325,
           "book": "Hard Rock",
           "streak": 7,
           "home": false,
@@ -2202,47 +2202,46 @@
           "seasonAvg": 10.9
         },
         {
-          "id": "2026-12-16-s-nba-401910118-d-garland-assists-5.5",
+          "id": "2026-12-16-s-nba-401910120-y-lendeborg-rebounds-5.5",
           "createdAt": "2026-12-16T06:48:46.010Z",
           "gameStart": "2026-12-17T00:00Z",
-          "gameId": 401910118,
+          "gameId": 401910120,
           "sport": "nba",
           "kind": "streak",
-          "player": "Darius Garland",
-          "team": "LAC",
-          "opponent": "CHA",
-          "market": "assists",
+          "player": "Yaxel Lendeborg",
+          "team": "GSW",
+          "opponent": "IND",
+          "market": "rebounds",
           "line": 5.5,
           "side": "over",
-          "modelProb": 0.7222222222222222,
-          "limitOdds": -260,
+          "modelProb": 0.7572815533980582,
+          "limitOdds": -312,
           "mean": 5.5,
-          "price": -260,
+          "price": -300,
           "book": "Hard Rock",
-          "streak": 7,
+          "streak": 10,
           "home": false,
           "alt": true,
-          "h2h": {
-            "games": 7,
-            "hits": 4
-          },
           "split": {
-            "games": 4,
-            "hits": 4
+            "games": 5,
+            "hits": 5
           },
-          "avg": 7.57,
-          "teamName": "Clippers",
-          "sid": "5985072318666375583",
-          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/5985072318666375583",
-          "note": "Over 5.5 in 7 straight games.",
-          "seasonAvg": 6.8
+          "avg": 8,
+          "teamName": "Warriors",
+          "note": "Over 5.5 in 10 straight games.",
+          "seasonAvg": 7.6,
+          "sid": "4237427925238022578",
+          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/4237427925238022578"
         }
+      ],
+      "swapped": [
+        "Darius Garland 6+ assists"
       ]
     },
     {
       "date": "2026-12-16",
       "sport": "multi",
-      "lockedAt": "2026-12-16T06:50:17.188Z",
+      "lockedAt": "2026-12-16T08:51:54.138Z",
       "rule": 4,
       "legs": [
         {
@@ -2261,7 +2260,7 @@
           "modelProb": 0.8,
           "limitOdds": -400,
           "mean": 4.5,
-          "price": -400,
+          "price": -375,
           "book": "Hard Rock",
           "streak": 7,
           "home": false,
@@ -2297,7 +2296,7 @@
           "modelProb": 0.75,
           "limitOdds": -300,
           "mean": 8.5,
-          "price": -300,
+          "price": -325,
           "book": "Hard Rock",
           "streak": 7,
           "home": false,
@@ -2318,41 +2317,40 @@
           "seasonAvg": 10.9
         },
         {
-          "id": "2026-12-16-s-nba-401910118-d-garland-assists-5.5",
+          "id": "2026-12-16-s-nba-401910120-y-lendeborg-rebounds-5.5",
           "createdAt": "2026-12-16T06:48:46.010Z",
           "gameStart": "2026-12-17T00:00Z",
-          "gameId": 401910118,
+          "gameId": 401910120,
           "sport": "nba",
           "kind": "streak",
-          "player": "Darius Garland",
-          "team": "LAC",
-          "opponent": "CHA",
-          "market": "assists",
+          "player": "Yaxel Lendeborg",
+          "team": "GSW",
+          "opponent": "IND",
+          "market": "rebounds",
           "line": 5.5,
           "side": "over",
-          "modelProb": 0.7222222222222222,
-          "limitOdds": -260,
+          "modelProb": 0.7572815533980582,
+          "limitOdds": -312,
           "mean": 5.5,
-          "price": -260,
+          "price": -300,
           "book": "Hard Rock",
-          "streak": 7,
+          "streak": 10,
           "home": false,
           "alt": true,
-          "h2h": {
-            "games": 7,
-            "hits": 4
-          },
           "split": {
-            "games": 4,
-            "hits": 4
+            "games": 5,
+            "hits": 5
           },
-          "avg": 7.57,
-          "teamName": "Clippers",
-          "sid": "5985072318666375583",
-          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/5985072318666375583",
-          "note": "Over 5.5 in 7 straight games.",
-          "seasonAvg": 6.8
+          "avg": 8,
+          "teamName": "Warriors",
+          "note": "Over 5.5 in 10 straight games.",
+          "seasonAvg": 7.6,
+          "sid": "4237427925238022578",
+          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/4237427925238022578"
         }
+      ],
+      "swapped": [
+        "Darius Garland 6+ assists"
       ]
     }
   ]
