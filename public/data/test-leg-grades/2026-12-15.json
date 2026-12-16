@@ -1,0 +1,18 @@
+{
+  "date": "2026-12-15",
+  "gradedAt": "2026-12-16T03:47:26.740Z",
+  "grades": [
+    {
+      "pickId": "2026-12-15-w-nhl-2026020539-a-fox-sog-0.5",
+      "actual": 1,
+      "outcome": "win",
+      "profitAtLimit": 0.1901140684410647
+    },
+    {
+      "pickId": "2026-12-15-w-nhl-2026020541-j-staal-sog-0.5",
+      "actual": 1,
+      "outcome": "win",
+      "profitAtLimit": 0.2666666666666666
+    }
+  ]
+}
