@@ -2362,6 +2362,123 @@
         "Darius Garland 6+ assists",
         "Yaxel Lendeborg 6+ rebounds"
       ]
+    },
+    {
+      "date": "2026-12-16",
+      "sport": "nhl",
+      "lockedAt": "2026-12-16T19:27:11.589Z",
+      "rule": 2,
+      "legs": [
+        {
+          "id": "2026-12-16-s-nhl-2026020550-m-celebrini-points-0.5",
+          "createdAt": "2026-12-16T06:48:46.010Z",
+          "gameStart": "2026-12-17T03:00:00Z",
+          "gameId": 2026020550,
+          "sport": "nhl",
+          "kind": "streak",
+          "player": "Macklin Celebrini",
+          "team": "SJS",
+          "opponent": "VGK",
+          "market": "points",
+          "line": 0.5,
+          "side": "over",
+          "modelProb": 0.6923076923076923,
+          "limitOdds": -225,
+          "mean": 0.5,
+          "price": -250,
+          "book": "Hard Rock",
+          "streak": 10,
+          "home": false,
+          "alt": false,
+          "h2h": {
+            "games": 4,
+            "hits": 3
+          },
+          "split": {
+            "games": 6,
+            "hits": 6
+          },
+          "avg": 1.9,
+          "teamName": "Sharks",
+          "underPrice": 165,
+          "sid": "5406697582906966426",
+          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/5406697582906966426",
+          "note": "Over 0.5 in 10 straight games.",
+          "watch": "nhl"
+        },
+        {
+          "id": "2026-12-16-s-nhl-2026020548-m-necas-sog-1.5",
+          "createdAt": "2026-12-16T06:48:46.010Z",
+          "gameStart": "2026-12-17T02:00:00Z",
+          "gameId": 2026020548,
+          "sport": "nhl",
+          "kind": "streak",
+          "player": "Martin Necas",
+          "team": "COL",
+          "opponent": "NYI",
+          "market": "sog",
+          "line": 1.5,
+          "side": "over",
+          "modelProb": 0.7647058823529411,
+          "limitOdds": -325,
+          "mean": 1.5,
+          "price": -325,
+          "book": "Hard Rock",
+          "streak": 9,
+          "home": true,
+          "alt": true,
+          "h2h": {
+            "games": 4,
+            "hits": 4
+          },
+          "split": {
+            "games": 8,
+            "hits": 8
+          },
+          "avg": 3.11,
+          "teamName": "Avalanche",
+          "sid": "6945919028915470763",
+          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/6945919028915470763",
+          "note": "Over 1.5 in 9 straight games.",
+          "watch": "nhl"
+        },
+        {
+          "id": "2026-12-16-s-nhl-2026020548-e-heineman-sog-0.5",
+          "createdAt": "2026-12-16T06:48:46.010Z",
+          "gameStart": "2026-12-17T02:00:00Z",
+          "gameId": 2026020548,
+          "sport": "nhl",
+          "kind": "streak",
+          "player": "Emil Heineman",
+          "team": "NYI",
+          "opponent": "COL",
+          "market": "sog",
+          "line": 0.5,
+          "side": "over",
+          "modelProb": 0.8,
+          "limitOdds": -400,
+          "mean": 0.5,
+          "price": -450,
+          "book": "Hard Rock",
+          "streak": 6,
+          "home": false,
+          "alt": true,
+          "h2h": {
+            "games": 5,
+            "hits": 4
+          },
+          "split": {
+            "games": 10,
+            "hits": 8
+          },
+          "avg": 2,
+          "teamName": "Islanders",
+          "sid": "3118422295603970479",
+          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/3118422295603970479",
+          "note": "Over 0.5 in 6 straight games.",
+          "watch": "nhl"
+        }
+      ]
     }
   ]
 }
