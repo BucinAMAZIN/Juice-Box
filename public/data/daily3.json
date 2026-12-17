@@ -2730,7 +2730,7 @@
     },
     {
       "date": "2026-12-17",
-      "lockedAt": "2026-12-17T21:38:50.310Z",
+      "lockedAt": "2026-12-17T22:09:55.655Z",
       "rule": 4,
       "legs": [
         {
@@ -2808,44 +2808,45 @@
           "watch": "hot"
         },
         {
-          "id": "2026-12-17-s-nba-401910130-a-nembhard-rebounds-1.5",
-          "createdAt": "2026-12-17T15:01:21.629Z",
+          "id": "2026-12-17-s-nba-401910131-v-edgecombe-assists-2.5",
+          "createdAt": "2026-12-17T22:07:40.414Z",
           "gameStart": "2026-12-18T00:00Z",
-          "gameId": 401910130,
+          "gameId": 401910131,
           "sport": "nba",
           "kind": "streak",
-          "player": "Andrew Nembhard",
-          "team": "IND",
-          "opponent": "POR",
-          "market": "rebounds",
-          "line": 1.5,
+          "player": "VJ Edgecombe",
+          "team": "PHI",
+          "opponent": "DAL",
+          "market": "assists",
+          "line": 2.5,
           "side": "over",
-          "modelProb": 0.7333333333333333,
-          "limitOdds": -275,
-          "mean": 1.5,
-          "price": -260,
+          "modelProb": 0.8181818181818181,
+          "limitOdds": -450,
+          "mean": 2.5,
+          "price": -450,
           "book": "Hard Rock",
-          "streak": 6,
+          "streak": 17,
           "home": true,
           "alt": true,
           "h2h": {
             "games": 2,
-            "hits": 2
+            "hits": 1
           },
           "split": {
-            "games": 7,
-            "hits": 7
+            "games": 11,
+            "hits": 11
           },
-          "avg": 2.5,
-          "teamName": "Pacers",
-          "sid": "1717758071354294695",
-          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/1717758071354294695",
-          "note": "Over 1.5 in 6 straight games.",
-          "seasonAvg": 2.4
+          "avg": 5.47,
+          "teamName": "76ers",
+          "sid": "4796558296060395915",
+          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/4796558296060395915",
+          "note": "Over 2.5 in 17 straight games.",
+          "seasonAvg": 4.6
         }
       ],
       "swapped": [
-        "Aaron Nesmith 2+ assists"
+        "Aaron Nesmith 2+ assists",
+        "Andrew Nembhard 2+ rebounds"
       ]
     }
   ]
