@@ -9,7 +9,7 @@ import type { DayFile, HandedPick, PickMarket } from "./types";
 /** Fewest straight games that count as a streak. */
 export const MIN_STREAK = 5;
 /** Hard Rock price window for the list: shorter than this is too expensive to be worth listing. */
-export const PRICE_MIN = -3000;
+export const PRICE_MIN = -1000;
 export const PRICE_MAX = 500;
 /** Safety cap on streaks listed per sport per run. It is far above what a day produces, so in practice every 5+ streak is listed. */
 export const PER_SPORT = 400;
