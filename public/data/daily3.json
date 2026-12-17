@@ -2610,7 +2610,7 @@
     {
       "date": "2026-12-17",
       "sport": "multi",
-      "lockedAt": "2026-12-17T18:43:34.029Z",
+      "lockedAt": "2026-12-17T19:19:52.971Z",
       "rule": 4,
       "legs": [
         {
@@ -2703,7 +2703,7 @@
           "modelProb": 0.8098859315589353,
           "limitOdds": -426,
           "mean": 1.5,
-          "price": -426,
+          "price": -400,
           "book": "Hard Rock",
           "streak": 14,
           "home": false,
@@ -2731,7 +2731,7 @@
     {
       "date": "2026-12-17",
       "sport": "nhl",
-      "lockedAt": "2026-12-17T18:43:34.029Z",
+      "lockedAt": "2026-12-17T19:19:52.971Z",
       "rule": 2,
       "legs": [
         {
@@ -2750,7 +2750,7 @@
           "modelProb": 0.8098859315589353,
           "limitOdds": -426,
           "mean": 1.5,
-          "price": -426,
+          "price": -400,
           "book": "Hard Rock",
           "streak": 14,
           "home": false,
@@ -2768,42 +2768,6 @@
           "sid": "604469567177228676",
           "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/604469567177228676",
           "note": "Over 1.5 in 14 straight games.",
-          "watch": "nhl"
-        },
-        {
-          "id": "2026-12-17-s-nhl-2026020557-w-johnston-sog-1.5",
-          "createdAt": "2026-12-17T15:01:21.629Z",
-          "gameStart": "2026-12-18T01:00:00Z",
-          "gameId": 2026020557,
-          "sport": "nhl",
-          "kind": "streak",
-          "player": "Wyatt Johnston",
-          "team": "DAL",
-          "opponent": "EDM",
-          "market": "sog",
-          "line": 1.5,
-          "side": "over",
-          "modelProb": 0.7222222222222222,
-          "limitOdds": -260,
-          "mean": 1.5,
-          "price": -260,
-          "book": "Hard Rock",
-          "streak": 13,
-          "home": false,
-          "alt": true,
-          "h2h": {
-            "games": 11,
-            "hits": 5
-          },
-          "split": {
-            "games": 9,
-            "hits": 9
-          },
-          "avg": 3.38,
-          "teamName": "Stars",
-          "sid": "1532922710661923215",
-          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/1532922710661923215",
-          "note": "Over 1.5 in 13 straight games.",
           "watch": "nhl"
         },
         {
@@ -2841,10 +2805,47 @@
           "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/8835923786103652744",
           "note": "Over 0.5 in 6 straight games.",
           "watch": "nhl"
+        },
+        {
+          "id": "2026-12-17-s-nhl-2026020557-m-ekholm-sog-0.5",
+          "createdAt": "2026-12-17T18:41:19.000Z",
+          "gameStart": "2026-12-18T01:00:00Z",
+          "gameId": 2026020557,
+          "sport": "nhl",
+          "kind": "streak",
+          "player": "Mattias Ekholm",
+          "team": "EDM",
+          "opponent": "DAL",
+          "market": "sog",
+          "line": 0.5,
+          "side": "over",
+          "modelProb": 0.8098859315589353,
+          "limitOdds": -426,
+          "mean": 0.5,
+          "price": -450,
+          "book": "Hard Rock",
+          "streak": 14,
+          "home": true,
+          "alt": true,
+          "h2h": {
+            "games": 6,
+            "hits": 4
+          },
+          "split": {
+            "games": 9,
+            "hits": 9
+          },
+          "avg": 2.21,
+          "teamName": "Oilers",
+          "sid": "2812923985453515143",
+          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/2812923985453515143",
+          "note": "Over 0.5 in 14 straight games.",
+          "watch": "nhl"
         }
       ],
       "swapped": [
-        "Luke Hughes 2+ sog"
+        "Luke Hughes 2+ sog",
+        "Wyatt Johnston 2+ sog"
       ]
     }
   ]

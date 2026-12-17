@@ -4218,6 +4218,40 @@
       "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/4517088704004751753",
       "note": "Over 0.5 in 5 straight games.",
       "watch": "nhl"
+    },
+    {
+      "id": "2026-12-17-s-nhl-2026020558-l-crouse-sog-0.5",
+      "createdAt": "2026-12-17T19:17:31.489Z",
+      "gameStart": "2026-12-18T02:00:00Z",
+      "gameId": 2026020558,
+      "sport": "nhl",
+      "kind": "streak",
+      "player": "Lawson Crouse",
+      "team": "UTA",
+      "opponent": "CAR",
+      "market": "sog",
+      "line": 0.5,
+      "side": "over",
+      "modelProb": 0.7752808988764045,
+      "limitOdds": -345,
+      "mean": 0.5,
+      "price": -345,
+      "book": "Caesars",
+      "streak": 18,
+      "home": true,
+      "alt": true,
+      "h2h": {
+        "games": 4,
+        "hits": 3
+      },
+      "split": {
+        "games": 10,
+        "hits": 10
+      },
+      "avg": 2,
+      "teamName": "Mammoth",
+      "note": "Over 0.5 in 18 straight games.",
+      "watch": "nhl"
     }
   ],
   "tickets": [],
