@@ -2486,6 +2486,358 @@
         "Anthony Davis 9+ rebounds",
         "Norman Powell 2+ assists"
       ]
+    },
+    {
+      "date": "2026-12-17",
+      "lockedAt": "2026-12-17T15:03:32.651Z",
+      "rule": 4,
+      "legs": [
+        {
+          "id": "2026-12-17-s-nba-401910131-c-flagg-assists-5.5",
+          "createdAt": "2026-12-17T15:01:21.629Z",
+          "gameStart": "2026-12-18T00:00Z",
+          "gameId": 401910131,
+          "sport": "nba",
+          "kind": "streak",
+          "player": "Cooper Flagg",
+          "team": "DAL",
+          "opponent": "PHI",
+          "market": "assists",
+          "line": 5.5,
+          "side": "over",
+          "modelProb": 0.8257839721254355,
+          "limitOdds": -474,
+          "mean": 5.5,
+          "price": -474,
+          "book": "Hard Rock",
+          "streak": 5,
+          "home": false,
+          "alt": true,
+          "h2h": {
+            "games": 2,
+            "hits": 1
+          },
+          "split": {
+            "games": 20,
+            "hits": 10
+          },
+          "avg": 10.4,
+          "teamName": "Mavericks",
+          "sid": "5536572399427912080",
+          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/5536572399427912080",
+          "note": "Over 5.5 in 5 straight games.",
+          "seasonAvg": 7.2,
+          "watch": "hot"
+        },
+        {
+          "id": "2026-12-17-s-nba-401910130-a-nesmith-assists-1.5",
+          "createdAt": "2026-12-17T15:01:21.629Z",
+          "gameStart": "2026-12-18T00:00Z",
+          "gameId": 401910130,
+          "sport": "nba",
+          "kind": "streak",
+          "player": "Aaron Nesmith",
+          "team": "IND",
+          "opponent": "POR",
+          "market": "assists",
+          "line": 1.5,
+          "side": "over",
+          "modelProb": 0.7142857142857143,
+          "limitOdds": -250,
+          "mean": 1.5,
+          "price": -250,
+          "book": "Hard Rock",
+          "streak": 5,
+          "home": true,
+          "alt": false,
+          "h2h": {
+            "games": 3,
+            "hits": 2
+          },
+          "split": {
+            "games": 5,
+            "hits": 4
+          },
+          "avg": 3.2,
+          "teamName": "Pacers",
+          "sid": "8474644765095362985",
+          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/8474644765095362985",
+          "note": "Over 1.5 in 5 straight games.",
+          "seasonAvg": 2.4,
+          "watch": "hot"
+        },
+        {
+          "id": "2026-12-17-s-nba-401910130-t-camara-rebounds-3.5",
+          "createdAt": "2026-12-17T15:01:21.629Z",
+          "gameStart": "2026-12-18T00:00Z",
+          "gameId": 401910130,
+          "sport": "nba",
+          "kind": "streak",
+          "player": "Toumani Camara",
+          "team": "POR",
+          "opponent": "IND",
+          "market": "rebounds",
+          "line": 3.5,
+          "side": "over",
+          "modelProb": 0.7222222222222222,
+          "limitOdds": -260,
+          "mean": 3.5,
+          "price": -260,
+          "book": "Hard Rock",
+          "streak": 13,
+          "home": false,
+          "alt": false,
+          "h2h": {
+            "games": 4,
+            "hits": 3
+          },
+          "split": {
+            "games": 5,
+            "hits": 5
+          },
+          "avg": 5.46,
+          "teamName": "Trail Blazers",
+          "sid": "7350249153368293805",
+          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/7350249153368293805",
+          "note": "Over 3.5 in 13 straight games.",
+          "seasonAvg": 4.3,
+          "watch": "hot"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-17",
+      "sport": "multi",
+      "lockedAt": "2026-12-17T15:03:32.651Z",
+      "rule": 4,
+      "legs": [
+        {
+          "id": "2026-12-17-s-nba-401910131-c-flagg-assists-5.5",
+          "createdAt": "2026-12-17T15:01:21.629Z",
+          "gameStart": "2026-12-18T00:00Z",
+          "gameId": 401910131,
+          "sport": "nba",
+          "kind": "streak",
+          "player": "Cooper Flagg",
+          "team": "DAL",
+          "opponent": "PHI",
+          "market": "assists",
+          "line": 5.5,
+          "side": "over",
+          "modelProb": 0.8257839721254355,
+          "limitOdds": -474,
+          "mean": 5.5,
+          "price": -474,
+          "book": "Hard Rock",
+          "streak": 5,
+          "home": false,
+          "alt": true,
+          "h2h": {
+            "games": 2,
+            "hits": 1
+          },
+          "split": {
+            "games": 20,
+            "hits": 10
+          },
+          "avg": 10.4,
+          "teamName": "Mavericks",
+          "sid": "5536572399427912080",
+          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/5536572399427912080",
+          "note": "Over 5.5 in 5 straight games.",
+          "seasonAvg": 7.2,
+          "watch": "hot"
+        },
+        {
+          "id": "2026-12-17-s-nba-401910130-a-nesmith-assists-1.5",
+          "createdAt": "2026-12-17T15:01:21.629Z",
+          "gameStart": "2026-12-18T00:00Z",
+          "gameId": 401910130,
+          "sport": "nba",
+          "kind": "streak",
+          "player": "Aaron Nesmith",
+          "team": "IND",
+          "opponent": "POR",
+          "market": "assists",
+          "line": 1.5,
+          "side": "over",
+          "modelProb": 0.7142857142857143,
+          "limitOdds": -250,
+          "mean": 1.5,
+          "price": -250,
+          "book": "Hard Rock",
+          "streak": 5,
+          "home": true,
+          "alt": false,
+          "h2h": {
+            "games": 3,
+            "hits": 2
+          },
+          "split": {
+            "games": 5,
+            "hits": 4
+          },
+          "avg": 3.2,
+          "teamName": "Pacers",
+          "sid": "8474644765095362985",
+          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/8474644765095362985",
+          "note": "Over 1.5 in 5 straight games.",
+          "seasonAvg": 2.4,
+          "watch": "hot"
+        },
+        {
+          "id": "2026-12-17-s-nhl-2026020554-a-laferriere-sog-1.5",
+          "createdAt": "2026-12-17T15:01:21.629Z",
+          "gameStart": "2026-12-18T00:00:00Z",
+          "gameId": 2026020554,
+          "sport": "nhl",
+          "kind": "streak",
+          "player": "Alex Laferriere",
+          "team": "LAK",
+          "opponent": "PIT",
+          "market": "sog",
+          "line": 1.5,
+          "side": "over",
+          "modelProb": 0.8098859315589353,
+          "limitOdds": -426,
+          "mean": 1.5,
+          "price": -426,
+          "book": "Hard Rock",
+          "streak": 14,
+          "home": false,
+          "alt": true,
+          "h2h": {
+            "games": 4,
+            "hits": 4
+          },
+          "split": {
+            "games": 9,
+            "hits": 9
+          },
+          "avg": 3.71,
+          "teamName": "Kings",
+          "sid": "604469567177228676",
+          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/604469567177228676",
+          "note": "Over 1.5 in 14 straight games.",
+          "watch": "nhl"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-17",
+      "sport": "nhl",
+      "lockedAt": "2026-12-17T15:03:32.651Z",
+      "rule": 2,
+      "legs": [
+        {
+          "id": "2026-12-17-s-nhl-2026020554-a-laferriere-sog-1.5",
+          "createdAt": "2026-12-17T15:01:21.629Z",
+          "gameStart": "2026-12-18T00:00:00Z",
+          "gameId": 2026020554,
+          "sport": "nhl",
+          "kind": "streak",
+          "player": "Alex Laferriere",
+          "team": "LAK",
+          "opponent": "PIT",
+          "market": "sog",
+          "line": 1.5,
+          "side": "over",
+          "modelProb": 0.8098859315589353,
+          "limitOdds": -426,
+          "mean": 1.5,
+          "price": -426,
+          "book": "Hard Rock",
+          "streak": 14,
+          "home": false,
+          "alt": true,
+          "h2h": {
+            "games": 4,
+            "hits": 4
+          },
+          "split": {
+            "games": 9,
+            "hits": 9
+          },
+          "avg": 3.71,
+          "teamName": "Kings",
+          "sid": "604469567177228676",
+          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/604469567177228676",
+          "note": "Over 1.5 in 14 straight games.",
+          "watch": "nhl"
+        },
+        {
+          "id": "2026-12-17-s-nhl-2026020557-w-johnston-sog-1.5",
+          "createdAt": "2026-12-17T15:01:21.629Z",
+          "gameStart": "2026-12-18T01:00:00Z",
+          "gameId": 2026020557,
+          "sport": "nhl",
+          "kind": "streak",
+          "player": "Wyatt Johnston",
+          "team": "DAL",
+          "opponent": "EDM",
+          "market": "sog",
+          "line": 1.5,
+          "side": "over",
+          "modelProb": 0.7222222222222222,
+          "limitOdds": -260,
+          "mean": 1.5,
+          "price": -260,
+          "book": "Hard Rock",
+          "streak": 13,
+          "home": false,
+          "alt": true,
+          "h2h": {
+            "games": 11,
+            "hits": 5
+          },
+          "split": {
+            "games": 9,
+            "hits": 9
+          },
+          "avg": 3.38,
+          "teamName": "Stars",
+          "sid": "1532922710661923215",
+          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/1532922710661923215",
+          "note": "Over 1.5 in 13 straight games.",
+          "watch": "nhl"
+        },
+        {
+          "id": "2026-12-17-s-nhl-2026020553-l-hughes-sog-1.5",
+          "createdAt": "2026-12-17T15:01:21.629Z",
+          "gameStart": "2026-12-18T00:30:00Z",
+          "gameId": 2026020553,
+          "sport": "nhl",
+          "kind": "streak",
+          "player": "Luke Hughes",
+          "team": "NJD",
+          "opponent": "TOR",
+          "market": "sog",
+          "line": 1.5,
+          "side": "over",
+          "modelProb": 0.7222222222222222,
+          "limitOdds": -260,
+          "mean": 1.5,
+          "price": -260,
+          "book": "Hard Rock",
+          "streak": 7,
+          "home": true,
+          "alt": true,
+          "h2h": {
+            "games": 6,
+            "hits": 6
+          },
+          "split": {
+            "games": 5,
+            "hits": 4
+          },
+          "avg": 3,
+          "teamName": "Devils",
+          "sid": "4188794628102816160",
+          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/4188794628102816160",
+          "note": "Over 1.5 in 7 straight games.",
+          "watch": "nhl"
+        }
+      ]
     }
   ]
 }
