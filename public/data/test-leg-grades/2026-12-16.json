@@ -1,0 +1,12 @@
+{
+  "date": "2026-12-16",
+  "gradedAt": "2026-12-17T03:30:55.012Z",
+  "grades": [
+    {
+      "pickId": "2026-12-16-w-nhl-2026020547-t-kartye-sog-0.5",
+      "actual": 2,
+      "outcome": "win",
+      "profitAtLimit": 0.18214936247723124
+    }
+  ]
+}
