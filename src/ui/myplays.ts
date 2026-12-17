@@ -1,8 +1,9 @@
 import { easternDate } from "../data/autograde";
-import { legLabel, loadTickets, MARKETS, matchLeg, parseBackup, parseSlip, profitAt, profitFromLegs, recordOf, saveTickets, settleTicket, ticketOdds, type Candidate, type Draft, type LegResult, type Ticket, type TicketLeg } from "../engine/tickets";
+import { gradeTeamLeg, isTeamLeg, parseScore, legLabel, loadTickets, MARKETS, matchLeg, parseBackup, parseSlip, profitAt, profitFromLegs, recordOf, saveTickets, settleTicket, ticketOdds, type Candidate, type Draft, type LegResult, type Ticket, type TicketLeg } from "../engine/tickets";
 import type { DayGrades, DayFile, HandedPick } from "../engine/types";
 import type { UnderDay } from "../engine/unders";
 import { clear, h } from "./dom";
+import { loadGameLive } from "../data/live";
 import { applyCached, watchProps } from "./live";
 import { getJson } from "./picks";
 import { odds } from "./streaks";
@@ -19,8 +20,8 @@ async function dayData(date: string): Promise<DayData> {
     getJson<DayGrades>(`under-grades/${date}.json`).catch(() => null),
   ]);
   const cands: Candidate[] = [
-    ...(streaks?.picks ?? []).map((p) => ({ id: p.id, player: p.player, market: p.market, line: p.line, side: "over" as const, sport: p.sport, gameId: p.gameId, team: p.team, opponent: p.opponent, gameStart: p.gameStart, source: "streak" as const })),
-    ...(unders?.picks ?? []).map((p) => ({ id: p.id, player: p.player, market: p.market, line: p.line, side: "under" as const, sport: p.sport, gameId: p.gameId, team: p.team, opponent: p.opponent, gameStart: p.gameStart, source: "under" as const })),
+    ...(streaks?.picks ?? []).map((p) => ({ id: p.id, player: p.player, market: p.market, line: p.line, side: "over" as const, sport: p.sport, gameId: p.gameId, team: p.team, opponent: p.opponent, gameStart: p.gameStart, source: "streak" as const, ...(p.home != null ? { home: p.home } : {}), ...(p.teamName ? { teamName: p.teamName } : {}) })),
+    ...(unders?.picks ?? []).map((p) => ({ id: p.id, player: p.player, market: p.market, line: p.line, side: "under" as const, sport: p.sport, gameId: p.gameId, team: p.team, opponent: p.opponent, gameStart: p.gameStart, source: "under" as const, ...(p.home != null ? { home: p.home } : {}), ...(p.teamName ? { teamName: p.teamName } : {}) })),
   ];
   const grades = new Map<string, LegResult>();
   for (const g of [...(sg?.grades ?? []), ...(ug?.grades ?? [])]) grades.set(g.pickId, g.outcome as LegResult);
@@ -51,7 +52,31 @@ export async function renderMyPlays(view: HTMLElement): Promise<void> {
   const liveNote = h("span", { class: "mp-live" });
   view.append(h("div", { class: "mp-head" }, h("h2", {}, "My plays"), liveNote), quickPick, body);
 
+  /** Spread, total and moneyline legs graded from a finished game's score. Filled in each time the list is drawn. */
+  const teamRes = new Map<TicketLeg, LegResult>();
+  const liveCache = new Map<number, ReturnType<typeof loadGameLive>>();
+  const norm = (s: string): string => s.toLowerCase().replace(/[^a-z0-9]/g, "");
+  async function teamResult(t: Ticket, l: TicketLeg, data: DayData): Promise<LegResult | undefined> {
+    // The game: the named team's tracked picks, or (for a total) the game of another leg on the same ticket.
+    const want = norm(l.player);
+    let c = l.market === "total" ? undefined : data.cands.find((x) => x.teamName && want && (norm(x.teamName).includes(want) || want.includes(norm(x.teamName))));
+    if (!c) {
+      const other = t.legs.map((x) => (isTeamLeg(x) ? undefined : x.pick ?? matchLeg(x, data.cands))).find(Boolean);
+      c = other ? data.cands.find((x) => x.id === other.id) : undefined;
+    }
+    if (!c) return undefined;
+    let p = liveCache.get(c.gameId);
+    if (!p) { p = loadGameLive(c.sport as "nba" | "nfl" | "nhl", c.gameId, { team: c.team, opponent: c.opponent, start: c.gameStart }); liveCache.set(c.gameId, p); }
+    const g = await p;
+    const score = g && g.status.state === "post" ? parseScore(g.status.score) : null;
+    if (!score || (l.market !== "total" && c.home == null)) return undefined;
+    // For a total the side does not matter; for a spread or moneyline the pick's own team must be the one named on the leg.
+    const namedIsPick = l.market === "total" || (c.teamName != null && (norm(c.teamName).includes(want) || want.includes(norm(c.teamName))));
+    const isHome = namedIsPick ? c.home === true : c.home !== true;
+    return gradeTeamLeg(l, score, isHome);
+  }
   const resultOf = (t: Ticket, data: DayData) => (l: TicketLeg): LegResult | undefined => {
+    if (isTeamLeg(l)) return teamRes.get(l) ?? l.manual;
     const ref = l.pick ?? matchLeg(l, data.cands);
     return ref ? data.grades.get(ref.id) ?? l.manual : l.manual;
   };
@@ -59,6 +84,8 @@ export async function renderMyPlays(view: HTMLElement): Promise<void> {
   async function draw(): Promise<void> {
     const dates = [...new Set(tickets.map((t) => t.date))];
     const data = new Map(await Promise.all(dates.map(async (d) => [d, await getDay(d)] as const)));
+    teamRes.clear();
+    await Promise.all(tickets.flatMap((t) => t.legs.filter((l) => isTeamLeg(l) && l.manual == null).map(async (l) => { const r = await teamResult(t, l, data.get(t.date)!).catch(() => undefined); if (r) teamRes.set(l, r); })));
     const rows = tickets.map((ticket) => ({ ticket, settled: settleTicket(ticket, resultOf(ticket, data.get(ticket.date)!)) }));
     const rec = recordOf(rows);
     clear(body);
@@ -105,7 +132,7 @@ export async function renderMyPlays(view: HTMLElement): Promise<void> {
           h("div", { class: "tk-top" }, h("div", {}, h("div", { class: "mp-leg-name" }, `${l.player} ${legLabel(l)}`), meta ? h("div", { class: "mp-leg-meta" }, meta) : null),
             h("span", { class: `mp-pill ${r ?? "open"}` }, r === "win" ? "HIT" : r === "loss" ? "MISSED" : r === "push" ? "PUSH" : "OPEN")),
           live,
-          !ref && open && settled.state === "pending" ? h("div", { class: "tk-manual" }, h("span", { class: "muted" }, "Not a tracked pick: mark it yourself"),
+          !ref && open && settled.state === "pending" ? h("div", { class: "tk-manual" }, h("span", { class: "muted" }, isTeamLeg(l) ? "Team bet: grades itself from the final score, or mark it yourself" : "Not a tracked pick: mark it yourself"),
             ...(["win", "loss", "push"] as const).map((v) => h("button", { type: "button", class: "chip", onclick: () => { l.manual = v; saveTickets(tickets); void draw(); } }, v === "win" ? "Won" : v === "loss" ? "Lost" : "Push"))) : null);
         if (ref && open && settled.state === "pending") applyCached(el, { ...ref, player: l.player, market: l.market, line: l.line, side: l.side } as unknown as HandedPick);
         return { el, r };

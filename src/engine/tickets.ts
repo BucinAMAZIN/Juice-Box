@@ -62,11 +62,21 @@ export const MARKETS: Array<[string, string, RegExp]> = [
   ["assists", "Assists", /assists?/i],
   ["points", "Points", /points?|\bpts\b/i],
 ];
+// Team bets on a slip. These match a whole line only ("SPREAD"), so no player prop's wording can match them.
+MARKETS.push(
+  ["spread", "Spread", /^\s*(point\s*)?spread\s*$/i],
+  ["total", "Total points", /^\s*(game\s*)?total(\s+points)?\b.*$/i],
+  ["moneyline", "Moneyline", /^\s*money\s*line\s*$/i],
+);
+export const TEAM_MARKETS: ReadonlySet<string> = new Set(["spread", "total", "moneyline"]);
+export const isTeamLeg = (l: Pick<TicketLeg, "market">): boolean => TEAM_MARKETS.has(l.market);
 export const MARKET_NAME: Record<string, string> = Object.fromEntries(MARKETS.map(([k, n]) => [k, n]));
 
 const WORDS = new Set(["over", "under", "to", "record", "total", "player", "shots", "shot", "points", "point", "assists", "rebounds", "parlay", "bet", "slip", "wager", "stake", "payout", "win", "odds", "hard", "rock", "the", "of", "on", "goal", "made", "pts", "reb", "ast", "pra"]);
 
+const signed = (n: number): string => (n > 0 ? `+${n}` : String(n));
 export const legLabel = (l: Pick<TicketLeg, "market" | "line" | "side">): string =>
+  l.market === "spread" ? `${signed(l.line)} spread` : l.market === "total" ? `${l.side} ${l.line} total points` : l.market === "moneyline" ? "moneyline" :
   `${l.side === "over" ? `${Math.floor(l.line) + 1}+` : `under ${l.line}`} ${MARKET_NAME[l.market] ?? l.market}`;
 
 export interface Draft { stake?: number; toWin?: number; /** American odds of the whole ticket, as printed on the slip. */ odds?: number; legs: TicketLeg[] }
@@ -88,7 +98,31 @@ export function parseSlip(text: string): Draft {
   const legs: TicketLeg[] = [];
   let pending: { side: "over" | "under"; line: number; price?: number } | undefined;
   let name: string | undefined;
-  for (const line of lines) {
+  for (let i = 0; i < lines.length; i++) {
+    const line = lines[i]!;
+    const next = lines[i + 1] ?? "";
+    // Team bets: "Over 44.5" over "TOTAL", "49ers -8.5" over "SPREAD", "49ers -250" over "MONEYLINE". The label sits on the next line.
+    const total = /^\W{0,3}\w{0,2}\W{0,2}\s*(over|under)\s*(\d+(?:\.\d)?)\s*([+-]\d{3,4})?\s*$/i.exec(line);
+    if (total && /^\s*(game\s*)?total\b/i.test(next)) {
+      legs.push({ player: "Game total", market: "total", line: Number(total[2]), side: total[1]!.toLowerCase() === "under" ? "under" : "over", ...(total[3] ? { price: Number(total[3]) } : {}) });
+      pending = undefined;
+      i++;
+      continue;
+    }
+    const spread = /^(.*?[A-Za-z][A-Za-z .'&-]*?)\s+([+-])\s?(\d{1,2}(?:\.\d)?)\s*([+-]\d{3,4})?\s*$/.exec(line);
+    if (spread && /^\s*(point\s*)?spread\s*$/i.test(next)) {
+      legs.push({ player: spread[1]!.trim(), market: "spread", line: Number(`${spread[2]}${spread[3]}`), side: "over", ...(spread[4] ? { price: Number(spread[4]) } : {}) });
+      pending = undefined;
+      i++;
+      continue;
+    }
+    const ml = /^([A-Za-z][A-Za-z .'&-]*?)\s*([+-]\d{3,4})?\s*$/.exec(line);
+    if (ml && /^\s*money\s*line\s*$/i.test(next)) {
+      legs.push({ player: ml[1]!.trim(), market: "moneyline", line: 0, side: "over", ...(ml[2] ? { price: Number(ml[2]) } : {}) });
+      pending = undefined;
+      i++;
+      continue;
+    }
     const head = /^\W{0,3}\w{0,2}\W{0,2}\s*(over|under)\s*(\d+(?:\.\d)?)\s*([+-]\d{3,4})?\s*$/i.exec(line);
     if (head) {
       pending = { side: head[1]!.toLowerCase() === "under" ? "under" : "over", line: Number(head[2]), ...(head[3] ? { price: Number(head[3]) } : {}) };
@@ -149,7 +183,7 @@ export const profitFromLegs = (stake: number, legs: TicketLeg[]): number | undef
   legs.length > 0 && legs.every((l) => l.price != null) ? Math.round(stake * (legs.reduce((d, l) => d * americanToDecimal(l.price!), 1) - 1) * 100) / 100 : undefined;
 
 const sameLine = (a: number, b: number): boolean => Math.abs(a - b) < 0.01;
-export interface Candidate { id: string; player: string; market: string; line: number; side: "over" | "under"; sport: PickRef["sport"]; gameId: number; team: string; opponent: string; gameStart: string; source: PickRef["source"] }
+export interface Candidate { id: string; player: string; market: string; line: number; side: "over" | "under"; sport: PickRef["sport"]; gameId: number; team: string; opponent: string; gameStart: string; source: PickRef["source"]; home?: boolean; teamName?: string }
 
 /** The tracked pick a leg is, when exactly one fits: the same player, prop, side and line. */
 export function matchLeg(leg: TicketLeg, picks: Candidate[]): PickRef | undefined {
@@ -163,6 +197,21 @@ export function matchLeg(leg: TicketLeg, picks: Candidate[]): PickRef | undefine
   // The same prop can be tracked twice (a streak and an under never share a side, but two days' files might): take the first source.
   const p = hit[0];
   return p ? { id: p.id, sport: p.sport, gameId: p.gameId, team: p.team, opponent: p.opponent, gameStart: p.gameStart, source: p.source } : undefined;
+}
+
+/** "SF 27 - DAL 20" (away - home) into the two scores, or null before a game has a score. */
+export function parseScore(s: string | undefined): { away: number; home: number } | null {
+  const m = s ? /^\S+\s+(\d+)\s*-\s*\S+\s+(\d+)$/.exec(s.trim()) : null;
+  return m ? { away: Number(m[1]), home: Number(m[2]) } : null;
+}
+/** Grade a spread, total or moneyline leg from a final score. teamIsHome says which side the named team is on. */
+export function gradeTeamLeg(leg: Pick<TicketLeg, "market" | "line" | "side">, score: { away: number; home: number }, teamIsHome: boolean): LegResult {
+  const mine = teamIsHome ? score.home : score.away;
+  const theirs = teamIsHome ? score.away : score.home;
+  const sign = (x: number): LegResult => (x > 1e-9 ? "win" : x < -1e-9 ? "loss" : "push");
+  if (leg.market === "total") return sign(leg.side === "over" ? mine + theirs - leg.line : leg.line - (mine + theirs));
+  if (leg.market === "moneyline") return sign(mine - theirs);
+  return sign(mine - theirs + leg.line);
 }
 
 export interface Settled { state: TicketState; profit: number; approx?: boolean }

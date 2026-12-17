@@ -1,0 +1,52 @@
+import { describe, expect, it } from "vitest";
+import { gradeTeamLeg, legLabel, parseScore, parseSlip } from "../src/engine/tickets";
+
+const SLIP = `Hard Rock BET
+SGP 3-Bet Parlay +154
+Wager Payout
+$10 $25.40
+Over 209.5
+BROCK PURDY - PASSING YARDS
+49ers -8.5
+SPREAD
+Over 44.5
+CHRISTIAN MCCAFFREY - RUSHING YARDS`;
+
+describe("team legs on a slip", () => {
+  it("reads the spread leg along with both player props", () => {
+    const d = parseSlip(SLIP);
+    expect(d.legs.map((l) => [l.player, l.market, l.line, l.side])).toEqual([
+      ["Brock Purdy", "passYds", 209.5, "over"],
+      ["49ers", "spread", -8.5, "over"],
+      ["Christian Mccaffrey", "rushYds", 44.5, "over"],
+    ]);
+    expect(d.odds).toBe(154);
+  });
+  it("reads a game total and a moneyline", () => {
+    const d = parseSlip("Over 47.5 -110\nTOTAL POINTS\nChiefs -250\nMONEYLINE");
+    expect(d.legs.map((l) => [l.market, l.line, l.side, l.price])).toEqual([["total", 47.5, "over", -110], ["moneyline", 0, "over", -250]]);
+  });
+  it("labels them", () => {
+    expect(legLabel({ market: "spread", line: -8.5, side: "over" })).toBe("-8.5 spread");
+    expect(legLabel({ market: "total", line: 44.5, side: "under" })).toBe("under 44.5 total points");
+  });
+});
+
+describe("grading team legs", () => {
+  const score = { away: 20, home: 30 }; // home wins by 10, 50 total
+  it("spread", () => {
+    expect(gradeTeamLeg({ market: "spread", line: -8.5, side: "over" }, score, true)).toBe("win");
+    expect(gradeTeamLeg({ market: "spread", line: -10, side: "over" }, score, true)).toBe("push");
+    expect(gradeTeamLeg({ market: "spread", line: -10.5, side: "over" }, score, true)).toBe("loss");
+    expect(gradeTeamLeg({ market: "spread", line: 10.5, side: "over" }, score, false)).toBe("win");
+  });
+  it("total and moneyline", () => {
+    expect(gradeTeamLeg({ market: "total", line: 44.5, side: "over" }, score, true)).toBe("win");
+    expect(gradeTeamLeg({ market: "total", line: 44.5, side: "under" }, score, true)).toBe("loss");
+    expect(gradeTeamLeg({ market: "moneyline", line: 0, side: "over" }, score, false)).toBe("loss");
+  });
+  it("reads a score string", () => {
+    expect(parseScore("SF 27 - DAL 20")).toEqual({ away: 27, home: 20 });
+    expect(parseScore(undefined)).toBeNull();
+  });
+});
