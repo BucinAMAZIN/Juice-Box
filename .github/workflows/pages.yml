@@ -35,6 +35,7 @@ on:
           - probe
           - allowed
           - none
+          - auto
       league:
         description: "League for lines-backfill (nba, nfl, nhl, ncaaf, ncaab, mlb)"
         type: string
@@ -53,6 +54,8 @@ concurrency:
 jobs:
   build:
     runs-on: ubuntu-latest
+    outputs:
+      task: ${{ steps.task.outputs.task }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -70,6 +73,9 @@ jobs:
         run: |
           if [ "$EVENT" = "schedule" ]; then
             if [ "$SCHEDULE" = "47 13 * * *" ] || [ "$SCHEDULE" = "37 14 * * *" ] || [ "$SCHEDULE" = "43 18 * * *" ] || [ "$SCHEDULE" = "23 17 * * *" ] || [ "$SCHEDULE" = "37 21 * * *" ]; then echo "task=picks" >> "$GITHUB_OUTPUT"; else echo "task=grade" >> "$GITHUB_OUTPUT"; fi
+          elif [ "$EVENT" = "workflow_dispatch" ] && [ "$INPUT_TASK" = "auto" ]; then
+            # The outside timer (cron-job.org) calls "auto" every 30 minutes; the script picks picks, grade or idle.
+            node scripts/auto-task.mjs >> "$GITHUB_OUTPUT"
           elif [ "$EVENT" = "workflow_dispatch" ]; then
             echo "task=$INPUT_TASK" >> "$GITHUB_OUTPUT"
           else
@@ -77,6 +83,7 @@ jobs:
           fi
 
       - run: npm test
+        if: steps.task.outputs.task != 'idle'
 
       # Average minutes per game for the Playing time filter. Not critical, so a failure never stops the run.
       - name: NBA minutes
@@ -306,14 +313,17 @@ jobs:
           done
 
       - run: npm run build
+        if: steps.task.outputs.task != 'idle'
         env:
           VITE_BASE: /Juice-Box/
       - uses: actions/upload-pages-artifact@v3
+        if: steps.task.outputs.task != 'idle'
         with:
           path: dist
 
   deploy:
     needs: build
+    if: needs.build.outputs.task != 'idle'
     runs-on: ubuntu-latest
     environment:
       name: github-pages
