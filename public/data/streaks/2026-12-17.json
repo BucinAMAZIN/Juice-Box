@@ -632,7 +632,11 @@
       "avg": 11,
       "teamName": "Pacers",
       "note": "Over 7.5 in 7 straight games.",
-      "seasonAvg": 11
+      "seasonAvg": 11,
+      "h2h": {
+        "games": 3,
+        "hits": 0
+      }
     },
     {
       "id": "2026-12-17-s-nba-401910131-j-embiid-rebounds-6.5",
@@ -1047,7 +1051,15 @@
       "teamName": "Mavericks",
       "note": "Over 40.5 in 5 straight games.",
       "seasonAvg": 39.5,
-      "watch": "hot"
+      "watch": "hot",
+      "h2h": {
+        "games": 2,
+        "hits": 0
+      },
+      "split": {
+        "games": 20,
+        "hits": 7
+      }
     },
     {
       "id": "2026-12-17-s-nba-401910131-c-flagg-pr-32.5",
@@ -1073,7 +1085,15 @@
       "avg": 39.6,
       "teamName": "Mavericks",
       "note": "Over 32.5 in 5 straight games.",
-      "seasonAvg": 32.3
+      "seasonAvg": 32.3,
+      "h2h": {
+        "games": 2,
+        "hits": 0
+      },
+      "split": {
+        "games": 8,
+        "hits": 2
+      }
     },
     {
       "id": "2026-12-17-s-nba-401910131-c-flagg-pra-39.5",
@@ -1172,7 +1192,11 @@
       "avg": 25.4,
       "teamName": "Trail Blazers",
       "note": "Over 22.5 in 5 straight games.",
-      "seasonAvg": 24.1
+      "seasonAvg": 24.1,
+      "h2h": {
+        "games": 4,
+        "hits": 1
+      }
     },
     {
       "id": "2026-12-17-s-nba-401910131-c-flagg-points-24.5",
@@ -1892,7 +1916,11 @@
       "avg": 19.8,
       "teamName": "Hawks",
       "note": "Over 15.5 in 5 straight games.",
-      "seasonAvg": 17.6
+      "seasonAvg": 17.6,
+      "h2h": {
+        "games": 14,
+        "hits": 3
+      }
     },
     {
       "id": "2026-12-17-s-nba-401910130-o-toppin-pra-12.5",
@@ -1956,7 +1984,11 @@
       "avg": 25.4,
       "teamName": "Trail Blazers",
       "note": "Over 20.5 in 5 straight games.",
-      "seasonAvg": 24.1
+      "seasonAvg": 24.1,
+      "h2h": {
+        "games": 4,
+        "hits": 1
+      }
     },
     {
       "id": "2026-12-17-s-nba-401910131-c-flagg-points-22.5",
@@ -2055,7 +2087,11 @@
       "avg": 19.8,
       "teamName": "Hawks",
       "note": "Over 14.5 in 5 straight games.",
-      "seasonAvg": 17.6
+      "seasonAvg": 17.6,
+      "h2h": {
+        "games": 15,
+        "hits": 6
+      }
     },
     {
       "id": "2026-12-17-s-nba-401910130-a-nesmith-points-9.5",
@@ -2155,7 +2191,11 @@
       "avg": 39.6,
       "teamName": "Mavericks",
       "note": "Over 28.5 in 5 straight games.",
-      "seasonAvg": 32.3
+      "seasonAvg": 32.3,
+      "h2h": {
+        "games": 2,
+        "hits": 0
+      }
     },
     {
       "id": "2026-12-17-s-nba-401910132-a-wiggins-pra-17.5",
@@ -2216,7 +2256,15 @@
       "teamName": "Mavericks",
       "note": "Over 36.5 in 5 straight games.",
       "seasonAvg": 39.5,
-      "watch": "hot"
+      "watch": "hot",
+      "h2h": {
+        "games": 2,
+        "hits": 0
+      },
+      "split": {
+        "games": 20,
+        "hits": 8
+      }
     },
     {
       "id": "2026-12-17-s-nba-401910130-t-camara-ra-4.5",
@@ -3890,7 +3938,11 @@
       "avg": 33.17,
       "teamName": "Trail Blazers",
       "note": "Over 26.5 in 6 straight games.",
-      "seasonAvg": 31.2
+      "seasonAvg": 31.2,
+      "h2h": {
+        "games": 4,
+        "hits": 1
+      }
     },
     {
       "id": "2026-12-17-s-nba-401910130-d-avdija-pra-32.5",
@@ -3981,7 +4033,11 @@
       "avg": 50,
       "teamName": "Mavericks",
       "note": "Over 35.5 in 5 straight games.",
-      "seasonAvg": 40.1
+      "seasonAvg": 40.1,
+      "h2h": {
+        "games": 2,
+        "hits": 0
+      }
     },
     {
       "id": "2026-12-17-s-nba-401910130-a-nesmith-pra-15.5",
@@ -4681,6 +4737,175 @@
       "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/4796558296060395915",
       "note": "Over 2.5 in 17 straight games.",
       "seasonAvg": 4.6
+    },
+    {
+      "id": "2026-12-17-s-nba-401910132-c-kispert-points-6.5",
+      "createdAt": "2026-12-17T22:35:06.606Z",
+      "gameStart": "2026-12-18T02:00Z",
+      "gameId": 401910132,
+      "sport": "nba",
+      "kind": "streak",
+      "player": "Corey Kispert",
+      "team": "ATL",
+      "opponent": "DEN",
+      "market": "points",
+      "line": 6.5,
+      "side": "over",
+      "modelProb": 0.7142857142857143,
+      "limitOdds": -250,
+      "mean": 6.5,
+      "price": -250,
+      "book": "Sportsbet",
+      "streak": 5,
+      "home": false,
+      "alt": true,
+      "h2h": {
+        "games": 1,
+        "hits": 0
+      },
+      "split": {
+        "games": 9,
+        "hits": 7
+      },
+      "avg": 10.2,
+      "teamName": "Hawks",
+      "note": "Over 6.5 in 5 straight games.",
+      "seasonAvg": 9.1
+    },
+    {
+      "id": "2026-12-17-s-nba-401910132-c-kispert-pr-8.5",
+      "createdAt": "2026-12-17T22:35:06.606Z",
+      "gameStart": "2026-12-18T02:00Z",
+      "gameId": 401910132,
+      "sport": "nba",
+      "kind": "streak",
+      "player": "Corey Kispert",
+      "team": "ATL",
+      "opponent": "DEN",
+      "market": "pr",
+      "line": 8.5,
+      "side": "over",
+      "modelProb": 0.7442455242966751,
+      "limitOdds": -291,
+      "mean": 8.5,
+      "price": -291,
+      "book": "Fanduel",
+      "streak": 5,
+      "home": false,
+      "alt": true,
+      "split": {
+        "games": 9,
+        "hits": 7
+      },
+      "avg": 15.4,
+      "teamName": "Hawks",
+      "note": "Over 8.5 in 5 straight games.",
+      "seasonAvg": 11.9,
+      "watch": "hot"
+    },
+    {
+      "id": "2026-12-17-s-nba-401910130-t-mcconnell-ra-4.5",
+      "createdAt": "2026-12-17T22:35:06.606Z",
+      "gameStart": "2026-12-18T00:00Z",
+      "gameId": 401910130,
+      "sport": "nba",
+      "kind": "streak",
+      "player": "T.J. McConnell",
+      "team": "IND",
+      "opponent": "POR",
+      "market": "ra",
+      "line": 4.5,
+      "side": "over",
+      "modelProb": 0.7530864197530864,
+      "limitOdds": -305,
+      "mean": 4.5,
+      "price": -305,
+      "book": "Leovegas",
+      "streak": 5,
+      "home": true,
+      "alt": true,
+      "h2h": {
+        "games": 4,
+        "hits": 4
+      },
+      "split": {
+        "games": 6,
+        "hits": 6
+      },
+      "avg": 7.2,
+      "teamName": "Pacers",
+      "note": "Over 4.5 in 5 straight games."
+    },
+    {
+      "id": "2026-12-17-s-nba-401910132-c-kispert-rebounds-1.5",
+      "createdAt": "2026-12-17T22:35:06.606Z",
+      "gameStart": "2026-12-18T02:00Z",
+      "gameId": 401910132,
+      "sport": "nba",
+      "kind": "streak",
+      "player": "Corey Kispert",
+      "team": "ATL",
+      "opponent": "DEN",
+      "market": "rebounds",
+      "line": 1.5,
+      "side": "over",
+      "modelProb": 0.7777777777777779,
+      "limitOdds": -350,
+      "mean": 1.5,
+      "price": -350,
+      "book": "Hard Rock",
+      "streak": 5,
+      "home": false,
+      "alt": true,
+      "h2h": {
+        "games": 1,
+        "hits": 1
+      },
+      "split": {
+        "games": 4,
+        "hits": 3
+      },
+      "avg": 5.2,
+      "teamName": "Hawks",
+      "sid": "8802395704533320080",
+      "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/8802395704533320080",
+      "note": "Over 1.5 in 5 straight games.",
+      "seasonAvg": 2.8,
+      "watch": "hot"
+    },
+    {
+      "id": "2026-12-17-s-nba-401910132-c-kispert-points-5.5",
+      "createdAt": "2026-12-17T22:35:06.606Z",
+      "gameStart": "2026-12-18T02:00Z",
+      "gameId": 401910132,
+      "sport": "nba",
+      "kind": "streak",
+      "player": "Corey Kispert",
+      "team": "ATL",
+      "opponent": "DEN",
+      "market": "points",
+      "line": 5.5,
+      "side": "over",
+      "modelProb": 0.7811816192560176,
+      "limitOdds": -357,
+      "mean": 5.5,
+      "price": -357,
+      "book": "Neds",
+      "streak": 5,
+      "home": false,
+      "alt": true,
+      "h2h": {
+        "games": 1,
+        "hits": 0
+      },
+      "split": {
+        "games": 9,
+        "hits": 7
+      },
+      "avg": 10.2,
+      "teamName": "Hawks",
+      "note": "Over 5.5 in 5 straight games.",
+      "seasonAvg": 9.1
     }
   ],
   "tickets": [],
