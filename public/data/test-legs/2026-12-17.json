@@ -97,6 +97,30 @@
       "teamName": "Capitals",
       "home": true,
       "note": "Hard Rock line from the wider NHL pool (not on a streak list)."
+    },
+    {
+      "id": "2026-12-17-w-nhl-2026020553-k-marchenko-sog-0.5",
+      "createdAt": "2026-12-17T16:48:53.855Z",
+      "gameStart": "2026-12-18T00:30:00Z",
+      "gameId": 2026020553,
+      "sport": "nhl",
+      "kind": "streak",
+      "player": "Kirill Marchenko",
+      "team": "TOR",
+      "opponent": "NJD",
+      "market": "sog",
+      "line": 0.5,
+      "side": "over",
+      "modelProb": 0.8402555910543131,
+      "limitOdds": -526,
+      "mean": 0.5,
+      "price": -526,
+      "book": "Hard Rock",
+      "sid": "978291043741073822",
+      "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/978291043741073822",
+      "teamName": "Maple Leafs",
+      "home": false,
+      "note": "Hard Rock line from the wider NHL pool (not on a streak list)."
     }
   ]
 }
