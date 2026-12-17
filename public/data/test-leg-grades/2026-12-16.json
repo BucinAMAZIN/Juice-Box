@@ -1,6 +1,6 @@
 {
   "date": "2026-12-16",
-  "gradedAt": "2026-12-17T05:43:09.487Z",
+  "gradedAt": "2026-12-17T10:25:55.896Z",
   "grades": [
     {
       "pickId": "2026-12-16-w-nhl-2026020547-t-kartye-sog-0.5",
@@ -19,6 +19,18 @@
       "actual": 0,
       "outcome": "loss",
       "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-16-w-nhl-2026020550-m-marchment-sog-0.5",
+      "actual": 0,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-16-w-nhl-2026020550-l-cagnoni-sog-0.5",
+      "actual": 1,
+      "outcome": "win",
+      "profitAtLimit": 0.25
     }
   ]
 }

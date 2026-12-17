@@ -1,6 +1,6 @@
 {
   "date": "2026-12-16",
-  "gradedAt": "2026-12-17T05:41:43.120Z",
+  "gradedAt": "2026-12-17T10:24:32.529Z",
   "grades": [
     {
       "pickId": "2026-12-16-s-nba-401910117-a-dybantsa-ra-7.5",
@@ -2293,6 +2293,72 @@
       "actual": 5,
       "outcome": "loss",
       "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-16-s-nhl-2026020550-i-stenberg-points-0.5",
+      "actual": 2,
+      "outcome": "win",
+      "profitAtLimit": 0.9090909090909092
+    },
+    {
+      "pickId": "2026-12-16-s-nhl-2026020550-m-celebrini-points-0.5",
+      "actual": 1,
+      "outcome": "win",
+      "profitAtLimit": 0.4444444444444444
+    },
+    {
+      "pickId": "2026-12-16-s-nhl-2026020550-i-stenberg-goals-0.5",
+      "actual": 0,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-16-s-nhl-2026020550-i-stenberg-sog-2.5",
+      "actual": 0,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-16-s-nhl-2026020550-m-celebrini-assists-0.5",
+      "actual": 1,
+      "outcome": "win",
+      "profitAtLimit": 0.9090909090909092
+    },
+    {
+      "pickId": "2026-12-16-s-nhl-2026020550-i-stenberg-sog-1.5",
+      "actual": 0,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-16-s-nhl-2026020550-w-smith-points-0.5",
+      "actual": 1,
+      "outcome": "win",
+      "profitAtLimit": 0.7692307692307692
+    },
+    {
+      "pickId": "2026-12-16-s-nhl-2026020550-w-smith-sog-1.5",
+      "actual": 1,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-16-s-nhl-2026020550-m-misa-sog-0.5",
+      "actual": 0,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-16-s-nhl-2026020550-d-orlov-sog-0.5",
+      "actual": 3,
+      "outcome": "win",
+      "profitAtLimit": 0.4878048780487805
+    },
+    {
+      "pickId": "2026-12-16-s-nhl-2026020550-d-nurse-sog-0.5",
+      "actual": 1,
+      "outcome": "win",
+      "profitAtLimit": 0.2666666666666666
     }
   ]
 }

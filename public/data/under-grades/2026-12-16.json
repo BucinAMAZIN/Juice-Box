@@ -1,6 +1,6 @@
 {
   "date": "2026-12-16",
-  "gradedAt": "2026-12-17T05:43:10.232Z",
+  "gradedAt": "2026-12-17T10:25:56.493Z",
   "grades": [
     {
       "pickId": "2026-12-16-u-nba-401910119-d-robinson-threes-3.5",
@@ -3137,6 +3137,78 @@
     {
       "pickId": "2026-12-16-u-nhl-2026020548-c-makar-sog-2.5",
       "actual": 5,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-16-u-nhl-2026020550-m-celebrini-points-1.5",
+      "actual": 1,
+      "outcome": "win",
+      "profitAtLimit": 0.3999999999999999
+    },
+    {
+      "pickId": "2026-12-16-u-nhl-2026020550-m-stone-points-1.5",
+      "actual": 1,
+      "outcome": "win",
+      "profitAtLimit": 0.41666666666666674
+    },
+    {
+      "pickId": "2026-12-16-u-nhl-2026020550-m-marner-points-1.5",
+      "actual": 1,
+      "outcome": "win",
+      "profitAtLimit": 0.4761904761904763
+    },
+    {
+      "pickId": "2026-12-16-u-nhl-2026020550-w-karlsson-sog-2.5",
+      "actual": 1,
+      "outcome": "win",
+      "profitAtLimit": 0.5263157894736841
+    },
+    {
+      "pickId": "2026-12-16-u-nhl-2026020550-j-eichel-sog-3.5",
+      "actual": 3,
+      "outcome": "win",
+      "profitAtLimit": 0.5714285714285714
+    },
+    {
+      "pickId": "2026-12-16-u-nhl-2026020550-w-smith-sog-2.5",
+      "actual": 1,
+      "outcome": "win",
+      "profitAtLimit": 0.606060606060606
+    },
+    {
+      "pickId": "2026-12-16-u-nhl-2026020550-m-stone-sog-2.5",
+      "actual": 1,
+      "outcome": "win",
+      "profitAtLimit": 0.6666666666666665
+    },
+    {
+      "pickId": "2026-12-16-u-nhl-2026020550-j-eichel-points-1.5",
+      "actual": 0,
+      "outcome": "win",
+      "profitAtLimit": 0.7407407407407407
+    },
+    {
+      "pickId": "2026-12-16-u-nhl-2026020550-m-marner-sog-2.5",
+      "actual": 3,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-16-u-nhl-2026020550-t-hertl-sog-2.5",
+      "actual": 0,
+      "outcome": "win",
+      "profitAtLimit": 0.8
+    },
+    {
+      "pickId": "2026-12-16-u-nhl-2026020550-m-celebrini-sog-2.5",
+      "actual": 3,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-16-u-nhl-2026020550-j-eichel-sog-2.5",
+      "actual": 3,
       "outcome": "loss",
       "profitAtLimit": -1
     }
