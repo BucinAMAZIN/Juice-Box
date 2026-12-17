@@ -1306,12 +1306,12 @@
     {
       "date": "2026-12-17",
       "sport": "nhl",
-      "lockedAt": "2026-12-17T15:09:58.589Z",
+      "lockedAt": "2026-12-17T15:17:40.176Z",
       "rule": 3,
       "legs": [
         {
           "id": "2026-12-17-w-nhl-2026020554-k-letang-sog-0.5",
-          "createdAt": "2026-12-17T15:09:58.589Z",
+          "createdAt": "2026-12-17T15:17:40.176Z",
           "gameStart": "2026-12-18T00:00:00Z",
           "gameId": 2026020554,
           "sport": "nhl",
@@ -1335,7 +1335,7 @@
         },
         {
           "id": "2026-12-17-w-nhl-2026020556-j-eberle-sog-0.5",
-          "createdAt": "2026-12-17T15:09:58.589Z",
+          "createdAt": "2026-12-17T15:17:40.176Z",
           "gameStart": "2026-12-18T00:00:00Z",
           "gameId": 2026020556,
           "sport": "nhl",
@@ -1358,8 +1358,8 @@
           "note": "Hard Rock line from the wider NHL pool (not on a streak list)."
         },
         {
-          "id": "2026-12-17-w-nhl-2026020555-d-strome-sog-0.5",
-          "createdAt": "2026-12-17T15:09:58.589Z",
+          "id": "2026-12-17-s-nhl-2026020555-d-strome-sog-0.5",
+          "createdAt": "2026-12-17T15:15:36.026Z",
           "gameStart": "2026-12-18T00:00:00Z",
           "gameId": 2026020555,
           "sport": "nhl",
@@ -1375,16 +1375,28 @@
           "mean": 0.5,
           "price": -549,
           "book": "Hard Rock",
+          "streak": 6,
+          "home": true,
+          "alt": true,
+          "h2h": {
+            "games": 5,
+            "hits": 5
+          },
+          "split": {
+            "games": 16,
+            "hits": 14
+          },
+          "avg": 2,
+          "teamName": "Capitals",
           "sid": "9098510299805385092",
           "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/9098510299805385092",
-          "streak": 6,
-          "teamName": "Capitals",
-          "home": true,
-          "note": "Hard Rock line from the wider NHL pool (not on a streak list)."
+          "note": "Over 0.5 in 6 straight games.",
+          "watch": "nhl"
         }
       ],
       "swapped": [
-        "Vince Dunn 1+ sog"
+        "Vince Dunn 1+ sog",
+        "Dylan Strome 1+ sog"
       ]
     }
   ]
