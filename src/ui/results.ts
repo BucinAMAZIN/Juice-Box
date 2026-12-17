@@ -1,4 +1,3 @@
-import { isLast10Only } from "../engine/streaks";
 import type { DayFile, DayGrades, HandedPick } from "../engine/types";
 import { clear, h } from "./dom";
 import type { PicksSource } from "./picks";
@@ -30,7 +29,7 @@ function row(p: HandedPick, outcome: string | undefined, actual: number | undefi
     "article",
     { class: `pick ${outcome ?? "open"}` },
     h("div", { class: "pick-top" }, h("strong", {}, propText(p)), h("span", { class: `badge ${outcome ?? "open"}` }, label)),
-    h("div", { class: "muted" }, `${p.teamName ?? p.team} vs ${p.opponent} · ${SPORT[p.sport] ?? p.sport.toUpperCase()} · ${isLast10Only(p) ? `${p.last10!.hits} of last ${p.last10!.games}, ` : ""}${p.streak ?? "?"} straight · ${p.price != null ? odds(p.price) : ""}`),
+    h("div", { class: "muted" }, `${p.teamName ?? p.team} vs ${p.opponent} · ${SPORT[p.sport] ?? p.sport.toUpperCase()} · ${p.streak ?? "?"} straight · ${p.price != null ? odds(p.price) : ""}`),
   );
 }
 

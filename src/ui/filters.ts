@@ -1,4 +1,3 @@
-import { isLast10Only } from "../engine/streaks";
 import type { HandedPick } from "../engine/types";
 import { lookupByName } from "../data/names";
 import { gameSelected, matchKey, selectedCount } from "./gamepick";
@@ -19,8 +18,6 @@ export interface Filters {
   cushion: number;
   /** Only props Hard Rock lists. */
   hrOnly: boolean;
-  /** Also list picks with 8+ hits in the last 10 games but no 5-game streak. */
-  last10: boolean;
   /** Playing-time level 0 to 3 (see PLAYING_TIME); NFL props pass. */
   minutes: number;
 }
@@ -35,7 +32,7 @@ export const PLAYING_TIME: Partial<Record<string, number[]>> = { nba: [20, 28, 3
 /** Playing time in each sport's own measure: NBA minutes per game, NHL time on ice per game. Null where we have no such number. */
 export const minutesOf = (p: HandedPick): number | null => (p.sport === "nba" ? lookupByName(minutesByKey, p.player) ?? 0 : p.sport === "nhl" && toiByKey.size > 0 ? lookupByName(toiByKey, p.player) ?? 0 : null);
 
-export const defaultFilters = (): Filters => ({ off: new Set(), line: "all", minStreak: 0, maxJuice: 0, h2h: 0, split: 0, cushion: 0, hrOnly: false, last10: false, minutes: 0 });
+export const defaultFilters = (): Filters => ({ off: new Set(), line: "all", minStreak: 0, maxJuice: 0, h2h: 0, split: 0, cushion: 0, hrOnly: false, minutes: 0 });
 
 const rate = (r?: { games: number; hits: number }): number | null => (r && r.games > 0 ? r.hits / r.games : null);
 /** How far the average over the streak sits above the bet line, as a share of the line. */
@@ -45,7 +42,6 @@ export const gameKey = (p: HandedPick): string => matchKey(p.sport, p.team, p.op
 export function passes(p: HandedPick, f: Filters): boolean {
   if (f.off.has(p.market)) return false;
   if (f.hrOnly && !p.url) return false;
-  if (isLast10Only(p) && !f.last10) return false;
   if (f.line === "main" && p.alt === true) return false;
   if (f.line === "alt" && p.alt !== true) return false;
   if (!gameSelected(gameKey(p))) return false;
@@ -72,7 +68,7 @@ export function passes(p: HandedPick, f: Filters): boolean {
 }
 
 export function activeCount(f: Filters): number {
-  return f.off.size + (f.line !== "all" ? 1 : 0) + (selectedCount() ? 1 : 0) + (f.minStreak ? 1 : 0) + (f.maxJuice ? 1 : 0) + (f.h2h ? 1 : 0) + (f.split ? 1 : 0) + (f.cushion ? 1 : 0) + (f.hrOnly ? 1 : 0) + (f.last10 ? 1 : 0) + (f.minutes ? 1 : 0);
+  return f.off.size + (f.line !== "all" ? 1 : 0) + (selectedCount() ? 1 : 0) + (f.minStreak ? 1 : 0) + (f.maxJuice ? 1 : 0) + (f.h2h ? 1 : 0) + (f.split ? 1 : 0) + (f.cushion ? 1 : 0) + (f.hrOnly ? 1 : 0) + (f.minutes ? 1 : 0);
 }
 
 export function loadFilters(): Filters {
@@ -83,7 +79,6 @@ export function loadFilters(): Filters {
       f.off = new Set(raw.off ?? []);
       if (raw.line === "main" || raw.line === "alt") f.line = raw.line;
       if (raw.hrOnly === true) f.hrOnly = true;
-      if (raw.last10 === true) f.last10 = true;
       for (const k of ["minStreak", "maxJuice", "h2h", "split", "cushion", "minutes"] as const) if (typeof raw[k] === "number") f[k] = raw[k]!;
     }
   } catch {

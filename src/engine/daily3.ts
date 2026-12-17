@@ -8,7 +8,6 @@
  * when priced at 77%, while 1+ shot hit its price; assists and rebounds from 34+ minute NBA players hit 90%+.
  * Version 4 (Dec 12, the user's call): legs may be priced down to -550, and the whole ticket must still pay +100 or more.
  */
-import { isLast10Only } from "./streaks";
 import { americanToDecimal, decimalToAmerican } from "../core/odds";
 import { lookupByName } from "../data/names";
 import type { GradedPick, HandedPick } from "./types";
@@ -80,7 +79,7 @@ export interface Daily3Inputs {
  * until the ticket pays +100 or no ticket can be built.
  */
 export function selectDaily3(picks: HandedPick[], x: Daily3Inputs, keep: ReadonlySet<string> = new Set()): HandedPick[] | null {
-  let pool = picks.filter((p) => !isLast10Only(p));
+  let pool = picks;
   // The original NHL rule has no minimum on what the ticket pays.
   if ((x.sport ?? "nba") === "nhl") return pickLegs(pool, x, keep);
   for (;;) {

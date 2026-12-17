@@ -5,7 +5,6 @@ import { type BlowoutSource, blowoutSource, renderBlowoutPanel } from "./blowout
 import type { BlowoutGame } from "../engine/blowouts";
 import { clear, h } from "./dom";
 import { clearGames, gameLabel, gamePicker } from "./gamepick";
-import { isLast10Only } from "../engine/streaks";
 import { setMinutes, activeCount, cushionOf, defaultFilters, gameKey, loadFilters, passes, saveFilters, type Filters } from "./filters";
 import { getJson, pullToRefresh, type PicksSource } from "./picks";
 
@@ -127,10 +126,9 @@ function badge(p: HandedPick): HTMLElement {
   const signs = p.sport === "nba" || p.sport === "nhl" ? watchSigns(recentFor(p.player, p.sport), p.market, seasonAvgOf(p), new Date(p.gameStart).toLocaleDateString("en-CA", { timeZone: "America/New_York" })) : [];
   const state = stateOf(signs);
   const avg = seasonAvgOf(p);
-  const l10Only = isLast10Only(p);
   const crack = state === "ok" ? null : h("span", { class: `crack ${state}`, "aria-hidden": "true" });
   return h("div", { class: "s-badgebox" },
-    h("div", { class: state === "ok" ? "s-streak" : `s-streak warn ${state}`, title: signs.length ? `Watch: ${signs.map((x) => x.label).join(", ")}. Streaks like this have ended more often.` : "Straight games over this line" }, crack, h("span", {}, l10Only ? `${p.last10!.hits}/${p.last10!.games}` : String(p.streak ?? "")), h("small", {}, l10Only ? "last 10" : "streak"), state === "ok" ? null : h("em", {}, state)),
+    h("div", { class: state === "ok" ? "s-streak" : `s-streak warn ${state}`, title: signs.length ? `Watch: ${signs.map((x) => x.label).join(", ")}. Streaks like this have ended more often.` : "Straight games over this line" }, crack, h("span", {}, String(p.streak ?? "")), h("small", {}, "streak"), state === "ok" ? null : h("em", {}, state)),
     ...(avg != null ? [h("div", { class: "s-season", title: "What this player averages per game this season for this stat" }, h("span", {}, String(avg)), h("small", {}, "per game"))] : []),
     ...(p.sport === "nba" || p.sport === "nhl" || p.sport === "nfl" ? [h("div", { class: "s-team" }, h("img", { class: "s-logo", src: teamLogo(p.sport, p.team), alt: p.team, loading: "lazy", onerror: (e: Event) => (e.target as HTMLElement).parentElement?.remove() }), h("small", {}, (p.teamName ?? p.team).toUpperCase()))] : []),
   );
@@ -234,7 +232,6 @@ export function renderStreakDay(view: HTMLElement, day: DayFile, state: StreakSt
   panel.append(
     marketBox,
     group("Book", [["All", false], ["Hard Rock price only", true]] as Array<[string, boolean]>, () => state.filters.hrOnly, (v) => (state.filters.hrOnly = v)),
-    group("Last 10", [["Streaks only", false], ["Also 8+ of last 10", true]] as Array<[string, boolean]>, () => state.filters.last10, (v) => (state.filters.last10 = v)),
     group("Line", [["All", "all"], ["Main", "main"], ["Alt", "alt"]] as Array<[string, Filters["line"]]>, () => state.filters.line, (v) => (state.filters.line = v)),
     group("Streak", [["Any", 0], ["7+", 7], ["10+", 10]] as Array<[string, number]>, () => state.filters.minStreak, (v) => (state.filters.minStreak = v)),
     group("Price", [["Any", 0], ["-200", -200], ["-300", -300], ["-400", -400], ["-500", -500]] as Array<[string, number]>, () => state.filters.maxJuice, (v) => (state.filters.maxJuice = v)),

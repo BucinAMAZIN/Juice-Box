@@ -27,7 +27,7 @@ export interface Records {
   byLine: Map<string, Tally>;
 }
 
-export const streakBucket = (n: number): string => (n >= 10 ? "10+ straight" : n >= 7 ? "7 to 9 straight" : n >= 5 ? "5 to 6 straight" : "Under 5 (last 10 list)");
+export const streakBucket = (n: number): string => (n >= 10 ? "10+ straight" : n >= 7 ? "7 to 9 straight" : "5 to 6 straight");
 export const priceBucket = (p: number): string => (p <= -300 ? "-300 or shorter" : p <= -200 ? "-299 to -200" : p <= -150 ? "-199 to -150" : "-149 or longer");
 
 export const rateBucket = (r?: { games: number; hits: number }): string => {
