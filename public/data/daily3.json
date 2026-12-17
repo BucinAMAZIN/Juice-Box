@@ -2730,7 +2730,7 @@
     },
     {
       "date": "2026-12-17",
-      "lockedAt": "2026-12-17T21:38:50.310Z",
+      "lockedAt": "2026-12-17T21:58:28.602Z",
       "rule": 4,
       "legs": [
         {
@@ -2808,44 +2808,39 @@
           "watch": "hot"
         },
         {
-          "id": "2026-12-17-s-nba-401910130-a-nembhard-rebounds-1.5",
-          "createdAt": "2026-12-17T15:01:21.629Z",
-          "gameStart": "2026-12-18T00:00Z",
-          "gameId": 401910130,
+          "id": "2026-12-17-s-nba-401910132-n-alexanderwalker-assists-1.5",
+          "createdAt": "2026-12-17T21:56:05.554Z",
+          "gameStart": "2026-12-18T02:00Z",
+          "gameId": 401910132,
           "sport": "nba",
           "kind": "streak",
-          "player": "Andrew Nembhard",
-          "team": "IND",
-          "opponent": "POR",
-          "market": "rebounds",
+          "player": "Nickeil Alexander-Walker",
+          "team": "ATL",
+          "opponent": "DEN",
+          "market": "assists",
           "line": 1.5,
           "side": "over",
-          "modelProb": 0.7333333333333333,
-          "limitOdds": -275,
+          "modelProb": 0.8181818181818181,
+          "limitOdds": -450,
           "mean": 1.5,
-          "price": -260,
+          "price": -450,
           "book": "Hard Rock",
-          "streak": 6,
-          "home": true,
+          "streak": 8,
+          "last10": {
+            "games": 10,
+            "hits": 9
+          },
+          "home": false,
           "alt": true,
-          "h2h": {
-            "games": 2,
-            "hits": 2
-          },
-          "split": {
-            "games": 7,
-            "hits": 7
-          },
-          "avg": 2.5,
-          "teamName": "Pacers",
-          "sid": "1717758071354294695",
-          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/1717758071354294695",
-          "note": "Over 1.5 in 6 straight games.",
-          "seasonAvg": 2.4
+          "teamName": "Hawks",
+          "sid": "6135827737172115845",
+          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/6135827737172115845",
+          "note": "Over 1.5 in 9 of the last 10 games."
         }
       ],
       "swapped": [
-        "Aaron Nesmith 2+ assists"
+        "Aaron Nesmith 2+ assists",
+        "Andrew Nembhard 2+ rebounds"
       ]
     }
   ]
