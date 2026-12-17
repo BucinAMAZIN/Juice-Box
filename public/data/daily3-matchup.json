@@ -1194,122 +1194,6 @@
     },
     {
       "date": "2026-12-17",
-      "sport": "multi",
-      "lockedAt": "2026-12-17T16:48:53.855Z",
-      "rule": 1,
-      "legs": [
-        {
-          "id": "2026-12-17-s-nfl-401873124-o-hampton-rushYds-39.5",
-          "createdAt": "2026-12-17T15:01:21.629Z",
-          "gameStart": "2026-12-18T01:15Z",
-          "gameId": 401873124,
-          "sport": "nfl",
-          "kind": "streak",
-          "player": "Omarion Hampton",
-          "team": "LAC",
-          "opponent": "SF",
-          "market": "rushYds",
-          "line": 39.5,
-          "side": "over",
-          "modelProb": 0.75,
-          "limitOdds": -300,
-          "mean": 39.5,
-          "price": -300,
-          "book": "Hard Rock",
-          "streak": 6,
-          "home": true,
-          "alt": true,
-          "split": {
-            "games": 3,
-            "hits": 3
-          },
-          "avg": 75.83,
-          "teamName": "Chargers",
-          "sid": "1864363313763320218",
-          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/1864363313763320218",
-          "note": "Over 39.5 in 6 straight games."
-        },
-        {
-          "id": "2026-12-17-s-nba-401910131-l-james-threes-0.5",
-          "createdAt": "2026-12-17T15:01:21.629Z",
-          "gameStart": "2026-12-18T00:00Z",
-          "gameId": 401910131,
-          "sport": "nba",
-          "kind": "streak",
-          "player": "LeBron James",
-          "team": "PHI",
-          "opponent": "DAL",
-          "market": "threes",
-          "line": 0.5,
-          "side": "over",
-          "modelProb": 0.8181818181818181,
-          "limitOdds": -450,
-          "mean": 0.5,
-          "price": -450,
-          "book": "Hard Rock",
-          "streak": 8,
-          "home": true,
-          "alt": true,
-          "h2h": {
-            "games": 4,
-            "hits": 4
-          },
-          "split": {
-            "games": 5,
-            "hits": 5
-          },
-          "avg": 3,
-          "teamName": "76ers",
-          "sid": "1135543016356970930",
-          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/1135543016356970930",
-          "note": "Over 0.5 in 8 straight games.",
-          "seasonAvg": 1.6,
-          "watch": "hot"
-        },
-        {
-          "id": "2026-12-17-s-nhl-2026020552-s-nemec-sog-0.5",
-          "createdAt": "2026-12-17T15:01:21.629Z",
-          "gameStart": "2026-12-18T00:00:00Z",
-          "gameId": 2026020552,
-          "sport": "nhl",
-          "kind": "streak",
-          "player": "Simon Nemec",
-          "team": "CGY",
-          "opponent": "TBL",
-          "market": "sog",
-          "line": 0.5,
-          "side": "over",
-          "modelProb": 0.7613365155131264,
-          "limitOdds": -319,
-          "mean": 0.5,
-          "price": -426,
-          "book": "Hard Rock",
-          "streak": 6,
-          "home": false,
-          "alt": true,
-          "h2h": {
-            "games": 4,
-            "hits": 4
-          },
-          "split": {
-            "games": 5,
-            "hits": 4
-          },
-          "avg": 1.5,
-          "teamName": "Flames",
-          "note": "Over 0.5 in 6 straight games.",
-          "watch": "nhl",
-          "sid": "4264490440350368132",
-          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/4264490440350368132"
-        }
-      ],
-      "swapped": [
-        "Zayne Parekh 1+ sog",
-        "Connor McMichael 1+ sog"
-      ]
-    },
-    {
-      "date": "2026-12-17",
       "sport": "nhl",
       "lockedAt": "2026-12-17T19:19:52.971Z",
       "rule": 3,
@@ -1391,6 +1275,122 @@
         "Vince Dunn 1+ sog",
         "Dylan Strome 1+ sog",
         "Kirill Marchenko 1+ sog"
+      ]
+    },
+    {
+      "date": "2026-12-17",
+      "sport": "multi",
+      "lockedAt": "2026-12-17T20:30:34.820Z",
+      "rule": 1,
+      "legs": [
+        {
+          "id": "2026-12-17-s-nhl-2026020552-s-nemec-sog-0.5",
+          "createdAt": "2026-12-17T15:01:21.629Z",
+          "gameStart": "2026-12-18T00:00:00Z",
+          "gameId": 2026020552,
+          "sport": "nhl",
+          "kind": "streak",
+          "player": "Simon Nemec",
+          "team": "CGY",
+          "opponent": "TBL",
+          "market": "sog",
+          "line": 0.5,
+          "side": "over",
+          "modelProb": 0.7613365155131264,
+          "limitOdds": -319,
+          "mean": 0.5,
+          "price": -426,
+          "book": "Hard Rock",
+          "streak": 6,
+          "home": false,
+          "alt": true,
+          "h2h": {
+            "games": 4,
+            "hits": 4
+          },
+          "split": {
+            "games": 5,
+            "hits": 4
+          },
+          "avg": 1.5,
+          "teamName": "Flames",
+          "note": "Over 0.5 in 6 straight games.",
+          "watch": "nhl",
+          "sid": "4264490440350368132",
+          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/4264490440350368132"
+        },
+        {
+          "id": "2026-12-17-s-nfl-401873124-o-hampton-rushYds-39.5",
+          "createdAt": "2026-12-17T15:01:21.629Z",
+          "gameStart": "2026-12-18T01:15Z",
+          "gameId": 401873124,
+          "sport": "nfl",
+          "kind": "streak",
+          "player": "Omarion Hampton",
+          "team": "LAC",
+          "opponent": "SF",
+          "market": "rushYds",
+          "line": 39.5,
+          "side": "over",
+          "modelProb": 0.75,
+          "limitOdds": -300,
+          "mean": 39.5,
+          "price": -300,
+          "book": "Hard Rock",
+          "streak": 6,
+          "home": true,
+          "alt": true,
+          "split": {
+            "games": 3,
+            "hits": 3
+          },
+          "avg": 75.83,
+          "teamName": "Chargers",
+          "sid": "1864363313763320218",
+          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/1864363313763320218",
+          "note": "Over 39.5 in 6 straight games."
+        },
+        {
+          "id": "2026-12-17-s-nhl-2026020555-a-copp-sog-0.5",
+          "createdAt": "2026-12-17T15:15:36.026Z",
+          "gameStart": "2026-12-18T00:00:00Z",
+          "gameId": 2026020555,
+          "sport": "nhl",
+          "kind": "streak",
+          "player": "Andrew Copp",
+          "team": "DET",
+          "opponent": "WAS",
+          "market": "sog",
+          "line": 0.5,
+          "side": "over",
+          "modelProb": 0.8181818181818181,
+          "limitOdds": -450,
+          "mean": 0.5,
+          "price": -426,
+          "book": "Hard Rock",
+          "streak": 6,
+          "home": false,
+          "alt": true,
+          "h2h": {
+            "games": 4,
+            "hits": 3
+          },
+          "split": {
+            "games": 8,
+            "hits": 7
+          },
+          "avg": 2.67,
+          "teamName": "Red Wings",
+          "sid": "4003039165156557196",
+          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/4003039165156557196",
+          "note": "Over 0.5 in 6 straight games.",
+          "watch": "nhl"
+        }
+      ],
+      "swapped": [
+        "Zayne Parekh 1+ sog",
+        "Connor McMichael 1+ sog",
+        "LeBron James 1+ threes"
       ]
     }
   ]

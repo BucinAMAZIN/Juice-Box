@@ -2731,9 +2731,45 @@
     {
       "date": "2026-12-17",
       "sport": "nhl",
-      "lockedAt": "2026-12-17T19:19:52.971Z",
+      "lockedAt": "2026-12-17T20:30:34.820Z",
       "rule": 2,
       "legs": [
+        {
+          "id": "2026-12-17-s-nhl-2026020557-m-ekholm-sog-0.5",
+          "createdAt": "2026-12-17T18:41:19.000Z",
+          "gameStart": "2026-12-18T01:00:00Z",
+          "gameId": 2026020557,
+          "sport": "nhl",
+          "kind": "streak",
+          "player": "Mattias Ekholm",
+          "team": "EDM",
+          "opponent": "DAL",
+          "market": "sog",
+          "line": 0.5,
+          "side": "over",
+          "modelProb": 0.8098859315589353,
+          "limitOdds": -426,
+          "mean": 0.5,
+          "price": -426,
+          "book": "Hard Rock",
+          "streak": 14,
+          "home": true,
+          "alt": true,
+          "h2h": {
+            "games": 6,
+            "hits": 4
+          },
+          "split": {
+            "games": 9,
+            "hits": 9
+          },
+          "avg": 2.21,
+          "teamName": "Oilers",
+          "sid": "2812923985453515143",
+          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/2812923985453515143",
+          "note": "Over 0.5 in 14 straight games.",
+          "watch": "nhl"
+        },
         {
           "id": "2026-12-17-s-nhl-2026020554-a-laferriere-sog-1.5",
           "createdAt": "2026-12-17T15:01:21.629Z",
@@ -2804,42 +2840,6 @@
           "sid": "8835923786103652744",
           "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/8835923786103652744",
           "note": "Over 0.5 in 6 straight games.",
-          "watch": "nhl"
-        },
-        {
-          "id": "2026-12-17-s-nhl-2026020557-m-ekholm-sog-0.5",
-          "createdAt": "2026-12-17T18:41:19.000Z",
-          "gameStart": "2026-12-18T01:00:00Z",
-          "gameId": 2026020557,
-          "sport": "nhl",
-          "kind": "streak",
-          "player": "Mattias Ekholm",
-          "team": "EDM",
-          "opponent": "DAL",
-          "market": "sog",
-          "line": 0.5,
-          "side": "over",
-          "modelProb": 0.8098859315589353,
-          "limitOdds": -426,
-          "mean": 0.5,
-          "price": -450,
-          "book": "Hard Rock",
-          "streak": 14,
-          "home": true,
-          "alt": true,
-          "h2h": {
-            "games": 6,
-            "hits": 4
-          },
-          "split": {
-            "games": 9,
-            "hits": 9
-          },
-          "avg": 2.21,
-          "teamName": "Oilers",
-          "sid": "2812923985453515143",
-          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/2812923985453515143",
-          "note": "Over 0.5 in 14 straight games.",
           "watch": "nhl"
         }
       ],
