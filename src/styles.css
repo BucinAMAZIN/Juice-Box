@@ -660,3 +660,5 @@ input[hidden] { display: none !important; }
 .s-sortstat { display: flex; flex-direction: column; align-items: center; line-height: 1; margin-top: 6px; padding: 5px 12px; border: 2px solid var(--text); border-radius: 10px; background: #fff; }
 .s-sortstat span { font-size: 26px; font-weight: 800; }
 .s-sortstat small { font-size: 0.65rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.05em; margin-top: 2px; }
+
+.s-hotof { margin-top: 3px; font-size: 0.8rem; font-weight: 800; text-align: center; }

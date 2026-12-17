@@ -140,9 +140,7 @@ import { stateOf, watchSigns } from "../engine/watch";
 let hotGames = 10;
 /** Big badge text: the streak, or for an On Fire pick its hits over the chosen window ("9/10"). */
 function hotLabel(p: HandedPick): string {
-  if (!p.hot) return String(p.streak ?? "");
-  const c = p.hot[String(hotGames)];
-  return c ? `${c.hits}/${c.games}` : String(p.streak ?? "");
+  return String(p.streak ?? "");
 }
 
 /** Puts the stat the list is sorted by under the team logo, so a Grade sort shows each prop's grade right there. */
@@ -154,7 +152,7 @@ function sortStat(box: HTMLElement, p: HandedPick, state: StreakState, chance: n
   else if (key === "price") { big = p.price == null ? "–" : (p.price > 0 ? `+${p.price}` : String(p.price)); small = p.book ?? "payout"; }
   else if (key === "time") { big = startTime(p.gameStart); small = "start"; }
   else { big = p.hot ? String(p.streak ?? 0) : String(p.streak ?? ""); small = p.hot ? "straight now" : "streak"; }
-  if (key === "streak" && !p.hot) return box; // the streak is already the big badge
+  if (key === "streak") return box; // the streak is already the big badge
   box.append(h("div", { class: `s-sortstat ${key}`, "data-sort-stat": key }, h("span", {}, big), h("small", {}, small)));
   return box;
 }
@@ -166,7 +164,8 @@ function badge(p: HandedPick): HTMLElement {
   const avg = seasonAvgOf(p);
   const crack = state === "ok" ? null : h("span", { class: `crack ${state}`, "aria-hidden": "true" });
   return h("div", { class: "s-badgebox" },
-    h("div", { class: state === "ok" ? "s-streak" : `s-streak warn ${state}`, title: signs.length ? `Watch: ${signs.map((x) => x.label).join(", ")}. Streaks like this have ended more often.` : "Straight games over this line" }, crack, h("span", {}, hotLabel(p)), h("small", {}, p.hot ? `last ${hotGames}` : "streak"), state === "ok" ? null : h("em", {}, state)),
+    h("div", { class: state === "ok" ? "s-streak" : `s-streak warn ${state}`, title: signs.length ? `Watch: ${signs.map((x) => x.label).join(", ")}. Streaks like this have ended more often.` : "Straight games over this line" }, crack, h("span", {}, hotLabel(p)), h("small", {}, "streak"), state === "ok" ? null : h("em", {}, state)),
+    ...(p.hot && p.hot[String(hotGames)] ? [h("div", { class: "s-hotof", title: `Cleared this line in ${p.hot[String(hotGames)]!.hits} of the last ${hotGames} games` }, `${p.hot[String(hotGames)]!.hits} of last ${hotGames}`)] : []),
     ...(avg != null ? [h("div", { class: "s-season", title: "What this player averages per game this season for this stat" }, h("span", {}, String(avg)), h("small", {}, "per game"))] : []),
     ...(p.sport === "nba" || p.sport === "nhl" || p.sport === "nfl" ? [h("div", { class: "s-team" }, h("img", { class: "s-logo", src: teamLogo(p.sport, p.team), alt: p.team, loading: "lazy", onerror: (e: Event) => (e.target as HTMLElement).parentElement?.remove() }), h("small", {}, (p.teamName ?? p.team).toUpperCase()))] : []),
   );
@@ -273,7 +272,6 @@ export function renderStreakDay(view: HTMLElement, day: DayFile, state: StreakSt
   panel.append(
     marketBox,
     ...(isHot ? [
-      group("Games", [["Last 5", 5], ["Last 10", 10], ["Last 15", 15], ["Last 20", 20]] as Array<[string, number]>, () => state.filters.hotGames, (v) => { state.filters.hotGames = v; hotGames = v; }),
       group("Hit rate", [["80%+", 0.8], ["90%+", 0.9], ["100%", 1]] as Array<[string, number]>, () => state.filters.hotRate, (v) => (state.filters.hotRate = v)),
     ] : []),
     group("Book", [["All", false], ["Hard Rock price only", true]] as Array<[string, boolean]>, () => state.filters.hrOnly, (v) => (state.filters.hrOnly = v)),
@@ -333,7 +331,8 @@ export function renderStreakDay(view: HTMLElement, day: DayFile, state: StreakSt
   const search = h("input", { type: "search", class: "pick-search", placeholder: "Search player, team, prop…", "aria-label": "Search props by player, team or prop", autocomplete: "off", autocapitalize: "off", spellcheck: false }) as HTMLInputElement;
   search.value = searchQuery;
   search.addEventListener("input", () => { searchQuery = search.value; draw(); });
-  view.append(modes, legend, cats, sortBar, search, panel, shownNote, bar, content);
+  const gamesBar = isHot ? group("Games", [["3", 3], ["5", 5], ["10", 10], ["20", 20]] as Array<[string, number]>, () => state.filters.hotGames, (v) => { state.filters.hotGames = v; hotGames = v; }) : null;
+  view.append(modes, legend, cats, ...(gamesBar ? [gamesBar] : []), sortBar, search, panel, shownNote, bar, content);
   draw();
   refreshBar();
 }

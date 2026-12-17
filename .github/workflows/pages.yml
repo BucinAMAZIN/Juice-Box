@@ -193,7 +193,7 @@ jobs:
         continue-on-error: true
         run: npm run grade-unders
 
-      # On Fire (Beta): every over at 80%+ over the last 5, 10, 15 or 20 games, whether or not it is a streak. A separate list; never feeds the streaks or the Daily 3.
+      # On Fire (Beta): every over at 80%+ over the last 3, 5, 10 or 20 games, whether or not it is a streak. A separate list; never feeds the streaks or the Daily 3.
       - name: On Fire list
         if: steps.task.outputs.task == 'picks'
         continue-on-error: true

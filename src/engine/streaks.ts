@@ -145,6 +145,8 @@ export function appendStreaks(saved: DayFile | null, date: string, fresh: Handed
     if (!f) return p;
     const extra: Partial<HandedPick> = {};
     for (const k of ["home", "alt", "h2h", "split", "avg", "underPrice"] as const) if (p[k] === undefined && f[k] !== undefined) Object.assign(extra, { [k]: f[k] });
+    // On Fire rows saved before a window was added gain the new window's count (the old counts stay as saved).
+    if (p.hot && f.hot) { const add = Object.entries(f.hot).filter(([k]) => !(k in p.hot!)); if (add.length) Object.assign(extra, { hot: { ...p.hot, ...Object.fromEntries(add) } }); }
     return Object.keys(extra).length ? { ...p, ...extra } : p;
   });
   return { day: { ...base, picks: [...filled, ...add], notes: saved ? base.notes : notes }, added: add.length };

@@ -1,6 +1,6 @@
 /**
  * On Fire: every over that has cleared its line in 80% or more of a player's recent games, whether or not it is an unbroken
- * streak. Counted from our own game logs over the last 5, 10, 15 and 20 games; the screen picks which window to show.
+ * streak. Counted from our own game logs over the last 3, 5, 10 and 20 games; the screen picks which window to show.
  * Built and graded like the streak list, and kept apart from it so the two records never mix.
  */
 import { easternDate } from "../data/autograde";
@@ -12,7 +12,7 @@ import { seriesOf, type RecentGame } from "./gamelog";
 import { LEAD_MINUTES, PRICE_MAX, PRICE_MIN, STREAK_MARKETS_LM, type GameRef } from "./streaks";
 import type { HandedPick } from "./types";
 
-export const HOT_WINDOWS = [5, 10, 15, 20] as const;
+export const HOT_WINDOWS = [3, 5, 10, 20] as const;
 /** Lowest hit rate listed. The screen can raise it to 90% or 100%. */
 export const HOT_MIN_RATE = 0.8;
 /** Most rows saved per sport per day, best hit rate first, so a day's file stays small enough for a phone. */
@@ -27,7 +27,7 @@ const slug = (s: string): string => s.toLowerCase().replace(/[^a-z0-9]+/g, "-").
 export function hotCounts(games: RecentGame[] | undefined, market: string, line: number): { counts: HotCounts; run: number } | null {
   if (!games) return null;
   const series = seriesOf(games, market);
-  if (!series || series.length < HOT_WINDOWS[0]) return null;
+  if (!series || series.length < 5) return null;
   const counts: HotCounts = {};
   for (const n of HOT_WINDOWS) if (series.length >= n) counts[String(n)] = { games: n, hits: series.slice(-n).filter((v) => v > line).length };
   let run = 0;
@@ -38,16 +38,16 @@ export function hotCounts(games: RecentGame[] | undefined, market: string, line:
 /** The window an On Fire pick is listed for when no window is chosen: its best rate over 10 or more games. */
 export function bestWindow(hot: HotCounts): { games: number; hits: number } | null {
   let best: { games: number; hits: number } | null = null;
-  for (const n of [10, 15, 20, 5]) {
+  for (const n of [10, 20, 5]) {
     const c = hot[String(n)];
     if (c && (!best || c.hits / c.games > best.hits / best.games + 1e-9)) best = c;
   }
   return best;
 }
 
-/** Does any window reach the minimum rate? Windows of 10 or more count first; 5 games only counts when all five hit. */
+/** Does any window reach the minimum rate? Windows of 10 or more count first; 5 games only counts when all five hit; the 3-game window is for viewing only. */
 export const qualifies = (hot: HotCounts, min = HOT_MIN_RATE): boolean =>
-  Object.values(hot).some((c) => (c.games >= 10 ? c.hits / c.games >= min - 1e-9 : c.hits === c.games));
+  Object.values(hot).some((c) => c.games >= 5 && (c.games >= 10 ? c.hits / c.games >= min - 1e-9 : c.hits === c.games));
 
 export function buildOnFirePicks(sport: LmSport, offers: Offer[], games: GameRef[], now: Date, date: string, logs: RecentLogs, limit = HOT_PER_SPORT): { picks: HandedPick[]; log: string[] } {
   const markets = STREAK_MARKETS_LM[sport as "nba" | "nfl" | "nhl"];

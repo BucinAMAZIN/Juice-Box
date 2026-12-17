@@ -1,4 +1,4 @@
-// On Fire: every over at 80%+ over the last 5, 10, 15 or 20 games, from our own game logs. Saved like the streak list: a saved row never changes.
+// On Fire: every over at 80%+ over the last 3, 5, 10 or 20 games, from our own game logs. Saved like the streak list: a saved row never changes.
 import { existsSync, mkdirSync, readFileSync, readdirSync, writeFileSync } from "node:fs";
 import { easternDate } from "../src/data/autograde";
 import { loadNbaScoreboard, loadNflWeek } from "../src/data/espn";

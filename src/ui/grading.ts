@@ -113,7 +113,7 @@ export function linemateChance(p: HandedPick): number {
 export function hotChance(p: HandedPick): number {
   const price = p.price ?? p.limitOdds;
   const prior = price == null ? 0.5 : Math.min(0.95, Math.max(0.2, impliedProb(price) - 0.02));
-  const W: Record<string, number> = { "5": 1, "10": 2, "15": 1.5, "20": 1 };
+  const W: Record<string, number> = { "3": 0.5, "5": 1, "10": 2, "20": 1.5 };
   let num = 0, den = 0, biggest = 0;
   for (const [k, c] of Object.entries(p.hot ?? {})) {
     const w = W[k] ?? 1;
