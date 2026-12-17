@@ -25,17 +25,17 @@ export const streakSource: PicksSource = {
 
 export const SPORT: Record<string, string> = { nba: "NBA", nfl: "NFL", nhl: "NHL", mlb: "MLB" };
 export const MARKET_LABEL: Record<string, string> = {
-  points: "Points", rebounds: "Rebounds", assists: "Assists", threes: "Three Pointers", pr: "Points + Rebounds", pa: "Points + Assists", ra: "Rebounds + Assists", pra: "Points + Rebounds + Assists",
+  points: "Points", rebounds: "Rebounds", assists: "Assists", threes: "Three Pointers", pr: "Points + Rebounds", pa: "Points + Assists", ra: "Rebounds + Assists", pra: "Points + Rebounds + Assists", passTds: "Passing TDs", tds: "Anytime TD",
   passYds: "Passing Yards", rushYds: "Rushing Yards", recYds: "Receiving Yards", receptions: "Receptions", rushRecYds: "Rush + Rec Yards", sog: "Shots on Goal", goals: "Goals",
 };
 export const SHORT_LABEL: Record<string, string> = {
-  points: "Points", rebounds: "Rebounds", assists: "Assists", threes: "Threes", pr: "Pts+Reb", pa: "Pts+Ast", ra: "Reb+Ast", pra: "PRA",
+  points: "Points", rebounds: "Rebounds", assists: "Assists", threes: "Threes", pr: "Pts+Reb", pa: "Pts+Ast", ra: "Reb+Ast", pra: "PRA", passTds: "Pass TDs", tds: "Anytime TD",
   passYds: "Pass Yds", rushYds: "Rush Yds", recYds: "Rec Yds", receptions: "Receptions", rushRecYds: "Rush+Rec", sog: "Shots", goals: "Goals",
 };
 export const odds = (n: number): string => (n > 0 ? `+${n}` : String(n));
 export const propText = (p: HandedPick): string => `${p.player} ${p.line + 0.5}+ ${MARKET_LABEL[p.market] ?? p.market}`;
 /** The player on one line and the prop under it, for the card title. */
-export const propTitle = (p: HandedPick): HTMLElement[] => [h("strong", {}, p.player), h("span", { class: "s-prop" }, `${p.line + 0.5}+ ${MARKET_LABEL[p.market] ?? p.market}`)];
+export const propTitle = (p: HandedPick): HTMLElement[] => [h("strong", {}, p.player), h("span", { class: "s-prop" }, p.market === "tds" ? "Anytime TD" : `${p.line + 0.5}+ ${MARKET_LABEL[p.market] ?? p.market}`)];
 
 const startTime = (iso: string): string => new Date(iso).toLocaleTimeString([], { hour: "numeric", minute: "2-digit" });
 

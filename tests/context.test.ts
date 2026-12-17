@@ -78,3 +78,31 @@ describe("prop search", () => {
     expect(matchesSearch(p, "lakers")).toBe(false);
   });
 });
+
+describe("football touchdown markets", () => {
+  it("count touchdowns thrown, and rushing plus receiving for anytime TD", async () => {
+    const { statOf } = await import("../src/engine/nfl");
+    const l = { passYds: 250, rushYds: 40, recYds: 0, receptions: 0, passTds: 2, rushTds: 1, recTds: 1 };
+    expect(statOf(l, "passTds")).toBe(2);
+    expect(statOf(l, "tds")).toBe(2);
+    expect(statOf({ passYds: 0, rushYds: 10, recYds: 30, receptions: 3 }, "tds")).toBe(0);
+  });
+  it("read touchdowns from an ESPN box score", async () => {
+    const { parseNflBox } = await import("../src/data/espn");
+    const json = {
+      header: { competitions: [{ status: { type: { completed: true } } }] },
+      boxscore: { players: [
+        { team: { abbreviation: "SF" }, statistics: [
+          { name: "passing", keys: ["passingYards", "passingTouchdowns"], athletes: [{ athlete: { displayName: "Brock Purdy" }, stats: ["260", "2"] }] },
+          { name: "rushing", keys: ["rushingYards", "rushingTouchdowns"], athletes: [{ athlete: { displayName: "Christian McCaffrey" }, stats: ["70", "1"] }] },
+          { name: "receiving", keys: ["receptions", "receivingYards", "receivingTouchdowns"], athletes: [{ athlete: { displayName: "Christian McCaffrey" }, stats: ["4", "30", "1"] }] },
+        ] },
+        { team: { abbreviation: "LAC" }, statistics: [] },
+      ] },
+    };
+    const box = parseNflBox(json, 1)!;
+    const cmc = box.players.find((p) => p.name === "Christian McCaffrey")!;
+    expect(cmc).toMatchObject({ rushTds: 1, recTds: 1 });
+    expect(box.players.find((p) => p.name === "Brock Purdy")).toMatchObject({ passTds: 2 });
+  });
+});

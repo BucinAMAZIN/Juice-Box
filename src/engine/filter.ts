@@ -21,6 +21,8 @@ export const FAMILY: Record<PickMarket, string> = {
   recYds: "Receiving yds",
   receptions: "Receptions",
   rushRecYds: "Rush+Rec yds",
+  passTds: "Passing TDs",
+  tds: "Anytime TD",
 };
 
 /** A model probability at or above this would be priced about -233 or worse, where ParlayBOT's history lost money. */

@@ -23,7 +23,9 @@ for (const sp of SPORTS) {
   if (existsSync(dir)) for (const f of readdirSync(dir).filter((n) => /^\d{4}-\d\d-\d\d\.json$/.test(n))) logs[f.slice(0, 10)] = read(`${dir}/${f}`, { games: {} });
   const backfill = read<{ games: Array<{ id: string; date: string; status: string }> }>(`${DATA}/backfill/${sp.id}.json`, { games: [] });
   const all = [...new Map([...tracked.games, ...backfill.games].map((g) => [g.id, g])).values()];
-  const missing = all.filter((g) => g.status === "post" && !logs[g.date]?.games[g.id]);
+  // Football logs saved before touchdowns were kept are fetched again once, so the touchdown markets have a history.
+  const lacksTds = (g: { id: string; date: string }): boolean => sp.id === "nfl" && (logs[g.date]?.games[g.id]?.length ?? 0) > 0 && logs[g.date]!.games[g.id]!.every((r) => r.passTds == null);
+  const missing = all.filter((g) => g.status === "post" && (!logs[g.date]?.games[g.id] || lacksTds(g)));
   const changed = new Set<string>();
   for (const g of missing.slice(0, dry ? 1 : PER_RUN)) {
     try {

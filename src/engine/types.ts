@@ -6,7 +6,9 @@ export type NhlMarket = "sog" | "points" | "goals" | "assists";
 export type NbaMarket = "points" | "rebounds" | "assists" | "threes" | "pr" | "pa" | "ra" | "pra";
 /** Football markets. "rushRecYds" is rushing plus receiving yards. */
 export type NflMarket = "passYds" | "rushYds" | "recYds" | "receptions" | "rushRecYds";
-export type PickMarket = NhlMarket | NbaMarket | NflMarket;
+/** Football touchdown markets: passing touchdowns, and anytime touchdown scorer (rushing + receiving, line 0.5). */
+export type NflTdMarket = "passTds" | "tds";
+export type PickMarket = NhlMarket | NbaMarket | NflMarket | NflTdMarket;
 export type PickOutcome = "win" | "loss" | "push";
 
 /** A pick the engine hands out. Frozen when written to the day file. */

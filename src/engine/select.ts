@@ -25,6 +25,8 @@ export const THRESHOLDS: Record<PickMarket, number[]> = {
   recYds: [],
   receptions: [],
   rushRecYds: [],
+  passTds: [],
+  tds: [],
 };
 
 /** Play of the day: win probability in this band, so the shortest acceptable price lands near -110 to -135. */
@@ -92,6 +94,8 @@ const WHAT: Record<PickMarket, string> = {
   recYds: "receiving yards",
   receptions: "receptions",
   rushRecYds: "rushing + receiving yards",
+  passTds: "passing touchdowns",
+  tds: "anytime touchdown",
 };
 
 export function describe(c: Candidate): string {

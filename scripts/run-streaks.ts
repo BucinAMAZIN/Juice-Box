@@ -29,6 +29,9 @@ const notes: string[] = [];
 for (const sport of ["nba", "nfl", "nhl"] as const) {
   try {
     const [offers, slate] = await Promise.all([loadRowOffers(sport, Object.keys(STREAK_MARKETS_LM[sport])), games[sport]()]);
+    const byMarket = new Map<string, number>();
+    for (const o of offers) byMarket.set(o.marketName, (byMarket.get(o.marketName) ?? 0) + 1);
+    console.log(`${sport.toUpperCase()} rows by market: ${[...byMarket].map(([k, v]) => `${k} ${v}`).join(", ")}`);
     const { picks: p, log } = buildStreakPicks(sport, offers, slate, now, date, undefined, logsFor(sport));
     for (const l of log) console.log(l);
     picks.push(...p);

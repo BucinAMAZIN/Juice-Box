@@ -15,9 +15,11 @@ export interface RecentGame {
   points: number; rebounds: number; assists: number; threes: number;
   /** Hockey: shots on goal and goals. Football: the four yardage and catch stats. Present only for those sports. */
   sog?: number; goals?: number; passYds?: number; rushYds?: number; recYds?: number; receptions?: number;
+  /** Football touchdowns thrown, run and caught. */
+  passTds?: number; rushTds?: number; recTds?: number;
 }
 /** One player's line in any sport's log: his name, minutes or ice time when there is one, and the stats we chart. */
-export type SportRow = { name: string; team?: string; minutes?: number } & Partial<Record<"points" | "rebounds" | "assists" | "threes" | "sog" | "goals" | "passYds" | "rushYds" | "recYds" | "receptions", number>>;
+export type SportRow = { name: string; team?: string; minutes?: number } & Partial<Record<"points" | "rebounds" | "assists" | "threes" | "sog" | "goals" | "passYds" | "rushYds" | "recYds" | "receptions" | "passTds" | "rushTds" | "recTds", number>>;
 export type SportLogs = Record<string, { games: Record<string, SportRow[]> }>;
 
 /** Same as buildRecent for hockey and football, whose players have no minutes filter: everyone listed in a box score played. */
@@ -28,7 +30,7 @@ export function buildRecentSport(logs: SportLogs, updatedAt: string, keep = KEEP
       for (const r of rows) {
         const g: RecentGame = { d: date, min: r.minutes ?? 0, points: r.points ?? 0, rebounds: 0, assists: r.assists ?? 0, threes: 0 };
         if (r.team) g.tm = r.team;
-        for (const k of ["sog", "goals", "passYds", "rushYds", "recYds", "receptions"] as const) if (r[k] != null) g[k] = r[k]!;
+        for (const k of ["sog", "goals", "passYds", "rushYds", "recYds", "receptions", "passTds", "rushTds", "recTds"] as const) if (r[k] != null) g[k] = r[k]!;
         (players[fullNameKey(r.name)] ??= []).push(g);
       }
     }
@@ -63,13 +65,15 @@ export function seriesOf(games: RecentGame[], market: string): number[] | null {
     points: (g) => g.points, rebounds: (g) => g.rebounds, assists: (g) => g.assists, threes: (g) => g.threes,
     pr: (g) => g.points + g.rebounds, pa: (g) => g.points + g.assists, ra: (g) => g.rebounds + g.assists, pra: (g) => g.points + g.rebounds + g.assists,
   };
-  const own = (k: "sog" | "goals" | "passYds" | "rushYds" | "recYds" | "receptions") => (g: RecentGame) => g[k] ?? 0;
+  const own = (k: "sog" | "goals" | "passYds" | "rushYds" | "recYds" | "receptions" | "passTds") => (g: RecentGame) => g[k] ?? 0;
   f.sog = own("sog"); f.goals = own("goals"); f.passYds = own("passYds"); f.rushYds = own("rushYds"); f.recYds = own("recYds"); f.receptions = own("receptions");
   f.rushRecYds = (g) => (g.rushYds ?? 0) + (g.recYds ?? 0);
+  f.passTds = own("passTds");
+  f.tds = (g) => (g.rushTds ?? 0) + (g.recTds ?? 0);
   const fn = f[market];
   if (!fn) return null;
   // A stat this sport's log does not carry (shots for a basketball player) gives no series.
-  const need = market === "rushRecYds" ? ["rushYds"] : ["sog", "goals", "passYds", "rushYds", "recYds", "receptions"].includes(market) ? [market] : [];
+  const need = market === "rushRecYds" ? ["rushYds"] : market === "tds" ? ["rushTds", "recTds"] : ["sog", "goals", "passYds", "rushYds", "recYds", "receptions", "passTds"].includes(market) ? [market] : [];
   if (need.some((k) => games.some((g) => (g as unknown as Record<string, unknown>)[k] == null))) return null;
   return games.map(fn);
 }

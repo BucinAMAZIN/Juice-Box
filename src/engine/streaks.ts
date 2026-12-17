@@ -52,6 +52,13 @@ export const STREAK_MARKETS_LM: Record<"nba" | "nfl" | "nhl", Record<string, Pic
     PASSING_YARDS: "passYds",
     RECEPTIONS: "receptions",
     RUSHING_PLUS_RECEIVING_YARDS: "rushRecYds",
+    // Touchdown markets. Linemate's exact names are not confirmed, so the likely spellings all point at the same bet; a name it does not use just returns nothing.
+    PASSING_TOUCHDOWNS: "passTds",
+    PASSING_TDS: "passTds",
+    ANYTIME_TOUCHDOWN_SCORER: "tds",
+    ANYTIME_TOUCHDOWN: "tds",
+    ANYTIME_TD_SCORER: "tds",
+    ANYTIME_TD: "tds",
   },
   nhl: { SHOTS_ON_GOAL: "sog", POINTS: "points", ASSISTS: "assists", ANYTIME_GOAL_SCORER: "goals" },
 };

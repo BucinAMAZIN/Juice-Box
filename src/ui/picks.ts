@@ -41,13 +41,13 @@ export const liveSource: PicksSource = {
 const SPORT: Record<string, string> = { nba: "NBA", nfl: "NFL", nhl: "NHL", mlb: "MLB" };
 const WHAT: Record<string, string> = {
   sog: "shots on goal", points: "points", goals: "goals", assists: "assists", rebounds: "rebounds", threes: "threes made",
-  passYds: "passing yards", rushYds: "rushing yards", recYds: "receiving yards", receptions: "receptions", rushRecYds: "rushing + receiving yards",
+  passYds: "passing yards", rushYds: "rushing yards", recYds: "receiving yards", receptions: "receptions", rushRecYds: "rushing + receiving yards", passTds: "passing touchdowns", tds: "anytime touchdown",
   pr: "points + rebounds", pa: "points + assists", ra: "rebounds + assists", pra: "points + rebounds + assists",
 };
 const odds = (n: number): string => (n > 0 ? `+${n}` : String(n));
 
 export function pickTitle(p: HandedPick): string {
-  return `${p.player} · ${p.line + 0.5}+ ${WHAT[p.market] ?? p.market}`;
+  return p.market === "tds" ? `${p.player} · anytime touchdown` : `${p.line + 0.5}+ ${WHAT[p.market] ?? p.market}`.replace(/^/, `${p.player} · `);
 }
 
 export function pickPrice(p: HandedPick): string {

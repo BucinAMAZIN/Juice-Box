@@ -233,6 +233,10 @@ export interface NflLine {
   rushYds: number;
   recYds: number;
   receptions: number;
+  /** Touchdowns thrown, run and caught. Anytime touchdown is the last two together. */
+  passTds?: number;
+  rushTds?: number;
+  recTds?: number;
 }
 
 export interface NflBox {
@@ -248,10 +252,10 @@ export function parseNflBox(json: unknown, gameId: number): NflBox | null {
   const final = status ? status.completed === true : false;
   const blocks = arr(json.boxscore.players).filter(isObj);
   const codes = blocks.map((b) => (isObj(b.team) ? str(b.team.abbreviation) : ""));
-  const WANT: Record<string, Array<[string, keyof Pick<NflLine, "passYds" | "rushYds" | "recYds" | "receptions">]>> = {
-    passing: [["passingYards", "passYds"]],
-    rushing: [["rushingYards", "rushYds"]],
-    receiving: [["receivingYards", "recYds"], ["receptions", "receptions"]],
+  const WANT: Record<string, Array<[string, keyof Pick<NflLine, "passYds" | "rushYds" | "recYds" | "receptions" | "passTds" | "rushTds" | "recTds">]>> = {
+    passing: [["passingYards", "passYds"], ["passingTouchdowns", "passTds"]],
+    rushing: [["rushingYards", "rushYds"], ["rushingTouchdowns", "rushTds"]],
+    receiving: [["receivingYards", "recYds"], ["receptions", "receptions"], ["receivingTouchdowns", "recTds"]],
   };
   const players = new Map<string, NflLine>();
   blocks.forEach((block, i) => {
@@ -265,7 +269,7 @@ export function parseNflBox(json: unknown, gameId: number): NflBox | null {
         const id = `${i}|${name}`;
         let line = players.get(id);
         if (!line) {
-          line = { name, key: boxNameKey(name), team: codes[i] ?? "", opponent: codes[1 - i] ?? "", passYds: 0, rushYds: 0, recYds: 0, receptions: 0 };
+          line = { name, key: boxNameKey(name), team: codes[i] ?? "", opponent: codes[1 - i] ?? "", passYds: 0, rushYds: 0, recYds: 0, receptions: 0, passTds: 0, rushTds: 0, recTds: 0 };
           players.set(id, line);
         }
         const s = arr(a.stats);

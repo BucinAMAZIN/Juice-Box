@@ -19,6 +19,8 @@ export function setSeasonAvgs(j: { nba?: Record<string, NbaLine>; nfl?: Record<s
 /** What this player averages per game this season for this prop's stat, or null when we have no number. */
 export function seasonAvgOf(p: HandedPick): number | null {
   if (p.sport === "nba") { const l = lookupByName(nba, p.player); return l ? Math.round(nbaStat(l, p.market as NbaMarket) * 10) / 10 : null; }
+  // No season touchdown averages are kept yet, so touchdown props show no per-game number.
+  if (p.sport === "nfl" && (p.market === "tds" || p.market === "passTds")) return null;
   if (p.sport === "nfl") { const l = lookupByName(nfl, p.player); return l ? Math.round(nflStat(l, p.market as NflMarket) * 10) / 10 : null; }
   if (p.sport === "nhl") { const l = lookupByName(nhl, p.player); const v = l ? (l as Record<string, number>)[p.market] : undefined; return v == null ? null : Math.round(v * 100) / 100; }
   return null;

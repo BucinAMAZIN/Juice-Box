@@ -42,5 +42,5 @@ export function parseNhlLog(json: unknown): { final: boolean; rows: SportRow[] }
 export function parseNflLog(json: unknown): { final: boolean; rows: SportRow[] } | null {
   const box = parseNflBox(json, 0);
   if (!box) return null;
-  return { final: box.final, rows: box.players.map((p) => ({ name: p.name, ...(p.team ? { team: p.team } : {}), passYds: p.passYds, rushYds: p.rushYds, recYds: p.recYds, receptions: p.receptions })) };
+  return { final: box.final, rows: box.players.map((p) => ({ name: p.name, ...(p.team ? { team: p.team } : {}), passYds: p.passYds, rushYds: p.rushYds, recYds: p.recYds, receptions: p.receptions, passTds: p.passTds, rushTds: p.rushTds, recTds: p.recTds })) };
 }

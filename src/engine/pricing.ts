@@ -19,6 +19,8 @@ export const LM_NAMES: Record<PickMarket, string[]> = {
   recYds: ["RECEIVING_YARDS"],
   receptions: ["RECEPTIONS"],
   rushRecYds: ["RUSHING_PLUS_RECEIVING_YARDS"],
+  passTds: ["PASSING_TOUCHDOWNS"],
+  tds: ["ANYTIME_TOUCHDOWN_SCORER"],
 };
 
 /** Attach Linemate's best price to each candidate. A candidate Linemate has no matching price for is dropped. */
