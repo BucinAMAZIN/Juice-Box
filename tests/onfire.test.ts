@@ -35,3 +35,19 @@ describe("On Fire counts", () => {
     expect(passes({ id: "b" } as unknown as HandedPick, { ...defaultFilters(), hotGames: 10, hotRate: 1 })).toBe(true);
   });
 });
+
+import { hotChance, letter } from "../src/ui/grading";
+describe("On Fire grade", () => {
+  const mk = (hot: HandedPick["hot"], price: number, extra: Partial<HandedPick> = {}) => ({ id: "x", price, hot, line: 2, ...extra }) as unknown as HandedPick;
+  it("rises with the recent hit rate and stays near the price", () => {
+    const a = hotChance(mk({ "10": { games: 10, hits: 10 } }, -300));
+    const b = hotChance(mk({ "10": { games: 10, hits: 8 } }, -300));
+    expect(a).toBeGreaterThan(b);
+    expect(a).toBeLessThan(0.95);
+    expect(Math.abs(b - 0.73)).toBeLessThan(0.06);
+  });
+  it("does not use the streak", () => {
+    expect(hotChance(mk({ "10": { games: 10, hits: 9 } }, -250, { streak: 1 }))).toBe(hotChance(mk({ "10": { games: 10, hits: 9 } }, -250, { streak: 9 })));
+  });
+  it("gets a letter", () => expect(letter(hotChance(mk({ "10": { games: 10, hits: 10 }, "20": { games: 20, hits: 19 } }, -649)))).toBe("A"));
+});

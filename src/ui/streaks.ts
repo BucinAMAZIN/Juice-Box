@@ -125,7 +125,7 @@ function signalLine(p: HandedPick): HTMLElement | null {
 }
 
 import { heatHue } from "../engine/heat";
-import { type Models, evidence, fit, gradedRows, letter, linemateChance, ourChance } from "./grading";
+import { type Models, hotChance, evidence, fit, gradedRows, letter, linemateChance, ourChance } from "./grading";
 import { loadHistory } from "./results";
 import { seasonAvgOf, setSeasonAvgs } from "./seasonavg";
 import { hitRateLine, loadMatchupData, matchupLine } from "./matchup";
@@ -143,6 +143,20 @@ function hotLabel(p: HandedPick): string {
   if (!p.hot) return String(p.streak ?? "");
   const c = p.hot[String(hotGames)];
   return c ? `${c.hits}/${c.games}` : String(p.streak ?? "");
+}
+
+/** Puts the stat the list is sorted by under the team logo, so a Grade sort shows each prop's grade right there. */
+function sortStat(box: HTMLElement, p: HandedPick, state: StreakState, chance: number | null): HTMLElement {
+  const key = state.sort ?? "streak";
+  let big = "", small = "";
+  if (key === "grade") { big = chance == null ? "–" : letter(chance); small = chance == null ? "no grade" : `${Math.round(chance * 100)}% likely`; }
+  else if (key === "gap") { const g = gapValue(p); big = g == null ? "–" : `${g >= 0 ? "+" : ""}${Math.round(g * 100)}%`; small = "gap"; }
+  else if (key === "price") { big = p.price == null ? "–" : (p.price > 0 ? `+${p.price}` : String(p.price)); small = p.book ?? "payout"; }
+  else if (key === "time") { big = startTime(p.gameStart); small = "start"; }
+  else { big = p.hot ? String(p.streak ?? 0) : String(p.streak ?? ""); small = p.hot ? "straight now" : "streak"; }
+  if (key === "streak" && !p.hot) return box; // the streak is already the big badge
+  box.append(h("div", { class: `s-sortstat ${key}`, "data-sort-stat": key }, h("span", {}, big), h("small", {}, small)));
+  return box;
 }
 
 /** The streak badge, with the per-game average under it. It turns amber (one warning sign) or red (two or more) from the game logs. */
@@ -179,19 +193,20 @@ function row(p: HandedPick, state: StreakState, refresh: () => void): HTMLElemen
     } });
     pick.append(h("label", { class: "add" }, box));
   }
-  const ours = ourChance(p, state.models ?? new Map());
-  const lm = linemateChance(p);
+  const hot = p.hot ? hotChance(p) : null;
+  const ours = hot ?? ourChance(p, state.models ?? new Map());
+  const lm = hot ?? linemateChance(p);
   const mode = state.grading ?? "ours";
-  const chance = mode === "linemate" ? lm : ours;
+  const chance = hot ?? (mode === "linemate" ? lm : ours);
   const hue = chance == null ? null : heatHue(chance);
   const article = h(
     "article",
     { class: hue == null ? "streak" : "streak heat", "data-pick-id": p.id, ...(hue == null ? {} : { style: `--heat:${hue}` }), title: ours != null ? `Our chance ${Math.round(ours * 100)}%, Linemate ${Math.round(lm * 100)}%` : `Linemate ${Math.round(lm * 100)}%. We have too few graded ${SPORT[p.sport] ?? p.sport} props to grade it ourselves yet, so the colour follows the price.` },
     pick,
-    h("div", { class: "s-main" }, ...propTitle(p), h("div", { class: "muted" }, `${p.teamName ?? p.team} vs ${p.opponent} · ${SPORT[p.sport] ?? p.sport.toUpperCase()} · ${started ? "started" : startTime(p.gameStart)}`), signalLine(p), matchupLine({ ...p, avg: undefined }), hitRateLine(p), mode === "ours" ? (ours != null ? h("div", { class: "signals" }, `Our results: ${evidence(p, state.models ?? new Map()).join(" · ") || "too few in each slice"}`) : h("div", { class: "signals" }, `No graded ${SPORT[p.sport] ?? p.sport.toUpperCase()} results yet, so no colour. Grading starts at 30.`)) : null),
+    h("div", { class: "s-main" }, ...propTitle(p), h("div", { class: "muted" }, `${p.teamName ?? p.team} vs ${p.opponent} · ${SPORT[p.sport] ?? p.sport.toUpperCase()} · ${started ? "started" : startTime(p.gameStart)}`), signalLine(p), matchupLine({ ...p, avg: undefined }), hitRateLine(p), hot != null ? h("div", { class: "signals" }, `On Fire grade: ${Math.round(hot * 100)}% likely to hit, from the price, recent hit rate, season average and matchup records (not the streak).`) : mode === "ours" ? (ours != null ? h("div", { class: "signals" }, `Our results: ${evidence(p, state.models ?? new Map()).join(" · ") || "too few in each slice"}`) : h("div", { class: "signals" }, `No graded ${SPORT[p.sport] ?? p.sport.toUpperCase()} results yet, so no colour. Grading starts at 30.`)) : null),
     h("div", { class: "s-side" },
     h("div", { class: "s-grades", title: mode === "linemate" ? "Linemate's grade: what its own numbers say at face value." : "Our grade: learned from our graded win-loss results." }, mode === "linemate" ? h("span", {}, `${letter(lm)} ${Math.round(lm * 100)}%`) : h("span", {}, ours != null ? `${letter(ours)} ${Math.round(ours * 100)}%` : "No data yet")),
-    badge(p),
+    sortStat(badge(p), p, state, chance),
     ),
     hrBar(p, started),
     h("div", { class: "s-live", hidden: true }),
@@ -294,7 +309,7 @@ export function renderStreakDay(view: HTMLElement, day: DayFile, state: StreakSt
     }
     const list = inTab.filter((p) => passes(p, f) && (cat === "all" || p.market === cat));
     const mode = state.grading ?? "ours";
-    const sorted = sortStreaks(list, state.sort ?? "streak", (p) => (mode === "linemate" ? linemateChance(p) : ourChance(p, state.models ?? new Map())));
+    const sorted = sortStreaks(list, state.sort ?? "streak", (p) => (p.hot ? hotChance(p) : mode === "linemate" ? linemateChance(p) : ourChance(p, state.models ?? new Map())));
     count.textContent = activeCount(f) ? `Filters (${activeCount(f)})` : "Filters";
     shownNote.textContent = activeCount(f) || cat !== "all" || searchQuery.trim() ? `Showing ${list.length} of ${inTab.length}` : "";
     if (list.length === 0) content.append(h("p", { class: "empty" }, inTab.length ? searchQuery.trim() ? `Nothing matches "${searchQuery.trim()}".` : "Nothing matches these filters." : "No streaks of 5+ with a Hard Rock price for this day yet."));

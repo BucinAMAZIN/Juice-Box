@@ -655,3 +655,8 @@ input[hidden] { display: none !important; }
 /* Hide the bottom bar while typing so the iPhone keyboard cannot push it over the page. */
 .typing .tabs { display: none; }
 .d3-record { display: grid; gap: 14px; }
+
+/* The stat the list is sorted by, under the team logo. */
+.s-sortstat { display: flex; flex-direction: column; align-items: center; line-height: 1; margin-top: 6px; padding: 5px 12px; border: 2px solid var(--text); border-radius: 10px; background: #fff; }
+.s-sortstat span { font-size: 26px; font-weight: 800; }
+.s-sortstat small { font-size: 0.65rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.05em; margin-top: 2px; }

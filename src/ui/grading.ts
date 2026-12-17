@@ -1,6 +1,7 @@
 import { cushionOf } from "./filters";
 import type { DayResult } from "./results";
 import type { HandedPick } from "../engine/types";
+import { impliedProb } from "../core/odds";
 import { cushionBucket, priceBucket, rateBucket, streakBucket } from "./records";
 
 /** One graded prop: the pick as saved, whether it won, and the units it made. */
@@ -101,6 +102,33 @@ export function linemateChance(p: HandedPick): number {
   if (p.h2h) add(p.h2h.hits, p.h2h.games);
   const w = parts.reduce((a, [, n]) => a + n, 0);
   return w === 0 ? 0.5 : parts.reduce((a, [r, n]) => a + r * n, 0) / w;
+}
+
+/**
+ * On Fire's own grade: how likely the prop is to hit, not how long a streak is. It starts from what the price says (the
+ * book's number, less a little for its margin), moves toward the player's recent hit rate over the 5/10/15/20-game windows
+ * (more weight the more games stand behind it), then nudges for the season average against the line and the head-to-head
+ * and home/away records. It needs no history of its own, so every On Fire row has a grade from day one.
+ */
+export function hotChance(p: HandedPick): number {
+  const price = p.price ?? p.limitOdds;
+  const prior = price == null ? 0.5 : Math.min(0.95, Math.max(0.2, impliedProb(price) - 0.02));
+  const W: Record<string, number> = { "5": 1, "10": 2, "15": 1.5, "20": 1 };
+  let num = 0, den = 0, biggest = 0;
+  for (const [k, c] of Object.entries(p.hot ?? {})) {
+    const w = W[k] ?? 1;
+    num += w * (c.hits / c.games);
+    den += w;
+    biggest = Math.max(biggest, c.games);
+  }
+  const rate = den ? num / den : prior;
+  const nEff = biggest * 0.75;
+  const K = 12;
+  let x = logit(Math.min(0.97, Math.max(0.03, (rate * nEff + prior * K) / (nEff + K))));
+  const c = cushionOf(p);
+  if (c != null) x += 0.4 * Math.max(-0.3, Math.min(0.5, c));
+  for (const r of [p.h2h, p.split]) if (r && r.games > 0) x += 0.5 * ((r.hits + 1) / (r.games + 2) - 0.5) * (Math.min(r.games, 10) / 10);
+  return Math.min(0.95, Math.max(0.03, sigmoid(x)));
 }
 
 export type Letter = "A" | "B" | "C" | "D" | "F";
