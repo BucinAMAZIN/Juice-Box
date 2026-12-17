@@ -17,7 +17,8 @@ export const onFireSource: PicksSource = {
   async loadDay(date) {
     const day = await getJson<DayFile>(`onfire/${date}.json`);
     if (!day) throw new Error(`No On Fire list for ${date}`);
-    return day;
+    // Rows saved before the -500 limit are hidden, so the list, grades and records all follow it.
+    return { ...day, picks: day.picks.filter((p) => (p.price ?? p.limitOdds ?? 0) >= HOT_PRICE_MIN) };
   },
   loadGrades: (date) => getJson<DayGrades>(`onfire-grades/${date}.json`),
 };
@@ -125,6 +126,7 @@ function signalLine(p: HandedPick): HTMLElement | null {
 }
 
 import { heatHue } from "../engine/heat";
+import { HOT_PRICE_MIN } from "../engine/onfire";
 import { type Models, hotChance, evidence, fit, gradedRows, letter, linemateChance, ourChance } from "./grading";
 import { loadHistory } from "./results";
 import { seasonAvgOf, setSeasonAvgs } from "./seasonavg";

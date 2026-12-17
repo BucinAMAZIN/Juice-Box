@@ -9,11 +9,13 @@ import { hrRungAt, normalizeTeam, rungAt, type LmSport, type Offer } from "../da
 import { fullNameKey } from "../data/names";
 import { impliedProb } from "../core/odds";
 import { seriesOf, type RecentGame } from "./gamelog";
-import { LEAD_MINUTES, PRICE_MAX, PRICE_MIN, STREAK_MARKETS_LM, type GameRef } from "./streaks";
+import { LEAD_MINUTES, PRICE_MAX, STREAK_MARKETS_LM, type GameRef } from "./streaks";
 import type { HandedPick } from "./types";
 
 export const HOT_WINDOWS = [3, 5, 10, 20] as const;
 /** Lowest hit rate listed. The screen can raise it to 90% or 100%. */
+/** On Fire lists nothing priced shorter than this (-500 is the most you pay to win 100). */
+export const HOT_PRICE_MIN = -500;
 export const HOT_MIN_RATE = 0.8;
 /** Most rows saved per sport per day, best hit rate first, so a day's file stays small enough for a phone. */
 export const HOT_PER_SPORT = 500;
@@ -80,7 +82,7 @@ export function buildOnFirePicks(sport: LmSport, offers: Offer[], games: GameRef
       const hr = hrRungAt(o, line);
       const rung = hr ?? rungAt(o, line);
       if (!rung) { noPrice++; continue; }
-      if (rung.american < PRICE_MIN || rung.american > PRICE_MAX) { outOfRange++; continue; }
+      if (rung.american < HOT_PRICE_MIN || rung.american > PRICE_MAX) { outOfRange++; continue; }
       seen.add(id);
       const featured = line === o.line;
       const best = bestWindow(hot.counts)!;
@@ -119,7 +121,7 @@ export function buildOnFirePicks(sport: LmSport, offers: Offer[], games: GameRef
   }
   const rate = (p: HandedPick): number => { const b = bestWindow(p.hot ?? {}); return b ? b.hits / b.games : 0; };
   out.sort((a, b) => rate(b) - rate(a) || (b.price ?? 0) - (a.price ?? 0));
-  log.push(`${sport.toUpperCase()} On Fire: ${out.length} lines at 80%+, ${unmatched} without an open game, ${noPrice} with no price, ${outOfRange} priced outside ${PRICE_MIN} to +${PRICE_MAX}, ${noLog} lines with no game log.`);
+  log.push(`${sport.toUpperCase()} On Fire: ${out.length} lines at 80%+, ${unmatched} without an open game, ${noPrice} with no price, ${outOfRange} priced outside ${HOT_PRICE_MIN} to +${PRICE_MAX}, ${noLog} lines with no game log.`);
   return { picks: out.slice(0, limit), log };
 }
 
