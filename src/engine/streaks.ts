@@ -95,64 +95,73 @@ export function buildStreakPicks(sport: LmSport, offers: Offer[], games: GameRef
   let outOfRange = 0;
   let otherBook = 0;
   const out: HandedPick[] = [];
+  const seen = new Set<string>();
   for (const o of offers) {
     const market = markets[o.marketName];
     if (!market || o.side !== "over" || o.line == null) continue;
-    const l10 = lastTen(logs[fullNameKey(o.fullName)], market, o.line);
-    const isStreak = !!o.recent && o.recent.games >= MIN_STREAK && o.recent.hits === o.recent.games;
-    const isL10 = !isStreak && l10 != null && l10.hits >= L10_MIN_HITS;
-    if (!isStreak && !isL10) continue;
-    if (isStreak) streaks++; else l10Rows++;
-    const game = gameFor(o.team, o.opponent);
-    if (!game) {
-      unmatched++;
-      continue;
+    // The row's own line, then every other rung on its ladder: a row is one line, but the 8-of-10 list should reach the neighbouring lines too.
+    const lines = [o.line, ...[...(o.hr.length ? o.hr : o.ladder)].map((r) => r.value).filter((v) => Math.abs(v - o.line!) > 1e-9)];
+    for (const line of lines) {
+      const featured = line === o.line;
+      const l10 = lastTen(logs[fullNameKey(o.fullName)], market, line);
+      const isStreak = featured && !!o.recent && o.recent.games >= MIN_STREAK && o.recent.hits === o.recent.games;
+      const isL10 = !isStreak && l10 != null && l10.hits >= L10_MIN_HITS;
+      if (!isStreak && !isL10) continue;
+      const game = gameFor(o.team, o.opponent);
+      if (!game) {
+        unmatched++;
+        continue;
+      }
+      const id = `${date}-s-${sport}-${game.id}-${slug(o.key)}-${market}-${line}`;
+      if (seen.has(id)) continue;
+      const hr = hrRungAt(o, line);
+      // Hard Rock does not list every alternate line. Those streaks still show, with the best other book's price and no Hard Rock link.
+      const rung = hr ?? rungAt(o, line);
+      if (!rung) {
+        noPrice++;
+        continue;
+      }
+      if (rung.american < PRICE_MIN || rung.american > PRICE_MAX) {
+        outOfRange++;
+        continue;
+      }
+      seen.add(id);
+      if (isStreak) streaks++; else l10Rows++;
+      if (!hr) otherBook++;
+      const gameId = game.id;
+      const under = o.hrUnder?.find((r) => Math.abs(r.value - line) < 1e-9);
+      out.push({
+        id,
+        createdAt: now.toISOString(),
+        gameStart: game.startUtc,
+        gameId,
+        sport,
+        kind: "streak",
+        player: o.fullName,
+        team: o.team,
+        opponent: o.opponent,
+        market,
+        line,
+        side: "over",
+        // No model here: the price's own implied chance stands in so old screens still read.
+        modelProb: impliedProb(rung.american),
+        limitOdds: rung.american,
+        mean: line,
+        price: rung.american,
+        book: hr ? "Hard Rock" : bookName(rung.book),
+        streak: isStreak ? o.recent!.games : l10!.run,
+        ...(l10 ? { last10: { games: l10.games, hits: l10.hits } } : {}),
+        ...(o.home != null ? { home: o.home } : {}),
+        ...(featured ? (o.alternate != null ? { alt: o.alternate } : {}) : { alt: true }),
+        ...(featured && o.h2h ? { h2h: o.h2h } : {}),
+        ...(featured && o.split ? { split: o.split } : {}),
+        ...(featured && o.avg != null ? { avg: Math.round(o.avg * 100) / 100 } : {}),
+        ...(o.teamName ? { teamName: o.teamName } : {}),
+        ...(under ? { underPrice: under.american } : {}),
+        ...(hr?.sid ? { sid: hr.sid, url: hardRockUrl([hr.sid]) } : {}),
+        note: isStreak ? `Over ${line} in ${o.recent!.games} straight games.` : `Over ${line} in ${l10!.hits} of the last ${l10!.games} games.`,
+      });
     }
-    const hr = hrRungAt(o, o.line);
-    // Hard Rock does not list every alternate line. Those streaks still show, with the best other book's price and no Hard Rock link.
-    const rung = hr ?? rungAt(o, o.line);
-    if (!rung) {
-      noPrice++;
-      continue;
-    }
-    if (!hr) otherBook++;
-    if (rung.american < PRICE_MIN || rung.american > PRICE_MAX) {
-      outOfRange++;
-      continue;
-    }
-    const gameId = game.id;
-    const under = o.hrUnder?.find((r) => Math.abs(r.value - o.line!) < 1e-9);
-    out.push({
-      id: `${date}-s-${sport}-${gameId}-${slug(o.key)}-${market}-${o.line}`,
-      createdAt: now.toISOString(),
-      gameStart: game.startUtc,
-      gameId,
-      sport,
-      kind: "streak",
-      player: o.fullName,
-      team: o.team,
-      opponent: o.opponent,
-      market,
-      line: o.line,
-      side: "over",
-      // No model here: the price's own implied chance stands in so old screens still read.
-      modelProb: impliedProb(rung.american),
-      limitOdds: rung.american,
-      mean: o.line,
-      price: rung.american,
-      book: hr ? "Hard Rock" : bookName(rung.book),
-      streak: isStreak ? o.recent!.games : l10!.run,
-      ...(l10 ? { last10: { games: l10.games, hits: l10.hits } } : {}),
-      ...(o.home != null ? { home: o.home } : {}),
-      ...(o.alternate != null ? { alt: o.alternate } : {}),
-      ...(o.h2h ? { h2h: o.h2h } : {}),
-      ...(o.split ? { split: o.split } : {}),
-      ...(o.avg != null ? { avg: Math.round(o.avg * 100) / 100 } : {}),
-      ...(o.teamName ? { teamName: o.teamName } : {}),
-      ...(under ? { underPrice: under.american } : {}),
-      ...(hr?.sid ? { sid: hr.sid, url: hardRockUrl([hr.sid]) } : {}),
-      note: isStreak ? `Over ${o.line} in ${o.recent!.games} straight games.` : `Over ${o.line} in ${l10!.hits} of the last ${l10!.games} games.`,
-    });
   }
   out.sort((a, b) => (b.streak ?? 0) - (a.streak ?? 0) || (b.price ?? 0) - (a.price ?? 0));
   log.push(`${sport.toUpperCase()}: ${offers.length} rows, ${streaks} streaks of ${MIN_STREAK}+, ${l10Rows} more with ${L10_MIN_HITS}+ of the last ${L10_GAMES}, ${unmatched} without an open game, ${otherBook} shown with another book's price (not at Hard Rock), ${noPrice} with no price anywhere, ${outOfRange} priced outside ${PRICE_MIN} to +${PRICE_MAX}, ${Math.min(limit, out.length)} listed`);

@@ -187,3 +187,14 @@ describe("8 of the last 10 list", () => {
     expect(buildStreakPicks("nba", offers(raw({}, -300, 4, 4)), [game], NOW, DATE).picks).toHaveLength(0);
   });
 });
+
+describe("last 10 list reaches neighbouring lines", () => {
+  const g = (v: number, i: number) => ({ d: `2026-11-${String(i + 1).padStart(2, "0")}`, min: 30, points: v, rebounds: 0, assists: 0, threes: 0 });
+  it("lists a rung the row itself is not on when the player cleared it 8+ times in 10", () => {
+    const row = raw({ market: { name: "POINTS", books: { hardrock: { over: { current: { value: 22.5, odds: { american: 200 }, operatorData: { selectionId: "1" } }, alternates: { a: { value: 18.5, odds: { american: -300 }, operatorData: { selectionId: "2" } }, b: { value: 15.5, odds: { american: -600 }, operatorData: { selectionId: "3" } } } } } } }, line: 22.5 }, 200, 1, 3, 22.5);
+    const logs = { "pat example": [20, 19, 25, 17, 18, 30, 19, 22, 19, 19, 20].map(g) };
+    const { picks } = buildStreakPicks("nba", offers(row), [game], NOW, DATE, 400, logs);
+    expect(picks.map((p) => p.line).sort((a, b) => a - b)).toEqual([15.5, 18.5]);
+    expect(picks.find((p) => p.line === 18.5)).toMatchObject({ price: -300, alt: true, sid: "2", last10: { games: 10, hits: 8 } });
+  });
+});
