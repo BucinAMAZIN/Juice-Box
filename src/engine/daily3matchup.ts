@@ -6,6 +6,7 @@
  * Why: in graded streak history (Nov 21 to Dec 11) NBA legs whose season average was 35%+ above the need hit
  * 85% when priced at 78%; legs only 0-25% above hit 67%. What the opponent allows mattered far less.
  */
+import { isLast10Only } from "./streaks";
 import { americanToDecimal } from "../core/odds";
 import { lookupByName } from "../data/names";
 import { LEGS, MIN_MINUTES, MIN_TICKET_DECIMAL, NHL_SOG_MAX_LINE, PRICE_LONGEST, PRICE_SHORTEST, daySport, parlayOdds, type Daily3Day, type Daily3Inputs, type Daily3Sport } from "./daily3";
@@ -45,6 +46,7 @@ export function selectMatchupDaily3(picks: HandedPick[], x: MatchupInputs, keep:
   const sport = x.sport ?? "nba";
   const cush = new Map<string, number>();
   let pool = picks.filter((p) => {
+    if (isLast10Only(p)) return false;
     if ((sport !== "multi" && p.sport !== sport) || p.price == null || p.price < PRICE_SHORTEST || p.price > PRICE_LONGEST) return false;
     if (!p.sid || x.listed(p)) return false;
     if (x.late ? Date.parse(p.gameStart) <= x.now.getTime() - LATE_HOURS * 3_600_000 : Date.parse(p.gameStart) <= soon) return false;

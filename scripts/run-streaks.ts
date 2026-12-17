@@ -4,7 +4,7 @@ import { loadNbaScoreboard, loadNflWeek } from "../src/data/espn";
 import { loadRowOffers } from "../src/data/linemate";
 import { loadSchedule } from "../src/data/nhl";
 import { tagBreakWatch } from "../src/engine/breakwatch";
-import { STREAK_MARKETS_LM, appendStreaks, buildStreakPicks, type GameRef } from "../src/engine/streaks";
+import { STREAK_MARKETS_LM, appendStreaks, buildStreakPicks, type GameRef, type RecentLogs } from "../src/engine/streaks";
 import type { DayFile, HandedPick } from "../src/engine/types";
 
 const DATA = "public/data";
@@ -18,12 +18,18 @@ const games: Record<"nba" | "nfl" | "nhl", () => Promise<GameRef[]>> = {
   nhl: () => loadSchedule(date),
 };
 
+const logFile: Record<"nba" | "nfl" | "nhl", string> = { nba: "recent-games.json", nfl: "nfl-recent-games.json", nhl: "nhl-recent-games.json" };
+const logsFor = (sport: "nba" | "nfl" | "nhl"): RecentLogs => {
+  const f = `${DATA}/${logFile[sport]}`;
+  return existsSync(f) ? (JSON.parse(readFileSync(f, "utf8")) as { players: RecentLogs }).players : {};
+};
+
 const picks: HandedPick[] = [];
 const notes: string[] = [];
 for (const sport of ["nba", "nfl", "nhl"] as const) {
   try {
     const [offers, slate] = await Promise.all([loadRowOffers(sport, Object.keys(STREAK_MARKETS_LM[sport])), games[sport]()]);
-    const { picks: p, log } = buildStreakPicks(sport, offers, slate, now, date);
+    const { picks: p, log } = buildStreakPicks(sport, offers, slate, now, date, undefined, logsFor(sport));
     for (const l of log) console.log(l);
     picks.push(...p);
     if (p.length === 0) notes.push(`${sport.toUpperCase()}: no streaks of 5+ with a Hard Rock price today.`);

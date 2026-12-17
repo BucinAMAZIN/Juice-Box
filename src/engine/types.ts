@@ -37,6 +37,8 @@ export interface HandedPick {
   edge?: number;
   /** Streak picks only: straight games the player has gone over this line, the team name, and the Hard Rock link. */
   streak?: number;
+  /** Hit record over the player's last 10 games on this line, from our own game logs. Rows with 8+ hits but no 5-game streak carry it too. */
+  last10?: { games: number; hits: number };
   teamName?: string;
   url?: string;
   sid?: string;
