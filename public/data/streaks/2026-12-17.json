@@ -932,7 +932,15 @@
       "teamName": "Mavericks",
       "note": "Over 41.5 in 5 straight games.",
       "seasonAvg": 39.5,
-      "watch": "hot"
+      "watch": "hot",
+      "h2h": {
+        "games": 2,
+        "hits": 0
+      },
+      "split": {
+        "games": 20,
+        "hits": 6
+      }
     },
     {
       "id": "2026-12-17-s-nba-401910131-c-flagg-ra-14.5",
@@ -1122,7 +1130,15 @@
       "avg": 39.6,
       "teamName": "Mavericks",
       "note": "Over 31.5 in 5 straight games.",
-      "seasonAvg": 32.3
+      "seasonAvg": 32.3,
+      "h2h": {
+        "games": 2,
+        "hits": 0
+      },
+      "split": {
+        "games": 8,
+        "hits": 2
+      }
     },
     {
       "id": "2026-12-17-s-nba-401910130-d-avdija-points-22.5",
@@ -1420,7 +1436,11 @@
       "avg": 39.6,
       "teamName": "Mavericks",
       "note": "Over 30.5 in 5 straight games.",
-      "seasonAvg": 32.3
+      "seasonAvg": 32.3,
+      "h2h": {
+        "games": 2,
+        "hits": 0
+      }
     },
     {
       "id": "2026-12-17-s-nba-401910131-c-flagg-pr-29.5",
@@ -1450,7 +1470,11 @@
       "avg": 39.6,
       "teamName": "Mavericks",
       "note": "Over 29.5 in 5 straight games.",
-      "seasonAvg": 32.3
+      "seasonAvg": 32.3,
+      "h2h": {
+        "games": 2,
+        "hits": 0
+      }
     },
     {
       "id": "2026-12-17-s-nba-401910130-o-toppin-ra-4.5",
@@ -1507,7 +1531,15 @@
       "teamName": "Mavericks",
       "note": "Over 38.5 in 5 straight games.",
       "seasonAvg": 39.5,
-      "watch": "hot"
+      "watch": "hot",
+      "h2h": {
+        "games": 2,
+        "hits": 0
+      },
+      "split": {
+        "games": 20,
+        "hits": 8
+      }
     },
     {
       "id": "2026-12-17-s-nba-401910130-d-avdija-points-21.5",
@@ -3683,6 +3715,508 @@
       "avg": 3,
       "teamName": "Bruins",
       "note": "Over 1.5 in 5 straight games.",
+      "watch": "nhl",
+      "underPrice": -175
+    },
+    {
+      "id": "2026-12-17-s-nba-401910131-d-barlow-pr-7.5",
+      "createdAt": "2026-12-17T18:41:19.000Z",
+      "gameStart": "2026-12-18T00:00Z",
+      "gameId": 401910131,
+      "sport": "nba",
+      "kind": "streak",
+      "player": "Dominick Barlow",
+      "team": "PHI",
+      "opponent": "DAL",
+      "market": "pr",
+      "line": 7.5,
+      "side": "over",
+      "modelProb": 0.5121951219512195,
+      "limitOdds": -105,
+      "mean": 7.5,
+      "price": -105,
+      "book": "Bet99",
+      "streak": 9,
+      "home": true,
+      "alt": false,
+      "h2h": {
+        "games": 3,
+        "hits": 1
+      },
+      "split": {
+        "games": 6,
+        "hits": 6
+      },
+      "avg": 14.67,
+      "teamName": "76ers",
+      "note": "Over 7.5 in 9 straight games."
+    },
+    {
+      "id": "2026-12-17-s-nba-401910131-d-barlow-pra-7.5",
+      "createdAt": "2026-12-17T18:41:19.000Z",
+      "gameStart": "2026-12-18T00:00Z",
+      "gameId": 401910131,
+      "sport": "nba",
+      "kind": "streak",
+      "player": "Dominick Barlow",
+      "team": "PHI",
+      "opponent": "DAL",
+      "market": "pra",
+      "line": 7.5,
+      "side": "over",
+      "modelProb": 0.5454545454545454,
+      "limitOdds": -120,
+      "mean": 7.5,
+      "price": -120,
+      "book": "Bet99",
+      "streak": 9,
+      "home": true,
+      "alt": false,
+      "h2h": {
+        "games": 3,
+        "hits": 1
+      },
+      "split": {
+        "games": 6,
+        "hits": 6
+      },
+      "avg": 15.33,
+      "teamName": "76ers",
+      "note": "Over 7.5 in 9 straight games."
+    },
+    {
+      "id": "2026-12-17-s-nba-401910131-c-flagg-rebounds-4.5",
+      "createdAt": "2026-12-17T18:41:19.000Z",
+      "gameStart": "2026-12-18T00:00Z",
+      "gameId": 401910131,
+      "sport": "nba",
+      "kind": "streak",
+      "player": "Cooper Flagg",
+      "team": "DAL",
+      "opponent": "PHI",
+      "market": "rebounds",
+      "line": 4.5,
+      "side": "over",
+      "modelProb": 0.8098859315589353,
+      "limitOdds": -426,
+      "mean": 4.5,
+      "price": -426,
+      "book": "Hard Rock",
+      "streak": 8,
+      "home": false,
+      "alt": true,
+      "h2h": {
+        "games": 2,
+        "hits": 1
+      },
+      "split": {
+        "games": 15,
+        "hits": 13
+      },
+      "avg": 7.13,
+      "teamName": "Mavericks",
+      "sid": "6590546791066894736",
+      "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/6590546791066894736",
+      "note": "Over 4.5 in 8 straight games.",
+      "seasonAvg": 6.6
+    },
+    {
+      "id": "2026-12-17-s-nba-401910130-o-toppin-pr-9.5",
+      "createdAt": "2026-12-17T18:41:19.000Z",
+      "gameStart": "2026-12-18T00:00Z",
+      "gameId": 401910130,
+      "sport": "nba",
+      "kind": "streak",
+      "player": "Obi Toppin",
+      "team": "IND",
+      "opponent": "POR",
+      "market": "pr",
+      "line": 9.5,
+      "side": "over",
+      "modelProb": 0.8,
+      "limitOdds": -400,
+      "mean": 9.5,
+      "price": -400,
+      "book": "Unibet",
+      "streak": 7,
+      "home": true,
+      "alt": true,
+      "h2h": {
+        "games": 3,
+        "hits": 1
+      },
+      "split": {
+        "games": 18,
+        "hits": 16
+      },
+      "avg": 14.71,
+      "teamName": "Pacers",
+      "note": "Over 9.5 in 7 straight games.",
+      "seasonAvg": 15.2
+    },
+    {
+      "id": "2026-12-17-s-nba-401910130-d-avdija-pr-26.5",
+      "createdAt": "2026-12-17T18:41:19.000Z",
+      "gameStart": "2026-12-18T00:00Z",
+      "gameId": 401910130,
+      "sport": "nba",
+      "kind": "streak",
+      "player": "Deni Avdija",
+      "team": "POR",
+      "opponent": "IND",
+      "market": "pr",
+      "line": 26.5,
+      "side": "over",
+      "modelProb": 0.7894736842105263,
+      "limitOdds": -375,
+      "mean": 26.5,
+      "price": -375,
+      "book": "Fanatics",
+      "streak": 6,
+      "home": false,
+      "alt": true,
+      "split": {
+        "games": 11,
+        "hits": 11
+      },
+      "avg": 33.17,
+      "teamName": "Trail Blazers",
+      "note": "Over 26.5 in 6 straight games.",
+      "seasonAvg": 31.2
+    },
+    {
+      "id": "2026-12-17-s-nba-401910130-d-avdija-pra-32.5",
+      "createdAt": "2026-12-17T18:41:19.000Z",
+      "gameStart": "2026-12-18T00:00Z",
+      "gameId": 401910130,
+      "sport": "nba",
+      "kind": "streak",
+      "player": "Deni Avdija",
+      "team": "POR",
+      "opponent": "IND",
+      "market": "pra",
+      "line": 32.5,
+      "side": "over",
+      "modelProb": 0.8,
+      "limitOdds": -400,
+      "mean": 32.5,
+      "price": -400,
+      "book": "Fanatics",
+      "streak": 6,
+      "home": false,
+      "alt": true,
+      "split": {
+        "games": 8,
+        "hits": 8
+      },
+      "avg": 40.33,
+      "teamName": "Trail Blazers",
+      "note": "Over 32.5 in 6 straight games.",
+      "seasonAvg": 37.4
+    },
+    {
+      "id": "2026-12-17-s-nba-401910130-a-nesmith-pr-13.5",
+      "createdAt": "2026-12-17T18:41:19.000Z",
+      "gameStart": "2026-12-18T00:00Z",
+      "gameId": 401910130,
+      "sport": "nba",
+      "kind": "streak",
+      "player": "Aaron Nesmith",
+      "team": "IND",
+      "opponent": "POR",
+      "market": "pr",
+      "line": 13.5,
+      "side": "over",
+      "modelProb": 0.7777777777777779,
+      "limitOdds": -350,
+      "mean": 13.5,
+      "price": -350,
+      "book": "Fanatics",
+      "streak": 5,
+      "home": true,
+      "alt": true,
+      "split": {
+        "games": 20,
+        "hits": 14
+      },
+      "avg": 21.4,
+      "teamName": "Pacers",
+      "note": "Over 13.5 in 5 straight games.",
+      "seasonAvg": 15.7,
+      "watch": "hot"
+    },
+    {
+      "id": "2026-12-17-s-nba-401910131-c-flagg-pra-35.5",
+      "createdAt": "2026-12-17T18:41:19.000Z",
+      "gameStart": "2026-12-18T00:00Z",
+      "gameId": 401910131,
+      "sport": "nba",
+      "kind": "streak",
+      "player": "Cooper Flagg",
+      "team": "DAL",
+      "opponent": "PHI",
+      "market": "pra",
+      "line": 35.5,
+      "side": "over",
+      "modelProb": 0.7894736842105263,
+      "limitOdds": -375,
+      "mean": 35.5,
+      "price": -375,
+      "book": "Fanatics",
+      "streak": 5,
+      "home": false,
+      "alt": true,
+      "split": {
+        "games": 20,
+        "hits": 10
+      },
+      "avg": 50,
+      "teamName": "Mavericks",
+      "note": "Over 35.5 in 5 straight games.",
+      "seasonAvg": 40.1
+    },
+    {
+      "id": "2026-12-17-s-nba-401910130-a-nesmith-pra-15.5",
+      "createdAt": "2026-12-17T18:41:19.000Z",
+      "gameStart": "2026-12-18T00:00Z",
+      "gameId": 401910130,
+      "sport": "nba",
+      "kind": "streak",
+      "player": "Aaron Nesmith",
+      "team": "IND",
+      "opponent": "POR",
+      "market": "pra",
+      "line": 15.5,
+      "side": "over",
+      "modelProb": 0.7894736842105263,
+      "limitOdds": -375,
+      "mean": 15.5,
+      "price": -375,
+      "book": "Fanatics",
+      "streak": 5,
+      "home": true,
+      "alt": true,
+      "h2h": {
+        "games": 3,
+        "hits": 1
+      },
+      "split": {
+        "games": 20,
+        "hits": 14
+      },
+      "avg": 24.6,
+      "teamName": "Pacers",
+      "note": "Over 15.5 in 5 straight games.",
+      "seasonAvg": 18.1,
+      "watch": "hot"
+    },
+    {
+      "id": "2026-12-17-s-nba-401910130-a-nesmith-pra-14.5",
+      "createdAt": "2026-12-17T18:41:19.000Z",
+      "gameStart": "2026-12-18T00:00Z",
+      "gameId": 401910130,
+      "sport": "nba",
+      "kind": "streak",
+      "player": "Aaron Nesmith",
+      "team": "IND",
+      "opponent": "POR",
+      "market": "pra",
+      "line": 14.5,
+      "side": "over",
+      "modelProb": 0.7925311203319503,
+      "limitOdds": -382,
+      "mean": 14.5,
+      "price": -382,
+      "book": "Kalshi",
+      "streak": 5,
+      "home": true,
+      "alt": true,
+      "h2h": {
+        "games": 3,
+        "hits": 1
+      },
+      "split": {
+        "games": 20,
+        "hits": 14
+      },
+      "avg": 24.6,
+      "teamName": "Pacers",
+      "note": "Over 14.5 in 5 straight games.",
+      "seasonAvg": 18.1,
+      "watch": "hot"
+    },
+    {
+      "id": "2026-12-17-s-nfl-401873124-o-hampton-rushYds-46.5",
+      "createdAt": "2026-12-17T18:41:19.000Z",
+      "gameStart": "2026-12-18T01:15Z",
+      "gameId": 401873124,
+      "sport": "nfl",
+      "kind": "streak",
+      "player": "Omarion Hampton",
+      "team": "LAC",
+      "opponent": "SF",
+      "market": "rushYds",
+      "line": 46.5,
+      "side": "over",
+      "modelProb": 0.7297297297297298,
+      "limitOdds": -270,
+      "mean": 46.5,
+      "price": -270,
+      "book": "Rebet",
+      "streak": 6,
+      "home": true,
+      "alt": true,
+      "split": {
+        "games": 3,
+        "hits": 3
+      },
+      "avg": 75.83,
+      "teamName": "Chargers",
+      "note": "Over 46.5 in 6 straight games."
+    },
+    {
+      "id": "2026-12-17-s-nhl-2026020557-m-ekholm-sog-0.5",
+      "createdAt": "2026-12-17T18:41:19.000Z",
+      "gameStart": "2026-12-18T01:00:00Z",
+      "gameId": 2026020557,
+      "sport": "nhl",
+      "kind": "streak",
+      "player": "Mattias Ekholm",
+      "team": "EDM",
+      "opponent": "DAL",
+      "market": "sog",
+      "line": 0.5,
+      "side": "over",
+      "modelProb": 0.8098859315589353,
+      "limitOdds": -426,
+      "mean": 0.5,
+      "price": -426,
+      "book": "Hard Rock",
+      "streak": 14,
+      "home": true,
+      "alt": true,
+      "h2h": {
+        "games": 6,
+        "hits": 4
+      },
+      "split": {
+        "games": 9,
+        "hits": 9
+      },
+      "avg": 2.21,
+      "teamName": "Oilers",
+      "sid": "2812923985453515143",
+      "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/2812923985453515143",
+      "note": "Over 0.5 in 14 straight games.",
+      "watch": "nhl"
+    },
+    {
+      "id": "2026-12-17-s-nhl-2026020557-m-ekholm-sog-1.5",
+      "createdAt": "2026-12-17T18:41:19.000Z",
+      "gameStart": "2026-12-18T01:00:00Z",
+      "gameId": 2026020557,
+      "sport": "nhl",
+      "kind": "streak",
+      "player": "Mattias Ekholm",
+      "team": "EDM",
+      "opponent": "DAL",
+      "market": "sog",
+      "line": 1.5,
+      "side": "over",
+      "modelProb": 0.48780487804878053,
+      "limitOdds": 105,
+      "mean": 1.5,
+      "price": 105,
+      "book": "Hard Rock",
+      "streak": 8,
+      "home": true,
+      "alt": false,
+      "h2h": {
+        "games": 6,
+        "hits": 4
+      },
+      "split": {
+        "games": 20,
+        "hits": 8
+      },
+      "avg": 2.88,
+      "teamName": "Oilers",
+      "underPrice": -140,
+      "sid": "3021823498149560716",
+      "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/3021823498149560716",
+      "note": "Over 1.5 in 8 straight games.",
+      "watch": "nhl"
+    },
+    {
+      "id": "2026-12-17-s-nhl-2026020551-m-khusnutdinov-sog-0.5",
+      "createdAt": "2026-12-17T18:41:19.000Z",
+      "gameStart": "2026-12-18T00:00:00Z",
+      "gameId": 2026020551,
+      "sport": "nhl",
+      "kind": "streak",
+      "player": "Marat Khusnutdinov",
+      "team": "BOS",
+      "opponent": "STL",
+      "market": "sog",
+      "line": 0.5,
+      "side": "over",
+      "modelProb": 0.7777777777777779,
+      "limitOdds": -350,
+      "mean": 0.5,
+      "price": -350,
+      "book": "Hard Rock",
+      "streak": 5,
+      "home": true,
+      "alt": true,
+      "h2h": {
+        "games": 4,
+        "hits": 3
+      },
+      "split": {
+        "games": 5,
+        "hits": 4
+      },
+      "avg": 3,
+      "teamName": "Bruins",
+      "sid": "8777941691905737099",
+      "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/8777941691905737099",
+      "note": "Over 0.5 in 5 straight games.",
+      "watch": "nhl"
+    },
+    {
+      "id": "2026-12-17-s-nhl-2026020552-c-dastous-sog-0.5",
+      "createdAt": "2026-12-17T18:41:19.000Z",
+      "gameStart": "2026-12-18T00:00:00Z",
+      "gameId": 2026020552,
+      "sport": "nhl",
+      "kind": "streak",
+      "player": "Charle-Edouard D'Astous",
+      "team": "TBL",
+      "opponent": "CGY",
+      "market": "sog",
+      "line": 0.5,
+      "side": "over",
+      "modelProb": 0.8664886515353805,
+      "limitOdds": -649,
+      "mean": 0.5,
+      "price": -649,
+      "book": "Hard Rock",
+      "streak": 5,
+      "home": true,
+      "alt": true,
+      "h2h": {
+        "games": 2,
+        "hits": 2
+      },
+      "split": {
+        "games": 5,
+        "hits": 5
+      },
+      "avg": 2.4,
+      "teamName": "Lightning",
+      "sid": "4517088704004751753",
+      "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/4517088704004751753",
+      "note": "Over 0.5 in 5 straight games.",
       "watch": "nhl"
     }
   ],

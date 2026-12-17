@@ -2489,7 +2489,7 @@
     },
     {
       "date": "2026-12-17",
-      "lockedAt": "2026-12-17T16:48:53.855Z",
+      "lockedAt": "2026-12-17T18:43:34.029Z",
       "rule": 4,
       "legs": [
         {
@@ -2508,7 +2508,7 @@
           "modelProb": 0.8257839721254355,
           "limitOdds": -474,
           "mean": 5.5,
-          "price": -474,
+          "price": -500,
           "book": "Hard Rock",
           "streak": 5,
           "home": false,
@@ -2545,7 +2545,7 @@
           "modelProb": 0.7222222222222222,
           "limitOdds": -260,
           "mean": 3.5,
-          "price": -260,
+          "price": -250,
           "book": "Hard Rock",
           "streak": 13,
           "home": false,
@@ -2610,7 +2610,7 @@
     {
       "date": "2026-12-17",
       "sport": "multi",
-      "lockedAt": "2026-12-17T16:48:53.855Z",
+      "lockedAt": "2026-12-17T18:43:34.029Z",
       "rule": 4,
       "legs": [
         {
@@ -2629,7 +2629,7 @@
           "modelProb": 0.8257839721254355,
           "limitOdds": -474,
           "mean": 5.5,
-          "price": -474,
+          "price": -500,
           "book": "Hard Rock",
           "streak": 5,
           "home": false,
@@ -2651,42 +2651,6 @@
           "watch": "hot"
         },
         {
-          "id": "2026-12-17-s-nhl-2026020554-a-laferriere-sog-1.5",
-          "createdAt": "2026-12-17T15:01:21.629Z",
-          "gameStart": "2026-12-18T00:00:00Z",
-          "gameId": 2026020554,
-          "sport": "nhl",
-          "kind": "streak",
-          "player": "Alex Laferriere",
-          "team": "LAK",
-          "opponent": "PIT",
-          "market": "sog",
-          "line": 1.5,
-          "side": "over",
-          "modelProb": 0.8098859315589353,
-          "limitOdds": -426,
-          "mean": 1.5,
-          "price": -400,
-          "book": "Hard Rock",
-          "streak": 14,
-          "home": false,
-          "alt": true,
-          "h2h": {
-            "games": 4,
-            "hits": 4
-          },
-          "split": {
-            "games": 9,
-            "hits": 9
-          },
-          "avg": 3.71,
-          "teamName": "Kings",
-          "sid": "604469567177228676",
-          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/604469567177228676",
-          "note": "Over 1.5 in 14 straight games.",
-          "watch": "nhl"
-        },
-        {
           "id": "2026-12-17-s-nba-401910130-t-camara-rebounds-3.5",
           "createdAt": "2026-12-17T15:01:21.629Z",
           "gameStart": "2026-12-18T00:00Z",
@@ -2702,7 +2666,7 @@
           "modelProb": 0.7222222222222222,
           "limitOdds": -260,
           "mean": 3.5,
-          "price": -260,
+          "price": -250,
           "book": "Hard Rock",
           "streak": 13,
           "home": false,
@@ -2722,6 +2686,42 @@
           "note": "Over 3.5 in 13 straight games.",
           "seasonAvg": 4.3,
           "watch": "hot"
+        },
+        {
+          "id": "2026-12-17-s-nhl-2026020554-a-laferriere-sog-1.5",
+          "createdAt": "2026-12-17T15:01:21.629Z",
+          "gameStart": "2026-12-18T00:00:00Z",
+          "gameId": 2026020554,
+          "sport": "nhl",
+          "kind": "streak",
+          "player": "Alex Laferriere",
+          "team": "LAK",
+          "opponent": "PIT",
+          "market": "sog",
+          "line": 1.5,
+          "side": "over",
+          "modelProb": 0.8098859315589353,
+          "limitOdds": -426,
+          "mean": 1.5,
+          "price": -426,
+          "book": "Hard Rock",
+          "streak": 14,
+          "home": false,
+          "alt": true,
+          "h2h": {
+            "games": 4,
+            "hits": 4
+          },
+          "split": {
+            "games": 9,
+            "hits": 9
+          },
+          "avg": 3.71,
+          "teamName": "Kings",
+          "sid": "604469567177228676",
+          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/604469567177228676",
+          "note": "Over 1.5 in 14 straight games.",
+          "watch": "nhl"
         }
       ],
       "swapped": [
@@ -2731,7 +2731,7 @@
     {
       "date": "2026-12-17",
       "sport": "nhl",
-      "lockedAt": "2026-12-17T16:48:53.855Z",
+      "lockedAt": "2026-12-17T18:43:34.029Z",
       "rule": 2,
       "legs": [
         {
@@ -2750,7 +2750,7 @@
           "modelProb": 0.8098859315589353,
           "limitOdds": -426,
           "mean": 1.5,
-          "price": -400,
+          "price": -426,
           "book": "Hard Rock",
           "streak": 14,
           "home": false,
@@ -2807,41 +2807,44 @@
           "watch": "nhl"
         },
         {
-          "id": "2026-12-17-s-nhl-2026020553-l-hughes-sog-1.5",
+          "id": "2026-12-17-s-nhl-2026020551-c-mcmichael-sog-0.5",
           "createdAt": "2026-12-17T15:01:21.629Z",
-          "gameStart": "2026-12-18T00:30:00Z",
-          "gameId": 2026020553,
+          "gameStart": "2026-12-18T00:00:00Z",
+          "gameId": 2026020551,
           "sport": "nhl",
           "kind": "streak",
-          "player": "Luke Hughes",
-          "team": "NJD",
-          "opponent": "TOR",
+          "player": "Connor McMichael",
+          "team": "STL",
+          "opponent": "BOS",
           "market": "sog",
-          "line": 1.5,
+          "line": 0.5,
           "side": "over",
-          "modelProb": 0.7222222222222222,
-          "limitOdds": -260,
-          "mean": 1.5,
-          "price": -275,
+          "modelProb": 0.8098859315589353,
+          "limitOdds": -426,
+          "mean": 0.5,
+          "price": -450,
           "book": "Hard Rock",
-          "streak": 7,
-          "home": true,
+          "streak": 6,
+          "home": false,
           "alt": true,
           "h2h": {
             "games": 6,
             "hits": 6
           },
           "split": {
-            "games": 5,
-            "hits": 4
+            "games": 4,
+            "hits": 3
           },
-          "avg": 3,
-          "teamName": "Devils",
-          "sid": "4188794628102816160",
-          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/4188794628102816160",
-          "note": "Over 1.5 in 7 straight games.",
+          "avg": 2,
+          "teamName": "Blues",
+          "sid": "8835923786103652744",
+          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/8835923786103652744",
+          "note": "Over 0.5 in 6 straight games.",
           "watch": "nhl"
         }
+      ],
+      "swapped": [
+        "Luke Hughes 2+ sog"
       ]
     }
   ]
