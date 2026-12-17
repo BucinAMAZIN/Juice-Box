@@ -18,6 +18,9 @@ export interface Filters {
   cushion: number;
   /** Only props Hard Rock lists. */
   hrOnly: boolean;
+  /** On Fire only: which window of recent games to count (5, 10, 15 or 20) and the lowest hit rate to list. */
+  hotGames: number;
+  hotRate: number;
   /** Playing-time level 0 to 3 (see PLAYING_TIME); NFL props pass. */
   minutes: number;
 }
@@ -32,7 +35,7 @@ export const PLAYING_TIME: Partial<Record<string, number[]>> = { nba: [20, 28, 3
 /** Playing time in each sport's own measure: NBA minutes per game, NHL time on ice per game. Null where we have no such number. */
 export const minutesOf = (p: HandedPick): number | null => (p.sport === "nba" ? lookupByName(minutesByKey, p.player) ?? 0 : p.sport === "nhl" && toiByKey.size > 0 ? lookupByName(toiByKey, p.player) ?? 0 : null);
 
-export const defaultFilters = (): Filters => ({ off: new Set(), line: "all", minStreak: 0, maxJuice: 0, h2h: 0, split: 0, cushion: 0, hrOnly: false, minutes: 0 });
+export const defaultFilters = (): Filters => ({ off: new Set(), line: "all", minStreak: 0, maxJuice: 0, h2h: 0, split: 0, cushion: 0, hrOnly: false, minutes: 0, hotGames: 10, hotRate: 0.8 });
 
 const rate = (r?: { games: number; hits: number }): number | null => (r && r.games > 0 ? r.hits / r.games : null);
 /** How far the average over the streak sits above the bet line, as a share of the line. */
@@ -42,6 +45,10 @@ export const gameKey = (p: HandedPick): string => matchKey(p.sport, p.team, p.op
 export function passes(p: HandedPick, f: Filters): boolean {
   if (f.off.has(p.market)) return false;
   if (f.hrOnly && !p.url) return false;
+  if (p.hot) {
+    const c = p.hot[String(f.hotGames)];
+    if (!c || c.hits / c.games < f.hotRate - 1e-9) return false;
+  }
   if (f.line === "main" && p.alt === true) return false;
   if (f.line === "alt" && p.alt !== true) return false;
   if (!gameSelected(gameKey(p))) return false;
@@ -79,7 +86,7 @@ export function loadFilters(): Filters {
       f.off = new Set(raw.off ?? []);
       if (raw.line === "main" || raw.line === "alt") f.line = raw.line;
       if (raw.hrOnly === true) f.hrOnly = true;
-      for (const k of ["minStreak", "maxJuice", "h2h", "split", "cushion", "minutes"] as const) if (typeof raw[k] === "number") f[k] = raw[k]!;
+      for (const k of ["minStreak", "maxJuice", "h2h", "split", "cushion", "minutes", "hotGames", "hotRate"] as const) if (typeof raw[k] === "number") f[k] = raw[k]!;
     }
   } catch {
     /* storage unavailable: defaults */

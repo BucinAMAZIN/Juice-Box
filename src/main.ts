@@ -8,7 +8,7 @@ import { renderLines } from "./ui/lines";
 import { renderMyPlays } from "./ui/myplays";
 import { renderRecords } from "./ui/records";
 import { renderResults } from "./ui/results";
-import { renderStreaks } from "./ui/streaks";
+import { renderStreaks, onFireSource } from "./ui/streaks";
 import { renderUnders } from "./ui/unders";
 
 const ledger = new Ledger(localStorage);
@@ -22,7 +22,7 @@ const SECTIONS: Section[] = [
   { key: "daily3", label: "Daily 3", subs: [["", "Daily 3", renderDaily3 as Render]] },
   { key: "lines", label: "Lines", subs: [["", "Lines", renderLines as Render]] },
   { key: "myplays", label: "My plays", subs: [["", "My plays", renderMyPlays as Render]] },
-  { key: "beta", label: "Beta", beta: true, subs: [["", "Unders", renderUnders as Render], ["d3test", "D3 test", ((v: HTMLElement) => renderDaily3(v, null, daily3TestSource, new Date(), undefined, undefined, "test")) as Render]] },
+  { key: "beta", label: "Beta", beta: true, subs: [["", "Unders", renderUnders as Render], ["onfire", "On Fire", ((v: HTMLElement) => renderStreaks(v, undefined, onFireSource)) as Render], ["onfirerecords", "On Fire records", ((v: HTMLElement) => renderRecords(v, undefined, onFireSource)) as Render], ["d3test", "D3 test", ((v: HTMLElement) => renderDaily3(v, null, daily3TestSource, new Date(), undefined, undefined, "test")) as Render]] },
 ];
 /** Links from before the redesign still land in the right place. */
 const LEGACY: Record<string, string> = { streaks: "picks", results: "picks/results", records: "picks/records", unders: "beta", daily3test: "beta/d3test" };

@@ -39,6 +39,8 @@ export interface HandedPick {
   edge?: number;
   /** Streak picks only: straight games the player has gone over this line, the team name, and the Hard Rock link. */
   streak?: number;
+  /** On Fire picks: hits over the last 5, 10, 15 and 20 games on this line, from our own game logs (keys "5", "10", "15", "20"). */
+  hot?: Record<string, { games: number; hits: number }>;
   teamName?: string;
   url?: string;
   sid?: string;

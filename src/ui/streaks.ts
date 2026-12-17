@@ -9,6 +9,19 @@ import { setMinutes, activeCount, cushionOf, defaultFilters, gameKey, loadFilter
 import { getJson, pullToRefresh, type PicksSource } from "./picks";
 
 
+/** On Fire (Beta): overs at 80%+ over recent games, and their grades. */
+export const onFireSource: PicksSource = {
+  async loadIndex() {
+    return (await getJson<{ dates: string[] }>("onfire/index.json")) ?? { dates: [] };
+  },
+  async loadDay(date) {
+    const day = await getJson<DayFile>(`onfire/${date}.json`);
+    if (!day) throw new Error(`No On Fire list for ${date}`);
+    return day;
+  },
+  loadGrades: (date) => getJson<DayGrades>(`onfire-grades/${date}.json`),
+};
+
 /** Streak lists and their grades, written by the scheduled runs. */
 export const streakSource: PicksSource = {
   async loadIndex() {
@@ -73,6 +86,7 @@ export function matchesSearch(p: HandedPick, query: string): boolean {
 /** The search box text, kept when you change day or tab. */
 let searchQuery = "";
 
+const p0 = (p: HandedPick): boolean => p.hot !== undefined;
 export const SORT_LABEL: Record<SortKey, string> = { streak: "Streak", grade: "Grade", gap: "Gap", price: "Best payout", time: "Start time" };
 
 /** Orders streak rows by the chosen key. Ties fall back to streak length, then payout. */
@@ -80,7 +94,8 @@ export const SORT_LABEL: Record<SortKey, string> = { streak: "Streak", grade: "G
 const gapValue = (p: HandedPick): number | null => { const avg = seasonAvgOf(p); return avg == null ? null : gapOf(p.line, avg); };
 
 export function sortStreaks(list: HandedPick[], key: SortKey, chanceOf: (p: HandedPick) => number | null, gapFor: (p: HandedPick) => number | null = gapValue): HandedPick[] {
-  const byStreak = (a: HandedPick, b: HandedPick) => (b.streak ?? 0) - (a.streak ?? 0) || (b.price ?? 0) - (a.price ?? 0);
+  const hotRate = (p: HandedPick): number => { const c = p.hot?.[String(hotGames)]; return c ? c.hits / c.games : 0; };
+  const byStreak = (a: HandedPick, b: HandedPick) => (p0(a) ? hotRate(b) - hotRate(a) : 0) || (b.streak ?? 0) - (a.streak ?? 0) || (b.price ?? 0) - (a.price ?? 0);
   const primary = (a: HandedPick, b: HandedPick): number => {
     if (key === "grade") {
       const x = chanceOf(a), y = chanceOf(b);
@@ -121,6 +136,15 @@ import { gapOf, gapStats, type GapRow } from "../engine/gap";
 import { recentFor, setGaps } from "./recent";
 import { stateOf, watchSigns } from "../engine/watch";
 
+/** The window of recent games the On Fire rows are showing (set from the Games filter each time the list is drawn). */
+let hotGames = 10;
+/** Big badge text: the streak, or for an On Fire pick its hits over the chosen window ("9/10"). */
+function hotLabel(p: HandedPick): string {
+  if (!p.hot) return String(p.streak ?? "");
+  const c = p.hot[String(hotGames)];
+  return c ? `${c.hits}/${c.games}` : String(p.streak ?? "");
+}
+
 /** The streak badge, with the per-game average under it. It turns amber (one warning sign) or red (two or more) from the game logs. */
 function badge(p: HandedPick): HTMLElement {
   const signs = p.sport === "nba" || p.sport === "nhl" ? watchSigns(recentFor(p.player, p.sport), p.market, seasonAvgOf(p), new Date(p.gameStart).toLocaleDateString("en-CA", { timeZone: "America/New_York" })) : [];
@@ -128,7 +152,7 @@ function badge(p: HandedPick): HTMLElement {
   const avg = seasonAvgOf(p);
   const crack = state === "ok" ? null : h("span", { class: `crack ${state}`, "aria-hidden": "true" });
   return h("div", { class: "s-badgebox" },
-    h("div", { class: state === "ok" ? "s-streak" : `s-streak warn ${state}`, title: signs.length ? `Watch: ${signs.map((x) => x.label).join(", ")}. Streaks like this have ended more often.` : "Straight games over this line" }, crack, h("span", {}, String(p.streak ?? "")), h("small", {}, "streak"), state === "ok" ? null : h("em", {}, state)),
+    h("div", { class: state === "ok" ? "s-streak" : `s-streak warn ${state}`, title: signs.length ? `Watch: ${signs.map((x) => x.label).join(", ")}. Streaks like this have ended more often.` : "Straight games over this line" }, crack, h("span", {}, hotLabel(p)), h("small", {}, p.hot ? `last ${hotGames}` : "streak"), state === "ok" ? null : h("em", {}, state)),
     ...(avg != null ? [h("div", { class: "s-season", title: "What this player averages per game this season for this stat" }, h("span", {}, String(avg)), h("small", {}, "per game"))] : []),
     ...(p.sport === "nba" || p.sport === "nhl" || p.sport === "nfl" ? [h("div", { class: "s-team" }, h("img", { class: "s-logo", src: teamLogo(p.sport, p.team), alt: p.team, loading: "lazy", onerror: (e: Event) => (e.target as HTMLElement).parentElement?.remove() }), h("small", {}, (p.teamName ?? p.team).toUpperCase()))] : []),
   );
@@ -229,8 +253,14 @@ export function renderStreakDay(view: HTMLElement, day: DayFile, state: StreakSt
   }
   const games = [...new Map(day.picks.map((p) => [gameKey(p), gameLabel(p.opponent, p.team, p.gameStart)])).entries()];
   const gameSel = gamePicker(games, () => draw());
+  const isHot = day.picks.some((p) => p.hot);
+  hotGames = state.filters.hotGames;
   panel.append(
     marketBox,
+    ...(isHot ? [
+      group("Games", [["Last 5", 5], ["Last 10", 10], ["Last 15", 15], ["Last 20", 20]] as Array<[string, number]>, () => state.filters.hotGames, (v) => { state.filters.hotGames = v; hotGames = v; }),
+      group("Hit rate", [["80%+", 0.8], ["90%+", 0.9], ["100%", 1]] as Array<[string, number]>, () => state.filters.hotRate, (v) => (state.filters.hotRate = v)),
+    ] : []),
     group("Book", [["All", false], ["Hard Rock price only", true]] as Array<[string, boolean]>, () => state.filters.hrOnly, (v) => (state.filters.hrOnly = v)),
     group("Line", [["All", "all"], ["Main", "main"], ["Alt", "alt"]] as Array<[string, Filters["line"]]>, () => state.filters.line, (v) => (state.filters.line = v)),
     group("Streak", [["Any", 0], ["7+", 7], ["10+", 10]] as Array<[string, number]>, () => state.filters.minStreak, (v) => (state.filters.minStreak = v)),

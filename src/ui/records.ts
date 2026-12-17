@@ -1,3 +1,4 @@
+import { hotBucket } from "../engine/onfire";
 import { clear, h } from "./dom";
 import { gradedRows, letter, linemateChance, outOfDay } from "./grading";
 import { cushionOf } from "./filters";
@@ -52,7 +53,7 @@ export function summarizeRecords(history: DayResult[]): Records {
       if (!g) continue;
       bump(r.overall, g.outcome, g.profitAtLimit);
       add(r.bySport, p.sport, g.outcome, g.profitAtLimit);
-      add(r.byStreak, streakBucket(p.streak ?? 0), g.outcome, g.profitAtLimit);
+      add(r.byStreak, p.hot ? hotBucket(p) : streakBucket(p.streak ?? 0), g.outcome, g.profitAtLimit);
       add(r.byPrice, priceBucket(p.price ?? p.limitOdds), g.outcome, g.profitAtLimit);
       add(r.byMarket, p.market, g.outcome, g.profitAtLimit);
       add(r.byH2h, rateBucket(p.h2h), g.outcome, g.profitAtLimit);

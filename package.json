@@ -30,6 +30,8 @@
     "lines": "tsx scripts/run-lines.ts",
     "unders": "tsx scripts/run-unders.ts",
     "grade-unders": "tsx scripts/run-grade-unders.ts",
+    "onfire": "tsx scripts/run-onfire.ts",
+    "grade-onfire": "tsx scripts/run-grade-onfire.ts",
     "grade-test-legs": "tsx scripts/run-grade-test-legs.ts",
     "allowed": "tsx scripts/run-allowed.ts",
     "snapshots": "tsx scripts/run-snapshots.ts",

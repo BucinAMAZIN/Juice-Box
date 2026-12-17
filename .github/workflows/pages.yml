@@ -193,6 +193,17 @@ jobs:
         continue-on-error: true
         run: npm run grade-unders
 
+      # On Fire (Beta): every over at 80%+ over the last 5, 10, 15 or 20 games, whether or not it is a streak. A separate list; never feeds the streaks or the Daily 3.
+      - name: On Fire list
+        if: steps.task.outputs.task == 'picks'
+        continue-on-error: true
+        run: npm run onfire
+
+      - name: Grade On Fire
+        if: steps.task.outputs.task == 'picks' || steps.task.outputs.task == 'grade'
+        continue-on-error: true
+        run: npm run grade-onfire
+
       # Each pick's numbers on the day it is listed (averages, both prices, minutes, rest, opponent), plus its result. Tracking only.
       - name: Pick snapshots
         if: steps.task.outputs.task == 'picks' || steps.task.outputs.task == 'grade'
@@ -245,6 +256,8 @@ jobs:
           npm run grade-test-legs -- --dry-run
           npm run unders -- --dry-run
           npm run grade-unders -- --dry-run
+          npm run onfire -- --dry-run
+          npm run grade-onfire -- --dry-run
           npm run allowed -- --dry-run
           npm run hitrates -- --dry-run
           npm run snapshots -- --dry-run
@@ -281,7 +294,9 @@ jobs:
             npm run daily3 || true
             npm run grade-test-legs || true
             if [ "$TASK" = picks ]; then npm run unders || true; fi
+            if [ "$TASK" = picks ]; then npm run onfire || true; fi
             npm run grade-unders || true
+            npm run grade-onfire || true
             npm run snapshots || true
           }
 
