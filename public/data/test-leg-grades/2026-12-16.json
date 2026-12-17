@@ -1,12 +1,24 @@
 {
   "date": "2026-12-16",
-  "gradedAt": "2026-12-17T03:30:55.012Z",
+  "gradedAt": "2026-12-17T05:43:09.487Z",
   "grades": [
     {
       "pickId": "2026-12-16-w-nhl-2026020547-t-kartye-sog-0.5",
       "actual": 2,
       "outcome": "win",
       "profitAtLimit": 0.18214936247723124
+    },
+    {
+      "pickId": "2026-12-16-w-nhl-2026020549-l-karlsson-sog-0.5",
+      "actual": 1,
+      "outcome": "win",
+      "profitAtLimit": 0.1901140684410647
+    },
+    {
+      "pickId": "2026-12-16-w-nhl-2026020549-i-moore-sog-0.5",
+      "actual": 0,
+      "outcome": "loss",
+      "profitAtLimit": -1
     }
   ]
 }
