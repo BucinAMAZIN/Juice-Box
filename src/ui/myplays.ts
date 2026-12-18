@@ -4,6 +4,8 @@ import type { DayGrades, DayFile, HandedPick } from "../engine/types";
 import type { UnderDay } from "../engine/unders";
 import { clear, h } from "./dom";
 import { loadGameLive } from "../data/live";
+import { trendLive } from "../engine/live";
+import type { GameStatus } from "../engine/live";
 import { applyCached, watchProps } from "./live";
 import { getJson } from "./picks";
 import { odds } from "./streaks";
@@ -37,6 +39,8 @@ const money = (n: number): string => `${n < 0 ? "-" : n > 0 ? "+" : ""}$${Math.a
 const MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
 /** 2026-12-13 → Dec 13, 2026 */
 const niceDate = (d: string): string => { const [y, m, day] = d.split("-").map(Number); return y && m && day ? `${MONTHS[m - 1]} ${day}, ${y}` : d; };
+/** Our team-bet names for the trend wording the live reader already knows. */
+const TREND_OF: Record<string, "SPREAD" | "GAME_TOTAL" | "TEAM_TOTAL" | "MONEY_LINE"> = { spread: "SPREAD", total: "GAME_TOTAL", teamTotal: "TEAM_TOTAL", moneyline: "MONEY_LINE" };
 const SPORT_OF = (l: TicketLeg): string => l.pick?.sport.toUpperCase() ?? "";
 
 export async function renderMyPlays(view: HTMLElement): Promise<void> {
@@ -52,14 +56,19 @@ export async function renderMyPlays(view: HTMLElement): Promise<void> {
   const liveNote = h("span", { class: "mp-live" });
   view.append(h("div", { class: "mp-head" }, h("h2", {}, "My plays"), liveNote), quickPick, body);
 
-  /** Spread, total and moneyline legs graded from a finished game's score. Filled in each time the list is drawn. */
+  /** Team legs (spread, total, team total, moneyline): the score from the named team's side, read from the game's live feed. */
+  interface TeamInfo { score: { team: number; opp: number }; status: GameStatus; sport: string }
+  const teamInfo = new Map<TicketLeg, TeamInfo>();
   const teamRes = new Map<TicketLeg, LegResult>();
+  const teamBoxes = new Map<TicketLeg, HTMLElement>();
+  let lastData: Map<string, DayData> = new Map();
   const liveCache = new Map<number, ReturnType<typeof loadGameLive>>();
   const norm = (s: string): string => s.toLowerCase().replace(/[^a-z0-9]/g, "");
-  async function teamResult(t: Ticket, l: TicketLeg, data: DayData): Promise<LegResult | undefined> {
-    // The game: the named team's tracked picks, or (for a total) the game of another leg on the same ticket.
+  async function readTeamLeg(t: Ticket, l: TicketLeg, data: DayData): Promise<TeamInfo | undefined> {
+    // The game: the named team's tracked picks, or (for a game total) the game of another leg on the same ticket.
     const want = norm(l.player);
-    let c = l.market === "total" ? undefined : data.cands.find((x) => x.teamName && want && (norm(x.teamName).includes(want) || want.includes(norm(x.teamName))));
+    const named = (x: Candidate): boolean => !!x.teamName && !!want && (norm(x.teamName).includes(want) || want.includes(norm(x.teamName)));
+    let c = l.market === "total" ? undefined : data.cands.find(named);
     if (!c) {
       const other = t.legs.map((x) => (isTeamLeg(x) ? undefined : x.pick ?? matchLeg(x, data.cands))).find(Boolean);
       c = other ? data.cands.find((x) => x.id === other.id) : undefined;
@@ -68,12 +77,48 @@ export async function renderMyPlays(view: HTMLElement): Promise<void> {
     let p = liveCache.get(c.gameId);
     if (!p) { p = loadGameLive(c.sport as "nba" | "nfl" | "nhl", c.gameId, { team: c.team, opponent: c.opponent, start: c.gameStart }); liveCache.set(c.gameId, p); }
     const g = await p;
-    const score = g && g.status.state === "post" ? parseScore(g.status.score) : null;
-    if (!score || (l.market !== "total" && c.home == null)) return undefined;
-    // For a total the side does not matter; for a spread or moneyline the pick's own team must be the one named on the leg.
-    const namedIsPick = l.market === "total" || (c.teamName != null && (norm(c.teamName).includes(want) || want.includes(norm(c.teamName))));
-    const isHome = namedIsPick ? c.home === true : c.home !== true;
-    return gradeTeamLeg(l, score, isHome);
+    const sc = g && g.status.state !== "pre" ? parseScore(g.status.score) : null;
+    if (!g || !sc || c.home == null) return undefined;
+    // The pick's own team is the one the feed's home/away is read against; flip it when the leg names the other team.
+    const pickIsNamed = l.market === "total" || named(c);
+    const mineHome = pickIsNamed ? c.home : !c.home;
+    return { score: mineHome ? { team: sc.home, opp: sc.away } : { team: sc.away, opp: sc.home }, status: g.status, sport: c.sport };
+  }
+  async function loadTeamLegs(list: Ticket[], data: Map<string, DayData>): Promise<void> {
+    liveCache.clear();
+    teamInfo.clear();
+    teamRes.clear();
+    await Promise.all(list.flatMap((t) => t.legs.filter((l) => isTeamLeg(l) && l.manual == null).map(async (l) => {
+      const info = await readTeamLeg(t, l, data.get(t.date)!).catch(() => undefined);
+      if (!info) return;
+      teamInfo.set(l, info);
+      if (info.status.state === "post") teamRes.set(l, gradeTeamLeg(l, { away: info.score.opp, home: info.score.team }, true));
+    })));
+  }
+  /** Fill a team leg's live line and bar: the score, and how far the bet is from landing. */
+  function showTeamLeg(box: HTMLElement, l: TicketLeg): void {
+    const info = teamInfo.get(l);
+    const trend = info ? trendLive({ market: TREND_OF[l.market]!, side: l.side, line: l.line, sport: info.sport as "nba" | "nfl" | "nhl" }, info.score, info.status) : null;
+    box.hidden = !trend;
+    box.className = `s-live live-${trend?.tone ?? "wait"}`;
+    box.textContent = "";
+    if (!trend || !info) return;
+    const { team, opp } = info.score;
+    const scale = { nfl: 14, nba: 15, nhl: 3 }[info.sport as "nfl" | "nba" | "nhl"] ?? 10;
+    let fill: number, mark: number;
+    if (l.market === "spread" || l.market === "moneyline") {
+      const margin = team - opp + (l.market === "spread" ? l.line : 0);
+      fill = Math.max(0, Math.min(1, (margin / scale + 1) / 2));
+      mark = 0.5;
+    } else {
+      const now = l.market === "total" ? team + opp : team;
+      const goal = l.side === "over" ? Math.floor(l.line) + 1 : l.line;
+      const top = Math.max(goal, now) * 1.05 || 1;
+      fill = Math.min(1, now / top);
+      mark = Math.min(1, goal / top);
+    }
+    const bar = h("div", { class: "s-bar" }, h("i", { style: `width:${Math.round(fill * 100)}%` }), h("b", { style: `left:${Math.round(mark * 100)}%`, title: "What the bet needs" }));
+    box.append(h("span", {}, `${trend.text}${info.status.score ? ` · ${info.status.score}` : ""}`), bar);
   }
   const resultOf = (t: Ticket, data: DayData) => (l: TicketLeg): LegResult | undefined => {
     if (isTeamLeg(l)) return teamRes.get(l) ?? l.manual;
@@ -84,8 +129,8 @@ export async function renderMyPlays(view: HTMLElement): Promise<void> {
   async function draw(): Promise<void> {
     const dates = [...new Set(tickets.map((t) => t.date))];
     const data = new Map(await Promise.all(dates.map(async (d) => [d, await getDay(d)] as const)));
-    teamRes.clear();
-    await Promise.all(tickets.flatMap((t) => t.legs.filter((l) => isTeamLeg(l) && l.manual == null).map(async (l) => { const r = await teamResult(t, l, data.get(t.date)!).catch(() => undefined); if (r) teamRes.set(l, r); })));
+    lastData = data;
+    await loadTeamLegs(tickets, data);
     const rows = tickets.map((ticket) => ({ ticket, settled: settleTicket(ticket, resultOf(ticket, data.get(ticket.date)!)) }));
     const rec = recordOf(rows);
     clear(body);
@@ -118,6 +163,7 @@ export async function renderMyPlays(view: HTMLElement): Promise<void> {
       .sort((a, b) => b.ticket.date.localeCompare(a.ticket.date) || b.ticket.createdAt.localeCompare(a.ticket.createdAt));
     if (shown.length === 0) body.append(h("p", { class: "empty" }, tickets.length ? "No tickets in this filter." : "No tickets yet. Tap Add slip from photo."));
     const livePicks: HandedPick[] = [];
+    teamBoxes.clear();
     for (const { ticket, settled } of shown) {
       const d = data.get(ticket.date)!;
       const res = resultOf(ticket, d);
@@ -127,6 +173,7 @@ export async function renderMyPlays(view: HTMLElement): Promise<void> {
         const open = r == null;
         if (ref && open && settled.state === "pending") livePicks.push({ ...ref, player: l.player, market: l.market, line: l.line, side: l.side, kind: "streak", createdAt: "", modelProb: 0, limitOdds: 0, mean: 0 } as unknown as HandedPick);
         const live = h("div", { class: "s-live", hidden: true });
+        if (isTeamLeg(l)) { teamBoxes.set(l, live); showTeamLeg(live, l); }
         const meta = [SPORT_OF(l), l.price != null ? odds(l.price) : ""].filter(Boolean).join(" · ");
         const el = h("div", { class: "tk-leg mp-leg", "data-pick-id": ref?.id ?? "" },
           h("div", { class: "tk-top" }, h("div", {}, h("div", { class: "mp-leg-name" }, `${l.player} ${legLabel(l)}`), meta ? h("div", { class: "mp-leg-meta" }, meta) : null),
@@ -240,4 +287,14 @@ export async function renderMyPlays(view: HTMLElement): Promise<void> {
     return panel;
   }
   await draw();
+  // Keep team bets current while their games are on: refresh the score every 30 seconds, and redraw when one finishes.
+  const timer = setInterval(() => {
+    if (!view.isConnected) { clearInterval(timer); return; }
+    if (document.hidden || teamBoxes.size === 0) return;
+    const before = teamRes.size;
+    void loadTeamLegs(tickets, lastData).then(() => {
+      if (teamRes.size !== before) void draw();
+      else for (const [l, box] of teamBoxes) showTeamLeg(box, l);
+    });
+  }, 30_000);
 }

@@ -65,10 +65,11 @@ export const MARKETS: Array<[string, string, RegExp]> = [
 // Team bets on a slip. These match a whole line only ("SPREAD"), so no player prop's wording can match them.
 MARKETS.push(
   ["spread", "Spread", /^\s*(point\s*)?spread\s*$/i],
+  ["teamTotal", "Team total", /^\s*team\s+total(\s+points)?\s*$/i],
   ["total", "Total points", /^\s*(game\s*)?total(\s+points)?\b.*$/i],
   ["moneyline", "Moneyline", /^\s*money\s*line\s*$/i],
 );
-export const TEAM_MARKETS: ReadonlySet<string> = new Set(["spread", "total", "moneyline"]);
+export const TEAM_MARKETS: ReadonlySet<string> = new Set(["spread", "total", "teamTotal", "moneyline"]);
 export const isTeamLeg = (l: Pick<TicketLeg, "market">): boolean => TEAM_MARKETS.has(l.market);
 export const MARKET_NAME: Record<string, string> = Object.fromEntries(MARKETS.map(([k, n]) => [k, n]));
 
@@ -76,7 +77,7 @@ const WORDS = new Set(["over", "under", "to", "record", "total", "player", "shot
 
 const signed = (n: number): string => (n > 0 ? `+${n}` : String(n));
 export const legLabel = (l: Pick<TicketLeg, "market" | "line" | "side">): string =>
-  l.market === "spread" ? `${signed(l.line)} spread` : l.market === "total" ? `${l.side} ${l.line} total points` : l.market === "moneyline" ? "moneyline" :
+  l.market === "spread" ? `${signed(l.line)} spread` : l.market === "total" ? `${l.side} ${l.line} total points` : l.market === "teamTotal" ? `${l.side} ${l.line} team points` : l.market === "moneyline" ? "moneyline" :
   `${l.side === "over" ? `${Math.floor(l.line) + 1}+` : `under ${l.line}`} ${MARKET_NAME[l.market] ?? l.market}`;
 
 export interface Draft { stake?: number; toWin?: number; /** American odds of the whole ticket, as printed on the slip. */ odds?: number; legs: TicketLeg[] }
@@ -105,6 +106,14 @@ export function parseSlip(text: string): Draft {
     const total = /^\W{0,3}\w{0,2}\W{0,2}\s*(over|under)\s*(\d+(?:\.\d)?)\s*([+-]\d{3,4})?\s*$/i.exec(line);
     if (total && /^\s*(game\s*)?total\b/i.test(next)) {
       legs.push({ player: "Game total", market: "total", line: Number(total[2]), side: total[1]!.toLowerCase() === "under" ? "under" : "over", ...(total[3] ? { price: Number(total[3]) } : {}) });
+      pending = undefined;
+      i++;
+      continue;
+    }
+    // A team total: "Over 24.5" over "49ers TOTAL POINTS" or "TEAM TOTAL - 49ers".
+    const tt = total ? (/^(.+?)\s+(?:team\s+)?total(?:\s+points)?$/i.exec(next) ?? /^team\s+total(?:\s+points)?\s*[-:]?\s*(.+)$/i.exec(next)) : null;
+    if (total && tt && !/^\s*game\s*$/i.test(tt[1]!)) {
+      legs.push({ player: tt[1]!.trim(), market: "teamTotal", line: Number(total[2]), side: total[1]!.toLowerCase() === "under" ? "under" : "over", ...(total[3] ? { price: Number(total[3]) } : {}) });
       pending = undefined;
       i++;
       continue;
@@ -209,6 +218,7 @@ export function gradeTeamLeg(leg: Pick<TicketLeg, "market" | "line" | "side">, s
   const mine = teamIsHome ? score.home : score.away;
   const theirs = teamIsHome ? score.away : score.home;
   const sign = (x: number): LegResult => (x > 1e-9 ? "win" : x < -1e-9 ? "loss" : "push");
+  if (leg.market === "teamTotal") return sign(leg.side === "over" ? mine - leg.line : leg.line - mine);
   if (leg.market === "total") return sign(leg.side === "over" ? mine + theirs - leg.line : leg.line - (mine + theirs));
   if (leg.market === "moneyline") return sign(mine - theirs);
   return sign(mine - theirs + leg.line);

@@ -50,3 +50,21 @@ describe("grading team legs", () => {
     expect(parseScore(undefined)).toBeNull();
   });
 });
+
+describe("team totals", () => {
+  it("reads a team total from the slip", () => {
+    const d = parseSlip("Over 24.5 -115\n49ers TOTAL POINTS");
+    expect(d.legs.map((l) => [l.player, l.market, l.line, l.side, l.price])).toEqual([["49ers", "teamTotal", 24.5, "over", -115]]);
+    const d2 = parseSlip("Under 20.5\nTEAM TOTAL - Cowboys");
+    expect(d2.legs.map((l) => [l.player, l.market])).toEqual([["Cowboys", "teamTotal"]]);
+  });
+  it("a game total still wins its own label", () => {
+    expect(parseSlip("Over 44.5\nTOTAL POINTS").legs[0]!.market).toBe("total");
+  });
+  it("grades the named team's points only", () => {
+    const score = { away: 20, home: 30 };
+    expect(gradeTeamLeg({ market: "teamTotal", line: 24.5, side: "over" }, score, true)).toBe("win");
+    expect(gradeTeamLeg({ market: "teamTotal", line: 24.5, side: "over" }, score, false)).toBe("loss");
+    expect(gradeTeamLeg({ market: "teamTotal", line: 30, side: "under" }, score, true)).toBe("push");
+  });
+});
