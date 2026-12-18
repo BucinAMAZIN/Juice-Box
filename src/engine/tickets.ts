@@ -82,7 +82,7 @@ export const legLabel = (l: Pick<TicketLeg, "market" | "line" | "side">): string
   l.market === "spread" ? `${signed(l.line)} spread` : l.market === "total" ? `${l.side} ${l.line} total points` : l.market === "teamTotal" ? `${l.side} ${l.line} team points` : l.market === "moneyline" ? "moneyline" :
   `${l.side === "over" ? `${Math.floor(l.line) + 1}+` : `under ${l.line}`} ${MARKET_NAME[l.market] ?? l.market}`;
 
-export interface Draft { stake?: number; toWin?: number; /** American odds of the whole ticket, as printed on the slip. */ odds?: number; legs: TicketLeg[] }
+export interface Draft { /** Legs the slip says it has ("4-Bet Parlay"), when that was read. */ expected?: number; /** Legs kept with a guessed prop (points) because the prop was not recognised. */ unsureLegs?: number; stake?: number; toWin?: number; /** American odds of the whole ticket, as printed on the slip. */ odds?: number; legs: TicketLeg[] }
 
 const money = (s: string | undefined): number | undefined => {
   const n = s == null ? NaN : Number(s.replace(/,/g, ""));
@@ -101,6 +101,7 @@ export function parseSlip(text: string): Draft {
   const legs: TicketLeg[] = [];
   let pending: { side: "over" | "under"; line: number; price?: number } | undefined;
   let name: string | undefined;
+  let unsureLegs = 0;
   for (let i = 0; i < lines.length; i++) {
     const line = lines[i]!;
     const next = lines[i + 1] ?? "";
@@ -143,7 +144,9 @@ export function parseSlip(text: string): Draft {
     const dash0 = /^(.+?)\s+[-–—]\s+(.+)$/.exec(line);
     const dash = dash0 ? [dash0[0], dash0[1]!.replace(/[^A-Za-z .'-]/g, " ").replace(/\s+/g, " ").trim(), dash0[2]!] as unknown as RegExpExecArray : null;
     const rest = dash ? dash[2]! : line;
-    const market = MARKETS.find(([, , re]) => re.test(rest));
+    let market = MARKETS.find(([, , re]) => re.test(rest));
+    // An "Over 2.5" line followed by "NAME - something we do not recognise": keep the leg (prop to be checked) rather than lose it.
+    if (dash && !market && pending && /^[A-Za-z][A-Za-z .'-]+$/.test(dash[1]!.trim()) && !/wager|payout|parlay|stake/i.test(line)) { market = MARKETS.find(([k]) => k === "points"); unsureLegs++; }
     if (dash && market && /^[A-Za-z][A-Za-z .'-]+$/.test(dash[1]!.trim())) {
       const plus = /(\d+(?:\.\d)?)\s*\+/.exec(rest);
       const side = pending?.side ?? "over";
@@ -187,7 +190,9 @@ export function parseSlip(text: string): Draft {
     const back = money(/(?:payout|returns?)\D{0,10}\$?\s*(\d[\d,]*(?:\.\d{1,2})?)/i.exec(text)?.[1]);
     toWin = win ?? (back != null && stake != null && back > stake ? Math.round((back - stake) * 100) / 100 : undefined);
   }
-  return { ...(stake != null ? { stake } : {}), ...(toWin != null ? { toWin } : {}), ...(oddsNum != null ? { odds: oddsNum } : {}), legs };
+  const expectedM = /\b(\d{1,2})\s*-?\s*(?:bet|leg|pick)\b/i.exec(text);
+  const expected = expectedM ? Number(expectedM[1]) : undefined;
+  return { ...(expected != null && expected >= 1 && expected <= 20 ? { expected } : {}), ...(unsureLegs ? { unsureLegs } : {}), ...(stake != null ? { stake } : {}), ...(toWin != null ? { toWin } : {}), ...(oddsNum != null ? { odds: oddsNum } : {}), legs };
 }
 
 /** American odds of the whole ticket from its stake and profit. */

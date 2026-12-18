@@ -86,3 +86,12 @@ describe("picture-reader noise", () => {
     expect(d.odds).toBe(-100);
   });
 });
+
+describe("never lose a leg", () => {
+  it("keeps a leg with a prop it does not recognise, and reads how many the slip has", () => {
+    const d = parseSlip("SGP 3-Bet Parlay +300\nOver 2.5\nA PLAYER - TO RECORD 3+ ASSISTS\nOver 1.5\nSOME GUY - WEIRD STAT\nOver 4.5\nTHIRD ONE - REBOUNDS");
+    expect(d.expected).toBe(3);
+    expect(d.legs.map((l) => l.player)).toEqual(["A Player", "Some Guy", "Third One"]);
+    expect(d.unsureLegs).toBe(1);
+  });
+});

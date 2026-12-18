@@ -230,7 +230,11 @@ export async function renderMyPlays(view: HTMLElement): Promise<void> {
         const { data } = await worker.recognize(f);
         await worker.terminate();
         draft = parseSlip(data.text);
-        status.textContent = draft.legs.length ? `Read ${draft.legs.length} leg${draft.legs.length === 1 ? "" : "s"}. Check each one below.` : "I could not read any legs from that picture. Type them in below.";
+        const missing = draft.expected != null ? draft.expected - draft.legs.length : 0;
+        // The slip says how many legs it has: any the reader missed get an empty row to fill in, so none is forgotten.
+        for (let k = 0; k < missing; k++) draft.legs.push({ player: "", market: "points", line: 0.5, side: "over" });
+        status.textContent = draft.legs.length === 0 ? "I could not read any legs from that picture. Type them in below."
+          : `Read ${draft.legs.length - Math.max(0, missing)} of ${draft.expected ?? draft.legs.length} leg${draft.legs.length === 1 ? "" : "s"}.${missing > 0 ? ` ${missing} empty row${missing === 1 ? " is" : "s are"} added below: fill ${missing === 1 ? "it" : "them"} in from the slip.` : ""}${draft.unsureLegs ? " Check the prop on the legs marked Points: the picture did not show what they were." : " Check each one below."}`;
       } catch (err) {
         status.textContent = `I could not read that picture (${err instanceof Error ? err.message : "unknown error"}). Type the legs in below instead.`;
       }
