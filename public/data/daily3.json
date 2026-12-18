@@ -2851,237 +2851,6 @@
     },
     {
       "date": "2026-12-18",
-      "lockedAt": "2026-12-18T20:32:51.367Z",
-      "rule": 4,
-      "legs": [
-        {
-          "id": "2026-12-18-s-nba-401910136-j-tatum-rebounds-5.5",
-          "createdAt": "2026-12-18T14:01:28.631Z",
-          "gameStart": "2026-12-19T00:30Z",
-          "gameId": 401910136,
-          "sport": "nba",
-          "kind": "streak",
-          "player": "Jayson Tatum",
-          "team": "BOS",
-          "opponent": "UTA",
-          "market": "rebounds",
-          "line": 5.5,
-          "side": "over",
-          "modelProb": 0.8,
-          "limitOdds": -400,
-          "mean": 5.5,
-          "price": -350,
-          "book": "Hard Rock",
-          "streak": 16,
-          "home": true,
-          "alt": true,
-          "h2h": {
-            "games": 1,
-            "hits": 1
-          },
-          "split": {
-            "games": 7,
-            "hits": 7
-          },
-          "avg": 8.5,
-          "teamName": "Celtics",
-          "sid": "5853444494869004676",
-          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/5853444494869004676",
-          "note": "Over 5.5 in 16 straight games.",
-          "seasonAvg": 7.2
-        },
-        {
-          "id": "2026-12-18-s-nba-401910137-j-randle-rebounds-4.5",
-          "createdAt": "2026-12-18T14:01:28.631Z",
-          "gameStart": "2026-12-19T00:30Z",
-          "gameId": 401910137,
-          "sport": "nba",
-          "kind": "streak",
-          "player": "Julius Randle",
-          "team": "BKN",
-          "opponent": "ORL",
-          "market": "rebounds",
-          "line": 4.5,
-          "side": "over",
-          "modelProb": 0.75,
-          "limitOdds": -300,
-          "mean": 4.5,
-          "price": -275,
-          "book": "Hard Rock",
-          "streak": 10,
-          "home": true,
-          "alt": true,
-          "h2h": {
-            "games": 4,
-            "hits": 4
-          },
-          "split": {
-            "games": 5,
-            "hits": 5
-          },
-          "avg": 6.8,
-          "teamName": "Nets",
-          "sid": "306608044423381382",
-          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/306608044423381382",
-          "note": "Over 4.5 in 10 straight games.",
-          "seasonAvg": 6.2
-        },
-        {
-          "id": "2026-12-18-s-nba-401910135-a-davis-rebounds-8.5",
-          "createdAt": "2026-12-18T14:01:28.631Z",
-          "gameStart": "2026-12-19T00:00Z",
-          "gameId": 401910135,
-          "sport": "nba",
-          "kind": "streak",
-          "player": "Anthony Davis",
-          "team": "WAS",
-          "opponent": "NYK",
-          "market": "rebounds",
-          "line": 8.5,
-          "side": "over",
-          "modelProb": 0.7777777777777779,
-          "limitOdds": -350,
-          "mean": 8.5,
-          "price": -426,
-          "book": "Hard Rock",
-          "streak": 8,
-          "home": true,
-          "alt": true,
-          "h2h": {
-            "games": 1,
-            "hits": 1
-          },
-          "split": {
-            "games": 16,
-            "hits": 12
-          },
-          "avg": 13.75,
-          "teamName": "Wizards",
-          "sid": "5052490312793063811",
-          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/5052490312793063811",
-          "note": "Over 8.5 in 8 straight games.",
-          "seasonAvg": 11.2
-        }
-      ]
-    },
-    {
-      "date": "2026-12-18",
-      "sport": "multi",
-      "lockedAt": "2026-12-18T20:32:51.367Z",
-      "rule": 4,
-      "legs": [
-        {
-          "id": "2026-12-18-s-nba-401910136-j-tatum-rebounds-5.5",
-          "createdAt": "2026-12-18T14:01:28.631Z",
-          "gameStart": "2026-12-19T00:30Z",
-          "gameId": 401910136,
-          "sport": "nba",
-          "kind": "streak",
-          "player": "Jayson Tatum",
-          "team": "BOS",
-          "opponent": "UTA",
-          "market": "rebounds",
-          "line": 5.5,
-          "side": "over",
-          "modelProb": 0.8,
-          "limitOdds": -400,
-          "mean": 5.5,
-          "price": -350,
-          "book": "Hard Rock",
-          "streak": 16,
-          "home": true,
-          "alt": true,
-          "h2h": {
-            "games": 1,
-            "hits": 1
-          },
-          "split": {
-            "games": 7,
-            "hits": 7
-          },
-          "avg": 8.5,
-          "teamName": "Celtics",
-          "sid": "5853444494869004676",
-          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/5853444494869004676",
-          "note": "Over 5.5 in 16 straight games.",
-          "seasonAvg": 7.2
-        },
-        {
-          "id": "2026-12-18-s-nba-401910137-j-randle-rebounds-4.5",
-          "createdAt": "2026-12-18T14:01:28.631Z",
-          "gameStart": "2026-12-19T00:30Z",
-          "gameId": 401910137,
-          "sport": "nba",
-          "kind": "streak",
-          "player": "Julius Randle",
-          "team": "BKN",
-          "opponent": "ORL",
-          "market": "rebounds",
-          "line": 4.5,
-          "side": "over",
-          "modelProb": 0.75,
-          "limitOdds": -300,
-          "mean": 4.5,
-          "price": -275,
-          "book": "Hard Rock",
-          "streak": 10,
-          "home": true,
-          "alt": true,
-          "h2h": {
-            "games": 4,
-            "hits": 4
-          },
-          "split": {
-            "games": 5,
-            "hits": 5
-          },
-          "avg": 6.8,
-          "teamName": "Nets",
-          "sid": "306608044423381382",
-          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/306608044423381382",
-          "note": "Over 4.5 in 10 straight games.",
-          "seasonAvg": 6.2
-        },
-        {
-          "id": "2026-12-18-s-nba-401910135-a-davis-rebounds-8.5",
-          "createdAt": "2026-12-18T14:01:28.631Z",
-          "gameStart": "2026-12-19T00:00Z",
-          "gameId": 401910135,
-          "sport": "nba",
-          "kind": "streak",
-          "player": "Anthony Davis",
-          "team": "WAS",
-          "opponent": "NYK",
-          "market": "rebounds",
-          "line": 8.5,
-          "side": "over",
-          "modelProb": 0.7777777777777779,
-          "limitOdds": -350,
-          "mean": 8.5,
-          "price": -426,
-          "book": "Hard Rock",
-          "streak": 8,
-          "home": true,
-          "alt": true,
-          "h2h": {
-            "games": 1,
-            "hits": 1
-          },
-          "split": {
-            "games": 16,
-            "hits": 12
-          },
-          "avg": 13.75,
-          "teamName": "Wizards",
-          "sid": "5052490312793063811",
-          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/5052490312793063811",
-          "note": "Over 8.5 in 8 straight games.",
-          "seasonAvg": 11.2
-        }
-      ]
-    },
-    {
-      "date": "2026-12-18",
       "sport": "nhl",
       "lockedAt": "2026-12-18T20:32:51.367Z",
       "rule": 2,
@@ -3197,6 +2966,237 @@
       ],
       "swapped": [
         "Brock Faber 2+ sog"
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "lockedAt": "2026-12-18T21:32:49.234Z",
+      "rule": 4,
+      "legs": [
+        {
+          "id": "2026-12-18-s-nba-401910136-j-tatum-rebounds-5.5",
+          "createdAt": "2026-12-18T14:01:28.631Z",
+          "gameStart": "2026-12-19T00:30Z",
+          "gameId": 401910136,
+          "sport": "nba",
+          "kind": "streak",
+          "player": "Jayson Tatum",
+          "team": "BOS",
+          "opponent": "UTA",
+          "market": "rebounds",
+          "line": 5.5,
+          "side": "over",
+          "modelProb": 0.8,
+          "limitOdds": -400,
+          "mean": 5.5,
+          "price": -350,
+          "book": "Hard Rock",
+          "streak": 16,
+          "home": true,
+          "alt": true,
+          "h2h": {
+            "games": 1,
+            "hits": 1
+          },
+          "split": {
+            "games": 7,
+            "hits": 7
+          },
+          "avg": 8.5,
+          "teamName": "Celtics",
+          "sid": "5853444494869004676",
+          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/5853444494869004676",
+          "note": "Over 5.5 in 16 straight games.",
+          "seasonAvg": 7.2
+        },
+        {
+          "id": "2026-12-18-s-nba-401910137-j-randle-rebounds-4.5",
+          "createdAt": "2026-12-18T14:01:28.631Z",
+          "gameStart": "2026-12-19T00:30Z",
+          "gameId": 401910137,
+          "sport": "nba",
+          "kind": "streak",
+          "player": "Julius Randle",
+          "team": "BKN",
+          "opponent": "ORL",
+          "market": "rebounds",
+          "line": 4.5,
+          "side": "over",
+          "modelProb": 0.75,
+          "limitOdds": -300,
+          "mean": 4.5,
+          "price": -300,
+          "book": "Hard Rock",
+          "streak": 10,
+          "home": true,
+          "alt": true,
+          "h2h": {
+            "games": 4,
+            "hits": 4
+          },
+          "split": {
+            "games": 5,
+            "hits": 5
+          },
+          "avg": 6.8,
+          "teamName": "Nets",
+          "sid": "306608044423381382",
+          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/306608044423381382",
+          "note": "Over 4.5 in 10 straight games.",
+          "seasonAvg": 6.2
+        },
+        {
+          "id": "2026-12-18-s-nba-401910135-a-davis-rebounds-8.5",
+          "createdAt": "2026-12-18T14:01:28.631Z",
+          "gameStart": "2026-12-19T00:00Z",
+          "gameId": 401910135,
+          "sport": "nba",
+          "kind": "streak",
+          "player": "Anthony Davis",
+          "team": "WAS",
+          "opponent": "NYK",
+          "market": "rebounds",
+          "line": 8.5,
+          "side": "over",
+          "modelProb": 0.7777777777777779,
+          "limitOdds": -350,
+          "mean": 8.5,
+          "price": -450,
+          "book": "Hard Rock",
+          "streak": 8,
+          "home": true,
+          "alt": true,
+          "h2h": {
+            "games": 1,
+            "hits": 1
+          },
+          "split": {
+            "games": 16,
+            "hits": 12
+          },
+          "avg": 13.75,
+          "teamName": "Wizards",
+          "sid": "5052490312793063811",
+          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/5052490312793063811",
+          "note": "Over 8.5 in 8 straight games.",
+          "seasonAvg": 11.2
+        }
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "sport": "multi",
+      "lockedAt": "2026-12-18T21:32:49.234Z",
+      "rule": 4,
+      "legs": [
+        {
+          "id": "2026-12-18-s-nba-401910136-j-tatum-rebounds-5.5",
+          "createdAt": "2026-12-18T14:01:28.631Z",
+          "gameStart": "2026-12-19T00:30Z",
+          "gameId": 401910136,
+          "sport": "nba",
+          "kind": "streak",
+          "player": "Jayson Tatum",
+          "team": "BOS",
+          "opponent": "UTA",
+          "market": "rebounds",
+          "line": 5.5,
+          "side": "over",
+          "modelProb": 0.8,
+          "limitOdds": -400,
+          "mean": 5.5,
+          "price": -350,
+          "book": "Hard Rock",
+          "streak": 16,
+          "home": true,
+          "alt": true,
+          "h2h": {
+            "games": 1,
+            "hits": 1
+          },
+          "split": {
+            "games": 7,
+            "hits": 7
+          },
+          "avg": 8.5,
+          "teamName": "Celtics",
+          "sid": "5853444494869004676",
+          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/5853444494869004676",
+          "note": "Over 5.5 in 16 straight games.",
+          "seasonAvg": 7.2
+        },
+        {
+          "id": "2026-12-18-s-nba-401910137-j-randle-rebounds-4.5",
+          "createdAt": "2026-12-18T14:01:28.631Z",
+          "gameStart": "2026-12-19T00:30Z",
+          "gameId": 401910137,
+          "sport": "nba",
+          "kind": "streak",
+          "player": "Julius Randle",
+          "team": "BKN",
+          "opponent": "ORL",
+          "market": "rebounds",
+          "line": 4.5,
+          "side": "over",
+          "modelProb": 0.75,
+          "limitOdds": -300,
+          "mean": 4.5,
+          "price": -300,
+          "book": "Hard Rock",
+          "streak": 10,
+          "home": true,
+          "alt": true,
+          "h2h": {
+            "games": 4,
+            "hits": 4
+          },
+          "split": {
+            "games": 5,
+            "hits": 5
+          },
+          "avg": 6.8,
+          "teamName": "Nets",
+          "sid": "306608044423381382",
+          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/306608044423381382",
+          "note": "Over 4.5 in 10 straight games.",
+          "seasonAvg": 6.2
+        },
+        {
+          "id": "2026-12-18-s-nba-401910135-a-davis-rebounds-8.5",
+          "createdAt": "2026-12-18T14:01:28.631Z",
+          "gameStart": "2026-12-19T00:00Z",
+          "gameId": 401910135,
+          "sport": "nba",
+          "kind": "streak",
+          "player": "Anthony Davis",
+          "team": "WAS",
+          "opponent": "NYK",
+          "market": "rebounds",
+          "line": 8.5,
+          "side": "over",
+          "modelProb": 0.7777777777777779,
+          "limitOdds": -350,
+          "mean": 8.5,
+          "price": -450,
+          "book": "Hard Rock",
+          "streak": 8,
+          "home": true,
+          "alt": true,
+          "h2h": {
+            "games": 1,
+            "hits": 1
+          },
+          "split": {
+            "games": 16,
+            "hits": 12
+          },
+          "avg": 13.75,
+          "teamName": "Wizards",
+          "sid": "5052490312793063811",
+          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/5052490312793063811",
+          "note": "Over 8.5 in 8 straight games.",
+          "seasonAvg": 11.2
+        }
       ]
     }
   ]
