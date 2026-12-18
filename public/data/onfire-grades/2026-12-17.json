@@ -1,6 +1,6 @@
 {
   "date": "2026-12-17",
-  "gradedAt": "2026-12-18T04:03:05.377Z",
+  "gradedAt": "2026-12-18T04:32:44.884Z",
   "grades": [
     {
       "pickId": "2026-12-17-f-nba-401910131-d-barlow-points-4.5",
@@ -2092,6 +2092,264 @@
     },
     {
       "pickId": "2026-12-17-f-nhl-2026020557-m-heiskanen-sog-0.5",
+      "actual": 0,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-17-f-nfl-401873124-j-watkins-recYds-0.5",
+      "actual": 0,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-17-f-nfl-401873124-j-watkins-receptions-0.5",
+      "actual": 0,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-17-f-nfl-401873124-o-hampton-rushYds-44.5",
+      "actual": 44,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-17-f-nfl-401873124-b-purdy-passTds-1.5",
+      "actual": 3,
+      "outcome": "win",
+      "profitAtLimit": 0.4201680672268908
+    },
+    {
+      "pickId": "2026-12-17-f-nfl-401873124-o-hampton-rushYds-43.5",
+      "actual": 44,
+      "outcome": "win",
+      "profitAtLimit": 0.392156862745098
+    },
+    {
+      "pickId": "2026-12-17-f-nfl-401873124-o-hampton-rushYds-39.5",
+      "actual": 44,
+      "outcome": "win",
+      "profitAtLimit": 0.33333333333333326
+    },
+    {
+      "pickId": "2026-12-17-f-nfl-401873124-c-mccaffrey-rushYds-44.5",
+      "actual": 39,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-17-f-nfl-401873124-d-samuel-recYds-19.5",
+      "actual": 51,
+      "outcome": "win",
+      "profitAtLimit": 0.2777777777777777
+    },
+    {
+      "pickId": "2026-12-17-f-nfl-401873124-t-harris-receptions-1.5",
+      "actual": 0,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-17-f-nfl-401873124-b-purdy-passYds-209.5",
+      "actual": 327,
+      "outcome": "win",
+      "profitAtLimit": 0.2666666666666666
+    },
+    {
+      "pickId": "2026-12-17-f-nfl-401873124-c-mccaffrey-rushYds-39.5",
+      "actual": 39,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-17-f-nfl-401873124-d-samuel-recYds-14.5",
+      "actual": 51,
+      "outcome": "win",
+      "profitAtLimit": 0.18484288354898348
+    },
+    {
+      "pickId": "2026-12-17-f-nfl-401873124-b-purdy-passYds-199.5",
+      "actual": 327,
+      "outcome": "win",
+      "profitAtLimit": 0.1329787234042552
+    },
+    {
+      "pickId": "2026-12-17-f-nfl-401873124-k-allen-receptions-1.5",
+      "actual": 2,
+      "outcome": "win",
+      "profitAtLimit": 0.1329787234042552
+    },
+    {
+      "pickId": "2026-12-17-f-nfl-401873124-d-samuel-recYds-9.5",
+      "actual": 51,
+      "outcome": "win",
+      "profitAtLimit": 0.11494252873563227
+    },
+    {
+      "pickId": "2026-12-17-f-nfl-401873124-k-allen-receptions-2.5",
+      "actual": 2,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-17-f-nfl-401873124-k-allen-recYds-25.5",
+      "actual": 13,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-17-f-nfl-401873124-k-allen-recYds-24.5",
+      "actual": 13,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-17-f-nfl-401873124-c-kolar-receptions-0.5",
+      "actual": 5,
+      "outcome": "win",
+      "profitAtLimit": 0.3597122302158273
+    },
+    {
+      "pickId": "2026-12-17-f-nfl-401873124-k-allen-recYds-19.5",
+      "actual": 13,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-17-f-nfl-401873124-c-mccaffrey-tds-0.5",
+      "actual": 1,
+      "outcome": "win",
+      "profitAtLimit": 0.33333333333333326
+    },
+    {
+      "pickId": "2026-12-17-f-nfl-401873124-m-evans-recYds-29.5",
+      "actual": 106,
+      "outcome": "win",
+      "profitAtLimit": 0.29325513196480935
+    },
+    {
+      "pickId": "2026-12-17-f-nfl-401873124-g-kittle-receptions-2.5",
+      "actual": 4,
+      "outcome": "win",
+      "profitAtLimit": 0.2777777777777777
+    },
+    {
+      "pickId": "2026-12-17-f-nfl-401873124-m-evans-recYds-24.5",
+      "actual": 106,
+      "outcome": "win",
+      "profitAtLimit": 0.1669449081803005
+    },
+    {
+      "pickId": "2026-12-17-f-nfl-401873124-c-mccaffrey-receptions-2.5",
+      "actual": 7,
+      "outcome": "win",
+      "profitAtLimit": 0.25
+    },
+    {
+      "pickId": "2026-12-17-f-nfl-401873124-g-kittle-recYds-24.5",
+      "actual": 38,
+      "outcome": "win",
+      "profitAtLimit": 0.1329787234042552
+    },
+    {
+      "pickId": "2026-12-17-f-nfl-401873124-c-kolar-recYds-6.5",
+      "actual": 52,
+      "outcome": "win",
+      "profitAtLimit": 0.8695652173913042
+    },
+    {
+      "pickId": "2026-12-17-f-nfl-401873124-o-gadsden-recYds-6.5",
+      "actual": 7,
+      "outcome": "win",
+      "profitAtLimit": 0.8333333333333335
+    },
+    {
+      "pickId": "2026-12-17-f-nfl-401873124-k-allen-recYds-28.5",
+      "actual": 13,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-17-f-nfl-401873124-d-samuel-recYds-24.5",
+      "actual": 51,
+      "outcome": "win",
+      "profitAtLimit": 0.42553191489361697
+    },
+    {
+      "pickId": "2026-12-17-f-nfl-401873124-b-purdy-rushYds-9.5",
+      "actual": 15,
+      "outcome": "win",
+      "profitAtLimit": 0.4065040650406504
+    },
+    {
+      "pickId": "2026-12-17-f-nfl-401873124-c-mccaffrey-rushYds-49.5",
+      "actual": 39,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-17-f-nfl-401873124-o-gadsden-receptions-0.5",
+      "actual": 1,
+      "outcome": "win",
+      "profitAtLimit": 0.37735849056603765
+    },
+    {
+      "pickId": "2026-12-17-f-nfl-401873124-j-herbert-rushYds-14.5",
+      "actual": 8,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-17-f-nfl-401873124-c-mccaffrey-rushRecYds-79.5",
+      "actual": 152,
+      "outcome": "win",
+      "profitAtLimit": 0.3571428571428572
+    },
+    {
+      "pickId": "2026-12-17-f-nfl-401873124-j-herbert-passYds-179.5",
+      "actual": 291,
+      "outcome": "win",
+      "profitAtLimit": 0.30395136778115495
+    },
+    {
+      "pickId": "2026-12-17-f-nfl-401873124-d-samuel-rushRecYds-34.5",
+      "actual": 55,
+      "outcome": "win",
+      "profitAtLimit": 0.28985507246376807
+    },
+    {
+      "pickId": "2026-12-17-f-nfl-401873124-m-evans-receptions-2.5",
+      "actual": 5,
+      "outcome": "win",
+      "profitAtLimit": 0.2857142857142856
+    },
+    {
+      "pickId": "2026-12-17-f-nfl-401873124-j-herbert-passYds-174.5",
+      "actual": 291,
+      "outcome": "win",
+      "profitAtLimit": 0.25
+    },
+    {
+      "pickId": "2026-12-17-f-nfl-401873124-c-mccaffrey-rushRecYds-74.5",
+      "actual": 152,
+      "outcome": "win",
+      "profitAtLimit": 0.25
+    },
+    {
+      "pickId": "2026-12-17-f-nfl-401873124-t-harris-recYds-9.5",
+      "actual": 0,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-17-f-nfl-401873124-j-herbert-passYds-149.5",
+      "actual": 291,
+      "outcome": "win",
+      "profitAtLimit": 0.11098779134295222
+    },
+    {
+      "pickId": "2026-12-17-f-nfl-401873124-j-watkins-recYds-1.5",
       "actual": 0,
       "outcome": "loss",
       "profitAtLimit": -1

@@ -1,6 +1,6 @@
 {
   "date": "2026-12-17",
-  "gradedAt": "2026-12-18T04:00:59.228Z",
+  "gradedAt": "2026-12-18T04:30:56.810Z",
   "grades": [
     {
       "pickId": "2026-12-17-s-nba-401910130-t-camara-rebounds-3.5",
@@ -703,6 +703,72 @@
       "actual": 4,
       "outcome": "win",
       "profitAtLimit": 0.2666666666666666
+    },
+    {
+      "pickId": "2026-12-17-s-nfl-401873124-d-samuel-recYds-19.5",
+      "actual": 51,
+      "outcome": "win",
+      "profitAtLimit": 0.3067484662576687
+    },
+    {
+      "pickId": "2026-12-17-s-nfl-401873124-o-hampton-rushYds-44.5",
+      "actual": 44,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-17-s-nfl-401873124-o-hampton-rushYds-47.5",
+      "actual": 44,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-17-s-nfl-401873124-o-hampton-rushYds-39.5",
+      "actual": 44,
+      "outcome": "win",
+      "profitAtLimit": 0.33333333333333326
+    },
+    {
+      "pickId": "2026-12-17-s-nfl-401873124-c-mccaffrey-rushYds-44.5",
+      "actual": 39,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-17-s-nfl-401873124-c-mccaffrey-rushYds-39.5",
+      "actual": 39,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-17-s-nfl-401873124-o-hampton-rushYds-46.5",
+      "actual": 44,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-17-s-nfl-401873124-t-harris-receptions-1.5",
+      "actual": 0,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-17-s-nfl-401873124-b-purdy-passYds-209.5",
+      "actual": 327,
+      "outcome": "win",
+      "profitAtLimit": 0.2666666666666666
+    },
+    {
+      "pickId": "2026-12-17-s-nfl-401873124-b-purdy-passTds-1.5",
+      "actual": 3,
+      "outcome": "win",
+      "profitAtLimit": 0.3999999999999999
+    },
+    {
+      "pickId": "2026-12-17-s-nfl-401873124-o-hampton-rushYds-43.5",
+      "actual": 44,
+      "outcome": "win",
+      "profitAtLimit": 0.392156862745098
     }
   ]
 }
