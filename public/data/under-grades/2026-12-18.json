@@ -1,0 +1,42 @@
+{
+  "date": "2026-12-18",
+  "gradedAt": "2026-12-18T21:03:31.588Z",
+  "grades": [
+    {
+      "pickId": "2026-12-18-u-nhl-2026020560-j-sanderson-sog-2.5",
+      "actual": 3,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-18-u-nhl-2026020560-d-cozens-sog-2.5",
+      "actual": 1,
+      "outcome": "win",
+      "profitAtLimit": 0.4545454545454546
+    },
+    {
+      "pickId": "2026-12-18-u-nhl-2026020560-s-pinto-sog-2.5",
+      "actual": 5,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-18-u-nhl-2026020560-a-frondell-sog-2.5",
+      "actual": 3,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-18-u-nhl-2026020560-t-stutzle-points-1.5",
+      "actual": 0,
+      "outcome": "win",
+      "profitAtLimit": 0.5263157894736841
+    },
+    {
+      "pickId": "2026-12-18-u-nhl-2026020560-t-stutzle-sog-2.5",
+      "actual": 3,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    }
+  ]
+}

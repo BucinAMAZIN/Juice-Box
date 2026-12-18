@@ -1,0 +1,12 @@
+{
+  "date": "2026-12-18",
+  "gradedAt": "2026-12-18T21:03:30.871Z",
+  "grades": [
+    {
+      "pickId": "2026-12-18-w-nhl-2026020560-t-bertuzzi-sog-0.5",
+      "actual": 1,
+      "outcome": "win",
+      "profitAtLimit": 0.1901140684410647
+    }
+  ]
+}
