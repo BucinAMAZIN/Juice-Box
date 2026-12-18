@@ -2851,122 +2851,6 @@
     },
     {
       "date": "2026-12-18",
-      "sport": "nhl",
-      "lockedAt": "2026-12-18T14:04:16.651Z",
-      "rule": 2,
-      "legs": [
-        {
-          "id": "2026-12-18-s-nhl-2026020564-b-faber-sog-1.5",
-          "createdAt": "2026-12-18T14:01:28.631Z",
-          "gameStart": "2026-12-19T01:00:00Z",
-          "gameId": 2026020564,
-          "sport": "nhl",
-          "kind": "streak",
-          "player": "Brock Faber",
-          "team": "MIN",
-          "opponent": "ANA",
-          "market": "sog",
-          "line": 1.5,
-          "side": "over",
-          "modelProb": 0.7333333333333333,
-          "limitOdds": -275,
-          "mean": 1.5,
-          "price": -275,
-          "book": "Hard Rock",
-          "streak": 6,
-          "home": true,
-          "alt": false,
-          "h2h": {
-            "games": 5,
-            "hits": 4
-          },
-          "split": {
-            "games": 7,
-            "hits": 7
-          },
-          "avg": 3.83,
-          "teamName": "Wild",
-          "sid": "9023559254751183240",
-          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/9023559254751183240",
-          "note": "Over 1.5 in 6 straight games.",
-          "watch": "nhl"
-        },
-        {
-          "id": "2026-12-18-s-nhl-2026020561-s-wright-sog-0.5",
-          "createdAt": "2026-12-18T14:01:28.631Z",
-          "gameStart": "2026-12-19T00:00:00Z",
-          "gameId": 2026020561,
-          "sport": "nhl",
-          "kind": "streak",
-          "player": "Shane Wright",
-          "team": "NSH",
-          "opponent": "NYR",
-          "market": "sog",
-          "line": 0.5,
-          "side": "over",
-          "modelProb": 0.8098859315589353,
-          "limitOdds": -426,
-          "mean": 0.5,
-          "price": -426,
-          "book": "Hard Rock",
-          "streak": 5,
-          "home": false,
-          "alt": true,
-          "h2h": {
-            "games": 3,
-            "hits": 3
-          },
-          "split": {
-            "games": 4,
-            "hits": 4
-          },
-          "avg": 1.4,
-          "teamName": "Predators",
-          "sid": "918041693215916420",
-          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/918041693215916420",
-          "note": "Over 0.5 in 5 straight games.",
-          "watch": "nhl"
-        },
-        {
-          "id": "2026-12-18-s-nhl-2026020559-j-slafkovsky-sog-1.5",
-          "createdAt": "2026-12-18T14:01:28.631Z",
-          "gameStart": "2026-12-19T00:30:00Z",
-          "gameId": 2026020559,
-          "sport": "nhl",
-          "kind": "streak",
-          "player": "Juraj Slafkovsky",
-          "team": "MTL",
-          "opponent": "BUF",
-          "market": "sog",
-          "line": 1.5,
-          "side": "over",
-          "modelProb": 0.75,
-          "limitOdds": -300,
-          "mean": 1.5,
-          "price": -300,
-          "book": "Hard Rock",
-          "streak": 5,
-          "home": false,
-          "alt": true,
-          "h2h": {
-            "games": 7,
-            "hits": 6
-          },
-          "split": {
-            "games": 5,
-            "hits": 4
-          },
-          "avg": 3.8,
-          "teamName": "Canadiens",
-          "sid": "658183523129229743",
-          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/658183523129229743",
-          "note": "Over 1.5 in 5 straight games.",
-          "watch": "nhl"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-18",
       "lockedAt": "2026-12-18T15:45:03.713Z",
       "rule": 4,
       "legs": [
@@ -3193,6 +3077,122 @@
           "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/5052490312793063811",
           "note": "Over 8.5 in 8 straight games.",
           "seasonAvg": 11.2
+        }
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "sport": "nhl",
+      "lockedAt": "2026-12-18T16:28:03.325Z",
+      "rule": 2,
+      "legs": [
+        {
+          "id": "2026-12-18-s-nhl-2026020564-b-faber-sog-1.5",
+          "createdAt": "2026-12-18T14:01:28.631Z",
+          "gameStart": "2026-12-19T01:00:00Z",
+          "gameId": 2026020564,
+          "sport": "nhl",
+          "kind": "streak",
+          "player": "Brock Faber",
+          "team": "MIN",
+          "opponent": "ANA",
+          "market": "sog",
+          "line": 1.5,
+          "side": "over",
+          "modelProb": 0.7333333333333333,
+          "limitOdds": -275,
+          "mean": 1.5,
+          "price": -275,
+          "book": "Hard Rock",
+          "streak": 6,
+          "home": true,
+          "alt": false,
+          "h2h": {
+            "games": 5,
+            "hits": 4
+          },
+          "split": {
+            "games": 7,
+            "hits": 7
+          },
+          "avg": 3.83,
+          "teamName": "Wild",
+          "sid": "9023559254751183240",
+          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/9023559254751183240",
+          "note": "Over 1.5 in 6 straight games.",
+          "watch": "nhl"
+        },
+        {
+          "id": "2026-12-18-s-nhl-2026020561-s-wright-sog-0.5",
+          "createdAt": "2026-12-18T14:01:28.631Z",
+          "gameStart": "2026-12-19T00:00:00Z",
+          "gameId": 2026020561,
+          "sport": "nhl",
+          "kind": "streak",
+          "player": "Shane Wright",
+          "team": "NSH",
+          "opponent": "NYR",
+          "market": "sog",
+          "line": 0.5,
+          "side": "over",
+          "modelProb": 0.8098859315589353,
+          "limitOdds": -426,
+          "mean": 0.5,
+          "price": -450,
+          "book": "Hard Rock",
+          "streak": 5,
+          "home": false,
+          "alt": true,
+          "h2h": {
+            "games": 3,
+            "hits": 3
+          },
+          "split": {
+            "games": 4,
+            "hits": 4
+          },
+          "avg": 1.4,
+          "teamName": "Predators",
+          "sid": "918041693215916420",
+          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/918041693215916420",
+          "note": "Over 0.5 in 5 straight games.",
+          "watch": "nhl"
+        },
+        {
+          "id": "2026-12-18-s-nhl-2026020559-j-slafkovsky-sog-1.5",
+          "createdAt": "2026-12-18T14:01:28.631Z",
+          "gameStart": "2026-12-19T00:30:00Z",
+          "gameId": 2026020559,
+          "sport": "nhl",
+          "kind": "streak",
+          "player": "Juraj Slafkovsky",
+          "team": "MTL",
+          "opponent": "BUF",
+          "market": "sog",
+          "line": 1.5,
+          "side": "over",
+          "modelProb": 0.75,
+          "limitOdds": -300,
+          "mean": 1.5,
+          "price": -300,
+          "book": "Hard Rock",
+          "streak": 5,
+          "home": false,
+          "alt": true,
+          "h2h": {
+            "games": 7,
+            "hits": 6
+          },
+          "split": {
+            "games": 5,
+            "hits": 4
+          },
+          "avg": 3.8,
+          "teamName": "Canadiens",
+          "sid": "658183523129229743",
+          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/658183523129229743",
+          "note": "Over 1.5 in 5 straight games.",
+          "watch": "nhl"
         }
       ]
     }
