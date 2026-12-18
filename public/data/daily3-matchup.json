@@ -1631,12 +1631,12 @@
     {
       "date": "2026-12-18",
       "sport": "nhl",
-      "lockedAt": "2026-12-18T15:02:35.097Z",
+      "lockedAt": "2026-12-18T15:12:42.355Z",
       "rule": 3,
       "legs": [
         {
           "id": "2026-12-18-w-nhl-2026020562-t-zegras-sog-0.5",
-          "createdAt": "2026-12-18T15:02:35.097Z",
+          "createdAt": "2026-12-18T15:12:42.355Z",
           "gameStart": "2026-12-19T00:00:00Z",
           "gameId": 2026020562,
           "sport": "nhl",
@@ -1660,7 +1660,7 @@
         },
         {
           "id": "2026-12-18-w-nhl-2026020560-t-bertuzzi-sog-0.5",
-          "createdAt": "2026-12-18T15:02:35.097Z",
+          "createdAt": "2026-12-18T15:12:42.355Z",
           "gameStart": "2026-12-18T18:00:00Z",
           "gameId": 2026020560,
           "sport": "nhl",
@@ -1671,10 +1671,10 @@
           "market": "sog",
           "line": 0.5,
           "side": "over",
-          "modelProb": 0.8181818181818182,
-          "limitOdds": -450,
+          "modelProb": 0.8098859315589354,
+          "limitOdds": -426,
           "mean": 0.5,
-          "price": -450,
+          "price": -426,
           "book": "Hard Rock",
           "sid": "5424174595376808349",
           "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/5424174595376808349",
@@ -1684,7 +1684,7 @@
         },
         {
           "id": "2026-12-18-w-nhl-2026020561-v-gavrikov-sog-0.5",
-          "createdAt": "2026-12-18T15:02:35.097Z",
+          "createdAt": "2026-12-18T15:12:42.355Z",
           "gameStart": "2026-12-19T00:00:00Z",
           "gameId": 2026020561,
           "sport": "nhl",
