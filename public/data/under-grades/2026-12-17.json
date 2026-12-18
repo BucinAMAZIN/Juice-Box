@@ -1,6 +1,6 @@
 {
   "date": "2026-12-17",
-  "gradedAt": "2026-12-18T03:32:52.957Z",
+  "gradedAt": "2026-12-18T04:03:02.462Z",
   "grades": [
     {
       "pickId": "2026-12-17-u-nba-401910130-a-nembhard-pra-24.5",
@@ -955,6 +955,66 @@
       "actual": 1,
       "outcome": "win",
       "profitAtLimit": 1.25
+    },
+    {
+      "pickId": "2026-12-17-u-nhl-2026020557-j-robertson-sog-3.5",
+      "actual": 3,
+      "outcome": "win",
+      "profitAtLimit": 0.5714285714285714
+    },
+    {
+      "pickId": "2026-12-17-u-nhl-2026020557-l-draisaitl-points-1.5",
+      "actual": 4,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-17-u-nhl-2026020557-l-draisaitl-sog-3.5",
+      "actual": 6,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-17-u-nhl-2026020557-m-rantanen-sog-2.5",
+      "actual": 4,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-17-u-nhl-2026020557-c-mcdavid-points-1.5",
+      "actual": 3,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-17-u-nhl-2026020557-w-johnston-sog-2.5",
+      "actual": 3,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-17-u-nhl-2026020557-e-bouchard-sog-2.5",
+      "actual": 1,
+      "outcome": "win",
+      "profitAtLimit": 0.8695652173913042
+    },
+    {
+      "pickId": "2026-12-17-u-nhl-2026020557-c-mcdavid-sog-2.5",
+      "actual": 4,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-17-u-nhl-2026020557-j-robertson-sog-2.5",
+      "actual": 3,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-17-u-nhl-2026020557-l-draisaitl-sog-2.5",
+      "actual": 6,
+      "outcome": "loss",
+      "profitAtLimit": -1
     }
   ]
 }

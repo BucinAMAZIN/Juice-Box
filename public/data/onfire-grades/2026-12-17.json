@@ -1,6 +1,6 @@
 {
   "date": "2026-12-17",
-  "gradedAt": "2026-12-18T03:32:54.756Z",
+  "gradedAt": "2026-12-18T04:03:05.377Z",
   "grades": [
     {
       "pickId": "2026-12-17-f-nba-401910131-d-barlow-points-4.5",
@@ -1978,6 +1978,120 @@
     },
     {
       "pickId": "2026-12-17-f-nhl-2026020553-e-rodrigues-sog-0.5",
+      "actual": 0,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-17-f-nhl-2026020557-m-ekholm-sog-1.5",
+      "actual": 2,
+      "outcome": "win",
+      "profitAtLimit": 1.0499999999999998
+    },
+    {
+      "pickId": "2026-12-17-f-nhl-2026020557-j-robertson-points-0.5",
+      "actual": 1,
+      "outcome": "win",
+      "profitAtLimit": 0.5128205128205128
+    },
+    {
+      "pickId": "2026-12-17-f-nhl-2026020557-m-rantanen-points-0.5",
+      "actual": 0,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-17-f-nhl-2026020557-m-rantanen-sog-1.5",
+      "actual": 4,
+      "outcome": "win",
+      "profitAtLimit": 0.4545454545454546
+    },
+    {
+      "pickId": "2026-12-17-f-nhl-2026020557-w-johnston-sog-1.5",
+      "actual": 3,
+      "outcome": "win",
+      "profitAtLimit": 0.36363636363636376
+    },
+    {
+      "pickId": "2026-12-17-f-nhl-2026020557-e-bouchard-sog-1.5",
+      "actual": 1,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-17-f-nhl-2026020557-c-mcdavid-points-0.5",
+      "actual": 3,
+      "outcome": "win",
+      "profitAtLimit": 0.28985507246376807
+    },
+    {
+      "pickId": "2026-12-17-f-nhl-2026020557-c-mcdavid-sog-1.5",
+      "actual": 4,
+      "outcome": "win",
+      "profitAtLimit": 0.25
+    },
+    {
+      "pickId": "2026-12-17-f-nhl-2026020557-m-ekholm-sog-0.5",
+      "actual": 2,
+      "outcome": "win",
+      "profitAtLimit": 0.23474178403755874
+    },
+    {
+      "pickId": "2026-12-17-f-nhl-2026020557-k-kapanen-sog-0.5",
+      "actual": 4,
+      "outcome": "win",
+      "profitAtLimit": 0.23474178403755874
+    },
+    {
+      "pickId": "2026-12-17-f-nhl-2026020557-j-robertson-sog-1.5",
+      "actual": 3,
+      "outcome": "win",
+      "profitAtLimit": 0.18214936247723124
+    },
+    {
+      "pickId": "2026-12-17-f-nhl-2026020557-e-bouchard-assists-0.5",
+      "actual": 2,
+      "outcome": "win",
+      "profitAtLimit": 0.7142857142857144
+    },
+    {
+      "pickId": "2026-12-17-f-nhl-2026020557-e-bouchard-points-0.5",
+      "actual": 2,
+      "outcome": "win",
+      "profitAtLimit": 0.4545454545454546
+    },
+    {
+      "pickId": "2026-12-17-f-nhl-2026020557-l-draisaitl-sog-1.5",
+      "actual": 6,
+      "outcome": "win",
+      "profitAtLimit": 0.1901140684410647
+    },
+    {
+      "pickId": "2026-12-17-f-nhl-2026020557-w-johnston-points-0.5",
+      "actual": 0,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-17-f-nhl-2026020557-l-draisaitl-points-0.5",
+      "actual": 4,
+      "outcome": "win",
+      "profitAtLimit": 0.3448275862068966
+    },
+    {
+      "pickId": "2026-12-17-f-nhl-2026020557-c-mcdavid-goals-0.5",
+      "actual": 2,
+      "outcome": "win",
+      "profitAtLimit": 1.25
+    },
+    {
+      "pickId": "2026-12-17-f-nhl-2026020557-a-hyry-sog-0.5",
+      "actual": 0,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-17-f-nhl-2026020557-m-heiskanen-sog-0.5",
       "actual": 0,
       "outcome": "loss",
       "profitAtLimit": -1
