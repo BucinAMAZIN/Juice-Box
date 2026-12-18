@@ -68,3 +68,13 @@ describe("team totals", () => {
     expect(gradeTeamLeg({ market: "teamTotal", line: 30, side: "under" }, score, true)).toBe("push");
   });
 });
+
+describe("touchdown legs", () => {
+  it("reads passing TDs and an anytime TD", () => {
+    const d = parseSlip("Over 1.5 -140\nBROCK PURDY - PASSING TOUCHDOWNS\nCHRISTIAN MCCAFFREY - ANYTIME TOUCHDOWN SCORER");
+    expect(d.legs.map((l) => [l.player, l.market, l.line, l.side])).toEqual([["Brock Purdy", "passTds", 1.5, "over"], ["Christian Mccaffrey", "tds", 0.5, "over"]]);
+  });
+  it("does not mistake passing yards for touchdowns", () => {
+    expect(parseSlip("Over 209.5\nBROCK PURDY - PASSING YARDS").legs[0]!.market).toBe("passYds");
+  });
+});

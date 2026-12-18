@@ -50,6 +50,8 @@ export const MARKETS: Array<[string, string, RegExp]> = [
   ["pr", "Points + Rebounds", /^(?=.*\b(?:pts?|points?)\b)(?=.*\b(?:reb|rebs|rebounds?)\b)|\bpr\b/i],
   ["pa", "Points + Assists", /^(?=.*\b(?:pts?|points?)\b)(?=.*\b(?:ast|asts|assists?)\b)/i],
   ["ra", "Rebounds + Assists", /^(?=.*\b(?:reb|rebs|rebounds?)\b)(?=.*\b(?:ast|asts|assists?)\b)/i],
+  ["passTds", "Passing TDs", /pass(ing)?\s*(td|touchdown)s?/i],
+  ["tds", "Anytime TD", /any\s*-?\s*time\s*(td|touchdown)|(td|touchdown)\s*scorer|to\s*score\s*(a|an|\d\+?)?\s*(td|touchdown)/i],
   ["rushRecYds", "Rush + Rec Yards", /rush(ing)?\s*\+\s*rec(eiving)?\s*yards?/i],
   ["passYds", "Passing Yards", /pass(ing)?\s*yards?/i],
   ["rushYds", "Rushing Yards", /rush(ing)?\s*yards?/i],
@@ -143,7 +145,8 @@ export function parseSlip(text: string): Draft {
     if (dash && market && /^[A-Za-z][A-Za-z .'-]+$/.test(dash[1]!.trim())) {
       const plus = /(\d+(?:\.\d)?)\s*\+/.exec(rest);
       const side = pending?.side ?? "over";
-      const lineNo = pending?.line ?? (plus ? Number(plus[1]) - 0.5 : undefined);
+      // An anytime touchdown has no number on the slip: it is "1 or more".
+      const lineNo = pending?.line ?? (plus ? Number(plus[1]) - 0.5 : market[0] === "tds" ? 0.5 : undefined);
       if (lineNo != null) legs.push({ player: titleCase(dash[1]!.trim()), market: market[0], line: lineNo, side, ...(pending?.price != null ? { price: pending.price } : {}) });
       pending = undefined;
       continue;
@@ -191,7 +194,7 @@ export const ticketOdds = (t: Pick<Ticket, "stake" | "toWin">): number => decima
 export const profitFromLegs = (stake: number, legs: TicketLeg[]): number | undefined =>
   legs.length > 0 && legs.every((l) => l.price != null) ? Math.round(stake * (legs.reduce((d, l) => d * americanToDecimal(l.price!), 1) - 1) * 100) / 100 : undefined;
 
-const sameLine = (a: number, b: number): boolean => Math.abs(a - b) < 0.01;
+const sameLine = (a: number, b: number): boolean => Math.abs(a - b) < 0.01 || (a < 1 && b < 1 && a >= 0 && b >= 0);
 export interface Candidate { id: string; player: string; market: string; line: number; side: "over" | "under"; sport: PickRef["sport"]; gameId: number; team: string; opponent: string; gameStart: string; source: PickRef["source"]; home?: boolean; teamName?: string }
 
 /** The tracked pick a leg is, when exactly one fits: the same player, prop, side and line. */
