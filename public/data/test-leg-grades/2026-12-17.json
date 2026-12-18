@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-17",
+  "gradedAt": "2026-12-18T03:02:47.474Z",
+  "grades": [
+    {
+      "pickId": "2026-12-17-w-nhl-2026020556-v-dunn-sog-0.5",
+      "actual": 2,
+      "outcome": "win",
+      "profitAtLimit": 0.18214936247723124
+    },
+    {
+      "pickId": "2026-12-17-w-nhl-2026020554-k-letang-sog-0.5",
+      "actual": 0,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-17-w-nhl-2026020556-j-eberle-sog-0.5",
+      "actual": 2,
+      "outcome": "win",
+      "profitAtLimit": 0.1901140684410647
+    },
+    {
+      "pickId": "2026-12-17-w-nhl-2026020555-d-strome-sog-0.5",
+      "actual": 0,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    }
+  ]
+}
