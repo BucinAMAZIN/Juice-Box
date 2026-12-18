@@ -139,7 +139,9 @@ export function parseSlip(text: string): Draft {
       pending = { side: head[1]!.toLowerCase() === "under" ? "under" : "over", line: Number(head[2]), ...(head[3] ? { price: Number(head[3]) } : {}) };
       continue;
     }
-    const dash = /^(.+?)\s+[-–—]\s+(.+)$/.exec(line);
+    // The picture reader adds stray marks to a name now and then ("VJ) EDGECOMBE"); keep only letters, spaces and name punctuation.
+    const dash0 = /^(.+?)\s+[-–—]\s+(.+)$/.exec(line);
+    const dash = dash0 ? [dash0[0], dash0[1]!.replace(/[^A-Za-z .'-]/g, " ").replace(/\s+/g, " ").trim(), dash0[2]!] as unknown as RegExpExecArray : null;
     const rest = dash ? dash[2]! : line;
     const market = MARKETS.find(([, , re]) => re.test(rest));
     if (dash && market && /^[A-Za-z][A-Za-z .'-]+$/.test(dash[1]!.trim())) {

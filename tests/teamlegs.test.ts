@@ -78,3 +78,11 @@ describe("touchdown legs", () => {
     expect(parseSlip("Over 209.5\nBROCK PURDY - PASSING YARDS").legs[0]!.market).toBe("passYds");
   });
 });
+
+describe("picture-reader noise", () => {
+  it("keeps a leg whose name came back with a stray mark", () => {
+    const d = parseSlip("Hard Rock\n3 4-Bet Parlay -100\nWager Payout\nOver 2.5\nVJ) EDGECOMBE - TO RECORD 3+ ASSISTS\nOver 4.5\nCOOPER FLAGG - TO RECORD 5+ REBOUNDS\nOver 0.5\nLEBRON JAMES - TO RECORD 1+ THREES MADE\nOver 11.5\nLEBRON JAMES - POINTS");
+    expect(d.legs.map((l) => [l.player, l.market, l.line])).toEqual([["Vj Edgecombe", "assists", 2.5], ["Cooper Flagg", "rebounds", 4.5], ["Lebron James", "threes", 0.5], ["Lebron James", "points", 11.5]]);
+    expect(d.odds).toBe(-100);
+  });
+});
