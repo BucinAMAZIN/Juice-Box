@@ -7120,7 +7120,8 @@
       "avg": 1.2,
       "teamName": "Wild",
       "note": "Over 0.5 in 5 straight games.",
-      "watch": "nhl"
+      "watch": "nhl",
+      "underPrice": -140
     },
     {
       "id": "2026-12-18-s-nhl-2026020563-v-dunn-sog-1.5",
@@ -9806,6 +9807,40 @@
       "teamName": "Spurs",
       "note": "Over 34.5 in 14 straight games.",
       "seasonAvg": 44.7
+    },
+    {
+      "id": "2026-12-18-s-nba-401910139-d-melton-pr-8.5",
+      "createdAt": "2026-12-18T22:26:19.213Z",
+      "gameStart": "2026-12-19T00:00Z",
+      "gameId": 401910139,
+      "sport": "nba",
+      "kind": "streak",
+      "player": "De'Anthony Melton",
+      "team": "GSW",
+      "opponent": "TOR",
+      "market": "pr",
+      "line": 8.5,
+      "side": "over",
+      "modelProb": 0.7014925373134329,
+      "limitOdds": -235,
+      "mean": 8.5,
+      "price": -235,
+      "book": "Fanatics",
+      "streak": 7,
+      "home": false,
+      "alt": true,
+      "h2h": {
+        "games": 1,
+        "hits": 1
+      },
+      "split": {
+        "games": 5,
+        "hits": 5
+      },
+      "avg": 17,
+      "teamName": "Warriors",
+      "note": "Over 8.5 in 7 straight games.",
+      "seasonAvg": 13.8
     }
   ],
   "tickets": [],
