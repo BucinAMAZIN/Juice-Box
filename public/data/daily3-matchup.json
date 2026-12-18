@@ -1477,124 +1477,6 @@
     },
     {
       "date": "2026-12-18",
-      "lockedAt": "2026-12-18T20:02:49.835Z",
-      "rule": 1,
-      "legs": [
-        {
-          "id": "2026-12-18-s-nba-401910138-j-harden-rebounds-2.5",
-          "createdAt": "2026-12-18T14:01:28.631Z",
-          "gameStart": "2026-12-19T00:30Z",
-          "gameId": 401910138,
-          "sport": "nba",
-          "kind": "streak",
-          "player": "James Harden",
-          "team": "CLE",
-          "opponent": "DET",
-          "market": "rebounds",
-          "line": 2.5,
-          "side": "over",
-          "modelProb": 0.7894736842105263,
-          "limitOdds": -375,
-          "mean": 2.5,
-          "price": -375,
-          "book": "Hard Rock",
-          "streak": 7,
-          "home": false,
-          "alt": true,
-          "h2h": {
-            "games": 12,
-            "hits": 10
-          },
-          "split": {
-            "games": 19,
-            "hits": 17
-          },
-          "avg": 4.43,
-          "teamName": "Cavaliers",
-          "sid": "4954901818240008595",
-          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/4954901818240008595",
-          "note": "Over 2.5 in 7 straight games.",
-          "seasonAvg": 4.6
-        },
-        {
-          "id": "2026-12-18-s-nba-401910141-m-bridges-assists-1.5",
-          "createdAt": "2026-12-18T14:01:28.631Z",
-          "gameStart": "2026-12-19T01:00Z",
-          "gameId": 401910141,
-          "sport": "nba",
-          "kind": "streak",
-          "player": "Miles Bridges",
-          "team": "PHX",
-          "opponent": "MIL",
-          "market": "assists",
-          "line": 1.5,
-          "side": "over",
-          "modelProb": 0.75,
-          "limitOdds": -300,
-          "mean": 1.5,
-          "price": -300,
-          "book": "Hard Rock",
-          "streak": 7,
-          "home": false,
-          "alt": true,
-          "h2h": {
-            "games": 6,
-            "hits": 5
-          },
-          "split": {
-            "games": 10,
-            "hits": 9
-          },
-          "avg": 2.71,
-          "teamName": "Suns",
-          "sid": "1911374836012286345",
-          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/1911374836012286345",
-          "note": "Over 1.5 in 7 straight games.",
-          "seasonAvg": 3
-        },
-        {
-          "id": "2026-12-18-s-nba-401910140-a-sengun-points-14.5",
-          "createdAt": "2026-12-18T14:01:28.631Z",
-          "gameStart": "2026-12-19T01:00Z",
-          "gameId": 401910140,
-          "sport": "nba",
-          "kind": "streak",
-          "player": "Alperen Sengun",
-          "team": "HOU",
-          "opponent": "MEM",
-          "market": "points",
-          "line": 14.5,
-          "side": "over",
-          "modelProb": 0.8,
-          "limitOdds": -400,
-          "mean": 14.5,
-          "price": -426,
-          "book": "Hard Rock",
-          "streak": 10,
-          "home": false,
-          "alt": true,
-          "h2h": {
-            "games": 6,
-            "hits": 5
-          },
-          "split": {
-            "games": 9,
-            "hits": 8
-          },
-          "avg": 22.7,
-          "teamName": "Rockets",
-          "sid": "4520674236924297612",
-          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/4520674236924297612",
-          "note": "Over 14.5 in 10 straight games.",
-          "seasonAvg": 22.1
-        }
-      ],
-      "swapped": [
-        "Rudy Gobert 1+ assists"
-      ]
-    },
-    {
-      "date": "2026-12-18",
       "sport": "multi",
       "lockedAt": "2026-12-18T20:32:51.367Z",
       "rule": 1,
@@ -1706,6 +1588,124 @@
           "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/1911374836012286345",
           "note": "Over 1.5 in 7 straight games.",
           "seasonAvg": 3
+        }
+      ],
+      "swapped": [
+        "Rudy Gobert 1+ assists"
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "lockedAt": "2026-12-18T23:02:44.129Z",
+      "rule": 1,
+      "legs": [
+        {
+          "id": "2026-12-18-s-nba-401910138-j-harden-rebounds-2.5",
+          "createdAt": "2026-12-18T14:01:28.631Z",
+          "gameStart": "2026-12-19T00:30Z",
+          "gameId": 401910138,
+          "sport": "nba",
+          "kind": "streak",
+          "player": "James Harden",
+          "team": "CLE",
+          "opponent": "DET",
+          "market": "rebounds",
+          "line": 2.5,
+          "side": "over",
+          "modelProb": 0.7894736842105263,
+          "limitOdds": -375,
+          "mean": 2.5,
+          "price": -375,
+          "book": "Hard Rock",
+          "streak": 7,
+          "home": false,
+          "alt": true,
+          "h2h": {
+            "games": 12,
+            "hits": 10
+          },
+          "split": {
+            "games": 19,
+            "hits": 17
+          },
+          "avg": 4.43,
+          "teamName": "Cavaliers",
+          "sid": "4954901818240008595",
+          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/4954901818240008595",
+          "note": "Over 2.5 in 7 straight games.",
+          "seasonAvg": 4.6
+        },
+        {
+          "id": "2026-12-18-s-nba-401910141-m-bridges-assists-1.5",
+          "createdAt": "2026-12-18T14:01:28.631Z",
+          "gameStart": "2026-12-19T01:00Z",
+          "gameId": 401910141,
+          "sport": "nba",
+          "kind": "streak",
+          "player": "Miles Bridges",
+          "team": "PHX",
+          "opponent": "MIL",
+          "market": "assists",
+          "line": 1.5,
+          "side": "over",
+          "modelProb": 0.75,
+          "limitOdds": -300,
+          "mean": 1.5,
+          "price": -300,
+          "book": "Hard Rock",
+          "streak": 7,
+          "home": false,
+          "alt": true,
+          "h2h": {
+            "games": 6,
+            "hits": 5
+          },
+          "split": {
+            "games": 10,
+            "hits": 9
+          },
+          "avg": 2.71,
+          "teamName": "Suns",
+          "sid": "1911374836012286345",
+          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/1911374836012286345",
+          "note": "Over 1.5 in 7 straight games.",
+          "seasonAvg": 3
+        },
+        {
+          "id": "2026-12-18-s-nba-401910140-a-sengun-points-14.5",
+          "createdAt": "2026-12-18T14:01:28.631Z",
+          "gameStart": "2026-12-19T01:00Z",
+          "gameId": 401910140,
+          "sport": "nba",
+          "kind": "streak",
+          "player": "Alperen Sengun",
+          "team": "HOU",
+          "opponent": "MEM",
+          "market": "points",
+          "line": 14.5,
+          "side": "over",
+          "modelProb": 0.8,
+          "limitOdds": -400,
+          "mean": 14.5,
+          "price": -400,
+          "book": "Hard Rock",
+          "streak": 10,
+          "home": false,
+          "alt": true,
+          "h2h": {
+            "games": 6,
+            "hits": 5
+          },
+          "split": {
+            "games": 9,
+            "hits": 8
+          },
+          "avg": 22.7,
+          "teamName": "Rockets",
+          "sid": "4520674236924297612",
+          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/4520674236924297612",
+          "note": "Over 14.5 in 10 straight games.",
+          "seasonAvg": 22.1
         }
       ],
       "swapped": [
