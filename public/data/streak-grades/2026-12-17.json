@@ -1,6 +1,6 @@
 {
   "date": "2026-12-17",
-  "gradedAt": "2026-12-18T04:30:56.810Z",
+  "gradedAt": "2026-12-18T05:08:51.480Z",
   "grades": [
     {
       "pickId": "2026-12-17-s-nba-401910130-t-camara-rebounds-3.5",
@@ -769,6 +769,84 @@
       "actual": 44,
       "outcome": "win",
       "profitAtLimit": 0.392156862745098
+    },
+    {
+      "pickId": "2026-12-17-s-nba-401910132-a-wiggins-threes-1.5",
+      "actual": 0,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-17-s-nba-401910132-a-wiggins-points-11.5",
+      "actual": 2,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-17-s-nba-401910132-a-wiggins-pr-15.5",
+      "actual": 2,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-17-s-nba-401910132-a-wiggins-pr-14.5",
+      "actual": 2,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-17-s-nba-401910132-a-wiggins-pra-17.5",
+      "actual": 3,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-17-s-nhl-2026020558-j-blake-points-0.5",
+      "actual": 0,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-17-s-nhl-2026020558-s-jarvis-sog-1.5",
+      "actual": 0,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-17-s-nhl-2026020558-s-aho-points-0.5",
+      "actual": 0,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-17-s-nhl-2026020558-l-crouse-sog-0.5",
+      "actual": 3,
+      "outcome": "win",
+      "profitAtLimit": 0.28985507246376807
+    },
+    {
+      "pickId": "2026-12-17-s-nba-401910132-c-kispert-points-6.5",
+      "actual": 16,
+      "outcome": "win",
+      "profitAtLimit": 0.3999999999999999
+    },
+    {
+      "pickId": "2026-12-17-s-nba-401910132-c-kispert-pr-8.5",
+      "actual": 20,
+      "outcome": "win",
+      "profitAtLimit": 0.3436426116838489
+    },
+    {
+      "pickId": "2026-12-17-s-nba-401910132-c-kispert-rebounds-1.5",
+      "actual": 4,
+      "outcome": "win",
+      "profitAtLimit": 0.2857142857142856
+    },
+    {
+      "pickId": "2026-12-17-s-nba-401910132-c-kispert-points-5.5",
+      "actual": 16,
+      "outcome": "win",
+      "profitAtLimit": 0.28011204481792706
     }
   ]
 }

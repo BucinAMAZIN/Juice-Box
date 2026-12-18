@@ -1,6 +1,6 @@
 {
   "date": "2026-12-17",
-  "gradedAt": "2026-12-18T03:32:52.330Z",
+  "gradedAt": "2026-12-18T05:10:24.003Z",
   "grades": [
     {
       "pickId": "2026-12-17-w-nhl-2026020556-v-dunn-sog-0.5",
@@ -31,6 +31,12 @@
       "actual": 2,
       "outcome": "win",
       "profitAtLimit": 0.1901140684410647
+    },
+    {
+      "pickId": "2026-12-17-w-nhl-2026020558-s-walker-sog-0.5",
+      "actual": 1,
+      "outcome": "win",
+      "profitAtLimit": 0.21097046413502119
     }
   ]
 }
