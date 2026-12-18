@@ -4134,7 +4134,11 @@
       "teamName": "Thunder",
       "note": "Over 19.5 in 8 straight games.",
       "seasonAvg": 21.1,
-      "watch": "hot"
+      "watch": "hot",
+      "split": {
+        "games": 10,
+        "hits": 3
+      }
     },
     {
       "id": "2026-12-18-s-nba-401910133-a-mara-ra-9.5",
@@ -9768,6 +9772,40 @@
       "teamName": "Hurricanes",
       "note": "Over 0.5 in 6 straight games.",
       "watch": "nhl"
+    },
+    {
+      "id": "2026-12-18-s-nba-401910144-v-wembanyama-pr-34.5",
+      "createdAt": "2026-12-18T22:00:55.180Z",
+      "gameStart": "2026-12-19T01:00Z",
+      "gameId": 401910144,
+      "sport": "nba",
+      "kind": "streak",
+      "player": "Victor Wembanyama",
+      "team": "SAS",
+      "opponent": "CHI",
+      "market": "pr",
+      "line": 34.5,
+      "side": "over",
+      "modelProb": 0.8,
+      "limitOdds": -400,
+      "mean": 34.5,
+      "price": -400,
+      "book": "Novig",
+      "streak": 14,
+      "home": true,
+      "alt": true,
+      "h2h": {
+        "games": 4,
+        "hits": 4
+      },
+      "split": {
+        "games": 7,
+        "hits": 7
+      },
+      "avg": 48.5,
+      "teamName": "Spurs",
+      "note": "Over 34.5 in 14 straight games.",
+      "seasonAvg": 44.7
     }
   ],
   "tickets": [],
