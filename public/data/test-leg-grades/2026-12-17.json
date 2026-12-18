@@ -1,6 +1,6 @@
 {
   "date": "2026-12-17",
-  "gradedAt": "2026-12-18T03:02:47.474Z",
+  "gradedAt": "2026-12-18T03:32:52.330Z",
   "grades": [
     {
       "pickId": "2026-12-17-w-nhl-2026020556-v-dunn-sog-0.5",
@@ -25,6 +25,12 @@
       "actual": 0,
       "outcome": "loss",
       "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-17-w-nhl-2026020553-k-marchenko-sog-0.5",
+      "actual": 2,
+      "outcome": "win",
+      "profitAtLimit": 0.1901140684410647
     }
   ]
 }

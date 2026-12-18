@@ -1,6 +1,6 @@
 {
   "date": "2026-12-17",
-  "gradedAt": "2026-12-18T03:02:51.987Z",
+  "gradedAt": "2026-12-18T03:32:54.756Z",
   "grades": [
     {
       "pickId": "2026-12-17-f-nba-401910131-d-barlow-points-4.5",
@@ -1855,6 +1855,132 @@
       "actual": 6,
       "outcome": "win",
       "profitAtLimit": 0.18214936247723124
+    },
+    {
+      "pickId": "2026-12-17-f-nhl-2026020553-l-hughes-sog-2.5",
+      "actual": 2,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-17-f-nhl-2026020553-a-gritsyuk-points-0.5",
+      "actual": 1,
+      "outcome": "win",
+      "profitAtLimit": 0.8333333333333335
+    },
+    {
+      "pickId": "2026-12-17-f-nhl-2026020553-l-hughes-sog-1.5",
+      "actual": 2,
+      "outcome": "win",
+      "profitAtLimit": 0.41666666666666674
+    },
+    {
+      "pickId": "2026-12-17-f-nhl-2026020553-a-matthews-sog-1.5",
+      "actual": 1,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-17-f-nhl-2026020553-l-evangelista-sog-0.5",
+      "actual": 2,
+      "outcome": "win",
+      "profitAtLimit": 0.11806375442739081
+    },
+    {
+      "pickId": "2026-12-17-f-nhl-2026020553-w-nylander-sog-0.5",
+      "actual": 4,
+      "outcome": "win",
+      "profitAtLimit": 0.11098779134295222
+    },
+    {
+      "pickId": "2026-12-17-f-nhl-2026020553-n-hischier-points-0.5",
+      "actual": 1,
+      "outcome": "win",
+      "profitAtLimit": 0.5263157894736841
+    },
+    {
+      "pickId": "2026-12-17-f-nhl-2026020553-n-hischier-sog-1.5",
+      "actual": 1,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-17-f-nhl-2026020553-d-raddysh-sog-1.5",
+      "actual": 2,
+      "outcome": "win",
+      "profitAtLimit": 0.36363636363636376
+    },
+    {
+      "pickId": "2026-12-17-f-nhl-2026020553-e-cowan-sog-0.5",
+      "actual": 1,
+      "outcome": "win",
+      "profitAtLimit": 0.23474178403755874
+    },
+    {
+      "pickId": "2026-12-17-f-nhl-2026020553-k-marchenko-sog-0.5",
+      "actual": 2,
+      "outcome": "win",
+      "profitAtLimit": 0.17391304347826075
+    },
+    {
+      "pickId": "2026-12-17-f-nhl-2026020553-j-hughes-sog-1.5",
+      "actual": 2,
+      "outcome": "win",
+      "profitAtLimit": 0.14306151645207432
+    },
+    {
+      "pickId": "2026-12-17-f-nhl-2026020553-c-brown-sog-0.5",
+      "actual": 3,
+      "outcome": "win",
+      "profitAtLimit": 0.15408320493066263
+    },
+    {
+      "pickId": "2026-12-17-f-nhl-2026020553-j-tavares-sog-0.5",
+      "actual": 2,
+      "outcome": "win",
+      "profitAtLimit": 0.11806375442739081
+    },
+    {
+      "pickId": "2026-12-17-f-nhl-2026020553-t-meier-sog-1.5",
+      "actual": 2,
+      "outcome": "win",
+      "profitAtLimit": 0.15408320493066263
+    },
+    {
+      "pickId": "2026-12-17-f-nhl-2026020553-t-meier-points-0.5",
+      "actual": 1,
+      "outcome": "win",
+      "profitAtLimit": 0.6666666666666665
+    },
+    {
+      "pickId": "2026-12-17-f-nhl-2026020553-j-hughes-sog-2.5",
+      "actual": 2,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-17-f-nhl-2026020553-a-gritsyuk-sog-1.5",
+      "actual": 1,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-17-f-nhl-2026020553-j-hughes-points-0.5",
+      "actual": 0,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-17-f-nhl-2026020553-j-bratt-sog-0.5",
+      "actual": 1,
+      "outcome": "win",
+      "profitAtLimit": 0.17391304347826075
+    },
+    {
+      "pickId": "2026-12-17-f-nhl-2026020553-e-rodrigues-sog-0.5",
+      "actual": 0,
+      "outcome": "loss",
+      "profitAtLimit": -1
     }
   ]
 }

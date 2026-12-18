@@ -1,6 +1,6 @@
 {
   "date": "2026-12-17",
-  "gradedAt": "2026-12-18T03:02:48.789Z",
+  "gradedAt": "2026-12-18T03:32:52.957Z",
   "grades": [
     {
       "pickId": "2026-12-17-u-nba-401910130-a-nembhard-pra-24.5",
@@ -901,6 +901,60 @@
       "actual": 7,
       "outcome": "loss",
       "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-17-u-nhl-2026020553-l-hughes-sog-2.5",
+      "actual": 2,
+      "outcome": "win",
+      "profitAtLimit": 0.6666666666666665
+    },
+    {
+      "pickId": "2026-12-17-u-nhl-2026020553-a-gritsyuk-sog-2.5",
+      "actual": 1,
+      "outcome": "win",
+      "profitAtLimit": 0.606060606060606
+    },
+    {
+      "pickId": "2026-12-17-u-nhl-2026020553-d-hamilton-sog-2.5",
+      "actual": 2,
+      "outcome": "win",
+      "profitAtLimit": 0.6666666666666665
+    },
+    {
+      "pickId": "2026-12-17-u-nhl-2026020553-d-raddysh-sog-2.5",
+      "actual": 2,
+      "outcome": "win",
+      "profitAtLimit": 0.6666666666666665
+    },
+    {
+      "pickId": "2026-12-17-u-nhl-2026020553-j-hughes-points-1.5",
+      "actual": 0,
+      "outcome": "win",
+      "profitAtLimit": 0.6666666666666665
+    },
+    {
+      "pickId": "2026-12-17-u-nhl-2026020553-n-hischier-sog-2.5",
+      "actual": 1,
+      "outcome": "win",
+      "profitAtLimit": 0.6666666666666665
+    },
+    {
+      "pickId": "2026-12-17-u-nhl-2026020553-t-meier-sog-3.5",
+      "actual": 2,
+      "outcome": "win",
+      "profitAtLimit": 0.6666666666666665
+    },
+    {
+      "pickId": "2026-12-17-u-nhl-2026020553-j-hughes-sog-3.5",
+      "actual": 2,
+      "outcome": "win",
+      "profitAtLimit": 0.8
+    },
+    {
+      "pickId": "2026-12-17-u-nhl-2026020553-a-matthews-sog-2.5",
+      "actual": 1,
+      "outcome": "win",
+      "profitAtLimit": 1.25
     }
   ]
 }
