@@ -1662,7 +1662,11 @@
       "avg": 34.38,
       "teamName": "Spurs",
       "note": "Over 24.5 in 13 straight games.",
-      "seasonAvg": 30
+      "seasonAvg": 30,
+      "h2h": {
+        "games": 5,
+        "hits": 2
+      }
     },
     {
       "id": "2026-12-18-s-nba-401910144-s-castle-pr-18.5",
@@ -3687,7 +3691,16 @@
       "teamName": "Timberwolves",
       "note": "Over 17.5 in 8 straight games.",
       "seasonAvg": 15.2,
-      "watch": "hot"
+      "watch": "hot",
+      "h2h": {
+        "games": 4,
+        "hits": 0
+      },
+      "split": {
+        "games": 18,
+        "hits": 4
+      },
+      "underPrice": -120
     },
     {
       "id": "2026-12-18-s-nba-401910142-b-hyland-points-14.5",
@@ -3716,7 +3729,16 @@
       "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/4002174776949997956",
       "note": "Over 14.5 in 8 straight games.",
       "seasonAvg": 12.9,
-      "watch": "hot"
+      "watch": "hot",
+      "h2h": {
+        "games": 4,
+        "hits": 0
+      },
+      "split": {
+        "games": 18,
+        "hits": 4
+      },
+      "underPrice": -115
     },
     {
       "id": "2026-12-18-s-nba-401910142-b-hyland-pr-16.5",
@@ -9266,6 +9288,486 @@
       "note": "Over 15.5 in 8 straight games.",
       "seasonAvg": 21.1,
       "watch": "hot"
+    },
+    {
+      "id": "2026-12-18-s-nba-401910139-d-melton-ra-3.5",
+      "createdAt": "2026-12-18T21:14:54.740Z",
+      "gameStart": "2026-12-19T00:00Z",
+      "gameId": 401910139,
+      "sport": "nba",
+      "kind": "streak",
+      "player": "De'Anthony Melton",
+      "team": "GSW",
+      "opponent": "TOR",
+      "market": "ra",
+      "line": 3.5,
+      "side": "over",
+      "modelProb": 0.7777777777777779,
+      "limitOdds": -350,
+      "mean": 3.5,
+      "price": -350,
+      "book": "Fanatics",
+      "streak": 10,
+      "home": false,
+      "alt": true,
+      "h2h": {
+        "games": 1,
+        "hits": 1
+      },
+      "split": {
+        "games": 6,
+        "hits": 6
+      },
+      "avg": 7.7,
+      "teamName": "Warriors",
+      "note": "Over 3.5 in 10 straight games.",
+      "seasonAvg": 7
+    },
+    {
+      "id": "2026-12-18-s-nba-401910133-m-diabate-points-5.5",
+      "createdAt": "2026-12-18T21:14:54.740Z",
+      "gameStart": "2026-12-19T00:00Z",
+      "gameId": 401910133,
+      "sport": "nba",
+      "kind": "streak",
+      "player": "Moussa Diabate",
+      "team": "CHA",
+      "opponent": "OKC",
+      "market": "points",
+      "line": 5.5,
+      "side": "over",
+      "modelProb": 0.7811816192560176,
+      "limitOdds": -357,
+      "mean": 5.5,
+      "price": -357,
+      "book": "Neds",
+      "streak": 10,
+      "home": true,
+      "alt": true,
+      "h2h": {
+        "games": 4,
+        "hits": 3
+      },
+      "split": {
+        "games": 9,
+        "hits": 9
+      },
+      "avg": 12.7,
+      "teamName": "Hornets",
+      "note": "Over 5.5 in 10 straight games.",
+      "seasonAvg": 10.5
+    },
+    {
+      "id": "2026-12-18-s-nba-401910139-d-melton-assists-1.5",
+      "createdAt": "2026-12-18T21:14:54.740Z",
+      "gameStart": "2026-12-19T00:00Z",
+      "gameId": 401910139,
+      "sport": "nba",
+      "kind": "streak",
+      "player": "De'Anthony Melton",
+      "team": "GSW",
+      "opponent": "TOR",
+      "market": "assists",
+      "line": 1.5,
+      "side": "over",
+      "modelProb": 0.7894736842105263,
+      "limitOdds": -375,
+      "mean": 1.5,
+      "price": -375,
+      "book": "Hard Rock",
+      "streak": 10,
+      "home": false,
+      "alt": true,
+      "h2h": {
+        "games": 1,
+        "hits": 1
+      },
+      "split": {
+        "games": 6,
+        "hits": 6
+      },
+      "avg": 4.4,
+      "teamName": "Warriors",
+      "sid": "7766154644985872776",
+      "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/7766154644985872776",
+      "note": "Over 1.5 in 10 straight games.",
+      "seasonAvg": 3.2,
+      "watch": "hot"
+    },
+    {
+      "id": "2026-12-18-s-nba-401910139-d-melton-pra-11.5",
+      "createdAt": "2026-12-18T21:14:54.740Z",
+      "gameStart": "2026-12-19T00:00Z",
+      "gameId": 401910139,
+      "sport": "nba",
+      "kind": "streak",
+      "player": "De'Anthony Melton",
+      "team": "GSW",
+      "opponent": "TOR",
+      "market": "pra",
+      "line": 11.5,
+      "side": "over",
+      "modelProb": 0.6875,
+      "limitOdds": -220,
+      "mean": 11.5,
+      "price": -220,
+      "book": "Fanatics",
+      "streak": 9,
+      "home": false,
+      "alt": true,
+      "h2h": {
+        "games": 1,
+        "hits": 1
+      },
+      "split": {
+        "games": 5,
+        "hits": 5
+      },
+      "avg": 19.56,
+      "teamName": "Warriors",
+      "note": "Over 11.5 in 9 straight games.",
+      "seasonAvg": 17
+    },
+    {
+      "id": "2026-12-18-s-nba-401910139-d-melton-pra-10.5",
+      "createdAt": "2026-12-18T21:14:54.740Z",
+      "gameStart": "2026-12-19T00:00Z",
+      "gameId": 401910139,
+      "sport": "nba",
+      "kind": "streak",
+      "player": "De'Anthony Melton",
+      "team": "GSW",
+      "opponent": "TOR",
+      "market": "pra",
+      "line": 10.5,
+      "side": "over",
+      "modelProb": 0.726027397260274,
+      "limitOdds": -265,
+      "mean": 10.5,
+      "price": -265,
+      "book": "Onyxodds",
+      "streak": 9,
+      "home": false,
+      "alt": true,
+      "h2h": {
+        "games": 1,
+        "hits": 1
+      },
+      "split": {
+        "games": 5,
+        "hits": 5
+      },
+      "avg": 19.56,
+      "teamName": "Warriors",
+      "note": "Over 10.5 in 9 straight games.",
+      "seasonAvg": 17
+    },
+    {
+      "id": "2026-12-18-s-nba-401910139-d-melton-pra-9.5",
+      "createdAt": "2026-12-18T21:14:54.740Z",
+      "gameStart": "2026-12-19T00:00Z",
+      "gameId": 401910139,
+      "sport": "nba",
+      "kind": "streak",
+      "player": "De'Anthony Melton",
+      "team": "GSW",
+      "opponent": "TOR",
+      "market": "pra",
+      "line": 9.5,
+      "side": "over",
+      "modelProb": 0.7674418604651163,
+      "limitOdds": -330,
+      "mean": 9.5,
+      "price": -330,
+      "book": "Fanatics",
+      "streak": 9,
+      "home": false,
+      "alt": true,
+      "h2h": {
+        "games": 1,
+        "hits": 1
+      },
+      "split": {
+        "games": 5,
+        "hits": 5
+      },
+      "avg": 19.56,
+      "teamName": "Warriors",
+      "note": "Over 9.5 in 9 straight games.",
+      "seasonAvg": 17
+    },
+    {
+      "id": "2026-12-18-s-nba-401910139-d-melton-pra-8.5",
+      "createdAt": "2026-12-18T21:14:54.740Z",
+      "gameStart": "2026-12-19T00:00Z",
+      "gameId": 401910139,
+      "sport": "nba",
+      "kind": "streak",
+      "player": "De'Anthony Melton",
+      "team": "GSW",
+      "opponent": "TOR",
+      "market": "pra",
+      "line": 8.5,
+      "side": "over",
+      "modelProb": 0.8,
+      "limitOdds": -400,
+      "mean": 8.5,
+      "price": -400,
+      "book": "Fanatics",
+      "streak": 9,
+      "home": false,
+      "alt": true,
+      "h2h": {
+        "games": 1,
+        "hits": 1
+      },
+      "split": {
+        "games": 5,
+        "hits": 5
+      },
+      "avg": 19.56,
+      "teamName": "Warriors",
+      "note": "Over 8.5 in 9 straight games.",
+      "seasonAvg": 17
+    },
+    {
+      "id": "2026-12-18-s-nba-401910142-b-hyland-pa-18.5",
+      "createdAt": "2026-12-18T21:14:54.740Z",
+      "gameStart": "2026-12-19T01:00Z",
+      "gameId": 401910142,
+      "sport": "nba",
+      "kind": "streak",
+      "player": "Bones Hyland",
+      "team": "MIN",
+      "opponent": "LAL",
+      "market": "pa",
+      "line": 18.5,
+      "side": "over",
+      "modelProb": 0.5884773662551441,
+      "limitOdds": -143,
+      "mean": 18.5,
+      "price": -143,
+      "book": "Sleeper",
+      "streak": 8,
+      "home": true,
+      "alt": false,
+      "h2h": {
+        "games": 4,
+        "hits": 0
+      },
+      "split": {
+        "games": 20,
+        "hits": 6
+      },
+      "avg": 25,
+      "teamName": "Timberwolves",
+      "note": "Over 18.5 in 8 straight games.",
+      "seasonAvg": 16.3,
+      "watch": "hot"
+    },
+    {
+      "id": "2026-12-18-s-nba-401910135-k-towns-points-14.5",
+      "createdAt": "2026-12-18T21:14:54.740Z",
+      "gameStart": "2026-12-19T00:00Z",
+      "gameId": 401910135,
+      "sport": "nba",
+      "kind": "streak",
+      "player": "Karl-Anthony Towns",
+      "team": "NYK",
+      "opponent": "WAS",
+      "market": "points",
+      "line": 14.5,
+      "side": "over",
+      "modelProb": 0.8333333333333334,
+      "limitOdds": -500,
+      "mean": 14.5,
+      "price": -500,
+      "book": "Hard Rock",
+      "streak": 8,
+      "home": false,
+      "alt": true,
+      "h2h": {
+        "games": 8,
+        "hits": 8
+      },
+      "split": {
+        "games": 13,
+        "hits": 13
+      },
+      "avg": 21.25,
+      "teamName": "Knicks",
+      "sid": "5768401712530456973",
+      "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/5768401712530456973",
+      "note": "Over 14.5 in 8 straight games.",
+      "seasonAvg": 21.2
+    },
+    {
+      "id": "2026-12-18-s-nba-401910139-d-melton-pra-13.5",
+      "createdAt": "2026-12-18T21:14:54.740Z",
+      "gameStart": "2026-12-19T00:00Z",
+      "gameId": 401910139,
+      "sport": "nba",
+      "kind": "streak",
+      "player": "De'Anthony Melton",
+      "team": "GSW",
+      "opponent": "TOR",
+      "market": "pra",
+      "line": 13.5,
+      "side": "over",
+      "modelProb": 0.607843137254902,
+      "limitOdds": -155,
+      "mean": 13.5,
+      "price": -155,
+      "book": "Fanatics",
+      "streak": 7,
+      "home": false,
+      "alt": true,
+      "h2h": {
+        "games": 1,
+        "hits": 1
+      },
+      "split": {
+        "games": 5,
+        "hits": 5
+      },
+      "avg": 21.29,
+      "teamName": "Warriors",
+      "note": "Over 13.5 in 7 straight games.",
+      "seasonAvg": 17,
+      "watch": "hot"
+    },
+    {
+      "id": "2026-12-18-s-nba-401910139-d-melton-pra-12.5",
+      "createdAt": "2026-12-18T21:14:54.740Z",
+      "gameStart": "2026-12-19T00:00Z",
+      "gameId": 401910139,
+      "sport": "nba",
+      "kind": "streak",
+      "player": "De'Anthony Melton",
+      "team": "GSW",
+      "opponent": "TOR",
+      "market": "pra",
+      "line": 12.5,
+      "side": "over",
+      "modelProb": 0.6491228070175439,
+      "limitOdds": -185,
+      "mean": 12.5,
+      "price": -185,
+      "book": "Fanatics",
+      "streak": 7,
+      "home": false,
+      "alt": true,
+      "h2h": {
+        "games": 1,
+        "hits": 1
+      },
+      "split": {
+        "games": 5,
+        "hits": 5
+      },
+      "avg": 21.29,
+      "teamName": "Warriors",
+      "note": "Over 12.5 in 7 straight games.",
+      "seasonAvg": 17,
+      "watch": "hot"
+    },
+    {
+      "id": "2026-12-18-s-nhl-2026020564-d-yurov-sog-0.5",
+      "createdAt": "2026-12-18T21:14:54.740Z",
+      "gameStart": "2026-12-19T01:00:00Z",
+      "gameId": 2026020564,
+      "sport": "nhl",
+      "kind": "streak",
+      "player": "Danila Yurov",
+      "team": "MIN",
+      "opponent": "ANA",
+      "market": "sog",
+      "line": 0.5,
+      "side": "over",
+      "modelProb": 0.7777777777777779,
+      "limitOdds": -350,
+      "mean": 0.5,
+      "price": -350,
+      "book": "Fanatics",
+      "streak": 10,
+      "home": true,
+      "alt": true,
+      "h2h": {
+        "games": 3,
+        "hits": 3
+      },
+      "split": {
+        "games": 5,
+        "hits": 5
+      },
+      "avg": 2.1,
+      "teamName": "Wild",
+      "note": "Over 0.5 in 10 straight games.",
+      "watch": "nhl"
+    },
+    {
+      "id": "2026-12-18-s-nhl-2026020565-w-carrier-sog-0.5",
+      "createdAt": "2026-12-18T21:14:54.740Z",
+      "gameStart": "2026-12-19T02:00:00Z",
+      "gameId": 2026020565,
+      "sport": "nhl",
+      "kind": "streak",
+      "player": "William Carrier",
+      "team": "CAR",
+      "opponent": "COL",
+      "market": "sog",
+      "line": 0.5,
+      "side": "over",
+      "modelProb": 0.7894736842105263,
+      "limitOdds": -375,
+      "mean": 0.5,
+      "price": -375,
+      "book": "Fanatics",
+      "streak": 10,
+      "home": false,
+      "alt": true,
+      "split": {
+        "games": 4,
+        "hits": 4
+      },
+      "avg": 2.3,
+      "teamName": "Hurricanes",
+      "note": "Over 0.5 in 10 straight games.",
+      "watch": "nhl"
+    },
+    {
+      "id": "2026-12-18-s-nhl-2026020565-j-slavin-sog-0.5",
+      "createdAt": "2026-12-18T21:14:54.740Z",
+      "gameStart": "2026-12-19T02:00:00Z",
+      "gameId": 2026020565,
+      "sport": "nhl",
+      "kind": "streak",
+      "player": "Jaccob Slavin",
+      "team": "CAR",
+      "opponent": "COL",
+      "market": "sog",
+      "line": 0.5,
+      "side": "over",
+      "modelProb": 0.7802197802197802,
+      "limitOdds": -355,
+      "mean": 0.5,
+      "price": -355,
+      "book": "Novig",
+      "streak": 6,
+      "home": false,
+      "alt": true,
+      "h2h": {
+        "games": 2,
+        "hits": 2
+      },
+      "split": {
+        "games": 17,
+        "hits": 15
+      },
+      "avg": 1.5,
+      "teamName": "Hurricanes",
+      "note": "Over 0.5 in 6 straight games.",
+      "watch": "nhl"
     }
   ],
   "tickets": [],
