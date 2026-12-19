@@ -1,0 +1,90 @@
+{
+  "date": "2026-12-19",
+  "gradedAt": "2026-12-19T20:03:57.729Z",
+  "grades": [
+    {
+      "pickId": "2026-12-19-f-nhl-2026020567-m-geekie-sog-2.5",
+      "actual": 3,
+      "outcome": "win",
+      "profitAtLimit": 1.4500000000000002
+    },
+    {
+      "pickId": "2026-12-19-f-nhl-2026020567-a-gritsyuk-points-0.5",
+      "actual": 3,
+      "outcome": "win",
+      "profitAtLimit": 0.9090909090909092
+    },
+    {
+      "pickId": "2026-12-19-f-nhl-2026020567-j-peterka-sog-1.5",
+      "actual": 3,
+      "outcome": "win",
+      "profitAtLimit": 0.7407407407407407
+    },
+    {
+      "pickId": "2026-12-19-f-nhl-2026020567-m-geekie-sog-1.5",
+      "actual": 3,
+      "outcome": "win",
+      "profitAtLimit": 0.4347826086956521
+    },
+    {
+      "pickId": "2026-12-19-f-nhl-2026020567-l-hughes-sog-1.5",
+      "actual": 7,
+      "outcome": "win",
+      "profitAtLimit": 0.36363636363636376
+    },
+    {
+      "pickId": "2026-12-19-f-nhl-2026020567-j-peterka-sog-0.5",
+      "actual": 3,
+      "outcome": "win",
+      "profitAtLimit": 0.19999999999999996
+    },
+    {
+      "pickId": "2026-12-19-f-nhl-2026020567-n-hischier-points-0.5",
+      "actual": 1,
+      "outcome": "win",
+      "profitAtLimit": 0.5405405405405406
+    },
+    {
+      "pickId": "2026-12-19-f-nhl-2026020567-j-peterka-points-0.5",
+      "actual": 1,
+      "outcome": "win",
+      "profitAtLimit": 1.2000000000000002
+    },
+    {
+      "pickId": "2026-12-19-f-nhl-2026020567-c-brown-points-0.5",
+      "actual": 1,
+      "outcome": "win",
+      "profitAtLimit": 0.7692307692307692
+    },
+    {
+      "pickId": "2026-12-19-f-nhl-2026020567-t-meier-points-0.5",
+      "actual": 2,
+      "outcome": "win",
+      "profitAtLimit": 0.5714285714285714
+    },
+    {
+      "pickId": "2026-12-19-f-nhl-2026020567-a-gritsyuk-sog-1.5",
+      "actual": 4,
+      "outcome": "win",
+      "profitAtLimit": 0.4761904761904763
+    },
+    {
+      "pickId": "2026-12-19-f-nhl-2026020567-n-hischier-sog-1.5",
+      "actual": 4,
+      "outcome": "win",
+      "profitAtLimit": 0.36363636363636376
+    },
+    {
+      "pickId": "2026-12-19-f-nhl-2026020567-j-hughes-points-0.5",
+      "actual": 1,
+      "outcome": "win",
+      "profitAtLimit": 0.3508771929824561
+    },
+    {
+      "pickId": "2026-12-19-f-nhl-2026020567-c-mittelstadt-sog-0.5",
+      "actual": 2,
+      "outcome": "win",
+      "profitAtLimit": 0.3076923076923077
+    }
+  ]
+}

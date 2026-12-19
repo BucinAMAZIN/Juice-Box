@@ -1,0 +1,12 @@
+{
+  "date": "2026-12-19",
+  "gradedAt": "2026-12-19T20:03:54.943Z",
+  "grades": [
+    {
+      "pickId": "2026-12-19-w-nhl-2026020567-j-peterka-sog-0.5",
+      "actual": 3,
+      "outcome": "win",
+      "profitAtLimit": 0.19999999999999996
+    }
+  ]
+}

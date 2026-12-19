@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-19",
+  "gradedAt": "2026-12-19T20:00:57.962Z",
+  "grades": [
+    {
+      "pickId": "2026-12-19-s-nhl-2026020567-l-hughes-sog-1.5",
+      "actual": 7,
+      "outcome": "win",
+      "profitAtLimit": 0.36363636363636376
+    },
+    {
+      "pickId": "2026-12-19-s-nhl-2026020567-a-gritsyuk-points-0.5",
+      "actual": 3,
+      "outcome": "win",
+      "profitAtLimit": 0.9090909090909092
+    },
+    {
+      "pickId": "2026-12-19-s-nhl-2026020567-j-peterka-sog-1.5",
+      "actual": 3,
+      "outcome": "win",
+      "profitAtLimit": 0.7407407407407407
+    },
+    {
+      "pickId": "2026-12-19-s-nhl-2026020567-m-geekie-sog-1.5",
+      "actual": 3,
+      "outcome": "win",
+      "profitAtLimit": 0.4347826086956521
+    }
+  ]
+}
