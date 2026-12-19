@@ -1,6 +1,6 @@
 {
   "date": "2026-12-19",
-  "gradedAt": "2026-12-19T21:03:50.288Z",
+  "gradedAt": "2026-12-19T23:33:57.477Z",
   "grades": [
     {
       "pickId": "2026-12-19-u-nhl-2026020567-d-pastrnak-sog-3.5",
@@ -91,6 +91,54 @@
       "actual": 3,
       "outcome": "loss",
       "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-19-u-nhl-2026020569-c-mcdavid-sog-3.5",
+      "actual": 1,
+      "outcome": "win",
+      "profitAtLimit": 0.5882352941176472
+    },
+    {
+      "pickId": "2026-12-19-u-nhl-2026020569-c-keller-sog-2.5",
+      "actual": 2,
+      "outcome": "win",
+      "profitAtLimit": 0.625
+    },
+    {
+      "pickId": "2026-12-19-u-nhl-2026020569-n-schmaltz-sog-2.5",
+      "actual": 1,
+      "outcome": "win",
+      "profitAtLimit": 0.5555555555555556
+    },
+    {
+      "pickId": "2026-12-19-u-nhl-2026020569-c-mcdavid-points-1.5",
+      "actual": 2,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-19-u-nhl-2026020569-e-bouchard-sog-2.5",
+      "actual": 4,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-19-u-nhl-2026020569-l-draisaitl-sog-3.5",
+      "actual": 5,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-19-u-nhl-2026020569-l-draisaitl-points-1.5",
+      "actual": 2,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-19-u-nhl-2026020569-d-guenther-sog-2.5",
+      "actual": 1,
+      "outcome": "win",
+      "profitAtLimit": 0.8333333333333335
     }
   ]
 }

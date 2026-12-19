@@ -1,6 +1,6 @@
 {
   "date": "2026-12-19",
-  "gradedAt": "2026-12-19T21:03:52.484Z",
+  "gradedAt": "2026-12-19T23:34:00.707Z",
   "grades": [
     {
       "pickId": "2026-12-19-f-nhl-2026020567-m-geekie-sog-2.5",
@@ -163,6 +163,84 @@
       "actual": 3,
       "outcome": "win",
       "profitAtLimit": 0.19999999999999996
+    },
+    {
+      "pickId": "2026-12-19-f-nhl-2026020569-m-ekholm-sog-1.5",
+      "actual": 3,
+      "outcome": "win",
+      "profitAtLimit": 1.0499999999999998
+    },
+    {
+      "pickId": "2026-12-19-f-nhl-2026020569-c-keller-assists-0.5",
+      "actual": 0,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-19-f-nhl-2026020569-m-sergachev-sog-1.5",
+      "actual": 0,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-19-f-nhl-2026020569-c-keller-points-0.5",
+      "actual": 0,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-19-f-nhl-2026020569-l-crouse-sog-0.5",
+      "actual": 1,
+      "outcome": "win",
+      "profitAtLimit": 0.25
+    },
+    {
+      "pickId": "2026-12-19-f-nhl-2026020569-m-ekholm-sog-0.5",
+      "actual": 3,
+      "outcome": "win",
+      "profitAtLimit": 0.22222222222222232
+    },
+    {
+      "pickId": "2026-12-19-f-nhl-2026020569-e-bouchard-assists-0.5",
+      "actual": 0,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-19-f-nhl-2026020569-e-bouchard-points-0.5",
+      "actual": 1,
+      "outcome": "win",
+      "profitAtLimit": 0.3999999999999999
+    },
+    {
+      "pickId": "2026-12-19-f-nhl-2026020569-d-simashev-sog-0.5",
+      "actual": 3,
+      "outcome": "win",
+      "profitAtLimit": 0.2857142857142856
+    },
+    {
+      "pickId": "2026-12-19-f-nhl-2026020569-l-draisaitl-points-0.5",
+      "actual": 2,
+      "outcome": "win",
+      "profitAtLimit": 0.26178010471204183
+    },
+    {
+      "pickId": "2026-12-19-f-nhl-2026020569-c-mcdavid-goals-0.5",
+      "actual": 1,
+      "outcome": "win",
+      "profitAtLimit": 1.2000000000000002
+    },
+    {
+      "pickId": "2026-12-19-f-nhl-2026020569-c-murphy-sog-0.5",
+      "actual": 0,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-19-f-nhl-2026020569-k-kapanen-sog-0.5",
+      "actual": 2,
+      "outcome": "win",
+      "profitAtLimit": 0.21097046413502119
     }
   ]
 }

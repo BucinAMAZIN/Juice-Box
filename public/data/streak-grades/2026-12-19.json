@@ -1,6 +1,6 @@
 {
   "date": "2026-12-19",
-  "gradedAt": "2026-12-19T21:00:50.846Z",
+  "gradedAt": "2026-12-19T23:31:01.578Z",
   "grades": [
     {
       "pickId": "2026-12-19-s-nhl-2026020567-l-hughes-sog-1.5",
@@ -79,6 +79,54 @@
       "actual": 1,
       "outcome": "loss",
       "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-19-s-nhl-2026020569-l-crouse-sog-0.5",
+      "actual": 1,
+      "outcome": "win",
+      "profitAtLimit": 0.25
+    },
+    {
+      "pickId": "2026-12-19-s-nhl-2026020569-m-ekholm-sog-1.5",
+      "actual": 3,
+      "outcome": "win",
+      "profitAtLimit": 1.0499999999999998
+    },
+    {
+      "pickId": "2026-12-19-s-nhl-2026020569-c-keller-assists-0.5",
+      "actual": 0,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-19-s-nhl-2026020569-m-sergachev-sog-1.5",
+      "actual": 0,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-19-s-nhl-2026020569-c-keller-points-0.5",
+      "actual": 0,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-19-s-nhl-2026020569-c-murphy-sog-0.5",
+      "actual": 0,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-19-s-nhl-2026020569-k-kapanen-sog-0.5",
+      "actual": 2,
+      "outcome": "win",
+      "profitAtLimit": 0.21097046413502119
+    },
+    {
+      "pickId": "2026-12-19-s-nhl-2026020569-m-ekholm-sog-0.5",
+      "actual": 3,
+      "outcome": "win",
+      "profitAtLimit": 0.18214936247723124
     }
   ]
 }
