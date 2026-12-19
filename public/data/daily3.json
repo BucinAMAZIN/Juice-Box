@@ -3319,7 +3319,7 @@
     },
     {
       "date": "2026-12-19",
-      "lockedAt": "2026-12-19T20:02:43.210Z",
+      "lockedAt": "2026-12-19T21:02:37.555Z",
       "rule": 4,
       "legs": [
         {
@@ -3357,43 +3357,6 @@
           "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/2213980133233131930",
           "note": "Over 6.5 in 6 straight games.",
           "seasonAvg": 7.7,
-          "watch": "hot"
-        },
-        {
-          "id": "2026-12-19-s-nba-401910148-a-reaves-points-19.5",
-          "createdAt": "2026-12-19T14:01:15.669Z",
-          "gameStart": "2026-12-20T02:00Z",
-          "gameId": 401910148,
-          "sport": "nba",
-          "kind": "streak",
-          "player": "Austin Reaves",
-          "team": "LAL",
-          "opponent": "DEN",
-          "market": "points",
-          "line": 19.5,
-          "side": "over",
-          "modelProb": 0.8,
-          "limitOdds": -400,
-          "mean": 19.5,
-          "price": -450,
-          "book": "Hard Rock",
-          "streak": 5,
-          "home": false,
-          "alt": true,
-          "h2h": {
-            "games": 5,
-            "hits": 4
-          },
-          "split": {
-            "games": 20,
-            "hits": 13
-          },
-          "avg": 32.2,
-          "teamName": "Lakers",
-          "sid": "812100976015180175",
-          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/812100976015180175",
-          "note": "Over 19.5 in 5 straight games.",
-          "seasonAvg": 25.4,
           "watch": "hot"
         },
         {
@@ -3412,7 +3375,7 @@
           "modelProb": 0.7647058823529411,
           "limitOdds": -325,
           "mean": 19.5,
-          "price": -325,
+          "price": -350,
           "book": "Hard Rock",
           "streak": 7,
           "home": false,
@@ -3431,13 +3394,53 @@
           "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/313074698044965255",
           "note": "Over 19.5 in 7 straight games.",
           "seasonAvg": 24
+        },
+        {
+          "id": "2026-12-19-s-nba-401910146-o-okongwu-assists-1.5",
+          "createdAt": "2026-12-19T14:01:15.669Z",
+          "gameStart": "2026-12-20T00:00Z",
+          "gameId": 401910146,
+          "sport": "nba",
+          "kind": "streak",
+          "player": "Onyeka Okongwu",
+          "team": "ATL",
+          "opponent": "ORL",
+          "market": "assists",
+          "line": 1.5,
+          "side": "over",
+          "modelProb": 0.8181818181818181,
+          "limitOdds": -450,
+          "mean": 1.5,
+          "price": -426,
+          "book": "Hard Rock",
+          "streak": 5,
+          "home": true,
+          "alt": false,
+          "h2h": {
+            "games": 9,
+            "hits": 9
+          },
+          "split": {
+            "games": 12,
+            "hits": 9
+          },
+          "avg": 3.4,
+          "teamName": "Hawks",
+          "sid": "7015115647258591626",
+          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/7015115647258591626",
+          "note": "Over 1.5 in 5 straight games.",
+          "seasonAvg": 2.6,
+          "watch": "hot"
         }
+      ],
+      "swapped": [
+        "Austin Reaves 20+ points"
       ]
     },
     {
       "date": "2026-12-19",
       "sport": "multi",
-      "lockedAt": "2026-12-19T20:02:43.210Z",
+      "lockedAt": "2026-12-19T21:02:37.555Z",
       "rule": 4,
       "legs": [
         {
@@ -3475,43 +3478,6 @@
           "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/2213980133233131930",
           "note": "Over 6.5 in 6 straight games.",
           "seasonAvg": 7.7,
-          "watch": "hot"
-        },
-        {
-          "id": "2026-12-19-s-nba-401910148-a-reaves-points-19.5",
-          "createdAt": "2026-12-19T14:01:15.669Z",
-          "gameStart": "2026-12-20T02:00Z",
-          "gameId": 401910148,
-          "sport": "nba",
-          "kind": "streak",
-          "player": "Austin Reaves",
-          "team": "LAL",
-          "opponent": "DEN",
-          "market": "points",
-          "line": 19.5,
-          "side": "over",
-          "modelProb": 0.8,
-          "limitOdds": -400,
-          "mean": 19.5,
-          "price": -450,
-          "book": "Hard Rock",
-          "streak": 5,
-          "home": false,
-          "alt": true,
-          "h2h": {
-            "games": 5,
-            "hits": 4
-          },
-          "split": {
-            "games": 20,
-            "hits": 13
-          },
-          "avg": 32.2,
-          "teamName": "Lakers",
-          "sid": "812100976015180175",
-          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/812100976015180175",
-          "note": "Over 19.5 in 5 straight games.",
-          "seasonAvg": 25.4,
           "watch": "hot"
         },
         {
@@ -3549,11 +3515,48 @@
           "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/6617215892543635853",
           "note": "Over 1.5 in 10 straight games.",
           "watch": "nhl"
+        },
+        {
+          "id": "2026-12-19-s-nba-401910145-d-avdija-points-19.5",
+          "createdAt": "2026-12-19T14:01:15.669Z",
+          "gameStart": "2026-12-19T23:00Z",
+          "gameId": 401910145,
+          "sport": "nba",
+          "kind": "streak",
+          "player": "Deni Avdija",
+          "team": "POR",
+          "opponent": "CHA",
+          "market": "points",
+          "line": 19.5,
+          "side": "over",
+          "modelProb": 0.7647058823529411,
+          "limitOdds": -325,
+          "mean": 19.5,
+          "price": -350,
+          "book": "Hard Rock",
+          "streak": 7,
+          "home": false,
+          "alt": true,
+          "h2h": {
+            "games": 3,
+            "hits": 1
+          },
+          "split": {
+            "games": 13,
+            "hits": 13
+          },
+          "avg": 24.14,
+          "teamName": "Trail Blazers",
+          "sid": "313074698044965255",
+          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/313074698044965255",
+          "note": "Over 19.5 in 7 straight games.",
+          "seasonAvg": 24
         }
       ],
       "swapped": [
         "Mikko Rantanen 2+ sog",
-        "Aydar Suniev 1+ sog"
+        "Aydar Suniev 1+ sog",
+        "Austin Reaves 20+ points"
       ]
     }
   ]

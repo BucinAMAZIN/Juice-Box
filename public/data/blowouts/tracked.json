@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-19T20:31:25.111Z",
+ "updatedAt": "2026-12-19T21:00:58.911Z",
  "games": [
   {
    "id": "401864545",
@@ -289,7 +289,7 @@
    "dog": "BOIS",
    "spread": 18.5,
    "total": 51.5,
-   "status": "pre"
+   "status": "in"
   }
  ]
 }
