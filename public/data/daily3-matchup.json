@@ -1797,7 +1797,7 @@
     {
       "date": "2026-12-19",
       "sport": "multi",
-      "lockedAt": "2026-12-19T19:32:24.591Z",
+      "lockedAt": "2026-12-19T21:32:41.218Z",
       "rule": 1,
       "legs": [
         {
@@ -1830,42 +1830,6 @@
           "sid": "1855129747720372620",
           "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/1855129747720372620",
           "note": "Over 39.5 in 7 straight games."
-        },
-        {
-          "id": "2026-12-19-s-nhl-2026020572-d-mateychuk-sog-0.5",
-          "createdAt": "2026-12-19T17:31:14.316Z",
-          "gameStart": "2026-12-20T00:00:00Z",
-          "gameId": 2026020572,
-          "sport": "nhl",
-          "kind": "streak",
-          "player": "Denton Mateychuk",
-          "team": "CBJ",
-          "opponent": "LAK",
-          "market": "sog",
-          "line": 0.5,
-          "side": "over",
-          "modelProb": 0.8181818181818181,
-          "limitOdds": -450,
-          "mean": 0.5,
-          "price": -400,
-          "book": "Hard Rock",
-          "streak": 8,
-          "home": true,
-          "alt": true,
-          "h2h": {
-            "games": 3,
-            "hits": 3
-          },
-          "split": {
-            "games": 5,
-            "hits": 5
-          },
-          "avg": 1.13,
-          "teamName": "Blue Jackets",
-          "sid": "5516627166829347246",
-          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/5516627166829347246",
-          "note": "Over 0.5 in 8 straight games.",
-          "watch": "nhl"
         },
         {
           "id": "2026-12-19-s-nhl-2026020575-j-trouba-sog-0.5",
@@ -1902,7 +1866,41 @@
           "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/4644617688979734951",
           "note": "Over 0.5 in 5 straight games.",
           "watch": "nhl"
+        },
+        {
+          "id": "2026-12-19-s-nfl-401873125-z-charbonnet-rushYds-49.5",
+          "createdAt": "2026-12-19T14:01:15.669Z",
+          "gameStart": "2026-12-19T22:00Z",
+          "gameId": 401873125,
+          "sport": "nfl",
+          "kind": "streak",
+          "player": "Zach Charbonnet",
+          "team": "SEA",
+          "opponent": "PHI",
+          "market": "rushYds",
+          "line": 49.5,
+          "side": "over",
+          "modelProb": 0.7894736842105263,
+          "limitOdds": -375,
+          "mean": 49.5,
+          "price": -375,
+          "book": "Hard Rock",
+          "streak": 5,
+          "home": false,
+          "alt": true,
+          "split": {
+            "games": 20,
+            "hits": 7
+          },
+          "avg": 81,
+          "teamName": "Seahawks",
+          "sid": "1465034436061036944",
+          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/1465034436061036944",
+          "note": "Over 49.5 in 5 straight games."
         }
+      ],
+      "swapped": [
+        "Denton Mateychuk 1+ sog"
       ]
     }
   ]
