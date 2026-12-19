@@ -3437,7 +3437,7 @@
     {
       "date": "2026-12-19",
       "sport": "multi",
-      "lockedAt": "2026-12-19T14:58:50.149Z",
+      "lockedAt": "2026-12-19T17:59:47.053Z",
       "rule": 4,
       "legs": [
         {
@@ -3515,40 +3515,45 @@
           "watch": "hot"
         },
         {
-          "id": "2026-12-19-s-nhl-2026020568-a-suniev-sog-0.5",
+          "id": "2026-12-19-s-nhl-2026020574-m-rantanen-sog-1.5",
           "createdAt": "2026-12-19T14:01:15.669Z",
-          "gameStart": "2026-12-19T18:00:00Z",
-          "gameId": 2026020568,
+          "gameStart": "2026-12-20T00:00:00Z",
+          "gameId": 2026020574,
           "sport": "nhl",
           "kind": "streak",
-          "player": "Aydar Suniev",
-          "team": "CGY",
-          "opponent": "FLA",
+          "player": "Mikko Rantanen",
+          "team": "DAL",
+          "opponent": "WPG",
           "market": "sog",
-          "line": 0.5,
+          "line": 1.5,
           "side": "over",
-          "modelProb": 0.8,
-          "limitOdds": -400,
-          "mean": 0.5,
-          "price": -400,
+          "modelProb": 0.7222222222222222,
+          "limitOdds": -260,
+          "mean": 1.5,
+          "price": -260,
           "book": "Hard Rock",
-          "streak": 12,
+          "streak": 10,
           "home": false,
           "alt": true,
-          "split": {
-            "games": 11,
-            "hits": 11
+          "h2h": {
+            "games": 5,
+            "hits": 0
           },
-          "avg": 2.17,
-          "teamName": "Flames",
-          "sid": "328314813969203604",
-          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/328314813969203604",
-          "note": "Over 0.5 in 12 straight games.",
+          "split": {
+            "games": 5,
+            "hits": 5
+          },
+          "avg": 3,
+          "teamName": "Stars",
+          "sid": "6617215892543635853",
+          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/6617215892543635853",
+          "note": "Over 1.5 in 10 straight games.",
           "watch": "nhl"
         }
       ],
       "swapped": [
-        "Mikko Rantanen 2+ sog"
+        "Mikko Rantanen 2+ sog",
+        "Aydar Suniev 1+ sog"
       ]
     }
   ]

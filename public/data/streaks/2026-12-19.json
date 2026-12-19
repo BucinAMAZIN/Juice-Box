@@ -6759,7 +6759,11 @@
       "avg": 27.33,
       "teamName": "Bulls",
       "note": "Over 22.5 in 6 straight games.",
-      "seasonAvg": 26.2
+      "seasonAvg": 26.2,
+      "h2h": {
+        "games": 2,
+        "hits": 0
+      }
     },
     {
       "id": "2026-12-19-s-nba-401910145-s-cissoko-pra-8.5",
@@ -6968,6 +6972,40 @@
       "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/4644617688979734951",
       "note": "Over 0.5 in 5 straight games.",
       "watch": "nhl"
+    },
+    {
+      "id": "2026-12-19-s-nba-401910145-j-holiday-pra-11.5",
+      "createdAt": "2026-12-19T17:57:06.937Z",
+      "gameStart": "2026-12-19T23:00Z",
+      "gameId": 401910145,
+      "sport": "nba",
+      "kind": "streak",
+      "player": "Jrue Holiday",
+      "team": "POR",
+      "opponent": "CHA",
+      "market": "pra",
+      "line": 11.5,
+      "side": "over",
+      "modelProb": 0.8,
+      "limitOdds": -400,
+      "mean": 11.5,
+      "price": -400,
+      "book": "Fanatics",
+      "streak": 13,
+      "home": false,
+      "alt": true,
+      "h2h": {
+        "games": 5,
+        "hits": 3
+      },
+      "split": {
+        "games": 20,
+        "hits": 20
+      },
+      "avg": 23.31,
+      "teamName": "Trail Blazers",
+      "note": "Over 11.5 in 13 straight games.",
+      "seasonAvg": 22.1
     }
   ],
   "tickets": [],
