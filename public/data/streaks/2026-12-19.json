@@ -618,7 +618,8 @@
       "avg": 24.6,
       "teamName": "Trail Blazers",
       "note": "Over 16.5 in 10 straight games.",
-      "seasonAvg": 22.1
+      "seasonAvg": 22.1,
+      "underPrice": -105
     },
     {
       "id": "2026-12-19-s-nba-401910145-j-holiday-points-9.5",
@@ -1173,7 +1174,8 @@
       "avg": 18.71,
       "teamName": "Nuggets",
       "note": "Over 11.5 in 7 straight games.",
-      "seasonAvg": 15.2
+      "seasonAvg": 15.2,
+      "underPrice": -105
     },
     {
       "id": "2026-12-19-s-nba-401910148-d-jones-pra-13.5",
@@ -2115,7 +2117,11 @@
       "teamName": "Mavericks",
       "note": "Over 13.5 in 6 straight games.",
       "seasonAvg": 14.5,
-      "watch": "hot"
+      "watch": "hot",
+      "h2h": {
+        "games": 2,
+        "hits": 0
+      }
     },
     {
       "id": "2026-12-19-s-nba-401910147-n-claxton-points-4.5",
@@ -7006,6 +7012,179 @@
       "teamName": "Trail Blazers",
       "note": "Over 11.5 in 13 straight games.",
       "seasonAvg": 22.1
+    },
+    {
+      "id": "2026-12-19-s-nba-401910148-d-jones-pra-12.5",
+      "createdAt": "2026-12-19T18:48:14.605Z",
+      "gameStart": "2026-12-20T02:00Z",
+      "gameId": 401910148,
+      "sport": "nba",
+      "kind": "streak",
+      "player": "Derrick Jones",
+      "team": "DEN",
+      "opponent": "LAL",
+      "market": "pra",
+      "line": 12.5,
+      "side": "over",
+      "modelProb": 0.5238095238095238,
+      "limitOdds": -110,
+      "mean": 12.5,
+      "price": -110,
+      "book": "Underdog",
+      "streak": 7,
+      "home": true,
+      "alt": false,
+      "h2h": {
+        "games": 6,
+        "hits": 6
+      },
+      "split": {
+        "games": 11,
+        "hits": 10
+      },
+      "avg": 19.57,
+      "teamName": "Nuggets",
+      "note": "Over 12.5 in 7 straight games.",
+      "seasonAvg": 16.3
+    },
+    {
+      "id": "2026-12-19-s-nba-401910147-d-gafford-pra-18.5",
+      "createdAt": "2026-12-19T18:48:14.605Z",
+      "gameStart": "2026-12-20T01:00Z",
+      "gameId": 401910147,
+      "sport": "nba",
+      "kind": "streak",
+      "player": "Daniel Gafford",
+      "team": "DAL",
+      "opponent": "CHI",
+      "market": "pra",
+      "line": 18.5,
+      "side": "over",
+      "modelProb": 0.8,
+      "limitOdds": -400,
+      "mean": 18.5,
+      "price": -400,
+      "book": "Fanatics",
+      "streak": 5,
+      "home": true,
+      "alt": true,
+      "h2h": {
+        "games": 2,
+        "hits": 1
+      },
+      "split": {
+        "games": 20,
+        "hits": 13
+      },
+      "avg": 30.6,
+      "teamName": "Mavericks",
+      "note": "Over 18.5 in 5 straight games.",
+      "seasonAvg": 18.7,
+      "watch": "hot"
+    },
+    {
+      "id": "2026-12-19-s-nhl-2026020569-m-ekholm-sog-0.5",
+      "createdAt": "2026-12-19T18:48:14.605Z",
+      "gameStart": "2026-12-19T20:30:00Z",
+      "gameId": 2026020569,
+      "sport": "nhl",
+      "kind": "streak",
+      "player": "Mattias Ekholm",
+      "team": "EDM",
+      "opponent": "UTA",
+      "market": "sog",
+      "line": 0.5,
+      "side": "over",
+      "modelProb": 0.8459167950693375,
+      "limitOdds": -549,
+      "mean": 0.5,
+      "price": -549,
+      "book": "Hard Rock",
+      "streak": 15,
+      "home": true,
+      "alt": true,
+      "h2h": {
+        "games": 7,
+        "hits": 7
+      },
+      "split": {
+        "games": 10,
+        "hits": 10
+      },
+      "avg": 2.2,
+      "teamName": "Oilers",
+      "sid": "3615545174125576591",
+      "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/3615545174125576591",
+      "note": "Over 0.5 in 15 straight games.",
+      "watch": "nhl"
+    },
+    {
+      "id": "2026-12-19-s-nhl-2026020573-d-yurov-sog-0.5",
+      "createdAt": "2026-12-19T18:48:14.605Z",
+      "gameStart": "2026-12-20T00:00:00Z",
+      "gameId": 2026020573,
+      "sport": "nhl",
+      "kind": "streak",
+      "player": "Danila Yurov",
+      "team": "MIN",
+      "opponent": "MTL",
+      "market": "sog",
+      "line": 0.5,
+      "side": "over",
+      "modelProb": 0.7894736842105263,
+      "limitOdds": -375,
+      "mean": 0.5,
+      "price": -375,
+      "book": "Fanatics",
+      "streak": 11,
+      "home": true,
+      "alt": true,
+      "h2h": {
+        "games": 3,
+        "hits": 2
+      },
+      "split": {
+        "games": 6,
+        "hits": 6
+      },
+      "avg": 2.18,
+      "teamName": "Wild",
+      "note": "Over 0.5 in 11 straight games.",
+      "watch": "nhl"
+    },
+    {
+      "id": "2026-12-19-s-nhl-2026020571-c-parayko-sog-0.5",
+      "createdAt": "2026-12-19T18:48:14.605Z",
+      "gameStart": "2026-12-20T00:00:00Z",
+      "gameId": 2026020571,
+      "sport": "nhl",
+      "kind": "streak",
+      "player": "Colton Parayko",
+      "team": "STL",
+      "opponent": "WAS",
+      "market": "sog",
+      "line": 0.5,
+      "side": "over",
+      "modelProb": 0.7916666666666667,
+      "limitOdds": -380,
+      "mean": 0.5,
+      "price": -380,
+      "book": "Caesars",
+      "streak": 11,
+      "home": false,
+      "alt": true,
+      "h2h": {
+        "games": 5,
+        "hits": 4
+      },
+      "split": {
+        "games": 20,
+        "hits": 17
+      },
+      "avg": 2.36,
+      "teamName": "Blues",
+      "note": "Over 0.5 in 11 straight games.",
+      "watch": "nhl"
     }
   ],
   "tickets": [],
