@@ -1793,6 +1793,117 @@
           "note": "Hard Rock line from the wider NHL pool (not on a streak list)."
         }
       ]
+    },
+    {
+      "date": "2026-12-19",
+      "sport": "multi",
+      "lockedAt": "2026-12-19T19:32:24.591Z",
+      "rule": 1,
+      "legs": [
+        {
+          "id": "2026-12-19-s-nfl-401873126-r-odunze-recYds-39.5",
+          "createdAt": "2026-12-19T14:01:15.669Z",
+          "gameStart": "2026-12-20T01:20Z",
+          "gameId": 401873126,
+          "sport": "nfl",
+          "kind": "streak",
+          "player": "Rome Odunze",
+          "team": "CHI",
+          "opponent": "BUF",
+          "market": "recYds",
+          "line": 39.5,
+          "side": "over",
+          "modelProb": 0.7777777777777779,
+          "limitOdds": -350,
+          "mean": 39.5,
+          "price": -350,
+          "book": "Hard Rock",
+          "streak": 7,
+          "home": false,
+          "alt": true,
+          "split": {
+            "games": 3,
+            "hits": 3
+          },
+          "avg": 77.14,
+          "teamName": "Bears",
+          "sid": "1855129747720372620",
+          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/1855129747720372620",
+          "note": "Over 39.5 in 7 straight games."
+        },
+        {
+          "id": "2026-12-19-s-nhl-2026020572-d-mateychuk-sog-0.5",
+          "createdAt": "2026-12-19T17:31:14.316Z",
+          "gameStart": "2026-12-20T00:00:00Z",
+          "gameId": 2026020572,
+          "sport": "nhl",
+          "kind": "streak",
+          "player": "Denton Mateychuk",
+          "team": "CBJ",
+          "opponent": "LAK",
+          "market": "sog",
+          "line": 0.5,
+          "side": "over",
+          "modelProb": 0.8181818181818181,
+          "limitOdds": -450,
+          "mean": 0.5,
+          "price": -400,
+          "book": "Hard Rock",
+          "streak": 8,
+          "home": true,
+          "alt": true,
+          "h2h": {
+            "games": 3,
+            "hits": 3
+          },
+          "split": {
+            "games": 5,
+            "hits": 5
+          },
+          "avg": 1.13,
+          "teamName": "Blue Jackets",
+          "sid": "5516627166829347246",
+          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/5516627166829347246",
+          "note": "Over 0.5 in 8 straight games.",
+          "watch": "nhl"
+        },
+        {
+          "id": "2026-12-19-s-nhl-2026020575-j-trouba-sog-0.5",
+          "createdAt": "2026-12-19T17:31:14.316Z",
+          "gameStart": "2026-12-20T03:00:00Z",
+          "gameId": 2026020575,
+          "sport": "nhl",
+          "kind": "streak",
+          "player": "Jacob Trouba",
+          "team": "SJS",
+          "opponent": "VAN",
+          "market": "sog",
+          "line": 0.5,
+          "side": "over",
+          "modelProb": 0.8098859315589353,
+          "limitOdds": -426,
+          "mean": 0.5,
+          "price": -400,
+          "book": "Hard Rock",
+          "streak": 5,
+          "home": false,
+          "alt": true,
+          "h2h": {
+            "games": 9,
+            "hits": 4
+          },
+          "split": {
+            "games": 20,
+            "hits": 13
+          },
+          "avg": 1.6,
+          "teamName": "Sharks",
+          "sid": "4644617688979734951",
+          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/4644617688979734951",
+          "note": "Over 0.5 in 5 straight games.",
+          "watch": "nhl"
+        }
+      ]
     }
   ]
 }
