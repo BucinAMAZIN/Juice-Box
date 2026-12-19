@@ -1,6 +1,6 @@
 {
   "date": "2026-12-18",
-  "gradedAt": "2026-12-19T04:00:54.350Z",
+  "gradedAt": "2026-12-19T08:01:14.655Z",
   "grades": [
     {
       "pickId": "2026-12-18-s-nba-401910135-k-towns-rebounds-9.5",
@@ -1549,6 +1549,48 @@
       "actual": 41,
       "outcome": "win",
       "profitAtLimit": 0.25
+    },
+    {
+      "pickId": "2026-12-18-s-nhl-2026020565-m-necas-sog-1.5",
+      "actual": 2,
+      "outcome": "win",
+      "profitAtLimit": 0.41666666666666674
+    },
+    {
+      "pickId": "2026-12-18-s-nhl-2026020566-m-schaefer-sog-2.5",
+      "actual": 5,
+      "outcome": "win",
+      "profitAtLimit": 0.5882352941176472
+    },
+    {
+      "pickId": "2026-12-18-s-nhl-2026020565-c-makar-sog-1.5",
+      "actual": 5,
+      "outcome": "win",
+      "profitAtLimit": 0.19999999999999996
+    },
+    {
+      "pickId": "2026-12-18-s-nhl-2026020565-b-nelson-sog-1.5",
+      "actual": 2,
+      "outcome": "win",
+      "profitAtLimit": 0.5263157894736841
+    },
+    {
+      "pickId": "2026-12-18-s-nhl-2026020565-s-aho-sog-1.5",
+      "actual": 1,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-18-s-nhl-2026020565-w-carrier-sog-0.5",
+      "actual": 1,
+      "outcome": "win",
+      "profitAtLimit": 0.2666666666666666
+    },
+    {
+      "pickId": "2026-12-18-s-nhl-2026020565-j-slavin-sog-0.5",
+      "actual": 1,
+      "outcome": "win",
+      "profitAtLimit": 0.2816901408450705
     }
   ]
 }
