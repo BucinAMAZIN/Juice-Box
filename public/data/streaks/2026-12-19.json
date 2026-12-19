@@ -1341,7 +1341,11 @@
       "avg": 40.14,
       "teamName": "Trail Blazers",
       "note": "Over 33.5 in 7 straight games.",
-      "seasonAvg": 37.4
+      "seasonAvg": 37.4,
+      "h2h": {
+        "games": 3,
+        "hits": 0
+      }
     },
     {
       "id": "2026-12-19-s-nba-401910145-d-avdija-pr-27.5",
@@ -1476,7 +1480,11 @@
       "avg": 40.14,
       "teamName": "Trail Blazers",
       "note": "Over 32.5 in 7 straight games.",
-      "seasonAvg": 37.4
+      "seasonAvg": 37.4,
+      "h2h": {
+        "games": 3,
+        "hits": 1
+      }
     },
     {
       "id": "2026-12-19-s-nba-401910145-d-avdija-points-19.5",
@@ -1746,7 +1754,11 @@
       "avg": 24.83,
       "teamName": "Trail Blazers",
       "note": "Over 21.5 in 6 straight games.",
-      "seasonAvg": 24
+      "seasonAvg": 24,
+      "h2h": {
+        "games": 3,
+        "hits": 1
+      }
     },
     {
       "id": "2026-12-19-s-nba-401910148-q-grimes-threes-1.5",
@@ -2187,7 +2199,11 @@
       "avg": 24.83,
       "teamName": "Trail Blazers",
       "note": "Over 20.5 in 6 straight games.",
-      "seasonAvg": 24
+      "seasonAvg": 24,
+      "h2h": {
+        "games": 3,
+        "hits": 1
+      }
     },
     {
       "id": "2026-12-19-s-nba-401910147-c-flagg-pr-31.5",
@@ -2248,7 +2264,11 @@
       "teamName": "Magic",
       "note": "Over 8.5 in 6 straight games.",
       "seasonAvg": 6.5,
-      "watch": "hot"
+      "watch": "hot",
+      "h2h": {
+        "games": 6,
+        "hits": 0
+      }
     },
     {
       "id": "2026-12-19-s-nba-401910146-g-bitadze-pr-14.5",
@@ -7798,6 +7818,209 @@
       "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/3703669765821301165",
       "note": "Over 0.5 in 8 straight games.",
       "watch": "nhl"
+    },
+    {
+      "id": "2026-12-19-s-nba-401910145-c-white-pra-21.5",
+      "createdAt": "2026-12-19T21:40:57.647Z",
+      "gameStart": "2026-12-19T23:00Z",
+      "gameId": 401910145,
+      "sport": "nba",
+      "kind": "streak",
+      "player": "Coby White",
+      "team": "CHA",
+      "opponent": "POR",
+      "market": "pra",
+      "line": 21.5,
+      "side": "over",
+      "modelProb": 0.7925311203319503,
+      "limitOdds": -382,
+      "mean": 21.5,
+      "price": -382,
+      "book": "Fanduel",
+      "streak": 14,
+      "home": true,
+      "alt": true,
+      "h2h": {
+        "games": 4,
+        "hits": 3
+      },
+      "split": {
+        "games": 7,
+        "hits": 7
+      },
+      "avg": 28.71,
+      "teamName": "Hornets",
+      "note": "Over 21.5 in 14 straight games.",
+      "seasonAvg": 25.2
+    },
+    {
+      "id": "2026-12-19-s-nba-401910145-j-holiday-rebounds-1.5",
+      "createdAt": "2026-12-19T21:40:57.647Z",
+      "gameStart": "2026-12-19T23:00Z",
+      "gameId": 401910145,
+      "sport": "nba",
+      "kind": "streak",
+      "player": "Jrue Holiday",
+      "team": "POR",
+      "opponent": "CHA",
+      "market": "rebounds",
+      "line": 1.5,
+      "side": "over",
+      "modelProb": 0.8257839721254355,
+      "limitOdds": -474,
+      "mean": 1.5,
+      "price": -474,
+      "book": "Hard Rock",
+      "streak": 12,
+      "home": false,
+      "alt": true,
+      "h2h": {
+        "games": 5,
+        "hits": 4
+      },
+      "split": {
+        "games": 6,
+        "hits": 6
+      },
+      "avg": 4.25,
+      "teamName": "Trail Blazers",
+      "sid": "8295397773451329931",
+      "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/8295397773451329931",
+      "note": "Over 1.5 in 12 straight games.",
+      "seasonAvg": 3.8
+    },
+    {
+      "id": "2026-12-19-s-nba-401910145-c-white-pr-17.5",
+      "createdAt": "2026-12-19T21:40:57.647Z",
+      "gameStart": "2026-12-19T23:00Z",
+      "gameId": 401910145,
+      "sport": "nba",
+      "kind": "streak",
+      "player": "Coby White",
+      "team": "CHA",
+      "opponent": "POR",
+      "market": "pr",
+      "line": 17.5,
+      "side": "over",
+      "modelProb": 0.7792494481236203,
+      "limitOdds": -353,
+      "mean": 17.5,
+      "price": -353,
+      "book": "Fanduel",
+      "streak": 8,
+      "home": true,
+      "alt": true,
+      "h2h": {
+        "games": 4,
+        "hits": 3
+      },
+      "split": {
+        "games": 5,
+        "hits": 5
+      },
+      "avg": 27.13,
+      "teamName": "Hornets",
+      "note": "Over 17.5 in 8 straight games.",
+      "seasonAvg": 20.9,
+      "watch": "hot"
+    },
+    {
+      "id": "2026-12-19-s-nba-401910148-d-jones-pr-7.5",
+      "createdAt": "2026-12-19T21:40:57.647Z",
+      "gameStart": "2026-12-20T02:00Z",
+      "gameId": 401910148,
+      "sport": "nba",
+      "kind": "streak",
+      "player": "Derrick Jones",
+      "team": "DEN",
+      "opponent": "LAL",
+      "market": "pr",
+      "line": 7.5,
+      "side": "over",
+      "modelProb": 0.8,
+      "limitOdds": -400,
+      "mean": 7.5,
+      "price": -400,
+      "book": "Fanatics",
+      "streak": 7,
+      "home": true,
+      "alt": true,
+      "h2h": {
+        "games": 6,
+        "hits": 6
+      },
+      "split": {
+        "games": 11,
+        "hits": 10
+      },
+      "avg": 18.71,
+      "teamName": "Nuggets",
+      "note": "Over 7.5 in 7 straight games.",
+      "seasonAvg": 15.2
+    },
+    {
+      "id": "2026-12-19-s-nba-401910148-d-derozan-pra-12.5",
+      "createdAt": "2026-12-19T21:40:57.647Z",
+      "gameStart": "2026-12-20T02:00Z",
+      "gameId": 401910148,
+      "sport": "nba",
+      "kind": "streak",
+      "player": "DeMar DeRozan",
+      "team": "DEN",
+      "opponent": "LAL",
+      "market": "pra",
+      "line": 12.5,
+      "side": "over",
+      "modelProb": 0.6539792387543253,
+      "limitOdds": -189,
+      "mean": 12.5,
+      "price": -189,
+      "book": "Betano",
+      "streak": 5,
+      "home": true,
+      "alt": true,
+      "h2h": {
+        "games": 8,
+        "hits": 8
+      },
+      "split": {
+        "games": 5,
+        "hits": 5
+      },
+      "avg": 20.4,
+      "teamName": "Nuggets",
+      "note": "Over 12.5 in 5 straight games.",
+      "seasonAvg": 15,
+      "watch": "hot"
+    },
+    {
+      "id": "2026-12-19-s-nfl-401873125-j-mixon-rushYds-14.5",
+      "createdAt": "2026-12-19T21:40:57.647Z",
+      "gameStart": "2026-12-19T22:00Z",
+      "gameId": 401873125,
+      "sport": "nfl",
+      "kind": "streak",
+      "player": "Joe Mixon",
+      "team": "SEA",
+      "opponent": "PHI",
+      "market": "rushYds",
+      "line": 14.5,
+      "side": "over",
+      "modelProb": 0.6124031007751938,
+      "limitOdds": -158,
+      "mean": 14.5,
+      "price": -158,
+      "book": "Polymarket",
+      "streak": 20,
+      "home": false,
+      "alt": true,
+      "split": {
+        "games": 20,
+        "hits": 20
+      },
+      "avg": 73.8,
+      "teamName": "Seahawks",
+      "note": "Over 14.5 in 20 straight games."
     }
   ],
   "tickets": [],

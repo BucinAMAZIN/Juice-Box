@@ -3319,7 +3319,7 @@
     },
     {
       "date": "2026-12-19",
-      "lockedAt": "2026-12-19T21:02:37.555Z",
+      "lockedAt": "2026-12-19T21:43:49.187Z",
       "rule": 4,
       "legs": [
         {
@@ -3360,42 +3360,6 @@
           "watch": "hot"
         },
         {
-          "id": "2026-12-19-s-nba-401910145-d-avdija-points-19.5",
-          "createdAt": "2026-12-19T14:01:15.669Z",
-          "gameStart": "2026-12-19T23:00Z",
-          "gameId": 401910145,
-          "sport": "nba",
-          "kind": "streak",
-          "player": "Deni Avdija",
-          "team": "POR",
-          "opponent": "CHA",
-          "market": "points",
-          "line": 19.5,
-          "side": "over",
-          "modelProb": 0.7647058823529411,
-          "limitOdds": -325,
-          "mean": 19.5,
-          "price": -350,
-          "book": "Hard Rock",
-          "streak": 7,
-          "home": false,
-          "alt": true,
-          "h2h": {
-            "games": 3,
-            "hits": 1
-          },
-          "split": {
-            "games": 13,
-            "hits": 13
-          },
-          "avg": 24.14,
-          "teamName": "Trail Blazers",
-          "sid": "313074698044965255",
-          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/313074698044965255",
-          "note": "Over 19.5 in 7 straight games.",
-          "seasonAvg": 24
-        },
-        {
           "id": "2026-12-19-s-nba-401910146-o-okongwu-assists-1.5",
           "createdAt": "2026-12-19T14:01:15.669Z",
           "gameStart": "2026-12-20T00:00Z",
@@ -3431,6 +3395,42 @@
           "note": "Over 1.5 in 5 straight games.",
           "seasonAvg": 2.6,
           "watch": "hot"
+        },
+        {
+          "id": "2026-12-19-s-nba-401910145-d-avdija-points-19.5",
+          "createdAt": "2026-12-19T14:01:15.669Z",
+          "gameStart": "2026-12-19T23:00Z",
+          "gameId": 401910145,
+          "sport": "nba",
+          "kind": "streak",
+          "player": "Deni Avdija",
+          "team": "POR",
+          "opponent": "CHA",
+          "market": "points",
+          "line": 19.5,
+          "side": "over",
+          "modelProb": 0.7647058823529411,
+          "limitOdds": -325,
+          "mean": 19.5,
+          "price": -325,
+          "book": "Hard Rock",
+          "streak": 7,
+          "home": false,
+          "alt": true,
+          "h2h": {
+            "games": 3,
+            "hits": 1
+          },
+          "split": {
+            "games": 13,
+            "hits": 13
+          },
+          "avg": 24.14,
+          "teamName": "Trail Blazers",
+          "sid": "313074698044965255",
+          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/313074698044965255",
+          "note": "Over 19.5 in 7 straight games.",
+          "seasonAvg": 24
         }
       ],
       "swapped": [
@@ -3440,7 +3440,7 @@
     {
       "date": "2026-12-19",
       "sport": "multi",
-      "lockedAt": "2026-12-19T21:02:37.555Z",
+      "lockedAt": "2026-12-19T21:43:49.187Z",
       "rule": 4,
       "legs": [
         {
@@ -3532,7 +3532,7 @@
           "modelProb": 0.7647058823529411,
           "limitOdds": -325,
           "mean": 19.5,
-          "price": -350,
+          "price": -325,
           "book": "Hard Rock",
           "streak": 7,
           "home": false,
