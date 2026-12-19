@@ -5601,7 +5601,11 @@
       "sid": "7067378261015265683",
       "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/7067378261015265683",
       "note": "Over 1.5 in 6 straight games.",
-      "watch": "nhl"
+      "watch": "nhl",
+      "h2h": {
+        "games": 4,
+        "hits": 0
+      }
     },
     {
       "id": "2026-12-19-s-nhl-2026020574-j-robertson-points-0.5",
@@ -5707,7 +5711,11 @@
       "sid": "1760449050112557467",
       "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/1760449050112557467",
       "note": "Over 0.5 in 6 straight games.",
-      "watch": "nhl"
+      "watch": "nhl",
+      "h2h": {
+        "games": 1,
+        "hits": 0
+      }
     },
     {
       "id": "2026-12-19-s-nhl-2026020570-c-dastous-sog-0.5",
@@ -5997,6 +6005,243 @@
       "sid": "1111378199178248620",
       "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/1111378199178248620",
       "note": "Over 1.5 in 5 straight games.",
+      "watch": "nhl"
+    },
+    {
+      "id": "2026-12-19-s-nba-401910145-s-cissoko-ra-3.5",
+      "createdAt": "2026-12-19T15:01:21.504Z",
+      "gameStart": "2026-12-19T23:00Z",
+      "gameId": 401910145,
+      "sport": "nba",
+      "kind": "streak",
+      "player": "Sidy Cissoko",
+      "team": "POR",
+      "opponent": "CHA",
+      "market": "ra",
+      "line": 3.5,
+      "side": "over",
+      "modelProb": 0.8,
+      "limitOdds": -400,
+      "mean": 3.5,
+      "price": -400,
+      "book": "Fanatics",
+      "streak": 11,
+      "home": false,
+      "alt": true,
+      "h2h": {
+        "games": 1,
+        "hits": 0
+      },
+      "split": {
+        "games": 10,
+        "hits": 9
+      },
+      "avg": 5.82,
+      "teamName": "Trail Blazers",
+      "note": "Over 3.5 in 11 straight games.",
+      "seasonAvg": 5.7
+    },
+    {
+      "id": "2026-12-19-s-nba-401910147-n-claxton-pra-9.5",
+      "createdAt": "2026-12-19T15:01:21.504Z",
+      "gameStart": "2026-12-20T01:00Z",
+      "gameId": 401910147,
+      "sport": "nba",
+      "kind": "streak",
+      "player": "Nic Claxton",
+      "team": "CHI",
+      "opponent": "DAL",
+      "market": "pra",
+      "line": 9.5,
+      "side": "over",
+      "modelProb": 0.7752808988764045,
+      "limitOdds": -345,
+      "mean": 9.5,
+      "price": -345,
+      "book": "Unibet",
+      "streak": 6,
+      "home": false,
+      "alt": true,
+      "h2h": {
+        "games": 5,
+        "hits": 5
+      },
+      "split": {
+        "games": 20,
+        "hits": 20
+      },
+      "avg": 14.5,
+      "teamName": "Bulls",
+      "note": "Over 9.5 in 6 straight games.",
+      "seasonAvg": 13.8
+    },
+    {
+      "id": "2026-12-19-s-nba-401910147-d-gafford-rebounds-5.5",
+      "createdAt": "2026-12-19T15:01:21.504Z",
+      "gameStart": "2026-12-20T01:00Z",
+      "gameId": 401910147,
+      "sport": "nba",
+      "kind": "streak",
+      "player": "Daniel Gafford",
+      "team": "DAL",
+      "opponent": "CHI",
+      "market": "rebounds",
+      "line": 5.5,
+      "side": "over",
+      "modelProb": 0.8181818181818181,
+      "limitOdds": -450,
+      "mean": 5.5,
+      "price": -450,
+      "book": "Hard Rock",
+      "streak": 6,
+      "home": true,
+      "alt": true,
+      "h2h": {
+        "games": 2,
+        "hits": 2
+      },
+      "split": {
+        "games": 4,
+        "hits": 4
+      },
+      "avg": 9,
+      "teamName": "Mavericks",
+      "sid": "9190812007713079698",
+      "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/9190812007713079698",
+      "note": "Over 5.5 in 6 straight games.",
+      "seasonAvg": 6.2,
+      "watch": "hot"
+    },
+    {
+      "id": "2026-12-19-s-nba-401910147-n-claxton-ra-4.5",
+      "createdAt": "2026-12-19T15:01:21.504Z",
+      "gameStart": "2026-12-20T01:00Z",
+      "gameId": 401910147,
+      "sport": "nba",
+      "kind": "streak",
+      "player": "Nic Claxton",
+      "team": "CHI",
+      "opponent": "DAL",
+      "market": "ra",
+      "line": 4.5,
+      "side": "over",
+      "modelProb": 0.7354497354497355,
+      "limitOdds": -278,
+      "mean": 4.5,
+      "price": -278,
+      "book": "Unibet",
+      "streak": 5,
+      "home": false,
+      "alt": true,
+      "h2h": {
+        "games": 5,
+        "hits": 5
+      },
+      "split": {
+        "games": 15,
+        "hits": 13
+      },
+      "avg": 6.6,
+      "teamName": "Bulls",
+      "note": "Over 4.5 in 5 straight games.",
+      "seasonAvg": 5.7
+    },
+    {
+      "id": "2026-12-19-s-nba-401910148-d-derozan-pra-11.5",
+      "createdAt": "2026-12-19T15:01:21.504Z",
+      "gameStart": "2026-12-20T02:00Z",
+      "gameId": 401910148,
+      "sport": "nba",
+      "kind": "streak",
+      "player": "DeMar DeRozan",
+      "team": "DEN",
+      "opponent": "LAL",
+      "market": "pra",
+      "line": 11.5,
+      "side": "over",
+      "modelProb": 0.8,
+      "limitOdds": -400,
+      "mean": 11.5,
+      "price": -400,
+      "book": "Betano",
+      "streak": 5,
+      "home": true,
+      "alt": true,
+      "h2h": {
+        "games": 8,
+        "hits": 8
+      },
+      "split": {
+        "games": 5,
+        "hits": 5
+      },
+      "avg": 20.4,
+      "teamName": "Nuggets",
+      "note": "Over 11.5 in 5 straight games.",
+      "seasonAvg": 15,
+      "watch": "hot"
+    },
+    {
+      "id": "2026-12-19-s-nfl-401873125-j-mixon-rushYds-9.5",
+      "createdAt": "2026-12-19T15:01:21.504Z",
+      "gameStart": "2026-12-19T22:00Z",
+      "gameId": 401873125,
+      "sport": "nfl",
+      "kind": "streak",
+      "player": "Joe Mixon",
+      "team": "SEA",
+      "opponent": "PHI",
+      "market": "rushYds",
+      "line": 9.5,
+      "side": "over",
+      "modelProb": 0.7695852534562212,
+      "limitOdds": -334,
+      "mean": 9.5,
+      "price": -334,
+      "book": "Polymarket",
+      "streak": 20,
+      "home": false,
+      "alt": true,
+      "split": {
+        "games": 20,
+        "hits": 20
+      },
+      "avg": 73.8,
+      "teamName": "Seahawks",
+      "note": "Over 9.5 in 20 straight games."
+    },
+    {
+      "id": "2026-12-19-s-nhl-2026020568-m-backlund-sog-2",
+      "createdAt": "2026-12-19T15:01:21.504Z",
+      "gameStart": "2026-12-19T18:00:00Z",
+      "gameId": 2026020568,
+      "sport": "nhl",
+      "kind": "streak",
+      "player": "Mikael Backlund",
+      "team": "CGY",
+      "opponent": "FLA",
+      "market": "sog",
+      "line": 2,
+      "side": "over",
+      "modelProb": 0.5780590717299579,
+      "limitOdds": -137,
+      "mean": 2,
+      "price": -137,
+      "book": "Prizepicks",
+      "streak": 7,
+      "home": false,
+      "alt": false,
+      "h2h": {
+        "games": 4,
+        "hits": 2
+      },
+      "split": {
+        "games": 4,
+        "hits": 4
+      },
+      "avg": 3.43,
+      "teamName": "Flames",
+      "note": "Over 2 in 7 straight games.",
       "watch": "nhl"
     }
   ],
