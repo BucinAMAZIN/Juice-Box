@@ -2020,233 +2020,6 @@
     },
     {
       "date": "2026-12-20",
-      "sport": "nfl",
-      "lockedAt": "2026-12-20T14:03:58.029Z",
-      "rule": 1,
-      "legs": [
-        {
-          "id": "2026-12-20-s-nfl-401873131-c-tate-recYds-49.5",
-          "createdAt": "2026-12-20T14:00:54.680Z",
-          "gameStart": "2026-12-20T18:00Z",
-          "gameId": 401873131,
-          "sport": "nfl",
-          "kind": "streak",
-          "player": "Carnell Tate",
-          "team": "TEN",
-          "opponent": "IND",
-          "market": "recYds",
-          "line": 49.5,
-          "side": "over",
-          "modelProb": 0.8,
-          "limitOdds": -400,
-          "mean": 49.5,
-          "price": -400,
-          "book": "Hard Rock",
-          "streak": 6,
-          "home": true,
-          "alt": false,
-          "h2h": {
-            "games": 1,
-            "hits": 1
-          },
-          "split": {
-            "games": 2,
-            "hits": 2
-          },
-          "avg": 106.17,
-          "teamName": "Titans",
-          "sid": "512530143787483540",
-          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/512530143787483540",
-          "note": "Over 49.5 in 6 straight games."
-        },
-        {
-          "id": "2026-12-20-s-nfl-401873132-t-dell-receptions-1.5",
-          "createdAt": "2026-12-20T14:00:54.680Z",
-          "gameStart": "2026-12-20T18:00Z",
-          "gameId": 401873132,
-          "sport": "nfl",
-          "kind": "streak",
-          "player": "Tank Dell",
-          "team": "HOU",
-          "opponent": "JAX",
-          "market": "receptions",
-          "line": 1.5,
-          "side": "over",
-          "modelProb": 0.7894736842105263,
-          "limitOdds": -375,
-          "mean": 1.5,
-          "price": -375,
-          "book": "Hard Rock",
-          "streak": 6,
-          "home": true,
-          "alt": true,
-          "h2h": {
-            "games": 1,
-            "hits": 0
-          },
-          "split": {
-            "games": 2,
-            "hits": 2
-          },
-          "avg": 3.5,
-          "teamName": "Texans",
-          "sid": "3110101128254194087",
-          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/3110101128254194087",
-          "note": "Over 1.5 in 6 straight games."
-        },
-        {
-          "id": "2026-12-20-s-nfl-401873138-j-goff-passYds-199.5",
-          "createdAt": "2026-12-20T14:00:54.680Z",
-          "gameStart": "2026-12-21T01:20Z",
-          "gameId": 401873138,
-          "sport": "nfl",
-          "kind": "streak",
-          "player": "Jared Goff",
-          "team": "DET",
-          "opponent": "MIN",
-          "market": "passYds",
-          "line": 199.5,
-          "side": "over",
-          "modelProb": 0.75,
-          "limitOdds": -300,
-          "mean": 199.5,
-          "price": -300,
-          "book": "Hard Rock",
-          "streak": 5,
-          "home": false,
-          "alt": true,
-          "h2h": {
-            "games": 2,
-            "hits": 0
-          },
-          "split": {
-            "games": 18,
-            "hits": 16
-          },
-          "avg": 287.8,
-          "teamName": "Lions",
-          "sid": "4931449433392021924",
-          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/4931449433392021924",
-          "note": "Over 199.5 in 5 straight games."
-        }
-      ]
-    },
-    {
-      "date": "2026-12-20",
-      "sport": "multi",
-      "lockedAt": "2026-12-20T14:03:58.029Z",
-      "rule": 1,
-      "legs": [
-        {
-          "id": "2026-12-20-s-nfl-401873131-c-tate-recYds-49.5",
-          "createdAt": "2026-12-20T14:00:54.680Z",
-          "gameStart": "2026-12-20T18:00Z",
-          "gameId": 401873131,
-          "sport": "nfl",
-          "kind": "streak",
-          "player": "Carnell Tate",
-          "team": "TEN",
-          "opponent": "IND",
-          "market": "recYds",
-          "line": 49.5,
-          "side": "over",
-          "modelProb": 0.8,
-          "limitOdds": -400,
-          "mean": 49.5,
-          "price": -400,
-          "book": "Hard Rock",
-          "streak": 6,
-          "home": true,
-          "alt": false,
-          "h2h": {
-            "games": 1,
-            "hits": 1
-          },
-          "split": {
-            "games": 2,
-            "hits": 2
-          },
-          "avg": 106.17,
-          "teamName": "Titans",
-          "sid": "512530143787483540",
-          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/512530143787483540",
-          "note": "Over 49.5 in 6 straight games."
-        },
-        {
-          "id": "2026-12-20-s-nfl-401873132-t-dell-receptions-1.5",
-          "createdAt": "2026-12-20T14:00:54.680Z",
-          "gameStart": "2026-12-20T18:00Z",
-          "gameId": 401873132,
-          "sport": "nfl",
-          "kind": "streak",
-          "player": "Tank Dell",
-          "team": "HOU",
-          "opponent": "JAX",
-          "market": "receptions",
-          "line": 1.5,
-          "side": "over",
-          "modelProb": 0.7894736842105263,
-          "limitOdds": -375,
-          "mean": 1.5,
-          "price": -375,
-          "book": "Hard Rock",
-          "streak": 6,
-          "home": true,
-          "alt": true,
-          "h2h": {
-            "games": 1,
-            "hits": 0
-          },
-          "split": {
-            "games": 2,
-            "hits": 2
-          },
-          "avg": 3.5,
-          "teamName": "Texans",
-          "sid": "3110101128254194087",
-          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/3110101128254194087",
-          "note": "Over 1.5 in 6 straight games."
-        },
-        {
-          "id": "2026-12-20-s-nba-401910156-d-robinson-points-9.5",
-          "createdAt": "2026-12-20T14:00:54.680Z",
-          "gameStart": "2026-12-21T01:00Z",
-          "gameId": 401910156,
-          "sport": "nba",
-          "kind": "streak",
-          "player": "Duncan Robinson",
-          "team": "DET",
-          "opponent": "BOS",
-          "market": "points",
-          "line": 9.5,
-          "side": "over",
-          "modelProb": 0.7333333333333333,
-          "limitOdds": -275,
-          "mean": 9.5,
-          "price": -275,
-          "book": "Hard Rock",
-          "streak": 7,
-          "home": false,
-          "alt": true,
-          "h2h": {
-            "games": 5,
-            "hits": 4
-          },
-          "split": {
-            "games": 10,
-            "hits": 10
-          },
-          "avg": 13.29,
-          "teamName": "Pistons",
-          "sid": "7027383625815556490",
-          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/7027383625815556490",
-          "note": "Over 9.5 in 7 straight games.",
-          "seasonAvg": 15.4
-        }
-      ]
-    },
-    {
-      "date": "2026-12-20",
       "sport": "nhl",
       "lockedAt": "2026-12-20T15:20:49.151Z",
       "rule": 3,
@@ -2327,6 +2100,239 @@
       ],
       "swapped": [
         "Brayden Point 1+ sog"
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "sport": "nfl",
+      "lockedAt": "2026-12-20T15:47:31.313Z",
+      "rule": 4,
+      "legs": [
+        {
+          "id": "2026-12-20-s-nfl-401873131-c-tate-recYds-49.5",
+          "createdAt": "2026-12-20T14:00:54.680Z",
+          "gameStart": "2026-12-20T18:00Z",
+          "gameId": 401873131,
+          "sport": "nfl",
+          "kind": "streak",
+          "player": "Carnell Tate",
+          "team": "TEN",
+          "opponent": "IND",
+          "market": "recYds",
+          "line": 49.5,
+          "side": "over",
+          "modelProb": 0.8,
+          "limitOdds": -400,
+          "mean": 49.5,
+          "price": -400,
+          "book": "Hard Rock",
+          "streak": 6,
+          "home": true,
+          "alt": false,
+          "h2h": {
+            "games": 1,
+            "hits": 1
+          },
+          "split": {
+            "games": 2,
+            "hits": 2
+          },
+          "avg": 106.17,
+          "teamName": "Titans",
+          "sid": "512530143787483540",
+          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/512530143787483540",
+          "note": "Over 49.5 in 6 straight games."
+        },
+        {
+          "id": "2026-12-20-s-nfl-401873138-j-goff-passYds-199.5",
+          "createdAt": "2026-12-20T14:00:54.680Z",
+          "gameStart": "2026-12-21T01:20Z",
+          "gameId": 401873138,
+          "sport": "nfl",
+          "kind": "streak",
+          "player": "Jared Goff",
+          "team": "DET",
+          "opponent": "MIN",
+          "market": "passYds",
+          "line": 199.5,
+          "side": "over",
+          "modelProb": 0.75,
+          "limitOdds": -300,
+          "mean": 199.5,
+          "price": -325,
+          "book": "Hard Rock",
+          "streak": 5,
+          "home": false,
+          "alt": true,
+          "h2h": {
+            "games": 2,
+            "hits": 0
+          },
+          "split": {
+            "games": 18,
+            "hits": 16
+          },
+          "avg": 287.8,
+          "teamName": "Lions",
+          "sid": "4931449433392021924",
+          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/4931449433392021924",
+          "note": "Over 199.5 in 5 straight games."
+        },
+        {
+          "id": "2026-12-20-s-nfl-401873138-j-williams-recYds-24.5",
+          "createdAt": "2026-12-20T14:00:54.680Z",
+          "gameStart": "2026-12-21T01:20Z",
+          "gameId": 401873138,
+          "sport": "nfl",
+          "kind": "streak",
+          "player": "Jameson Williams",
+          "team": "DET",
+          "opponent": "MIN",
+          "market": "recYds",
+          "line": 24.5,
+          "side": "over",
+          "modelProb": 0.8,
+          "limitOdds": -400,
+          "mean": 24.5,
+          "price": -400,
+          "book": "Hard Rock",
+          "streak": 19,
+          "home": false,
+          "alt": true,
+          "h2h": {
+            "games": 4,
+            "hits": 4
+          },
+          "split": {
+            "games": 11,
+            "hits": 11
+          },
+          "avg": 73.37,
+          "teamName": "Lions",
+          "sid": "3689796206552285614",
+          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/3689796206552285614",
+          "note": "Over 24.5 in 19 straight games."
+        }
+      ],
+      "swapped": [
+        "Tank Dell 2+ receptions"
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "sport": "multi",
+      "lockedAt": "2026-12-20T15:47:31.313Z",
+      "rule": 4,
+      "legs": [
+        {
+          "id": "2026-12-20-s-nfl-401873131-c-tate-recYds-49.5",
+          "createdAt": "2026-12-20T14:00:54.680Z",
+          "gameStart": "2026-12-20T18:00Z",
+          "gameId": 401873131,
+          "sport": "nfl",
+          "kind": "streak",
+          "player": "Carnell Tate",
+          "team": "TEN",
+          "opponent": "IND",
+          "market": "recYds",
+          "line": 49.5,
+          "side": "over",
+          "modelProb": 0.8,
+          "limitOdds": -400,
+          "mean": 49.5,
+          "price": -400,
+          "book": "Hard Rock",
+          "streak": 6,
+          "home": true,
+          "alt": false,
+          "h2h": {
+            "games": 1,
+            "hits": 1
+          },
+          "split": {
+            "games": 2,
+            "hits": 2
+          },
+          "avg": 106.17,
+          "teamName": "Titans",
+          "sid": "512530143787483540",
+          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/512530143787483540",
+          "note": "Over 49.5 in 6 straight games."
+        },
+        {
+          "id": "2026-12-20-s-nba-401910156-d-robinson-points-9.5",
+          "createdAt": "2026-12-20T14:00:54.680Z",
+          "gameStart": "2026-12-21T01:00Z",
+          "gameId": 401910156,
+          "sport": "nba",
+          "kind": "streak",
+          "player": "Duncan Robinson",
+          "team": "DET",
+          "opponent": "BOS",
+          "market": "points",
+          "line": 9.5,
+          "side": "over",
+          "modelProb": 0.7333333333333333,
+          "limitOdds": -275,
+          "mean": 9.5,
+          "price": -275,
+          "book": "Hard Rock",
+          "streak": 7,
+          "home": false,
+          "alt": true,
+          "h2h": {
+            "games": 5,
+            "hits": 4
+          },
+          "split": {
+            "games": 10,
+            "hits": 10
+          },
+          "avg": 13.29,
+          "teamName": "Pistons",
+          "sid": "7027383625815556490",
+          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/7027383625815556490",
+          "note": "Over 9.5 in 7 straight games.",
+          "seasonAvg": 15.4
+        },
+        {
+          "id": "2026-12-20-s-nfl-401873138-j-williams-recYds-24.5",
+          "createdAt": "2026-12-20T14:00:54.680Z",
+          "gameStart": "2026-12-21T01:20Z",
+          "gameId": 401873138,
+          "sport": "nfl",
+          "kind": "streak",
+          "player": "Jameson Williams",
+          "team": "DET",
+          "opponent": "MIN",
+          "market": "recYds",
+          "line": 24.5,
+          "side": "over",
+          "modelProb": 0.8,
+          "limitOdds": -400,
+          "mean": 24.5,
+          "price": -400,
+          "book": "Hard Rock",
+          "streak": 19,
+          "home": false,
+          "alt": true,
+          "h2h": {
+            "games": 4,
+            "hits": 4
+          },
+          "split": {
+            "games": 11,
+            "hits": 11
+          },
+          "avg": 73.37,
+          "teamName": "Lions",
+          "sid": "3689796206552285614",
+          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/3689796206552285614",
+          "note": "Over 24.5 in 19 straight games."
+        }
+      ],
+      "swapped": [
+        "Tank Dell 2+ receptions"
       ]
     }
   ]
