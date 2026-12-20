@@ -1,0 +1,723 @@
+{
+ "nfl": {
+  "plain": {
+   "player:RUSHING_PLUS_RECEIVING_YARDS": {
+    "rows": 206,
+    "hr": 191
+   },
+   "player:RECEIVING_YARDS": {
+    "rows": 482,
+    "hr": 432
+   },
+   "player:PASSING_YARDS_1Q": {
+    "rows": 22,
+    "hr": 22
+   },
+   "player:RUSHING_YARDS": {
+    "rows": 275,
+    "hr": 275
+   },
+   "player:PASSING_COMPLETIONS": {
+    "rows": 33,
+    "hr": 33
+   },
+   "player:RECEPTIONS": {
+    "rows": 114,
+    "hr": 65
+   },
+   "team:TEAM_TOTAL_1H": {
+    "rows": 52,
+    "hr": 52
+   },
+   "player:PASSING_YARDS": {
+    "rows": 141,
+    "hr": 141
+   },
+   "team:TEAM_TOTAL": {
+    "rows": 73,
+    "hr": 73
+   },
+   "player:RUSHING_YARDS_1Q": {
+    "rows": 50,
+    "hr": 41
+   },
+   "player:RUSHING_PLUS_RECEIVING_YARDS_1Q": {
+    "rows": 17,
+    "hr": 0
+   },
+   "team:MONEY_LINE_1H": {
+    "rows": 3,
+    "hr": 3
+   },
+   "player:PASSING_ATTEMPTS": {
+    "rows": 55,
+    "hr": 55
+   },
+   "player:RUSHING_ATTEMPTS": {
+    "rows": 83,
+    "hr": 62
+   },
+   "player:RECEIVING_YARDS_1Q": {
+    "rows": 58,
+    "hr": 48
+   },
+   "team:SPREAD": {
+    "rows": 136,
+    "hr": 136
+   },
+   "player:PASSING_TOUCHDOWNS": {
+    "rows": 9,
+    "hr": 5
+   },
+   "team:SPREAD_1H": {
+    "rows": 64,
+    "hr": 64
+   },
+   "team:SPREAD_1Q": {
+    "rows": 39,
+    "hr": 39
+   },
+   "player:KICKING_POINTS": {
+    "rows": 22,
+    "hr": 21
+   },
+   "team:TEAM_TOTAL_1Q": {
+    "rows": 38,
+    "hr": 38
+   },
+   "player:EXTRA_POINTS_MADE": {
+    "rows": 7,
+    "hr": 7
+   },
+   "player:FIELD_GOALS_MADE": {
+    "rows": 13,
+    "hr": 11
+   },
+   "player:PASSING_PLUS_RUSHING_YARDS": {
+    "rows": 2,
+    "hr": 0
+   },
+   "team:MONEY_LINE": {
+    "rows": 2,
+    "hr": 2
+   },
+   "team:MONEY_LINE_1Q": {
+    "rows": 1,
+    "hr": 1
+   },
+   "player:INTERCEPTIONS": {
+    "rows": 1,
+    "hr": 1
+   },
+   "player:ANYTIME_TOUCHDOWN": {
+    "rows": 2,
+    "hr": 2
+   }
+  },
+  "named": {
+   "RUSHING_ATTEMPTS": {
+    "rows": 50,
+    "hr": 40,
+    "sample": {
+     "type": "player",
+     "market": "RUSHING_ATTEMPTS",
+     "line": 16.5
+    }
+   },
+   "RUSHING_ATTEMPT": {
+    "rows": 0,
+    "hr": 0,
+    "sample": null
+   },
+   "CARRIES": {
+    "rows": 0,
+    "hr": 0,
+    "sample": null
+   },
+   "PASSING_ATTEMPTS": {
+    "rows": 50,
+    "hr": 50,
+    "sample": {
+     "type": "player",
+     "market": "PASSING_ATTEMPTS",
+     "line": 34.5
+    }
+   },
+   "PASSING_COMPLETIONS": {
+    "rows": 50,
+    "hr": 50,
+    "sample": {
+     "type": "player",
+     "market": "PASSING_COMPLETIONS",
+     "line": 22.5
+    }
+   },
+   "COMPLETIONS": {
+    "rows": 0,
+    "hr": 0,
+    "sample": null
+   },
+   "INTERCEPTIONS": {
+    "rows": 33,
+    "hr": 33,
+    "sample": {
+     "type": "player",
+     "market": "INTERCEPTIONS",
+     "line": 0.5
+    }
+   },
+   "PASSING_INTERCEPTIONS": {
+    "rows": 0,
+    "hr": 0,
+    "sample": null
+   },
+   "LONGEST_RECEPTION": {
+    "rows": 0,
+    "hr": 0,
+    "sample": null
+   },
+   "LONGEST_RUSH": {
+    "rows": 0,
+    "hr": 0,
+    "sample": null
+   },
+   "LONGEST_PASS_COMPLETION": {
+    "rows": 0,
+    "hr": 0,
+    "sample": null
+   },
+   "LONGEST_COMPLETION": {
+    "rows": 0,
+    "hr": 0,
+    "sample": null
+   },
+   "PASSING_PLUS_RUSHING_YARDS": {
+    "rows": 19,
+    "hr": 0,
+    "sample": {
+     "type": "player",
+     "market": "PASSING_PLUS_RUSHING_YARDS",
+     "line": 320.5
+    }
+   },
+   "TACKLES": {
+    "rows": 0,
+    "hr": 0,
+    "sample": null
+   },
+   "TACKLES_PLUS_ASSISTS": {
+    "rows": 0,
+    "hr": 0,
+    "sample": null
+   },
+   "SACKS": {
+    "rows": 0,
+    "hr": 0,
+    "sample": null
+   },
+   "KICKING_POINTS": {
+    "rows": 50,
+    "hr": 48,
+    "sample": {
+     "type": "player",
+     "market": "KICKING_POINTS",
+     "line": 8.5
+    }
+   },
+   "FIELD_GOALS_MADE": {
+    "rows": 50,
+    "hr": 47,
+    "sample": {
+     "type": "player",
+     "market": "FIELD_GOALS_MADE",
+     "line": 1.5
+    }
+   },
+   "EXTRA_POINTS_MADE": {
+    "rows": 50,
+    "hr": 48,
+    "sample": {
+     "type": "player",
+     "market": "EXTRA_POINTS_MADE",
+     "line": 1.5
+    }
+   },
+   "RECEIVING_TOUCHDOWNS": {
+    "rows": 0,
+    "hr": 0,
+    "sample": null
+   },
+   "RUSHING_TOUCHDOWNS": {
+    "rows": 0,
+    "hr": 0,
+    "sample": null
+   },
+   "FIRST_TOUCHDOWN_SCORER": {
+    "rows": 0,
+    "hr": 0,
+    "sample": null
+   },
+   "PASSING_TOUCHDOWNS": {
+    "rows": 50,
+    "hr": 26,
+    "sample": {
+     "type": "player",
+     "market": "PASSING_TOUCHDOWNS",
+     "line": 1.5
+    }
+   },
+   "ANYTIME_TOUCHDOWN_SCORER": {
+    "rows": 0,
+    "hr": 0,
+    "sample": null
+   },
+   "RECEPTIONS": {
+    "rows": 50,
+    "hr": 26,
+    "sample": {
+     "type": "player",
+     "market": "RECEPTIONS",
+     "line": 7.5
+    }
+   },
+   "RUSHING_YARDS": {
+    "rows": 50,
+    "hr": 50,
+    "sample": {
+     "type": "player",
+     "market": "RUSHING_YARDS",
+     "line": 19.5
+    }
+   },
+   "RECEIVING_YARDS": {
+    "rows": 50,
+    "hr": 44,
+    "sample": {
+     "type": "player",
+     "market": "RECEIVING_YARDS",
+     "line": 7.5
+    }
+   },
+   "PASSING_YARDS": {
+    "rows": 50,
+    "hr": 50,
+    "sample": {
+     "type": "player",
+     "market": "PASSING_YARDS",
+     "line": 233.5
+    }
+   },
+   "RUSHING_PLUS_RECEIVING_YARDS": {
+    "rows": 50,
+    "hr": 45,
+    "sample": {
+     "type": "player",
+     "market": "RUSHING_PLUS_RECEIVING_YARDS",
+     "line": 24.5
+    }
+   }
+  }
+ },
+ "nba": {
+  "plain": {
+   "player:REBOUNDS": {
+    "rows": 149,
+    "hr": 139
+   },
+   "player:POINTS": {
+    "rows": 258,
+    "hr": 249
+   },
+   "player:THREE_POINTS_MADE": {
+    "rows": 108,
+    "hr": 98
+   },
+   "team:TEAM_TOTAL_1H": {
+    "rows": 64,
+    "hr": 64
+   },
+   "player:POINTS_PLUS_REBOUNDS": {
+    "rows": 223,
+    "hr": 208
+   },
+   "player:POINTS_PLUS_ASSISTS_PLUS_REBOUNDS": {
+    "rows": 261,
+    "hr": 213
+   },
+   "team:SPREAD": {
+    "rows": 129,
+    "hr": 129
+   },
+   "player:ASSISTS_PLUS_REBOUNDS": {
+    "rows": 124,
+    "hr": 98
+   },
+   "team:TEAM_TOTAL": {
+    "rows": 72,
+    "hr": 72
+   },
+   "team:SPREAD_1Q": {
+    "rows": 63,
+    "hr": 63
+   },
+   "player:ASSISTS_1Q": {
+    "rows": 45,
+    "hr": 33
+   },
+   "player:STEALS": {
+    "rows": 74,
+    "hr": 64
+   },
+   "player:ASSISTS": {
+    "rows": 105,
+    "hr": 91
+   },
+   "player:POINTS_1Q": {
+    "rows": 75,
+    "hr": 69
+   },
+   "team:SPREAD_1H": {
+    "rows": 76,
+    "hr": 76
+   },
+   "player:REBOUNDS_1Q": {
+    "rows": 44,
+    "hr": 35
+   },
+   "team:TEAM_TOTAL_1Q": {
+    "rows": 18,
+    "hr": 18
+   },
+   "player:STEALS_PLUS_BLOCKS": {
+    "rows": 69,
+    "hr": 12
+   },
+   "player:TURNOVERS": {
+    "rows": 24,
+    "hr": 0
+   },
+   "player:POINTS_PLUS_ASSISTS": {
+    "rows": 7,
+    "hr": 0
+   },
+   "player:DOUBLE_DOUBLE": {
+    "rows": 5,
+    "hr": 5
+   },
+   "player:BLOCKS": {
+    "rows": 2,
+    "hr": 0
+   },
+   "team:MONEY_LINE_1H": {
+    "rows": 2,
+    "hr": 2
+   },
+   "team:MONEY_LINE": {
+    "rows": 1,
+    "hr": 1
+   },
+   "team:MONEY_LINE_1Q": {
+    "rows": 2,
+    "hr": 2
+   }
+  },
+  "named": {
+   "STEALS": {
+    "rows": 50,
+    "hr": 43,
+    "sample": {
+     "type": "player",
+     "market": "STEALS",
+     "line": 1.5
+    }
+   },
+   "BLOCKS": {
+    "rows": 21,
+    "hr": 0,
+    "sample": {
+     "type": "player",
+     "market": "BLOCKS",
+     "line": 0.5
+    }
+   },
+   "STEALS_PLUS_BLOCKS": {
+    "rows": 50,
+    "hr": 10,
+    "sample": {
+     "type": "player",
+     "market": "STEALS_PLUS_BLOCKS",
+     "line": 0.5
+    }
+   },
+   "TURNOVERS": {
+    "rows": 50,
+    "hr": 0,
+    "sample": {
+     "type": "player",
+     "market": "TURNOVERS",
+     "line": 1.5
+    }
+   },
+   "DOUBLE_DOUBLE": {
+    "rows": 26,
+    "hr": 26,
+    "sample": {
+     "type": "player",
+     "market": "DOUBLE_DOUBLE",
+     "line": 0.5
+    }
+   },
+   "TRIPLE_DOUBLE": {
+    "rows": 0,
+    "hr": 0,
+    "sample": null
+   },
+   "FIELD_GOALS_MADE": {
+    "rows": 0,
+    "hr": 0,
+    "sample": null
+   },
+   "FREE_THROWS_MADE": {
+    "rows": 0,
+    "hr": 0,
+    "sample": null
+   },
+   "THREE_POINTS_ATTEMPTED": {
+    "rows": 0,
+    "hr": 0,
+    "sample": null
+   },
+   "POINTS": {
+    "rows": 50,
+    "hr": 49,
+    "sample": {
+     "type": "player",
+     "market": "POINTS",
+     "line": 19.5
+    }
+   },
+   "REBOUNDS": {
+    "rows": 50,
+    "hr": 44,
+    "sample": {
+     "type": "player",
+     "market": "REBOUNDS",
+     "line": 8.5
+    }
+   },
+   "ASSISTS": {
+    "rows": 50,
+    "hr": 45,
+    "sample": {
+     "type": "player",
+     "market": "ASSISTS",
+     "line": 3.5
+    }
+   },
+   "THREE_POINTS_MADE": {
+    "rows": 50,
+    "hr": 46,
+    "sample": {
+     "type": "player",
+     "market": "THREE_POINTS_MADE",
+     "line": 1.5
+    }
+   },
+   "POINTS_PLUS_REBOUNDS": {
+    "rows": 50,
+    "hr": 46,
+    "sample": {
+     "type": "player",
+     "market": "POINTS_PLUS_REBOUNDS",
+     "line": 25.5
+    }
+   },
+   "POINTS_PLUS_ASSISTS": {
+    "rows": 50,
+    "hr": 0,
+    "sample": {
+     "type": "player",
+     "market": "POINTS_PLUS_ASSISTS",
+     "line": 19.5
+    }
+   },
+   "ASSISTS_PLUS_REBOUNDS": {
+    "rows": 50,
+    "hr": 37,
+    "sample": {
+     "type": "player",
+     "market": "ASSISTS_PLUS_REBOUNDS",
+     "line": 10.5
+    }
+   },
+   "POINTS_PLUS_ASSISTS_PLUS_REBOUNDS": {
+    "rows": 50,
+    "hr": 42,
+    "sample": {
+     "type": "player",
+     "market": "POINTS_PLUS_ASSISTS_PLUS_REBOUNDS",
+     "line": 14.5
+    }
+   },
+   "OFFENSIVE_REBOUNDS": {
+    "rows": 0,
+    "hr": 0,
+    "sample": null
+   },
+   "DEFENSIVE_REBOUNDS": {
+    "rows": 0,
+    "hr": 0,
+    "sample": null
+   }
+  }
+ },
+ "nhl": {
+  "plain": {
+   "player:POWERPLAY_POINTS": {
+    "rows": 82,
+    "hr": 82
+   },
+   "player:ASSISTS": {
+    "rows": 167,
+    "hr": 157
+   },
+   "player:POINTS": {
+    "rows": 260,
+    "hr": 201
+   },
+   "player:SHOTS_ON_GOAL": {
+    "rows": 452,
+    "hr": 395
+   },
+   "team:SPREAD": {
+    "rows": 54,
+    "hr": 54
+   },
+   "player:SAVES": {
+    "rows": 70,
+    "hr": 53
+   },
+   "player:BLOCKED_SHOTS": {
+    "rows": 54,
+    "hr": 0
+   },
+   "player:ANYTIME_GOAL_SCORER": {
+    "rows": 40,
+    "hr": 40
+   },
+   "team:TEAM_TOTAL": {
+    "rows": 62,
+    "hr": 62
+   },
+   "team:MONEY_LINE": {
+    "rows": 12,
+    "hr": 12
+   },
+   "team:GAME_TOTAL": {
+    "rows": 20,
+    "hr": 20
+   }
+  },
+  "named": {
+   "SHOTS_ON_GOAL": {
+    "rows": 50,
+    "hr": 43,
+    "sample": {
+     "type": "player",
+     "market": "SHOTS_ON_GOAL",
+     "line": 3.5
+    }
+   },
+   "POINTS": {
+    "rows": 50,
+    "hr": 32,
+    "sample": {
+     "type": "player",
+     "market": "POINTS",
+     "line": 0.5
+    }
+   },
+   "ASSISTS": {
+    "rows": 50,
+    "hr": 47,
+    "sample": {
+     "type": "player",
+     "market": "ASSISTS",
+     "line": 0.5
+    }
+   },
+   "GOALS": {
+    "rows": 0,
+    "hr": 0,
+    "sample": null
+   },
+   "ANYTIME_GOAL_SCORER": {
+    "rows": 40,
+    "hr": 40,
+    "sample": {
+     "type": "player",
+     "market": "ANYTIME_GOAL_SCORER",
+     "line": 0.5
+    }
+   },
+   "POWER_PLAY_POINTS": {
+    "rows": 0,
+    "hr": 0,
+    "sample": null
+   },
+   "BLOCKED_SHOTS": {
+    "rows": 50,
+    "hr": 0,
+    "sample": {
+     "type": "player",
+     "market": "BLOCKED_SHOTS",
+     "line": 0.5
+    }
+   },
+   "HITS": {
+    "rows": 0,
+    "hr": 0,
+    "sample": null
+   },
+   "SAVES": {
+    "rows": 50,
+    "hr": 35,
+    "sample": {
+     "type": "player",
+     "market": "SAVES",
+     "line": 19.5
+    }
+   },
+   "GOALIE_SAVES": {
+    "rows": 0,
+    "hr": 0,
+    "sample": null
+   },
+   "GOALS_AGAINST": {
+    "rows": 0,
+    "hr": 0,
+    "sample": null
+   },
+   "TIME_ON_ICE": {
+    "rows": 0,
+    "hr": 0,
+    "sample": null
+   },
+   "FACEOFFS_WON": {
+    "rows": 0,
+    "hr": 0,
+    "sample": null
+   },
+   "PENALTY_MINUTES": {
+    "rows": 0,
+    "hr": 0,
+    "sample": null
+   },
+   "PLUS_MINUS": {
+    "rows": 0,
+    "hr": 0,
+    "sample": null
+   }
+  }
+ }
+}
