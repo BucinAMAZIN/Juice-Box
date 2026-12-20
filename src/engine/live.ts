@@ -51,6 +51,17 @@ export interface Score { team: number; opp: number }
 
 export type TrendLive = { tone: "hit" | "miss" | "on" | "off"; text: string };
 
+/**
+ * A live total is judged by where it is heading, not where it stands (Dec 20, Jasen: amber read as "behind" for a team
+ * on pace to clear its total). Before a tenth of the game has gone there is no pace yet, so an over counts as on track
+ * and an under counts by where it stands.
+ */
+function onPace(side: "over" | "under", now: number, line: number, frac: number, ok: boolean): boolean {
+  if (frac < 0.1) return side === "over" ? true : ok;
+  const pace = now / frac;
+  return side === "over" ? pace > line : pace < line;
+}
+
 /** What to say about a team trend while its game is on or finished. Totals pace needs the clock, so it is only shown when known. */
 export function trendLive(t: Pick<TeamTrend, "market" | "side" | "line" | "sport">, score: Score, status: GameStatus): TrendLive | null {
   if (status.state === "pre") return null;
@@ -69,6 +80,7 @@ export function trendLive(t: Pick<TeamTrend, "market" | "side" | "line" | "sport
       const pace = !done && status.frac >= 0.1 ? ` · pace ${Math.round(score.team / status.frac)}` : "";
       if (!done && t.side === "over" && score.team > t.line) return { tone: "hit", text: `${tag} · ${score.team} points (over ${t.line}) · HIT` };
       if (!done && t.side === "under" && score.team > t.line) return { tone: "miss", text: `${tag} · ${score.team} points (under ${t.line}) · MISS` };
+      if (!done) return { tone: onPace(t.side, score.team, t.line, status.frac, ok) ? "on" : "off", text: `${tag} · ${score.team} points (${t.side} ${t.line})${pace}` };
       return result(ok, `${score.team} points (${t.side} ${t.line})${pace}`);
     }
     case "GAME_TOTAL": {
@@ -77,6 +89,7 @@ export function trendLive(t: Pick<TeamTrend, "market" | "side" | "line" | "sport
       const pace = !done && status.frac >= 0.1 ? ` · pace ${Math.round(sum / status.frac)}` : "";
       if (!done && t.side === "over" && sum > t.line) return { tone: "hit", text: `${tag} · ${sum} total (over ${t.line}) · HIT` };
       if (!done && t.side === "under" && sum > t.line) return { tone: "miss", text: `${tag} · ${sum} total (under ${t.line}) · MISS` };
+      if (!done) return { tone: onPace(t.side, sum, t.line, status.frac, ok) ? "on" : "off", text: `${tag} · ${sum} total (${t.side} ${t.line})${pace}` };
       return result(ok, `${sum} total (${t.side} ${t.line})${pace}`);
     }
   }

@@ -662,3 +662,7 @@ input[hidden] { display: none !important; }
 .s-sortstat small { font-size: 0.65rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.05em; margin-top: 2px; }
 
 .s-hotof { margin-top: 3px; font-size: 0.8rem; font-weight: 800; text-align: center; }
+
+/* My plays (Dec 20): a live leg on pace to hit shows light green, one behind pace amber; final hit and miss stay solid. */
+.mp-leg .s-live.live-on { background: #d8f0b8; }
+.mp-leg .s-live.live-off { background: #fcd9b0; }

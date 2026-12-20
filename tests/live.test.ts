@@ -48,6 +48,14 @@ describe("team trend live line", () => {
     expect(trendLive({ market: "GAME_TOTAL", side: "under", line: 200, sport: "nba" }, { team: 105, opp: 100 }, live)).toMatchObject({ tone: "miss" });
     expect(trendLive({ market: "MONEY_LINE", side: "cover", line: 0, sport: "nba" }, { team: 99, opp: 101 }, { state: "post", detail: "Final", frac: 1 })).toMatchObject({ tone: "miss" });
   });
+  it("colors a live total by its pace, not where it stands (Dec 20)", () => {
+    const half = { state: "in" as const, detail: "12:12 - 2nd", frac: 0.3 };
+    // Raiders over 12.5 at 10 points, pace 34: on track.
+    expect(trendLive({ market: "TEAM_TOTAL", side: "over", line: 12.5, sport: "nfl" }, { team: 10, opp: 10 }, half)).toMatchObject({ tone: "on" });
+    expect(trendLive({ market: "TEAM_TOTAL", side: "over", line: 30.5, sport: "nfl" }, { team: 7, opp: 10 }, half)).toMatchObject({ tone: "off" });
+    expect(trendLive({ market: "GAME_TOTAL", side: "under", line: 44.5, sport: "nfl" }, { team: 14, opp: 10 }, half)).toMatchObject({ tone: "off" });
+    expect(trendLive({ market: "TEAM_TOTAL", side: "over", line: 12.5, sport: "nfl" }, { team: 10, opp: 10 }, { state: "post", detail: "Final", frac: 1 })).toMatchObject({ tone: "miss" });
+  });
 });
 
 describe("watching props", () => {
