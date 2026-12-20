@@ -1,6 +1,6 @@
 {
   "date": "2026-12-20",
-  "gradedAt": "2026-12-20T23:00:58.159Z",
+  "gradedAt": "2026-12-20T23:30:49.064Z",
   "grades": [
     {
       "pickId": "2026-12-20-s-nfl-401873132-t-dell-recYds-19.5",
@@ -781,6 +781,228 @@
       "actual": 23,
       "outcome": "loss",
       "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-20-s-nba-401910150-j-smith-pra-17.5",
+      "actual": 11,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-20-s-nba-401910150-j-smith-pr-14.5",
+      "actual": 10,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-20-s-nba-401910150-j-smith-pra-16.5",
+      "actual": 11,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-20-s-nba-401910150-j-smith-pr-16.5",
+      "actual": 10,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-20-s-nba-401910150-j-smith-pr-15.5",
+      "actual": 10,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-20-s-nba-401910150-m-smart-assists-1.5",
+      "actual": 2,
+      "outcome": "win",
+      "profitAtLimit": 0.2666666666666666
+    },
+    {
+      "pickId": "2026-12-20-s-nba-401910150-f-vanvleet-ra-5.5",
+      "actual": 6,
+      "outcome": "win",
+      "profitAtLimit": 0.36363636363636376
+    },
+    {
+      "pickId": "2026-12-20-s-nba-401910150-j-smith-pr-17.5",
+      "actual": 10,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-20-s-nba-401910150-t-eason-rebounds-3.5",
+      "actual": 3,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-20-s-nba-401910150-t-eason-ra-4.5",
+      "actual": 5,
+      "outcome": "win",
+      "profitAtLimit": 0.2857142857142856
+    },
+    {
+      "pickId": "2026-12-20-s-nba-401910150-t-eason-points-7.5",
+      "actual": 13,
+      "outcome": "win",
+      "profitAtLimit": 0.6756756756756757
+    },
+    {
+      "pickId": "2026-12-20-s-nba-401910150-t-eason-pr-13.5",
+      "actual": 16,
+      "outcome": "win",
+      "profitAtLimit": 0.6666666666666665
+    },
+    {
+      "pickId": "2026-12-20-s-nba-401910150-t-eason-pr-12.5",
+      "actual": 16,
+      "outcome": "win",
+      "profitAtLimit": 0.5128205128205128
+    },
+    {
+      "pickId": "2026-12-20-s-nba-401910150-t-eason-pra-13.5",
+      "actual": 18,
+      "outcome": "win",
+      "profitAtLimit": 0.4878048780487805
+    },
+    {
+      "pickId": "2026-12-20-s-nba-401910150-k-durant-assists-2.5",
+      "actual": 2,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-20-s-nba-401910150-t-eason-points-6.5",
+      "actual": 13,
+      "outcome": "win",
+      "profitAtLimit": 0.44052863436123335
+    },
+    {
+      "pickId": "2026-12-20-s-nba-401910150-t-eason-pr-11.5",
+      "actual": 16,
+      "outcome": "win",
+      "profitAtLimit": 0.3846153846153846
+    },
+    {
+      "pickId": "2026-12-20-s-nba-401910150-t-eason-pra-12.5",
+      "actual": 18,
+      "outcome": "win",
+      "profitAtLimit": 0.36363636363636376
+    },
+    {
+      "pickId": "2026-12-20-s-nba-401910150-t-eason-points-5.5",
+      "actual": 13,
+      "outcome": "win",
+      "profitAtLimit": 0.3278688524590163
+    },
+    {
+      "pickId": "2026-12-20-s-nba-401910150-t-eason-pra-11.5",
+      "actual": 18,
+      "outcome": "win",
+      "profitAtLimit": 0.26315789473684204
+    },
+    {
+      "pickId": "2026-12-20-s-nba-401910150-t-eason-pr-10.5",
+      "actual": 16,
+      "outcome": "win",
+      "profitAtLimit": 0.25
+    },
+    {
+      "pickId": "2026-12-20-s-nba-401910150-f-vanvleet-ra-7.5",
+      "actual": 6,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-20-s-nba-401910150-f-vanvleet-ra-7",
+      "actual": 6,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-20-s-nba-401910150-f-vanvleet-assists-4.5",
+      "actual": 3,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-20-s-nba-401910150-f-vanvleet-ra-6.5",
+      "actual": 6,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-20-s-nba-401910150-j-smith-pra-18.5",
+      "actual": 11,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-20-s-nba-401910150-j-smith-rebounds-4.5",
+      "actual": 4,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-20-s-nba-401910150-f-vanvleet-assists-3.5",
+      "actual": 3,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-20-s-nba-401910150-j-smith-ra-5.5",
+      "actual": 5,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-20-s-nba-401910150-a-thompson-ra-7.5",
+      "actual": 9,
+      "outcome": "win",
+      "profitAtLimit": 0.2666666666666666
+    },
+    {
+      "pickId": "2026-12-20-s-nba-401910150-j-smith-assists-0.5",
+      "actual": 1,
+      "outcome": "win",
+      "profitAtLimit": 0.25
+    },
+    {
+      "pickId": "2026-12-20-s-nba-401910150-t-eason-points-9.5",
+      "actual": 13,
+      "outcome": "win",
+      "profitAtLimit": 1.1
+    },
+    {
+      "pickId": "2026-12-20-s-nba-401910150-t-eason-pa-10.5",
+      "actual": 15,
+      "outcome": "win",
+      "profitAtLimit": 0.8130081300813008
+    },
+    {
+      "pickId": "2026-12-20-s-nba-401910150-t-eason-points-8.5",
+      "actual": 13,
+      "outcome": "win",
+      "profitAtLimit": 0.8
+    },
+    {
+      "pickId": "2026-12-20-s-nba-401910150-m-smart-assists-2.5",
+      "actual": 2,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-20-s-nba-401910150-t-eason-pra-14.5",
+      "actual": 18,
+      "outcome": "win",
+      "profitAtLimit": 0.6756756756756757
+    },
+    {
+      "pickId": "2026-12-20-s-nba-401910150-t-eason-pr-9.5",
+      "actual": 16,
+      "outcome": "win",
+      "profitAtLimit": 0.25
     }
   ]
 }
