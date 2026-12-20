@@ -1905,121 +1905,6 @@
     },
     {
       "date": "2026-12-20",
-      "lockedAt": "2026-12-20T14:03:58.029Z",
-      "rule": 1,
-      "legs": [
-        {
-          "id": "2026-12-20-s-nba-401910150-j-smith-assists-0.5",
-          "createdAt": "2026-12-20T14:00:54.680Z",
-          "gameStart": "2026-12-20T20:30Z",
-          "gameId": 401910150,
-          "sport": "nba",
-          "kind": "streak",
-          "player": "Jabari Smith",
-          "team": "HOU",
-          "opponent": "TOR",
-          "market": "assists",
-          "line": 0.5,
-          "side": "over",
-          "modelProb": 0.8,
-          "limitOdds": -400,
-          "mean": 0.5,
-          "price": -400,
-          "book": "Hard Rock",
-          "streak": 6,
-          "home": false,
-          "alt": true,
-          "h2h": {
-            "games": 4,
-            "hits": 2
-          },
-          "split": {
-            "games": 14,
-            "hits": 14
-          },
-          "avg": 2,
-          "teamName": "Rockets",
-          "sid": "8227494105754763672",
-          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/8227494105754763672",
-          "note": "Over 0.5 in 6 straight games.",
-          "seasonAvg": 1.9
-        },
-        {
-          "id": "2026-12-20-s-nba-401910155-m-porter-threes-1.5",
-          "createdAt": "2026-12-20T14:00:54.680Z",
-          "gameStart": "2026-12-21T00:00Z",
-          "gameId": 401910155,
-          "sport": "nba",
-          "kind": "streak",
-          "player": "Michael Porter",
-          "team": "NOP",
-          "opponent": "SAS",
-          "market": "threes",
-          "line": 1.5,
-          "side": "over",
-          "modelProb": 0.8098859315589353,
-          "limitOdds": -426,
-          "mean": 1.5,
-          "price": -426,
-          "book": "Hard Rock",
-          "streak": 11,
-          "home": true,
-          "alt": true,
-          "h2h": {
-            "games": 4,
-            "hits": 4
-          },
-          "split": {
-            "games": 5,
-            "hits": 5
-          },
-          "avg": 3.82,
-          "teamName": "Pelicans",
-          "sid": "7115874037458403753",
-          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/7115874037458403753",
-          "note": "Over 1.5 in 11 straight games.",
-          "seasonAvg": 3.3
-        },
-        {
-          "id": "2026-12-20-s-nba-401910156-d-robinson-points-9.5",
-          "createdAt": "2026-12-20T14:00:54.680Z",
-          "gameStart": "2026-12-21T01:00Z",
-          "gameId": 401910156,
-          "sport": "nba",
-          "kind": "streak",
-          "player": "Duncan Robinson",
-          "team": "DET",
-          "opponent": "BOS",
-          "market": "points",
-          "line": 9.5,
-          "side": "over",
-          "modelProb": 0.7333333333333333,
-          "limitOdds": -275,
-          "mean": 9.5,
-          "price": -275,
-          "book": "Hard Rock",
-          "streak": 7,
-          "home": false,
-          "alt": true,
-          "h2h": {
-            "games": 5,
-            "hits": 4
-          },
-          "split": {
-            "games": 10,
-            "hits": 10
-          },
-          "avg": 13.29,
-          "teamName": "Pistons",
-          "sid": "7027383625815556490",
-          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/7027383625815556490",
-          "note": "Over 9.5 in 7 straight games.",
-          "seasonAvg": 15.4
-        }
-      ]
-    },
-    {
-      "date": "2026-12-20",
       "sport": "nfl",
       "lockedAt": "2026-12-20T17:03:05.435Z",
       "rule": 4,
@@ -2335,6 +2220,121 @@
       ],
       "swapped": [
         "Brayden Point 1+ sog"
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "lockedAt": "2026-12-20T18:01:33.283Z",
+      "rule": 4,
+      "legs": [
+        {
+          "id": "2026-12-20-s-nba-401910150-j-smith-assists-0.5",
+          "createdAt": "2026-12-20T14:00:54.680Z",
+          "gameStart": "2026-12-20T20:30Z",
+          "gameId": 401910150,
+          "sport": "nba",
+          "kind": "streak",
+          "player": "Jabari Smith",
+          "team": "HOU",
+          "opponent": "TOR",
+          "market": "assists",
+          "line": 0.5,
+          "side": "over",
+          "modelProb": 0.8,
+          "limitOdds": -400,
+          "mean": 0.5,
+          "price": -400,
+          "book": "Hard Rock",
+          "streak": 6,
+          "home": false,
+          "alt": true,
+          "h2h": {
+            "games": 4,
+            "hits": 2
+          },
+          "split": {
+            "games": 14,
+            "hits": 14
+          },
+          "avg": 2,
+          "teamName": "Rockets",
+          "sid": "8227494105754763672",
+          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/8227494105754763672",
+          "note": "Over 0.5 in 6 straight games.",
+          "seasonAvg": 1.9
+        },
+        {
+          "id": "2026-12-20-s-nba-401910155-m-porter-threes-1.5",
+          "createdAt": "2026-12-20T14:00:54.680Z",
+          "gameStart": "2026-12-21T00:00Z",
+          "gameId": 401910155,
+          "sport": "nba",
+          "kind": "streak",
+          "player": "Michael Porter",
+          "team": "NOP",
+          "opponent": "SAS",
+          "market": "threes",
+          "line": 1.5,
+          "side": "over",
+          "modelProb": 0.8098859315589353,
+          "limitOdds": -426,
+          "mean": 1.5,
+          "price": -426,
+          "book": "Hard Rock",
+          "streak": 11,
+          "home": true,
+          "alt": true,
+          "h2h": {
+            "games": 4,
+            "hits": 4
+          },
+          "split": {
+            "games": 5,
+            "hits": 5
+          },
+          "avg": 3.82,
+          "teamName": "Pelicans",
+          "sid": "7115874037458403753",
+          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/7115874037458403753",
+          "note": "Over 1.5 in 11 straight games.",
+          "seasonAvg": 3.3
+        },
+        {
+          "id": "2026-12-20-s-nba-401910156-d-robinson-points-9.5",
+          "createdAt": "2026-12-20T14:00:54.680Z",
+          "gameStart": "2026-12-21T01:00Z",
+          "gameId": 401910156,
+          "sport": "nba",
+          "kind": "streak",
+          "player": "Duncan Robinson",
+          "team": "DET",
+          "opponent": "BOS",
+          "market": "points",
+          "line": 9.5,
+          "side": "over",
+          "modelProb": 0.7333333333333333,
+          "limitOdds": -275,
+          "mean": 9.5,
+          "price": -260,
+          "book": "Hard Rock",
+          "streak": 7,
+          "home": false,
+          "alt": true,
+          "h2h": {
+            "games": 5,
+            "hits": 4
+          },
+          "split": {
+            "games": 10,
+            "hits": 10
+          },
+          "avg": 13.29,
+          "teamName": "Pistons",
+          "sid": "7027383625815556490",
+          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/7027383625815556490",
+          "note": "Over 9.5 in 7 straight games.",
+          "seasonAvg": 15.4
+        }
       ]
     }
   ]

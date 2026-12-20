@@ -3163,7 +3163,11 @@
       "avg": 26.43,
       "teamName": "Pistons",
       "note": "Over 19.5 in 7 straight games.",
-      "seasonAvg": 22.7
+      "seasonAvg": 22.7,
+      "h2h": {
+        "games": 6,
+        "hits": 1
+      }
     },
     {
       "id": "2026-12-20-s-nba-401910152-d-mitchell-threes-1.5",
@@ -3843,7 +3847,11 @@
       "avg": 34.33,
       "teamName": "Nets",
       "note": "Over 31.5 in 6 straight games.",
-      "seasonAvg": 29.2
+      "seasonAvg": 29.2,
+      "h2h": {
+        "games": 3,
+        "hits": 1
+      }
     },
     {
       "id": "2026-12-20-s-nba-401910156-b-scheierman-assists-1.5",
@@ -13190,6 +13198,161 @@
       "teamName": "Sabres",
       "note": "Over 0.5 in 6 straight games.",
       "watch": "nhl"
+    },
+    {
+      "id": "2026-12-20-s-nba-401910155-z-williamson-pra-23.5",
+      "createdAt": "2026-12-20T17:58:20.740Z",
+      "gameStart": "2026-12-21T00:00Z",
+      "gameId": 401910155,
+      "sport": "nba",
+      "kind": "streak",
+      "player": "Zion Williamson",
+      "team": "NOP",
+      "opponent": "SAS",
+      "market": "pra",
+      "line": 23.5,
+      "side": "over",
+      "modelProb": 0.7967479674796748,
+      "limitOdds": -392,
+      "mean": 23.5,
+      "price": -392,
+      "book": "Fanduel",
+      "streak": 20,
+      "home": true,
+      "alt": true,
+      "h2h": {
+        "games": 4,
+        "hits": 4
+      },
+      "split": {
+        "games": 19,
+        "hits": 19
+      },
+      "avg": 33.35,
+      "teamName": "Pelicans",
+      "note": "Over 23.5 in 20 straight games.",
+      "seasonAvg": 32
+    },
+    {
+      "id": "2026-12-20-s-nba-401910155-v-wembanyama-pr-37.5",
+      "createdAt": "2026-12-20T17:58:20.740Z",
+      "gameStart": "2026-12-21T00:00Z",
+      "gameId": 401910155,
+      "sport": "nba",
+      "kind": "streak",
+      "player": "Victor Wembanyama",
+      "team": "SAS",
+      "opponent": "NOP",
+      "market": "pr",
+      "line": 37.5,
+      "side": "over",
+      "modelProb": 0.7685185185185185,
+      "limitOdds": -332,
+      "mean": 37.5,
+      "price": -332,
+      "book": "Fanduel",
+      "streak": 14,
+      "home": false,
+      "alt": true,
+      "split": {
+        "games": 6,
+        "hits": 6
+      },
+      "avg": 48.86,
+      "teamName": "Spurs",
+      "note": "Over 37.5 in 14 straight games.",
+      "seasonAvg": 44.6
+    },
+    {
+      "id": "2026-12-20-s-nfl-401873138-j-goff-passYds-250.5",
+      "createdAt": "2026-12-20T17:58:20.740Z",
+      "gameStart": "2026-12-21T01:20Z",
+      "gameId": 401873138,
+      "sport": "nfl",
+      "kind": "streak",
+      "player": "Jared Goff",
+      "team": "DET",
+      "opponent": "MIN",
+      "market": "passYds",
+      "line": 250.5,
+      "side": "over",
+      "modelProb": 0.47846889952153115,
+      "limitOdds": 109,
+      "mean": 250.5,
+      "price": 109,
+      "book": "Rebet",
+      "streak": 5,
+      "home": false,
+      "alt": true,
+      "split": {
+        "games": 6,
+        "hits": 5
+      },
+      "avg": 287.8,
+      "teamName": "Lions",
+      "note": "Over 250.5 in 5 straight games."
+    },
+    {
+      "id": "2026-12-20-s-nfl-401873138-j-goff-passYds-243.5",
+      "createdAt": "2026-12-20T17:58:20.740Z",
+      "gameStart": "2026-12-21T01:20Z",
+      "gameId": 401873138,
+      "sport": "nfl",
+      "kind": "streak",
+      "player": "Jared Goff",
+      "team": "DET",
+      "opponent": "MIN",
+      "market": "passYds",
+      "line": 243.5,
+      "side": "over",
+      "modelProb": 0.5192307692307692,
+      "limitOdds": -108,
+      "mean": 243.5,
+      "price": -108,
+      "book": "Prophetx",
+      "streak": 5,
+      "home": false,
+      "alt": true,
+      "h2h": {
+        "games": 2,
+        "hits": 0
+      },
+      "split": {
+        "games": 6,
+        "hits": 5
+      },
+      "avg": 287.8,
+      "teamName": "Lions",
+      "note": "Over 243.5 in 5 straight games."
+    },
+    {
+      "id": "2026-12-20-s-nfl-401873138-j-goff-passYds-220.5",
+      "createdAt": "2026-12-20T17:58:20.740Z",
+      "gameStart": "2026-12-21T01:20Z",
+      "gameId": 401873138,
+      "sport": "nfl",
+      "kind": "streak",
+      "player": "Jared Goff",
+      "team": "DET",
+      "opponent": "MIN",
+      "market": "passYds",
+      "line": 220.5,
+      "side": "over",
+      "modelProb": 0.6666666666666666,
+      "limitOdds": -200,
+      "mean": 220.5,
+      "price": -200,
+      "book": "Rebet",
+      "streak": 5,
+      "home": false,
+      "alt": true,
+      "split": {
+        "games": 6,
+        "hits": 5
+      },
+      "avg": 287.8,
+      "teamName": "Lions",
+      "note": "Over 220.5 in 5 straight games."
     }
   ],
   "tickets": [],
