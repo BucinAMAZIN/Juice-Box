@@ -2,7 +2,7 @@
  * Test Daily 3 "by the numbers" (Dec 12, the user's yes): legs chosen by how far the player's season average
  * clears what the leg needs, then by how much the opponent allows in that stat. Tracked and graded beside the
  * live Daily 3, which it never changes. Same price limits (-250 to -550), Hard Rock only, NBA 28+ minutes,
- * NHL shots only at 1+, ticket pays +100 or more.
+ * NHL shots only at 1+. From Dec 20 the ticket pays -115 or better (NHL: no minimum, from Dec 14).
  * Why: in graded streak history (Nov 21 to Dec 11) NBA legs whose season average was 35%+ above the need hit
  * 85% when priced at 78%; legs only 0-25% above hit 67%. What the opponent allows mattered far less.
  */
@@ -18,15 +18,15 @@ export const MATCHUP_RULE_NHL_WIDE = 2;
 export const MATCHUP_RULE_NHL_NO_MIN = 3;
 /** Sports whose test ticket has no +100 minimum. */
 export const NO_MINIMUM_SPORTS: ReadonlySet<Daily3Sport> = new Set(["nhl"]);
-/** NBA test tickets need only pay -115 or better, in place of +100 (the user's pick, Dec 20). */
-export const MATCHUP_RULE_NBA_MINUS_115 = 4;
+/** Test tickets need only pay -115 or better, in place of +100: NBA first, then every test ticket but NHL (the user's picks, Dec 20). */
+export const MATCHUP_RULE_MINUS_115 = 4;
 /** Sports whose test ticket has its own minimum on what the ticket pays, in American odds. Others keep +100. */
-export const TICKET_MINIMUM: Partial<Record<Daily3Sport, number>> = { nba: -115 };
+export const TICKET_MINIMUM: Partial<Record<Daily3Sport, number>> = { nba: -115, nfl: -115, mlb: -115, multi: -115 };
 /** The minimum a sport's test ticket must pay, as decimal odds. */
 export const minTicketDecimal = (sport: Daily3Sport): number => (TICKET_MINIMUM[sport] != null ? americanToDecimal(TICKET_MINIMUM[sport]!) : MIN_TICKET_DECIMAL);
 /** The rule number a test ticket was built under. */
 export const matchupRule = (sport: Daily3Sport, wide: boolean): number =>
-  NO_MINIMUM_SPORTS.has(sport) ? MATCHUP_RULE_NHL_NO_MIN : TICKET_MINIMUM[sport] != null ? MATCHUP_RULE_NBA_MINUS_115 : wide ? MATCHUP_RULE_NHL_WIDE : MATCHUP_RULE;
+  NO_MINIMUM_SPORTS.has(sport) ? MATCHUP_RULE_NHL_NO_MIN : TICKET_MINIMUM[sport] != null ? MATCHUP_RULE_MINUS_115 : wide ? MATCHUP_RULE_NHL_WIDE : MATCHUP_RULE;
 /** The season average must clear what the leg needs by this share: 0.35 means 35% above. */
 export const MIN_CUSHION = 0.35;
 
