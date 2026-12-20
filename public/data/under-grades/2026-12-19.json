@@ -1,6 +1,6 @@
 {
   "date": "2026-12-19",
-  "gradedAt": "2026-12-19T23:33:57.477Z",
+  "gradedAt": "2026-12-20T01:03:55.313Z",
   "grades": [
     {
       "pickId": "2026-12-19-u-nhl-2026020567-d-pastrnak-sog-3.5",
@@ -139,6 +139,60 @@
       "actual": 1,
       "outcome": "win",
       "profitAtLimit": 0.8333333333333335
+    },
+    {
+      "pickId": "2026-12-19-u-nfl-401873125-s-barkley-receptions-1.5",
+      "actual": 2,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-19-u-nfl-401873125-s-barkley-recYds-5.5",
+      "actual": 19,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-19-u-nfl-401873125-z-charbonnet-recYds-11.5",
+      "actual": 7,
+      "outcome": "win",
+      "profitAtLimit": 0.8333333333333335
+    },
+    {
+      "pickId": "2026-12-19-u-nfl-401873125-s-barkley-rushRecYds-53.5",
+      "actual": 56,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-19-u-nfl-401873125-s-darnold-passYds-212.5",
+      "actual": 221,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-19-u-nfl-401873125-s-darnold-passYds-213.5",
+      "actual": 221,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-19-u-nfl-401873125-s-darnold-passYds-214.5",
+      "actual": 221,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-19-u-nfl-401873125-z-charbonnet-rushRecYds-86.5",
+      "actual": 67,
+      "outcome": "win",
+      "profitAtLimit": 0.8695652173913042
+    },
+    {
+      "pickId": "2026-12-19-u-nfl-401873125-z-charbonnet-rushYds-71.5",
+      "actual": 60,
+      "outcome": "win",
+      "profitAtLimit": 0.8695652173913042
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "date": "2026-12-19",
-  "gradedAt": "2026-12-19T23:31:01.578Z",
+  "gradedAt": "2026-12-20T01:00:59.282Z",
   "grades": [
     {
       "pickId": "2026-12-19-s-nhl-2026020567-l-hughes-sog-1.5",
@@ -127,6 +127,36 @@
       "actual": 3,
       "outcome": "win",
       "profitAtLimit": 0.18214936247723124
+    },
+    {
+      "pickId": "2026-12-19-s-nfl-401873125-z-charbonnet-rushRecYds-69.5",
+      "actual": 67,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-19-s-nfl-401873125-z-charbonnet-rushYds-49.5",
+      "actual": 60,
+      "outcome": "win",
+      "profitAtLimit": 0.2666666666666666
+    },
+    {
+      "pickId": "2026-12-19-s-nfl-401873125-j-mixon-rushYds-9.5",
+      "actual": 0,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-19-s-nfl-401873125-j-mixon-rushYds-19.5",
+      "actual": 0,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-19-s-nfl-401873125-j-mixon-rushYds-14.5",
+      "actual": 0,
+      "outcome": "loss",
+      "profitAtLimit": -1
     }
   ]
 }
