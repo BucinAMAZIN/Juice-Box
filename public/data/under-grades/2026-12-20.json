@@ -1,6 +1,6 @@
 {
   "date": "2026-12-20",
-  "gradedAt": "2026-12-20T21:34:15.196Z",
+  "gradedAt": "2026-12-20T22:02:35.249Z",
   "grades": [
     {
       "pickId": "2026-12-20-u-nhl-2026020576-d-pastrnak-points-1.5",
@@ -491,6 +491,24 @@
     {
       "pickId": "2026-12-20-u-nfl-401873132-m-harrison-receptions-2.5",
       "actual": 4,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-20-u-nfl-401873128-j-hill-recYds-18.5",
+      "actual": 39,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-20-u-nfl-401873128-d-metcalf-recYds-50.5",
+      "actual": 67,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-20-u-nfl-401873128-r-dowdle-rushRecYds-41.5",
+      "actual": 58,
       "outcome": "loss",
       "profitAtLimit": -1
     }
