@@ -1,6 +1,6 @@
 {
   "date": "2026-12-20",
-  "generatedAt": "2026-12-20T22:01:01.447Z",
+  "generatedAt": "2026-12-20T22:19:42.300Z",
   "picks": [
     {
       "id": "2026-12-20-u-nba-401910158-k-sanders-points-11.5",
@@ -1535,6 +1535,34 @@
       "overPrice": -260,
       "home": true,
       "note": "Under 0.5: line is above his season average of 0.3."
+    },
+    {
+      "id": "2026-12-20-u-nhl-2026020579-z-benson-points-1.5",
+      "createdAt": "2026-12-20T22:19:42.300Z",
+      "gameStart": "2026-12-20T23:00:00Z",
+      "gameId": 2026020579,
+      "sport": "nhl",
+      "kind": "under",
+      "player": "Zach Benson",
+      "team": "BUF",
+      "opponent": "LAK",
+      "teamName": "Sabres",
+      "market": "points",
+      "line": 1.5,
+      "side": "under",
+      "price": -260,
+      "limitOdds": -260,
+      "modelProb": 0.7222222222222222,
+      "mean": 1.5,
+      "book": "Hard Rock",
+      "sid": "8253653091012968857",
+      "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/8253653091012968857",
+      "seasonAvg": 1.03,
+      "aboveAvg": true,
+      "recentAvg": 1.54,
+      "overPrice": 185,
+      "home": true,
+      "note": "Under 1.5: line is above his season average of 1.03."
     },
     {
       "id": "2026-12-20-u-nhl-2026020580-k-connor-points-1.5",
