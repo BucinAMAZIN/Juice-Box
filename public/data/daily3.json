@@ -3680,245 +3680,6 @@
     },
     {
       "date": "2026-12-20",
-      "lockedAt": "2026-12-20T17:34:16.248Z",
-      "rule": 4,
-      "legs": [
-        {
-          "id": "2026-12-20-s-nba-401910156-j-tatum-rebounds-5.5",
-          "createdAt": "2026-12-20T17:30:55.892Z",
-          "gameStart": "2026-12-21T01:00Z",
-          "gameId": 401910156,
-          "sport": "nba",
-          "kind": "streak",
-          "player": "Jayson Tatum",
-          "team": "BOS",
-          "opponent": "DET",
-          "market": "rebounds",
-          "line": 5.5,
-          "side": "over",
-          "modelProb": 0.8098859315589353,
-          "limitOdds": -426,
-          "mean": 5.5,
-          "price": -426,
-          "book": "Hard Rock",
-          "streak": 17,
-          "home": true,
-          "alt": true,
-          "h2h": {
-            "games": 4,
-            "hits": 2
-          },
-          "split": {
-            "games": 8,
-            "hits": 8
-          },
-          "avg": 8.35,
-          "teamName": "Celtics",
-          "sid": "8825297353710895503",
-          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/8825297353710895503",
-          "note": "Over 5.5 in 17 straight games.",
-          "seasonAvg": 7.1
-        },
-        {
-          "id": "2026-12-20-s-nba-401910149-t-murphy-assists-1.5",
-          "createdAt": "2026-12-20T14:00:54.680Z",
-          "gameStart": "2026-12-20T20:00Z",
-          "gameId": 401910149,
-          "sport": "nba",
-          "kind": "streak",
-          "player": "Trey Murphy",
-          "team": "BKN",
-          "opponent": "WAS",
-          "market": "assists",
-          "line": 1.5,
-          "side": "over",
-          "modelProb": 0.7647058823529411,
-          "limitOdds": -325,
-          "mean": 1.5,
-          "price": -325,
-          "book": "Hard Rock",
-          "streak": 7,
-          "home": true,
-          "alt": true,
-          "h2h": {
-            "games": 4,
-            "hits": 4
-          },
-          "split": {
-            "games": 10,
-            "hits": 10
-          },
-          "avg": 2.57,
-          "teamName": "Nets",
-          "sid": "8147712124704129433",
-          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/8147712124704129433",
-          "note": "Over 1.5 in 7 straight games.",
-          "seasonAvg": 2.8
-        },
-        {
-          "id": "2026-12-20-s-nba-401910154-o-okongwu-assists-1.5",
-          "createdAt": "2026-12-20T14:00:54.680Z",
-          "gameStart": "2026-12-21T00:00Z",
-          "gameId": 401910154,
-          "sport": "nba",
-          "kind": "streak",
-          "player": "Onyeka Okongwu",
-          "team": "ATL",
-          "opponent": "OKC",
-          "market": "assists",
-          "line": 1.5,
-          "side": "over",
-          "modelProb": 0.7647058823529411,
-          "limitOdds": -325,
-          "mean": 1.5,
-          "price": -325,
-          "book": "Hard Rock",
-          "streak": 6,
-          "home": true,
-          "alt": true,
-          "h2h": {
-            "games": 4,
-            "hits": 4
-          },
-          "split": {
-            "games": 5,
-            "hits": 4
-          },
-          "avg": 3.33,
-          "teamName": "Hawks",
-          "sid": "9119989851756822923",
-          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/9119989851756822923",
-          "note": "Over 1.5 in 6 straight games.",
-          "seasonAvg": 2.6,
-          "watch": "hot"
-        }
-      ],
-      "swapped": [
-        "Darius Garland 6+ assists"
-      ]
-    },
-    {
-      "date": "2026-12-20",
-      "sport": "multi",
-      "lockedAt": "2026-12-20T17:34:16.248Z",
-      "rule": 4,
-      "legs": [
-        {
-          "id": "2026-12-20-s-nba-401910156-j-tatum-rebounds-5.5",
-          "createdAt": "2026-12-20T17:30:55.892Z",
-          "gameStart": "2026-12-21T01:00Z",
-          "gameId": 401910156,
-          "sport": "nba",
-          "kind": "streak",
-          "player": "Jayson Tatum",
-          "team": "BOS",
-          "opponent": "DET",
-          "market": "rebounds",
-          "line": 5.5,
-          "side": "over",
-          "modelProb": 0.8098859315589353,
-          "limitOdds": -426,
-          "mean": 5.5,
-          "price": -426,
-          "book": "Hard Rock",
-          "streak": 17,
-          "home": true,
-          "alt": true,
-          "h2h": {
-            "games": 4,
-            "hits": 2
-          },
-          "split": {
-            "games": 8,
-            "hits": 8
-          },
-          "avg": 8.35,
-          "teamName": "Celtics",
-          "sid": "8825297353710895503",
-          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/8825297353710895503",
-          "note": "Over 5.5 in 17 straight games.",
-          "seasonAvg": 7.1
-        },
-        {
-          "id": "2026-12-20-s-nba-401910149-t-murphy-assists-1.5",
-          "createdAt": "2026-12-20T14:00:54.680Z",
-          "gameStart": "2026-12-20T20:00Z",
-          "gameId": 401910149,
-          "sport": "nba",
-          "kind": "streak",
-          "player": "Trey Murphy",
-          "team": "BKN",
-          "opponent": "WAS",
-          "market": "assists",
-          "line": 1.5,
-          "side": "over",
-          "modelProb": 0.7647058823529411,
-          "limitOdds": -325,
-          "mean": 1.5,
-          "price": -325,
-          "book": "Hard Rock",
-          "streak": 7,
-          "home": true,
-          "alt": true,
-          "h2h": {
-            "games": 4,
-            "hits": 4
-          },
-          "split": {
-            "games": 10,
-            "hits": 10
-          },
-          "avg": 2.57,
-          "teamName": "Nets",
-          "sid": "8147712124704129433",
-          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/8147712124704129433",
-          "note": "Over 1.5 in 7 straight games.",
-          "seasonAvg": 2.8
-        },
-        {
-          "id": "2026-12-20-s-nba-401910154-o-okongwu-assists-1.5",
-          "createdAt": "2026-12-20T14:00:54.680Z",
-          "gameStart": "2026-12-21T00:00Z",
-          "gameId": 401910154,
-          "sport": "nba",
-          "kind": "streak",
-          "player": "Onyeka Okongwu",
-          "team": "ATL",
-          "opponent": "OKC",
-          "market": "assists",
-          "line": 1.5,
-          "side": "over",
-          "modelProb": 0.7647058823529411,
-          "limitOdds": -325,
-          "mean": 1.5,
-          "price": -325,
-          "book": "Hard Rock",
-          "streak": 6,
-          "home": true,
-          "alt": true,
-          "h2h": {
-            "games": 4,
-            "hits": 4
-          },
-          "split": {
-            "games": 5,
-            "hits": 4
-          },
-          "avg": 3.33,
-          "teamName": "Hawks",
-          "sid": "9119989851756822923",
-          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/9119989851756822923",
-          "note": "Over 1.5 in 6 straight games.",
-          "seasonAvg": 2.6,
-          "watch": "hot"
-        }
-      ],
-      "swapped": [
-        "Darius Garland 6+ assists"
-      ]
-    },
-    {
-      "date": "2026-12-20",
       "sport": "nhl",
       "lockedAt": "2026-12-20T17:34:16.248Z",
       "rule": 2,
@@ -4034,6 +3795,247 @@
       ],
       "swapped": [
         "Luke Hughes 2+ sog"
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "lockedAt": "2026-12-20T18:52:21.673Z",
+      "rule": 4,
+      "legs": [
+        {
+          "id": "2026-12-20-s-nba-401910149-t-murphy-assists-1.5",
+          "createdAt": "2026-12-20T14:00:54.680Z",
+          "gameStart": "2026-12-20T20:00Z",
+          "gameId": 401910149,
+          "sport": "nba",
+          "kind": "streak",
+          "player": "Trey Murphy",
+          "team": "BKN",
+          "opponent": "WAS",
+          "market": "assists",
+          "line": 1.5,
+          "side": "over",
+          "modelProb": 0.7647058823529411,
+          "limitOdds": -325,
+          "mean": 1.5,
+          "price": -325,
+          "book": "Hard Rock",
+          "streak": 7,
+          "home": true,
+          "alt": true,
+          "h2h": {
+            "games": 4,
+            "hits": 4
+          },
+          "split": {
+            "games": 10,
+            "hits": 10
+          },
+          "avg": 2.57,
+          "teamName": "Nets",
+          "sid": "8147712124704129433",
+          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/8147712124704129433",
+          "note": "Over 1.5 in 7 straight games.",
+          "seasonAvg": 2.8
+        },
+        {
+          "id": "2026-12-20-s-nba-401910154-o-okongwu-assists-1.5",
+          "createdAt": "2026-12-20T14:00:54.680Z",
+          "gameStart": "2026-12-21T00:00Z",
+          "gameId": 401910154,
+          "sport": "nba",
+          "kind": "streak",
+          "player": "Onyeka Okongwu",
+          "team": "ATL",
+          "opponent": "OKC",
+          "market": "assists",
+          "line": 1.5,
+          "side": "over",
+          "modelProb": 0.7647058823529411,
+          "limitOdds": -325,
+          "mean": 1.5,
+          "price": -325,
+          "book": "Hard Rock",
+          "streak": 6,
+          "home": true,
+          "alt": true,
+          "h2h": {
+            "games": 4,
+            "hits": 4
+          },
+          "split": {
+            "games": 5,
+            "hits": 4
+          },
+          "avg": 3.33,
+          "teamName": "Hawks",
+          "sid": "9119989851756822923",
+          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/9119989851756822923",
+          "note": "Over 1.5 in 6 straight games.",
+          "seasonAvg": 2.6,
+          "watch": "hot"
+        },
+        {
+          "id": "2026-12-20-s-nba-401910157-t-herro-threes-1.5",
+          "createdAt": "2026-12-20T14:00:54.680Z",
+          "gameStart": "2026-12-21T01:00Z",
+          "gameId": 401910157,
+          "sport": "nba",
+          "kind": "streak",
+          "player": "Tyler Herro",
+          "team": "MIL",
+          "opponent": "GSW",
+          "market": "threes",
+          "line": 1.5,
+          "side": "over",
+          "modelProb": 0.7894736842105263,
+          "limitOdds": -375,
+          "mean": 1.5,
+          "price": -350,
+          "book": "Hard Rock",
+          "streak": 12,
+          "home": true,
+          "alt": true,
+          "h2h": {
+            "games": 2,
+            "hits": 2
+          },
+          "split": {
+            "games": 5,
+            "hits": 5
+          },
+          "avg": 3.5,
+          "teamName": "Bucks",
+          "sid": "8607990234227016100",
+          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/8607990234227016100",
+          "note": "Over 1.5 in 12 straight games.",
+          "seasonAvg": 3
+        }
+      ],
+      "swapped": [
+        "Darius Garland 6+ assists",
+        "Jayson Tatum 6+ rebounds"
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "sport": "multi",
+      "lockedAt": "2026-12-20T18:52:21.673Z",
+      "rule": 4,
+      "legs": [
+        {
+          "id": "2026-12-20-s-nba-401910149-t-murphy-assists-1.5",
+          "createdAt": "2026-12-20T14:00:54.680Z",
+          "gameStart": "2026-12-20T20:00Z",
+          "gameId": 401910149,
+          "sport": "nba",
+          "kind": "streak",
+          "player": "Trey Murphy",
+          "team": "BKN",
+          "opponent": "WAS",
+          "market": "assists",
+          "line": 1.5,
+          "side": "over",
+          "modelProb": 0.7647058823529411,
+          "limitOdds": -325,
+          "mean": 1.5,
+          "price": -325,
+          "book": "Hard Rock",
+          "streak": 7,
+          "home": true,
+          "alt": true,
+          "h2h": {
+            "games": 4,
+            "hits": 4
+          },
+          "split": {
+            "games": 10,
+            "hits": 10
+          },
+          "avg": 2.57,
+          "teamName": "Nets",
+          "sid": "8147712124704129433",
+          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/8147712124704129433",
+          "note": "Over 1.5 in 7 straight games.",
+          "seasonAvg": 2.8
+        },
+        {
+          "id": "2026-12-20-s-nba-401910154-o-okongwu-assists-1.5",
+          "createdAt": "2026-12-20T14:00:54.680Z",
+          "gameStart": "2026-12-21T00:00Z",
+          "gameId": 401910154,
+          "sport": "nba",
+          "kind": "streak",
+          "player": "Onyeka Okongwu",
+          "team": "ATL",
+          "opponent": "OKC",
+          "market": "assists",
+          "line": 1.5,
+          "side": "over",
+          "modelProb": 0.7647058823529411,
+          "limitOdds": -325,
+          "mean": 1.5,
+          "price": -325,
+          "book": "Hard Rock",
+          "streak": 6,
+          "home": true,
+          "alt": true,
+          "h2h": {
+            "games": 4,
+            "hits": 4
+          },
+          "split": {
+            "games": 5,
+            "hits": 4
+          },
+          "avg": 3.33,
+          "teamName": "Hawks",
+          "sid": "9119989851756822923",
+          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/9119989851756822923",
+          "note": "Over 1.5 in 6 straight games.",
+          "seasonAvg": 2.6,
+          "watch": "hot"
+        },
+        {
+          "id": "2026-12-20-s-nba-401910157-t-herro-threes-1.5",
+          "createdAt": "2026-12-20T14:00:54.680Z",
+          "gameStart": "2026-12-21T01:00Z",
+          "gameId": 401910157,
+          "sport": "nba",
+          "kind": "streak",
+          "player": "Tyler Herro",
+          "team": "MIL",
+          "opponent": "GSW",
+          "market": "threes",
+          "line": 1.5,
+          "side": "over",
+          "modelProb": 0.7894736842105263,
+          "limitOdds": -375,
+          "mean": 1.5,
+          "price": -350,
+          "book": "Hard Rock",
+          "streak": 12,
+          "home": true,
+          "alt": true,
+          "h2h": {
+            "games": 2,
+            "hits": 2
+          },
+          "split": {
+            "games": 5,
+            "hits": 5
+          },
+          "avg": 3.5,
+          "teamName": "Bucks",
+          "sid": "8607990234227016100",
+          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/8607990234227016100",
+          "note": "Over 1.5 in 12 straight games.",
+          "seasonAvg": 3
+        }
+      ],
+      "swapped": [
+        "Darius Garland 6+ assists",
+        "Jayson Tatum 6+ rebounds"
       ]
     }
   ]

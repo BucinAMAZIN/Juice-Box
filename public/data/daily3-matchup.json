@@ -2224,7 +2224,7 @@
     },
     {
       "date": "2026-12-20",
-      "lockedAt": "2026-12-20T18:01:33.283Z",
+      "lockedAt": "2026-12-20T18:52:21.673Z",
       "rule": 4,
       "legs": [
         {
@@ -2300,41 +2300,44 @@
           "seasonAvg": 3.3
         },
         {
-          "id": "2026-12-20-s-nba-401910156-d-robinson-points-9.5",
+          "id": "2026-12-20-s-nba-401910157-t-herro-threes-1.5",
           "createdAt": "2026-12-20T14:00:54.680Z",
           "gameStart": "2026-12-21T01:00Z",
-          "gameId": 401910156,
+          "gameId": 401910157,
           "sport": "nba",
           "kind": "streak",
-          "player": "Duncan Robinson",
-          "team": "DET",
-          "opponent": "BOS",
-          "market": "points",
-          "line": 9.5,
+          "player": "Tyler Herro",
+          "team": "MIL",
+          "opponent": "GSW",
+          "market": "threes",
+          "line": 1.5,
           "side": "over",
-          "modelProb": 0.7333333333333333,
-          "limitOdds": -275,
-          "mean": 9.5,
-          "price": -260,
+          "modelProb": 0.7894736842105263,
+          "limitOdds": -375,
+          "mean": 1.5,
+          "price": -350,
           "book": "Hard Rock",
-          "streak": 7,
-          "home": false,
+          "streak": 12,
+          "home": true,
           "alt": true,
           "h2h": {
-            "games": 5,
-            "hits": 4
+            "games": 2,
+            "hits": 2
           },
           "split": {
-            "games": 10,
-            "hits": 10
+            "games": 5,
+            "hits": 5
           },
-          "avg": 13.29,
-          "teamName": "Pistons",
-          "sid": "7027383625815556490",
-          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/7027383625815556490",
-          "note": "Over 9.5 in 7 straight games.",
-          "seasonAvg": 15.4
+          "avg": 3.5,
+          "teamName": "Bucks",
+          "sid": "8607990234227016100",
+          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/8607990234227016100",
+          "note": "Over 1.5 in 12 straight games.",
+          "seasonAvg": 3
         }
+      ],
+      "swapped": [
+        "Duncan Robinson 10+ points"
       ]
     }
   ]
