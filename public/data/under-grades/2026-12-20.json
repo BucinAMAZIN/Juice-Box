@@ -1,6 +1,6 @@
 {
   "date": "2026-12-20",
-  "gradedAt": "2026-12-20T21:10:19.161Z",
+  "gradedAt": "2026-12-20T21:34:15.196Z",
   "grades": [
     {
       "pickId": "2026-12-20-u-nhl-2026020576-d-pastrnak-points-1.5",
@@ -403,6 +403,96 @@
       "actual": 1,
       "outcome": "win",
       "profitAtLimit": 0.9523809523809523
+    },
+    {
+      "pickId": "2026-12-20-u-nfl-401873134-t-hurst-receptions-3.5",
+      "actual": 3,
+      "outcome": "win",
+      "profitAtLimit": 0.606060606060606
+    },
+    {
+      "pickId": "2026-12-20-u-nfl-401873132-w-marks-receptions-2.5",
+      "actual": 3,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-20-u-nfl-401873134-a-estime-receptions-0.5",
+      "actual": 2,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-20-u-nfl-401873132-w-marks-rushRecYds-56.5",
+      "actual": 16,
+      "outcome": "win",
+      "profitAtLimit": 0.8695652173913042
+    },
+    {
+      "pickId": "2026-12-20-u-nfl-401873134-b-mayfield-passYds-232.5",
+      "actual": 167,
+      "outcome": "win",
+      "profitAtLimit": 0.8695652173913042
+    },
+    {
+      "pickId": "2026-12-20-u-nfl-401873134-b-mayfield-passYds-233.5",
+      "actual": 167,
+      "outcome": "win",
+      "profitAtLimit": 0.8695652173913042
+    },
+    {
+      "pickId": "2026-12-20-u-nfl-401873134-c-otton-recYds-31.5",
+      "actual": 32,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-20-u-nfl-401873134-e-egbuka-recYds-42.5",
+      "actual": 21,
+      "outcome": "win",
+      "profitAtLimit": 0.8695652173913042
+    },
+    {
+      "pickId": "2026-12-20-u-nfl-401873134-e-egbuka-recYds-43.5",
+      "actual": 21,
+      "outcome": "win",
+      "profitAtLimit": 0.8695652173913042
+    },
+    {
+      "pickId": "2026-12-20-u-nfl-401873134-s-rattler-passYds-206.5",
+      "actual": 241,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-20-u-nfl-401873134-s-rattler-passYds-207.5",
+      "actual": 241,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-20-u-nfl-401873134-s-rattler-passYds-208.5",
+      "actual": 241,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-20-u-nfl-401873134-s-rattler-rushYds-18.5",
+      "actual": 14,
+      "outcome": "win",
+      "profitAtLimit": 0.8695652173913042
+    },
+    {
+      "pickId": "2026-12-20-u-nfl-401873134-t-hurst-recYds-42.5",
+      "actual": 29,
+      "outcome": "win",
+      "profitAtLimit": 0.8695652173913042
+    },
+    {
+      "pickId": "2026-12-20-u-nfl-401873132-m-harrison-receptions-2.5",
+      "actual": 4,
+      "outcome": "loss",
+      "profitAtLimit": -1
     }
   ]
 }
