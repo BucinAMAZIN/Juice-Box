@@ -1,6 +1,6 @@
 {
   "date": "2026-12-19",
-  "gradedAt": "2026-12-20T03:03:03.078Z",
+  "gradedAt": "2026-12-20T03:33:00.574Z",
   "grades": [
     {
       "pickId": "2026-12-19-u-nhl-2026020567-d-pastrnak-sog-3.5",
@@ -1078,6 +1078,66 @@
     },
     {
       "pickId": "2026-12-19-u-nhl-2026020570-a-matthews-sog-2.5",
+      "actual": 4,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-19-u-nhl-2026020572-c-coyle-sog-2.5",
+      "actual": 3,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-19-u-nhl-2026020572-a-panarin-points-1.5",
+      "actual": 4,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-19-u-nhl-2026020572-k-johnson-sog-2.5",
+      "actual": 0,
+      "outcome": "win",
+      "profitAtLimit": 0.5128205128205128
+    },
+    {
+      "pickId": "2026-12-19-u-nhl-2026020572-q-byfield-sog-2.5",
+      "actual": 0,
+      "outcome": "win",
+      "profitAtLimit": 0.5714285714285714
+    },
+    {
+      "pickId": "2026-12-19-u-nhl-2026020572-z-werenski-sog-3.5",
+      "actual": 4,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-19-u-nhl-2026020572-a-fantilli-sog-2.5",
+      "actual": 5,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-19-u-nhl-2026020572-a-kempe-sog-2.5",
+      "actual": 6,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-19-u-nhl-2026020572-a-panarin-sog-2.5",
+      "actual": 3,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-19-u-nhl-2026020572-a-laferriere-sog-2.5",
+      "actual": 3,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-19-u-nhl-2026020572-z-werenski-sog-2.5",
       "actual": 4,
       "outcome": "loss",
       "profitAtLimit": -1

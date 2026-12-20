@@ -1,6 +1,6 @@
 {
   "date": "2026-12-19",
-  "gradedAt": "2026-12-20T03:03:07.620Z",
+  "gradedAt": "2026-12-20T03:33:04.299Z",
   "grades": [
     {
       "pickId": "2026-12-19-f-nhl-2026020567-m-geekie-sog-2.5",
@@ -2107,6 +2107,72 @@
       "actual": 2,
       "outcome": "win",
       "profitAtLimit": 0.22222222222222232
+    },
+    {
+      "pickId": "2026-12-19-f-nhl-2026020572-k-fiala-sog-1.5",
+      "actual": 1,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-19-f-nhl-2026020572-a-kempe-sog-1.5",
+      "actual": 6,
+      "outcome": "win",
+      "profitAtLimit": 0.2857142857142856
+    },
+    {
+      "pickId": "2026-12-19-f-nhl-2026020572-a-laferriere-sog-1.5",
+      "actual": 3,
+      "outcome": "win",
+      "profitAtLimit": 0.21097046413502119
+    },
+    {
+      "pickId": "2026-12-19-f-nhl-2026020572-t-moore-sog-0.5",
+      "actual": 1,
+      "outcome": "win",
+      "profitAtLimit": 0.21097046413502119
+    },
+    {
+      "pickId": "2026-12-19-f-nhl-2026020572-a-kempe-points-0.5",
+      "actual": 2,
+      "outcome": "win",
+      "profitAtLimit": 0.5405405405405406
+    },
+    {
+      "pickId": "2026-12-19-f-nhl-2026020572-a-panarin-points-0.5",
+      "actual": 4,
+      "outcome": "win",
+      "profitAtLimit": 0.3999999999999999
+    },
+    {
+      "pickId": "2026-12-19-f-nhl-2026020572-a-panarin-assists-0.5",
+      "actual": 4,
+      "outcome": "win",
+      "profitAtLimit": 0.8695652173913042
+    },
+    {
+      "pickId": "2026-12-19-f-nhl-2026020572-a-laferriere-sog-2.5",
+      "actual": 3,
+      "outcome": "win",
+      "profitAtLimit": 0.625
+    },
+    {
+      "pickId": "2026-12-19-f-nhl-2026020572-a-panarin-sog-1.5",
+      "actual": 3,
+      "outcome": "win",
+      "profitAtLimit": 0.25
+    },
+    {
+      "pickId": "2026-12-19-f-nhl-2026020572-d-mateychuk-sog-0.5",
+      "actual": 0,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-19-f-nhl-2026020572-e-haula-sog-0.5",
+      "actual": 1,
+      "outcome": "win",
+      "profitAtLimit": 0.25
     }
   ]
 }

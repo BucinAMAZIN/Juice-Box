@@ -1,6 +1,6 @@
 {
   "date": "2026-12-19",
-  "gradedAt": "2026-12-20T03:03:02.156Z",
+  "gradedAt": "2026-12-20T03:32:59.958Z",
   "grades": [
     {
       "pickId": "2026-12-19-w-nhl-2026020567-j-peterka-sog-0.5",
@@ -11,6 +11,12 @@
     {
       "pickId": "2026-12-19-w-nhl-2026020570-j-roslovic-sog-0.5",
       "actual": 2,
+      "outcome": "win",
+      "profitAtLimit": 0.21097046413502119
+    },
+    {
+      "pickId": "2026-12-19-w-nhl-2026020572-t-moore-sog-0.5",
+      "actual": 1,
       "outcome": "win",
       "profitAtLimit": 0.21097046413502119
     }
