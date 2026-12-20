@@ -1689,7 +1689,11 @@
       "avg": 49.17,
       "teamName": "Mavericks",
       "note": "Over 42.5 in 6 straight games.",
-      "seasonAvg": 40.3
+      "seasonAvg": 40.3,
+      "h2h": {
+        "games": 2,
+        "hits": 0
+      }
     },
     {
       "id": "2026-12-19-s-nba-401910147-c-flagg-ra-14.5",
@@ -1823,7 +1827,11 @@
       "avg": 49.17,
       "teamName": "Mavericks",
       "note": "Over 41.5 in 6 straight games.",
-      "seasonAvg": 40.3
+      "seasonAvg": 40.3,
+      "h2h": {
+        "games": 2,
+        "hits": 0
+      }
     },
     {
       "id": "2026-12-19-s-nba-401910145-b-miller-rebounds-3.5",
@@ -2064,7 +2072,11 @@
       "avg": 49.17,
       "teamName": "Mavericks",
       "note": "Over 40.5 in 6 straight games.",
-      "seasonAvg": 40.3
+      "seasonAvg": 40.3,
+      "h2h": {
+        "games": 2,
+        "hits": 0
+      }
     },
     {
       "id": "2026-12-19-s-nba-401910147-c-flagg-pra-39.5",
@@ -2233,7 +2245,11 @@
       "avg": 38.33,
       "teamName": "Mavericks",
       "note": "Over 31.5 in 6 straight games.",
-      "seasonAvg": 32.6
+      "seasonAvg": 32.6,
+      "h2h": {
+        "games": 2,
+        "hits": 0
+      }
     },
     {
       "id": "2026-12-19-s-nba-401910146-g-bitadze-ra-8.5",
@@ -3191,7 +3207,15 @@
       "teamName": "Lakers",
       "note": "Over 28.5 in 5 straight games.",
       "seasonAvg": 29.5,
-      "watch": "hot"
+      "watch": "hot",
+      "h2h": {
+        "games": 6,
+        "hits": 2
+      },
+      "split": {
+        "games": 20,
+        "hits": 9
+      }
     },
     {
       "id": "2026-12-19-s-nba-401910147-i-okoro-pra-12.5",
@@ -8021,6 +8045,36 @@
       "avg": 73.8,
       "teamName": "Seahawks",
       "note": "Over 14.5 in 20 straight games."
+    },
+    {
+      "id": "2026-12-19-s-nba-401910147-t-jones-pra-14.5",
+      "createdAt": "2026-12-19T23:59:07.964Z",
+      "gameStart": "2026-12-20T01:00Z",
+      "gameId": 401910147,
+      "sport": "nba",
+      "kind": "streak",
+      "player": "Tre Jones",
+      "team": "CHI",
+      "opponent": "DAL",
+      "market": "pra",
+      "line": 14.5,
+      "side": "over",
+      "modelProb": 0.76905311778291,
+      "limitOdds": -333,
+      "mean": 14.5,
+      "price": -333,
+      "book": "Dabble",
+      "streak": 16,
+      "home": false,
+      "alt": true,
+      "split": {
+        "games": 7,
+        "hits": 7
+      },
+      "avg": 21.56,
+      "teamName": "Bulls",
+      "note": "Over 14.5 in 16 straight games.",
+      "seasonAvg": 19.1
     }
   ],
   "tickets": [],
