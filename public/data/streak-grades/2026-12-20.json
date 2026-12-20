@@ -1,6 +1,6 @@
 {
   "date": "2026-12-20",
-  "gradedAt": "2026-12-20T21:30:47.833Z",
+  "gradedAt": "2026-12-20T22:28:09.490Z",
   "grades": [
     {
       "pickId": "2026-12-20-s-nfl-401873132-t-dell-recYds-19.5",
@@ -409,6 +409,60 @@
       "actual": 133,
       "outcome": "loss",
       "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-20-s-nfl-401873128-m-pittman-receptions-0.5",
+      "actual": 1,
+      "outcome": "win",
+      "profitAtLimit": 0.3236245954692556
+    },
+    {
+      "pickId": "2026-12-20-s-nfl-401873128-j-hill-receptions-1.5",
+      "actual": 6,
+      "outcome": "win",
+      "profitAtLimit": 0.2816901408450705
+    },
+    {
+      "pickId": "2026-12-20-s-nfl-401873128-j-hill-rushRecYds-29.5",
+      "actual": 70,
+      "outcome": "win",
+      "profitAtLimit": 0.4761904761904763
+    },
+    {
+      "pickId": "2026-12-20-s-nfl-401873128-m-andrews-receptions-1.5",
+      "actual": 3,
+      "outcome": "win",
+      "profitAtLimit": 0.4065040650406504
+    },
+    {
+      "pickId": "2026-12-20-s-nfl-401873128-m-andrews-recYds-9.5",
+      "actual": 23,
+      "outcome": "win",
+      "profitAtLimit": 0.37735849056603765
+    },
+    {
+      "pickId": "2026-12-20-s-nfl-401873128-j-hill-rushRecYds-24.5",
+      "actual": 70,
+      "outcome": "win",
+      "profitAtLimit": 0.3076923076923077
+    },
+    {
+      "pickId": "2026-12-20-s-nfl-401873128-j-hill-rushRecYds-34.5",
+      "actual": 70,
+      "outcome": "win",
+      "profitAtLimit": 0.7142857142857144
+    },
+    {
+      "pickId": "2026-12-20-s-nfl-401873128-r-dowdle-receptions-0.5",
+      "actual": 3,
+      "outcome": "win",
+      "profitAtLimit": 0.25
+    },
+    {
+      "pickId": "2026-12-20-s-nfl-401873128-j-hill-rushRecYds-35.5",
+      "actual": 70,
+      "outcome": "win",
+      "profitAtLimit": 0.7692307692307692
     }
   ]
 }
