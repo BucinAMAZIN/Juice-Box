@@ -2020,92 +2020,8 @@
     },
     {
       "date": "2026-12-20",
-      "sport": "nhl",
-      "lockedAt": "2026-12-20T15:20:49.151Z",
-      "rule": 3,
-      "legs": [
-        {
-          "id": "2026-12-20-w-nhl-2026020579-t-moore-sog-0.5",
-          "createdAt": "2026-12-20T15:20:49.151Z",
-          "gameStart": "2026-12-20T23:00:00Z",
-          "gameId": 2026020579,
-          "sport": "nhl",
-          "kind": "streak",
-          "player": "Trevor Moore",
-          "team": "LAK",
-          "opponent": "BUF",
-          "market": "sog",
-          "line": 0.5,
-          "side": "over",
-          "modelProb": 0.8257839721254355,
-          "limitOdds": -474,
-          "mean": 0.5,
-          "price": -474,
-          "book": "Hard Rock",
-          "sid": "5678245597545628051",
-          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/5678245597545628051",
-          "teamName": "Kings",
-          "home": false,
-          "note": "Hard Rock line from the wider NHL pool (not on a streak list)."
-        },
-        {
-          "id": "2026-12-20-w-nhl-2026020583-v-podkolzin-sog-0.5",
-          "createdAt": "2026-12-20T15:20:49.151Z",
-          "gameStart": "2026-12-21T00:00:00Z",
-          "gameId": 2026020583,
-          "sport": "nhl",
-          "kind": "streak",
-          "player": "Vasily Podkolzin",
-          "team": "EDM",
-          "opponent": "ANA",
-          "market": "sog",
-          "line": 0.5,
-          "side": "over",
-          "modelProb": 0.8459167950693375,
-          "limitOdds": -549,
-          "mean": 0.5,
-          "price": -549,
-          "book": "Hard Rock",
-          "sid": "7117427153467212175",
-          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/7117427153467212175",
-          "teamName": "Oilers",
-          "home": true,
-          "note": "Hard Rock line from the wider NHL pool (not on a streak list)."
-        },
-        {
-          "id": "2026-12-20-w-nhl-2026020580-n-pionk-sog-0.5",
-          "createdAt": "2026-12-20T15:20:49.151Z",
-          "gameStart": "2026-12-20T22:00:00Z",
-          "gameId": 2026020580,
-          "sport": "nhl",
-          "kind": "streak",
-          "player": "Neal Pionk",
-          "team": "WPG",
-          "opponent": "DAL",
-          "market": "sog",
-          "line": 0.5,
-          "side": "over",
-          "modelProb": 0.7894736842105263,
-          "limitOdds": -375,
-          "mean": 0.5,
-          "price": -375,
-          "book": "Hard Rock",
-          "sid": "2664145301352350112",
-          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/2664145301352350112",
-          "streak": 4,
-          "teamName": "Jets",
-          "home": true,
-          "note": "Hard Rock line from the wider NHL pool (not on a streak list)."
-        }
-      ],
-      "swapped": [
-        "Brayden Point 1+ sog"
-      ]
-    },
-    {
-      "date": "2026-12-20",
       "sport": "nfl",
-      "lockedAt": "2026-12-20T15:47:31.313Z",
+      "lockedAt": "2026-12-20T17:03:05.435Z",
       "rule": 4,
       "legs": [
         {
@@ -2139,8 +2055,8 @@
           },
           "avg": 106.17,
           "teamName": "Titans",
-          "sid": "512530143787483540",
-          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/512530143787483540",
+          "sid": "6543643342476018055",
+          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/6543643342476018055",
           "note": "Over 49.5 in 6 straight games."
         },
         {
@@ -2179,49 +2095,50 @@
           "note": "Over 199.5 in 5 straight games."
         },
         {
-          "id": "2026-12-20-s-nfl-401873138-j-williams-recYds-24.5",
+          "id": "2026-12-20-s-nfl-401873137-p-bryant-recYds-24.5",
           "createdAt": "2026-12-20T14:00:54.680Z",
-          "gameStart": "2026-12-21T01:20Z",
-          "gameId": 401873138,
+          "gameStart": "2026-12-20T21:25Z",
+          "gameId": 401873137,
           "sport": "nfl",
           "kind": "streak",
-          "player": "Jameson Williams",
-          "team": "DET",
-          "opponent": "MIN",
+          "player": "Pat Bryant",
+          "team": "DEN",
+          "opponent": "LV",
           "market": "recYds",
           "line": 24.5,
           "side": "over",
-          "modelProb": 0.8,
-          "limitOdds": -400,
+          "modelProb": 0.8098859315589353,
+          "limitOdds": -426,
           "mean": 24.5,
-          "price": -400,
+          "price": -426,
           "book": "Hard Rock",
-          "streak": 19,
+          "streak": 7,
           "home": false,
           "alt": true,
           "h2h": {
-            "games": 4,
-            "hits": 4
+            "games": 3,
+            "hits": 3
           },
           "split": {
-            "games": 11,
-            "hits": 11
+            "games": 7,
+            "hits": 7
           },
-          "avg": 73.37,
-          "teamName": "Lions",
-          "sid": "3689796206552285614",
-          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/3689796206552285614",
-          "note": "Over 24.5 in 19 straight games."
+          "avg": 59.29,
+          "teamName": "Broncos",
+          "sid": "8881835140198826409",
+          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/8881835140198826409",
+          "note": "Over 24.5 in 7 straight games."
         }
       ],
       "swapped": [
-        "Tank Dell 2+ receptions"
+        "Tank Dell 2+ receptions",
+        "Jameson Williams 25+ recYds"
       ]
     },
     {
       "date": "2026-12-20",
       "sport": "multi",
-      "lockedAt": "2026-12-20T15:47:31.313Z",
+      "lockedAt": "2026-12-20T17:03:05.435Z",
       "rule": 4,
       "legs": [
         {
@@ -2255,8 +2172,8 @@
           },
           "avg": 106.17,
           "teamName": "Titans",
-          "sid": "512530143787483540",
-          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/512530143787483540",
+          "sid": "6543643342476018055",
+          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/6543643342476018055",
           "note": "Over 49.5 in 6 straight games."
         },
         {
@@ -2296,43 +2213,128 @@
           "seasonAvg": 15.4
         },
         {
-          "id": "2026-12-20-s-nfl-401873138-j-williams-recYds-24.5",
+          "id": "2026-12-20-s-nfl-401873137-p-bryant-recYds-24.5",
           "createdAt": "2026-12-20T14:00:54.680Z",
-          "gameStart": "2026-12-21T01:20Z",
-          "gameId": 401873138,
+          "gameStart": "2026-12-20T21:25Z",
+          "gameId": 401873137,
           "sport": "nfl",
           "kind": "streak",
-          "player": "Jameson Williams",
-          "team": "DET",
-          "opponent": "MIN",
+          "player": "Pat Bryant",
+          "team": "DEN",
+          "opponent": "LV",
           "market": "recYds",
           "line": 24.5,
           "side": "over",
-          "modelProb": 0.8,
-          "limitOdds": -400,
+          "modelProb": 0.8098859315589353,
+          "limitOdds": -426,
           "mean": 24.5,
-          "price": -400,
+          "price": -426,
           "book": "Hard Rock",
-          "streak": 19,
+          "streak": 7,
           "home": false,
           "alt": true,
           "h2h": {
-            "games": 4,
-            "hits": 4
+            "games": 3,
+            "hits": 3
           },
           "split": {
-            "games": 11,
-            "hits": 11
+            "games": 7,
+            "hits": 7
           },
-          "avg": 73.37,
-          "teamName": "Lions",
-          "sid": "3689796206552285614",
-          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/3689796206552285614",
-          "note": "Over 24.5 in 19 straight games."
+          "avg": 59.29,
+          "teamName": "Broncos",
+          "sid": "8881835140198826409",
+          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/8881835140198826409",
+          "note": "Over 24.5 in 7 straight games."
         }
       ],
       "swapped": [
-        "Tank Dell 2+ receptions"
+        "Tank Dell 2+ receptions",
+        "Jameson Williams 25+ recYds"
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "sport": "nhl",
+      "lockedAt": "2026-12-20T17:03:05.435Z",
+      "rule": 3,
+      "legs": [
+        {
+          "id": "2026-12-20-w-nhl-2026020579-t-moore-sog-0.5",
+          "createdAt": "2026-12-20T17:03:05.435Z",
+          "gameStart": "2026-12-20T23:00:00Z",
+          "gameId": 2026020579,
+          "sport": "nhl",
+          "kind": "streak",
+          "player": "Trevor Moore",
+          "team": "LAK",
+          "opponent": "BUF",
+          "market": "sog",
+          "line": 0.5,
+          "side": "over",
+          "modelProb": 0.8181818181818182,
+          "limitOdds": -450,
+          "mean": 0.5,
+          "price": -450,
+          "book": "Hard Rock",
+          "sid": "5678245597545628051",
+          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/5678245597545628051",
+          "teamName": "Kings",
+          "home": false,
+          "note": "Hard Rock line from the wider NHL pool (not on a streak list)."
+        },
+        {
+          "id": "2026-12-20-w-nhl-2026020583-v-podkolzin-sog-0.5",
+          "createdAt": "2026-12-20T17:03:05.435Z",
+          "gameStart": "2026-12-21T00:00:00Z",
+          "gameId": 2026020583,
+          "sport": "nhl",
+          "kind": "streak",
+          "player": "Vasily Podkolzin",
+          "team": "EDM",
+          "opponent": "ANA",
+          "market": "sog",
+          "line": 0.5,
+          "side": "over",
+          "modelProb": 0.8459167950693375,
+          "limitOdds": -549,
+          "mean": 0.5,
+          "price": -549,
+          "book": "Hard Rock",
+          "sid": "7117427153467212175",
+          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/7117427153467212175",
+          "teamName": "Oilers",
+          "home": true,
+          "note": "Hard Rock line from the wider NHL pool (not on a streak list)."
+        },
+        {
+          "id": "2026-12-20-w-nhl-2026020580-n-pionk-sog-0.5",
+          "createdAt": "2026-12-20T17:03:05.435Z",
+          "gameStart": "2026-12-20T22:00:00Z",
+          "gameId": 2026020580,
+          "sport": "nhl",
+          "kind": "streak",
+          "player": "Neal Pionk",
+          "team": "WPG",
+          "opponent": "DAL",
+          "market": "sog",
+          "line": 0.5,
+          "side": "over",
+          "modelProb": 0.7894736842105263,
+          "limitOdds": -375,
+          "mean": 0.5,
+          "price": -375,
+          "book": "Hard Rock",
+          "sid": "2664145301352350112",
+          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/2664145301352350112",
+          "streak": 4,
+          "teamName": "Jets",
+          "home": true,
+          "note": "Hard Rock line from the wider NHL pool (not on a streak list)."
+        }
+      ],
+      "swapped": [
+        "Brayden Point 1+ sog"
       ]
     }
   ]
