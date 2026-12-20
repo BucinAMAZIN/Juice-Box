@@ -45,6 +45,19 @@ export interface Ticket {
 }
 
 export const MARKETS: Array<[string, string, RegExp]> = [
+  // Prop types added Dec 20. These come first: "KICKING POINTS" and "EXTRA POINTS" must not read as points, nor "FIELD GOALS" as goals.
+  ["stocks", "Steals + Blocks", /steals?\s*(\+|and|&)\s*blocks?|\bstocks\b/i],
+  ["steals", "Steals", /\bsteals?\b/i],
+  ["dd", "Double-Double", /double\s*-?\s*double/i],
+  ["kickPts", "Kicking Points", /kicking\s*points?/i],
+  ["fgm", "Field Goals Made", /field\s*goals?(\s*made)?/i],
+  ["xpm", "Extra Points Made", /extra\s*points?(\s*made)?/i],
+  ["passAtt", "Passing Attempts", /pass(ing)?\s*att(empt)?s?/i],
+  ["passCmp", "Completions", /completions?|pass(ing)?\s*comp/i],
+  ["ints", "Interceptions Thrown", /interceptions?|\bints?\b/i],
+  ["saves", "Saves", /\bsaves?\b/i],
+  // Read so the leg is named right, though no free box score grades it (no power-play assists): it is marked by hand.
+  ["ppp", "Power Play Points", /power\s*-?\s*play\s*points?|\bppp\b/i],
   // The stats of a combo can come in any order on a slip (Points + Assists + Rebounds is still PRA), so these look for each stat anywhere in the text.
   ["pra", "Points + Rebounds + Assists", /^(?=.*\b(?:pts?|points?)\b)(?=.*\b(?:reb|rebs|rebounds?)\b)(?=.*\b(?:ast|asts|assists?)\b)|\bpra\b/i],
   ["pr", "Points + Rebounds", /^(?=.*\b(?:pts?|points?)\b)(?=.*\b(?:reb|rebs|rebounds?)\b)|\bpr\b/i],

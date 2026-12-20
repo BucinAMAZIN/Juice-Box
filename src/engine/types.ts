@@ -8,7 +8,16 @@ export type NbaMarket = "points" | "rebounds" | "assists" | "threes" | "pr" | "p
 export type NflMarket = "passYds" | "rushYds" | "recYds" | "receptions" | "rushRecYds";
 /** Football touchdown markets: passing touchdowns, and anytime touchdown scorer (rushing + receiving, line 0.5). */
 export type NflTdMarket = "passTds" | "tds";
-export type PickMarket = NhlMarket | NbaMarket | NflMarket | NflTdMarket;
+/**
+ * Prop types added Dec 20 on Jasen's word ("We should allow all props"): every Hard Rock player prop Linemate prices that a
+ * free box score can grade. NBA steals, steals + blocks ("stocks") and double-double ("dd"); NFL rushing attempts, passing
+ * attempts and completions, interceptions thrown, kicking points, field goals and extra points made; NHL goalie saves.
+ */
+export type NbaExtraMarket = "steals" | "stocks" | "dd";
+export type NflExtraMarket = "rushAtt" | "passAtt" | "passCmp" | "ints" | "kickPts" | "fgm" | "xpm";
+export type NhlExtraMarket = "saves";
+export type ExtraMarket = NbaExtraMarket | NflExtraMarket | NhlExtraMarket;
+export type PickMarket = NhlMarket | NbaMarket | NflMarket | NflTdMarket | ExtraMarket;
 export type PickOutcome = "win" | "loss" | "push";
 
 /** A pick the engine hands out. Frozen when written to the day file. */

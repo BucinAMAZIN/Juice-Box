@@ -1,3 +1,4 @@
+import { extraMap } from "../engine/extramarkets";
 import { americanToDecimal, decimalToAmerican } from "../core/odds";
 import { hardRockUrl } from "../data/hardrock";
 import type { DayFile, DayGrades, GradedPick, HandedPick } from "../engine/types";
@@ -38,10 +39,12 @@ export const streakSource: PicksSource = {
 
 export const SPORT: Record<string, string> = { nba: "NBA", nfl: "NFL", nhl: "NHL", mlb: "MLB" };
 export const MARKET_LABEL: Record<string, string> = {
+  ...extraMap((i) => i.label),
   points: "Points", rebounds: "Rebounds", assists: "Assists", threes: "Three Pointers", pr: "Points + Rebounds", pa: "Points + Assists", ra: "Rebounds + Assists", pra: "Points + Rebounds + Assists", passTds: "Passing TDs", tds: "Anytime TD",
   passYds: "Passing Yards", rushYds: "Rushing Yards", recYds: "Receiving Yards", receptions: "Receptions", rushRecYds: "Rush + Rec Yards", sog: "Shots on Goal", goals: "Goals",
 };
 export const SHORT_LABEL: Record<string, string> = {
+  ...extraMap((i) => i.short),
   points: "Points", rebounds: "Rebounds", assists: "Assists", threes: "Threes", pr: "Pts+Reb", pa: "Pts+Ast", ra: "Reb+Ast", pra: "PRA", passTds: "Pass TDs", tds: "Anytime TD",
   passYds: "Pass Yds", rushYds: "Rush Yds", recYds: "Rec Yds", receptions: "Receptions", rushRecYds: "Rush+Rec", sog: "Shots", goals: "Goals",
 };

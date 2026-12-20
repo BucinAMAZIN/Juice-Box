@@ -1,3 +1,4 @@
+import { extraMap } from "./extramarkets";
 import { atLeast } from "../core/ladder";
 import { americanToDecimal, decimalToAmerican, impliedProb } from "../core/odds";
 import type { Projection } from "./project";
@@ -10,6 +11,7 @@ export const LIMIT_EDGE = 0.02;
 
 /** Alt-line rungs per market, as "n+" thresholds. League leaders are the only players priced, so the ladders run high. */
 export const THRESHOLDS: Record<PickMarket, number[]> = {
+  ...extraMap(() => [] as number[]),
   sog: [2, 3, 4, 5, 6],
   points: [1, 2],
   goals: [1],
@@ -79,6 +81,7 @@ export function candidatesFrom(projections: Projection[]): Candidate[] {
 const within = (x: number, [lo, hi]: [number, number]) => x >= lo && x <= hi;
 
 const WHAT: Record<PickMarket, string> = {
+  ...extraMap((i) => i.label.toLowerCase()),
   sog: "shots on goal",
   points: "points",
   goals: "goals",

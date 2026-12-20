@@ -1,3 +1,4 @@
+import { extraMap } from "./extramarkets";
 import { impliedProb } from "../core/odds";
 import type { Candidate } from "./select";
 import { segmentKey, type Priors } from "./priors";
@@ -6,6 +7,7 @@ import type { Sport } from "../core/potd";
 
 /** ParlayBOT's family names for each market we price. */
 export const FAMILY: Record<PickMarket, string> = {
+  ...extraMap((i) => i.label),
   sog: "SOG",
   points: "Player points",
   goals: "Goals",

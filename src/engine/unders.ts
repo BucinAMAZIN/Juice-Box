@@ -22,11 +22,13 @@ export type NhlUnderMarket = "sog" | "points" | "assists";
 export type NbaUnderMarket = "points" | "rebounds" | "assists" | "threes" | "pr" | "pa" | "ra" | "pra";
 export type NflUnderMarket = "passYds" | "rushYds" | "recYds" | "receptions" | "rushRecYds";
 export type UnderMarket = NhlUnderMarket | NbaUnderMarket | NflUnderMarket;
+const NBA_UNDER_OK: Record<NbaUnderMarket, true> = { points: true, rebounds: true, assists: true, threes: true, pr: true, pa: true, ra: true, pra: true };
 /** Linemate market names per sport, mapped to ours. */
 export const UNDER_MARKETS: Record<UnderSport, Record<string, UnderMarket>> = {
   nhl: { SHOTS_ON_GOAL: "sog", POINTS: "points", ASSISTS: "assists" },
-  nba: STREAK_MARKETS_LM.nba as Record<string, NbaUnderMarket>,
-  nfl: STREAK_MARKETS_LM.nfl as Record<string, NflUnderMarket>,
+  // Unders keep their own prop types: the added ones (Dec 20) have no season average yet, and an under here needs one.
+  nba: Object.fromEntries(Object.entries(STREAK_MARKETS_LM.nba).filter(([, m]) => m in NBA_UNDER_OK)) as Record<string, NbaUnderMarket>,
+  nfl: Object.fromEntries(Object.entries(STREAK_MARKETS_LM.nfl).filter(([, m]) => ["passYds", "rushYds", "recYds", "receptions", "rushRecYds", "passTds", "tds"].includes(m))) as Record<string, NflUnderMarket>,
 };
 export const UNDER_MARKETS_LM = UNDER_MARKETS.nhl;
 /** NHL: lowest line an under is listed at, per market: 2.5 is "under 3 shots", 1.5 is "under 2 points or assists". */
@@ -43,6 +45,10 @@ export function seasonAvgFor(sport: UnderSport, market: UnderMarket, rec: Partia
     if (market === "rushRecYds") return rec.rushYds != null && rec.recYds != null ? rec.rushYds + rec.recYds : undefined;
     return rec[market] ?? undefined;
   }
+  // The steals props (Dec 20) read their own averages; a double-double has none.
+  if ((market as string) === "steals") return rec.steals ?? undefined;
+  if ((market as string) === "stocks") return rec.steals != null && rec.blocks != null ? rec.steals + rec.blocks : undefined;
+  if (!NBA_PARTS[market as NbaUnderMarket]) return undefined;
   const parts = NBA_PARTS[market as NbaUnderMarket].map((m) => rec[m]);
   return parts.some((v) => v == null) ? undefined : parts.reduce<number>((a, v) => a + v!, 0);
 }

@@ -1,3 +1,4 @@
+import { extraMap } from "../engine/extramarkets";
 import type { DayLinks } from "../engine/links";
 import type { DayFile, DayGrades, HandedPick } from "../engine/types";
 import { hardRockUrl } from "../data/hardrock";
@@ -40,6 +41,7 @@ export const liveSource: PicksSource = {
 
 const SPORT: Record<string, string> = { nba: "NBA", nfl: "NFL", nhl: "NHL", mlb: "MLB" };
 const WHAT: Record<string, string> = {
+  ...extraMap((i) => i.label.toLowerCase()),
   sog: "shots on goal", points: "points", goals: "goals", assists: "assists", rebounds: "rebounds", threes: "threes made",
   passYds: "passing yards", rushYds: "rushing yards", recYds: "receiving yards", receptions: "receptions", rushRecYds: "rushing + receiving yards", passTds: "passing touchdowns", tds: "anytime touchdown",
   pr: "points + rebounds", pa: "points + assists", ra: "rebounds + assists", pra: "points + rebounds + assists",

@@ -6,7 +6,7 @@ import { nameKey } from "../data/nhl";
 import type { Projection } from "./project";
 import { LM_NAMES } from "./pricing";
 import type { Candidate } from "./select";
-import type { NflMarket, NflTdMarket } from "./types";
+import type { NflExtraMarket, NflMarket, NflTdMarket } from "./types";
 
 export const NFL_MARKETS: NflMarket[] = ["passYds", "rushYds", "recYds", "receptions", "rushRecYds"];
 export const LEADER_COUNT = 12;
@@ -18,9 +18,15 @@ export const SEASON_WEIGHT = 4;
 /** Game-to-game spread as a share of the mean. Receivers and runners are boom or bust; passers are steadier. */
 export const NFL_CV: Record<NflMarket, number> = { passYds: 0.3, rushYds: 0.7, recYds: 0.75, receptions: 0.45, rushRecYds: 0.6 };
 
-export function statOf(l: { passYds: number; rushYds: number; recYds: number; receptions: number; rushAtt?: number; passTds?: number; rushTds?: number; recTds?: number }, m: NflMarket | NflTdMarket | "rushAtt"): number {
+export function statOf(l: { passYds: number; rushYds: number; recYds: number; receptions: number; rushAtt?: number; passAtt?: number; passCmp?: number; ints?: number; kickPts?: number; fgm?: number; xpm?: number; passTds?: number; rushTds?: number; recTds?: number }, m: NflMarket | NflTdMarket | NflExtraMarket): number {
   switch (m) {
     case "rushAtt": return l.rushAtt ?? 0;
+    case "passAtt": return l.passAtt ?? 0;
+    case "passCmp": return l.passCmp ?? 0;
+    case "ints": return l.ints ?? 0;
+    case "kickPts": return l.kickPts ?? 0;
+    case "fgm": return l.fgm ?? 0;
+    case "xpm": return l.xpm ?? 0;
     case "passYds": return l.passYds;
     case "rushYds": return l.rushYds;
     case "recYds": return l.recYds;

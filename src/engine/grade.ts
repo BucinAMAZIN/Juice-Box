@@ -67,7 +67,8 @@ export function gradeDay(
       out.open.push({ pickId: pick.id, reason: "Game not final" });
       continue;
     }
-    const player = findPlayer(box, pick.player, pick.team);
+    // Saves are a goalie's number; goalies are listed apart from skaters.
+    const player = pick.market === "saves" ? findPlayer({ ...box, players: box.goalies ?? [] }, pick.player, pick.team) : findPlayer(box, pick.player, pick.team);
     if (!player) {
       out.open.push({ pickId: pick.id, reason: "Player not in box score (scratched or renamed)" });
       continue;

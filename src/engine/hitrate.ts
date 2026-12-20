@@ -1,3 +1,4 @@
+import { extraMap } from "./extramarkets";
 /**
  * "Picks like this hit X%": how often graded picks in the same category actually went over, where a category
  * is the stat, how far the season average sits above or below the line, the player's minutes (NBA) and how
@@ -80,6 +81,7 @@ export interface HitRate {
 }
 
 const STAT_WORD: Record<string, string> = {
+  ...extraMap((i) => i.label.toLowerCase()),
   sog: "shots", points: "points", assists: "assists", goals: "goals", rebounds: "rebounds", threes: "threes",
   pr: "points + rebounds", pa: "points + assists", ra: "rebounds + assists", pra: "points + rebounds + assists",
   passYds: "passing yards", rushYds: "rushing yards", recYds: "receiving yards", receptions: "catches", rushRecYds: "rushing + receiving yards",

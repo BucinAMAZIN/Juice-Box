@@ -4,7 +4,7 @@ import type { NbaBox, NbaLine, SeasonAvg } from "../data/espn";
 import { nameKey } from "../data/nhl";
 import type { Projection } from "./project";
 import type { Candidate } from "./select";
-import type { NbaMarket } from "./types";
+import type { NbaExtraMarket, NbaMarket } from "./types";
 import { boxNameKey, indexOffers, type Offer } from "../data/linemate";
 import { LM_NAMES } from "./pricing";
 
@@ -18,8 +18,12 @@ export const SEASON_WEIGHT = 8;
 /** Negative-binomial sizes, set from typical NBA game-to-game spread. Larger means closer to Poisson. */
 export const NBA_DISPERSION: Record<NbaMarket, number> = { points: 16, rebounds: 20, assists: 22, threes: 60, pr: 22, pa: 22, ra: 25, pra: 27 };
 
-export function statOf(l: { points: number; rebounds: number; assists: number; threes: number }, m: NbaMarket): number {
+export function statOf(l: { points: number; rebounds: number; assists: number; threes: number; steals?: number; blocks?: number }, m: NbaMarket | NbaExtraMarket): number {
   switch (m) {
+    case "steals": return l.steals ?? 0;
+    case "stocks": return (l.steals ?? 0) + (l.blocks ?? 0);
+    // A double-double is 1 when two of points, rebounds, assists, steals and blocks reach 10, so it grades as over 0.5.
+    case "dd": return [l.points, l.rebounds, l.assists, l.steals ?? 0, l.blocks ?? 0].filter((v) => v >= 10).length >= 2 ? 1 : 0;
     case "points": return l.points;
     case "rebounds": return l.rebounds;
     case "assists": return l.assists;

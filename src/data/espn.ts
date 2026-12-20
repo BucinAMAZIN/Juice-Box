@@ -38,6 +38,9 @@ export interface NbaLine {
   rebounds: number;
   assists: number;
   threes: number;
+  /** From Dec 20. */
+  steals?: number;
+  blocks?: number;
 }
 
 export interface NbaBox {
@@ -83,6 +86,8 @@ export function parseNbaBox(json: unknown, gameId: number): NbaBox | null {
     const iReb = at("rebounds");
     const iAst = at("assists");
     const iTpm = at("threePointFieldGoalsMade-threePointFieldGoalsAttempted");
+    const iStl = at("steals");
+    const iBlk = at("blocks");
     if (iMin < 0 || iPts < 0 || iReb < 0 || iAst < 0) return;
     for (const a of arr(stat.athletes)) {
       if (!isObj(a) || !isObj(a.athlete) || a.didNotPlay === true) continue;
@@ -101,6 +106,8 @@ export function parseNbaBox(json: unknown, gameId: number): NbaBox | null {
         rebounds: toNum(s[iReb]),
         assists: toNum(s[iAst]),
         threes: iTpm >= 0 ? toNum(s[iTpm]) : 0,
+        steals: iStl >= 0 ? toNum(s[iStl]) : 0,
+        blocks: iBlk >= 0 ? toNum(s[iBlk]) : 0,
       });
     }
   });
@@ -116,6 +123,9 @@ export interface SeasonAvg {
   rebounds: number;
   assists: number;
   threes: number;
+  /** From Dec 20, when the page lists them. */
+  steals?: number;
+  blocks?: number;
 }
 
 /** Pull per-game averages from a byathlete page, using the category and stat names it lists. */
@@ -131,6 +141,9 @@ export function parseByAthlete(json: unknown): SeasonAvg[] {
   const iPts = index("offensive", "avgPoints");
   const iAst = index("offensive", "avgAssists");
   const iTpm = index("offensive", "avgThreePointFieldGoalsMade");
+  // Optional (Dec 20): steals and blocks, for the steals props. Missing columns just leave them out.
+  const iStl = index("defensive", "avgSteals");
+  const iBlk = index("defensive", "avgBlocks");
   if ([iGp, iReb, iPts, iAst, iTpm].some((i) => i < 0)) throw new Error("byathlete columns changed");
   const out: SeasonAvg[] = [];
   for (const row of arr(json.athletes)) {
@@ -150,6 +163,8 @@ export function parseByAthlete(json: unknown): SeasonAvg[] {
       points: o[iPts] ?? 0,
       assists: o[iAst] ?? 0,
       threes: o[iTpm] ?? 0,
+      ...(iStl >= 0 && byCat.get("defensive") ? { steals: byCat.get("defensive")![iStl] ?? 0 } : {}),
+      ...(iBlk >= 0 && byCat.get("defensive") ? { blocks: byCat.get("defensive")![iBlk] ?? 0 } : {}),
     });
   }
   return out;
@@ -233,8 +248,14 @@ export interface NflLine {
   rushYds: number;
   recYds: number;
   receptions: number;
-  /** Carries (rushing attempts), from Dec 20. */
+  /** Carries (rushing attempts), passing attempts and completions, interceptions thrown, and kicking, from Dec 20. */
   rushAtt?: number;
+  passAtt?: number;
+  passCmp?: number;
+  ints?: number;
+  kickPts?: number;
+  fgm?: number;
+  xpm?: number;
   /** Touchdowns thrown, run and caught. Anytime touchdown is the last two together. */
   passTds?: number;
   rushTds?: number;
@@ -254,8 +275,10 @@ export function parseNflBox(json: unknown, gameId: number): NflBox | null {
   const final = status ? status.completed === true : false;
   const blocks = arr(json.boxscore.players).filter(isObj);
   const codes = blocks.map((b) => (isObj(b.team) ? str(b.team.abbreviation) : ""));
-  const WANT: Record<string, Array<[string, keyof Pick<NflLine, "passYds" | "rushYds" | "recYds" | "receptions" | "passTds" | "rushTds" | "recTds" | "rushAtt">]>> = {
-    passing: [["passingYards", "passYds"], ["passingTouchdowns", "passTds"]],
+  const WANT: Record<string, Array<[string, keyof Pick<NflLine, "passYds" | "rushYds" | "recYds" | "receptions" | "passTds" | "rushTds" | "recTds" | "rushAtt" | "passAtt" | "passCmp" | "ints" | "kickPts" | "fgm" | "xpm">]>> = {
+    // "completions/passingAttempts" and "fieldGoalsMade/fieldGoalAttempts" come as "20/30": the made side is read before the slash, attempts after it.
+    passing: [["passingYards", "passYds"], ["passingTouchdowns", "passTds"], ["interceptions", "ints"], ["completions/passingAttempts", "passCmp"], ["completions/passingAttempts/", "passAtt"]],
+    kicking: [["totalKickingPoints", "kickPts"], ["fieldGoalsMade/fieldGoalAttempts", "fgm"], ["extraPointsMade/extraPointAttempts", "xpm"]],
     rushing: [["rushingYards", "rushYds"], ["rushingTouchdowns", "rushTds"], ["rushingAttempts", "rushAtt"]],
     receiving: [["receivingYards", "recYds"], ["receptions", "receptions"], ["receivingTouchdowns", "recTds"]],
   };
@@ -271,13 +294,17 @@ export function parseNflBox(json: unknown, gameId: number): NflBox | null {
         const id = `${i}|${name}`;
         let line = players.get(id);
         if (!line) {
-          line = { name, key: boxNameKey(name), team: codes[i] ?? "", opponent: codes[1 - i] ?? "", passYds: 0, rushYds: 0, recYds: 0, receptions: 0, rushAtt: 0, passTds: 0, rushTds: 0, recTds: 0 };
+          line = { name, key: boxNameKey(name), team: codes[i] ?? "", opponent: codes[1 - i] ?? "", passYds: 0, rushYds: 0, recYds: 0, receptions: 0, rushAtt: 0, passAtt: 0, passCmp: 0, ints: 0, kickPts: 0, fgm: 0, xpm: 0, passTds: 0, rushTds: 0, recTds: 0 };
           players.set(id, line);
         }
         const s = arr(a.stats);
         for (const [key, field] of wanted) {
-          const at = keys.indexOf(key);
-          if (at >= 0) line[field] = toNum(s[at]);
+          // A key ending in "/" asks for the second half of a "made/attempts" pair.
+          const second = key.endsWith("/");
+          const at = keys.indexOf(second ? key.slice(0, -1) : key);
+          if (at < 0) continue;
+          const raw = String(s[at] ?? "");
+          line[field] = key.includes("/") ? toNum(raw.split("/")[second ? 1 : 0]) : toNum(s[at]);
         }
       }
     }
@@ -293,6 +320,11 @@ export interface NflAvg {
   rushYds: number;
   recYds: number;
   receptions: number;
+  /** Per game, from Dec 20, when the page lists them: carries, pass attempts, completions, interceptions thrown. */
+  rushAtt?: number;
+  passAtt?: number;
+  passCmp?: number;
+  ints?: number;
 }
 
 /** Per-game averages from a byathlete page. Receptions come as a season total and are divided by games played. */
@@ -309,6 +341,9 @@ export function parseNflByAthlete(json: unknown): NflAvg[] {
   const iRec = index("receiving", "receivingYardsPerGame");
   const iCatch = index("receiving", "receptions");
   if ([iGp, iPass, iRush, iRec, iCatch].some((i) => i < 0)) throw new Error("NFL byathlete columns changed");
+  // Optional season totals (Dec 20), divided by games played. A missing column leaves that average out.
+  const extra: Array<[keyof NflAvg, string, string]> = [["rushAtt", "rushing", "rushingAttempts"], ["passAtt", "passing", "passingAttempts"], ["passCmp", "passing", "completions"], ["ints", "passing", "interceptions"]];
+  const extraAt = extra.map(([k, cat, name]) => [k, cat, index(cat, name)] as const).filter(([, , i]) => i >= 0);
   const out: NflAvg[] = [];
   for (const row of arr(json.athletes)) {
     if (!isObj(row) || !isObj(row.athlete)) continue;
@@ -325,6 +360,7 @@ export function parseNflByAthlete(json: unknown): NflAvg[] {
       rushYds: byCat.get("rushing")?.[iRush] ?? 0,
       recYds: byCat.get("receiving")?.[iRec] ?? 0,
       receptions: (byCat.get("receiving")?.[iCatch] ?? 0) / gp,
+      ...Object.fromEntries(extraAt.map(([k, cat, i]) => [k, (byCat.get(cat)?.[i] ?? 0) / gp])),
     });
   }
   return out;

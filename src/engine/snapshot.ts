@@ -1,3 +1,4 @@
+import { EXTRA } from "./extramarkets";
 /**
  * A record of each pick's numbers on the day it was listed, so later backtests use what was known then
  * rather than today's averages. Taken once, before the game starts, and never changed afterwards except to
@@ -98,6 +99,8 @@ export function seasonAvgOfPick(p: SnapshotPick, ctx: SnapshotContext): number |
   const rec = lookupByName(new Map(Object.entries(table)), p.player);
   if (!rec) return undefined;
   if (p.sport === "nfl") {
+    // A prop type added Dec 20 needs its own saved average (carries, attempts and so on); kicking has none.
+    if (p.market in EXTRA && (rec as Record<string, unknown>)[p.market] == null) return undefined;
     const v = nflStatOf(rec as never, p.market as NflMarket);
     return Number.isFinite(v) ? round2(v) : undefined;
   }

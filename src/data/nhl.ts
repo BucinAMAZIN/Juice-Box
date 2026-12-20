@@ -26,12 +26,16 @@ export interface PlayerLine {
   assists: number;
   points: number;
   toiMinutes: number;
+  /** Goalies only, from Dec 20: shots saved. */
+  saves?: number;
 }
 
 export interface Boxscore {
   gameId: number;
   final: boolean;
   players: PlayerLine[];
+  /** Goalies, kept apart so skater lists stay as they were (Dec 20, for saves props). */
+  goalies?: PlayerLine[];
 }
 
 type Obj = Record<string, unknown>;
@@ -88,6 +92,7 @@ export function parseBoxscore(json: unknown): Boxscore | null {
   const home = str(json.homeTeam.abbrev);
   const stats = json.playerByGameStats;
   const players: PlayerLine[] = [];
+  const goalies: PlayerLine[] = [];
 
   const sides: Array<[unknown, string, string]> = [
     [stats.awayTeam, away, home],
@@ -116,8 +121,17 @@ export function parseBoxscore(json: unknown): Boxscore | null {
         });
       }
     }
+    const gs = side.goalies;
+    if (Array.isArray(gs)) for (const r of gs) {
+      if (!isObj(r)) continue;
+      const name = nameOf(r.name);
+      if (!name) continue;
+      // The NHL feed gives saves directly, or as "saveShotsAgainst" ("25/27").
+      const saves = r.saves != null ? num(r.saves) : Number(String(r.saveShotsAgainst ?? "").split("/")[0]) || 0;
+      goalies.push({ playerId: num(r.playerId), name, team, opponent, position: "G", sog: 0, goals: 0, assists: 0, points: 0, toiMinutes: toiToMinutes(r.toi), saves });
+    }
   }
-  return { gameId, final: FINAL_STATES.has(str(json.gameState)), players };
+  return { gameId, final: FINAL_STATES.has(str(json.gameState)), players, goalies };
 }
 
 /** Case- and accent-insensitive name key, so "Dylan Guenther" matches "dylan  guenther". */

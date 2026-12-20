@@ -1,9 +1,11 @@
+import { extraMap } from "./extramarkets";
 import { boxNameKey, hrRungAt, indexOffers, type LmSport, type Offer } from "../data/linemate";
 import type { Candidate } from "./select";
 import type { PickMarket } from "./types";
 
 /** Linemate market names to try for each of our markets. */
 export const LM_NAMES: Record<PickMarket, string[]> = {
+  ...extraMap((i) => [i.lm]),
   sog: ["SHOTS_ON_GOAL"],
   points: ["POINTS"],
   assists: ["ASSISTS"],

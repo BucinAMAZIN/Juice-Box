@@ -1,3 +1,4 @@
+import { extraMap } from "../engine/extramarkets";
 import { loadGameLive, type GameLive } from "../data/live";
 import { easternDate } from "../data/autograde";
 import { leagueById } from "../data/leagues";
@@ -6,7 +7,7 @@ import { elapsedFraction } from "../engine/live";
 import { type PropLive, propLive } from "../engine/live";
 import type { HandedPick } from "../engine/types";
 
-const UNIT: Record<string, string> = { points: "pts", rebounds: "reb", assists: "ast", threes: "3PM", pr: "pts+reb", pa: "pts+ast", ra: "reb+ast", pra: "PRA", passYds: "pass yds", rushYds: "rush yds", recYds: "rec yds", receptions: "rec", rushRecYds: "rush+rec yds", passTds: "pass TD", tds: "TD", sog: "SOG", goals: "goals" };
+const UNIT: Record<string, string> = { ...extraMap((i) => i.unit), points: "pts", rebounds: "reb", assists: "ast", threes: "3PM", pr: "pts+reb", pa: "pts+ast", ra: "reb+ast", pra: "PRA", passYds: "pass yds", rushYds: "rush yds", recYds: "rec yds", receptions: "rec", rushRecYds: "rush+rec yds", passTds: "pass TD", tds: "TD", sog: "SOG", goals: "goals" };
 
 /** Fill one prop row's live line from the game it belongs to. */
 export function showProp(row: HTMLElement, pick: HandedPick, game: GameLive | null): void {

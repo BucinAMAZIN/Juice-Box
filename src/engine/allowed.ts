@@ -1,3 +1,4 @@
+import { EXTRA } from "./extramarkets";
 /**
  * What each team allows per game: the stats its opponents' players put up against it, added up from
  * final box scores. Shown next to a pick ("TOR allow 31.2 shots a game, 4th most"). Display only:
@@ -75,6 +76,8 @@ export function summarize(games: GameTotals[], stats: readonly string[]): Allowe
 /** A team's allowed number for a pick's market, combined markets added up from their parts. */
 export function allowedValue(sport: string, market: string, perGame: Record<string, number>): number | null {
   const has = (keys: string[]) => keys.every((k) => typeof perGame[k] === "number");
+  // The prop types added Dec 20 have no allowed numbers saved yet.
+  if (market in EXTRA) return null;
   if (sport === "nba") {
     if (!has(["points", "rebounds", "assists", "threes"])) return null;
     const v = nbaStatOf(perGame as never, market as NbaMarket);

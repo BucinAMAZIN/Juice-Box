@@ -24,16 +24,16 @@ try {
   const nhlAvg = await loadNhlSeasonAverages(date).catch((e: unknown) => { console.log("NHL season averages failed:", String(e)); return []; });
   console.log(`NHL season averages: ${nhlAvg.length} skaters`);
   const r2 = (n: number): number => Math.round(n * 100) / 100;
-  console.log(`Season averages: ${nbaAvg.length} NBA, ${nflAvg.length} NFL`);
+  console.log(`Season averages: ${nbaAvg.length} NBA (${nbaAvg.filter((a) => a.steals != null).length} with steals), ${nflAvg.length} NFL (${nflAvg.filter((a) => a.rushAtt != null).length} with carries, ${nflAvg.filter((a) => a.passAtt != null).length} with pass attempts)`);
   if (nbaAvg.length > 50 && nflAvg.length > 50 && !process.argv.includes("--dry-run")) {
     mkdirSync("public/data", { recursive: true });
     writeFileSync("public/data/season-avgs.json", JSON.stringify({
       date,
-      nba: Object.fromEntries(nbaAvg.map((a) => [fullNameKey(a.name), { points: r1(a.points), rebounds: r1(a.rebounds), assists: r1(a.assists), threes: r1(a.threes) }])),
+      nba: Object.fromEntries(nbaAvg.map((a) => [fullNameKey(a.name), { points: r1(a.points), rebounds: r1(a.rebounds), assists: r1(a.assists), threes: r1(a.threes), ...(a.steals != null ? { steals: r1(a.steals) } : {}), ...(a.blocks != null ? { blocks: r1(a.blocks) } : {}) }])),
       nhl: nhlAvg.length === 0 && oldAvgs?.nhl && Object.keys(oldAvgs.nhl).length
         ? (console.log("NHL season averages: kept the last saved numbers."), oldAvgs.nhl)
         : Object.fromEntries(nhlAvg.map((a) => [a.key, { sog: r2(a.sog), points: r2(a.points), goals: r2(a.goals), assists: r2(a.assists) }])),
-      nfl: Object.fromEntries(nflAvg.map((a) => [fullNameKey(a.name), { passYds: r1(a.passYds), rushYds: r1(a.rushYds), recYds: r1(a.recYds), receptions: r1(a.receptions) }])),
+      nfl: Object.fromEntries(nflAvg.map((a) => [fullNameKey(a.name), { passYds: r1(a.passYds), rushYds: r1(a.rushYds), recYds: r1(a.recYds), receptions: r1(a.receptions), ...Object.fromEntries((["rushAtt", "passAtt", "passCmp", "ints"] as const).filter((k) => a[k] != null).map((k) => [k, r1(a[k]!)])) }])),
     }) + "\n");
   }
 } catch (e) { console.log("Season averages failed:", String(e)); }

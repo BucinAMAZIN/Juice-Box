@@ -13,6 +13,8 @@ export function statFor(player: PlayerLine, market: Market): number | null {
       return player.goals;
     case "assists":
       return player.assists;
+    case "saves":
+      return player.saves ?? null;
     default:
       return null;
   }

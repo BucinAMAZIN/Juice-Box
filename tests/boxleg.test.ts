@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 import { parseNflBox } from "../src/data/espn";
-import { findInDay, NFL_BOX_MARKETS } from "../src/data/boxleg";
+import { findInDay, NFL_BOX_MARKETS, boxSportsFor } from "../src/data/boxleg";
 import { statOf } from "../src/engine/nfl";
 import { parseSlip } from "../src/engine/tickets";
 import { fixLegs } from "../src/ui/myplays";
@@ -17,8 +17,12 @@ describe("football slip legs graded from the box score (Dec 20)", () => {
   });
   it("finds the player in the day's games", () => {
     const status = { state: "post" as const, detail: "Final", frac: 1 };
-    expect(findInDay([{ gameId: "1", status, players: box.players }], "Breece Hall")?.line.rushAtt).toBe(14);
-    expect(findInDay([{ gameId: "1", status, players: box.players }], "Garrett Wilson")).toBeNull();
+    const rows = box.players.map((l) => ({ name: l.name, team: l.team, stat: (m: string) => statOf(l, m as never) }));
+    expect(findInDay([{ gameId: "1", sport: "nfl", status, players: rows }], "Breece Hall", "rushAtt")).toMatchObject({ sport: "nfl", actual: 14 });
+    expect(findInDay([{ gameId: "1", sport: "nfl", status, players: rows }], "Garrett Wilson", "rushAtt")).toBeNull();
+    expect(boxSportsFor("points")).toEqual(["nba", "nhl"]);
+    expect(boxSportsFor("rushAtt")).toEqual(["nfl"]);
+    expect(boxSportsFor("ppp")).toEqual([]);
   });
   it("reads rushing attempts off a Hard Rock slip", () => {
     expect(parseSlip("Over 8.5 -350\nBREECE HALL - TO RECORD 9+ RUSHING ATTEMPTS").legs[0]).toMatchObject({ player: "Breece Hall", market: "rushAtt", line: 8.5 });

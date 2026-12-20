@@ -1,3 +1,4 @@
+import { extraLm } from "./extramarkets";
 import { easternDate } from "../data/autograde";
 import { hrRungAt, normalizeTeam, rungAt, type LmSport, type Offer } from "../data/linemate";
 import { impliedProb } from "../core/odds";
@@ -24,6 +25,7 @@ export const STREAK_MARKETS_LM: Record<"nba" | "nfl" | "nhl", Record<string, Pic
     POINTS_PLUS_ASSISTS: "pa",
     ASSISTS_PLUS_REBOUNDS: "ra",
     POINTS_PLUS_ASSISTS_PLUS_REBOUNDS: "pra",
+    ...extraLm("nba"),
   },
   nfl: {
     RECEIVING_YARDS: "recYds",
@@ -38,8 +40,9 @@ export const STREAK_MARKETS_LM: Record<"nba" | "nfl" | "nhl", Record<string, Pic
     ANYTIME_TOUCHDOWN: "tds",
     ANYTIME_TD_SCORER: "tds",
     ANYTIME_TD: "tds",
+    ...extraLm("nfl"),
   },
-  nhl: { SHOTS_ON_GOAL: "sog", POINTS: "points", ASSISTS: "assists", ANYTIME_GOAL_SCORER: "goals" },
+  nhl: { SHOTS_ON_GOAL: "sog", POINTS: "points", ASSISTS: "assists", ANYTIME_GOAL_SCORER: "goals", ...extraLm("nhl") },
 };
 
 export interface GameRef {

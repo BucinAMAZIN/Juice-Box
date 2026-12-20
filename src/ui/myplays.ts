@@ -10,8 +10,7 @@ import { applyCached, watchProps } from "./live";
 import { getJson } from "./picks";
 import { odds } from "./streaks";
 import { syncPanel } from "./syncpanel";
-import { NFL_BOX_MARKETS, findInDay, loadNflDay, type BoxGame } from "../data/boxleg";
-import { statOf as nflStatOf } from "../engine/nfl";
+import { boxSportsFor, findInDay, loadBoxDay, type BoxGame, type BoxSport } from "../data/boxleg";
 import { propLive } from "../engine/live";
 
 interface DayData { cands: Candidate[]; grades: Map<string, LegResult> }
@@ -115,22 +114,27 @@ export async function renderMyPlays(view: HTMLElement): Promise<void> {
       if (info.status.state === "post") teamRes.set(l, gradeTeamLeg(l, { away: info.score.opp, home: info.score.team }, true));
     })));
   }
-  /** Football props that are not our picks: read from that day's box scores, so they grade themselves. */
-  const boxInfo = new Map<TicketLeg, { actual: number; status: GameStatus }>();
+  /** Props that are not our picks, in any sport: read from that day's box scores, so they grade themselves. */
+  const boxInfo = new Map<TicketLeg, { actual: number; status: GameStatus; sport: BoxSport }>();
   const boxRes = new Map<TicketLeg, LegResult>();
-  const nflDays = new Map<string, Promise<BoxGame[]>>();
-  const isBoxLeg = (l: TicketLeg, data: DayData): boolean => !isTeamLeg(l) && NFL_BOX_MARKETS.has(l.market) && !(l.pick ?? matchLeg(l, data.cands));
+  const boxDays = new Map<string, Promise<BoxGame[]>>();
+  const isBoxLeg = (l: TicketLeg, data: DayData): boolean => !isTeamLeg(l) && boxSportsFor(l.market).length > 0 && !(l.pick ?? matchLeg(l, data.cands));
+  const boxDay = (sport: BoxSport, date: string): Promise<BoxGame[]> => {
+    let p = boxDays.get(`${sport}|${date}`);
+    if (!p) { p = loadBoxDay(sport, date).catch(() => []); boxDays.set(`${sport}|${date}`, p); }
+    return p;
+  };
   async function loadBoxLegs(list: Ticket[], data: Map<string, DayData>): Promise<void> {
-    nflDays.clear();
+    boxDays.clear();
     boxInfo.clear();
     boxRes.clear();
     await Promise.all(list.flatMap((t) => t.legs.filter((l) => l.manual == null && isBoxLeg(l, data.get(t.date)!)).map(async (l) => {
-      let day = nflDays.get(t.date);
-      if (!day) { day = loadNflDay(t.date).catch(() => []); nflDays.set(t.date, day); }
-      const found = findInDay(await day, l.player);
+      // Points and assists could be basketball or hockey: look in each sport the market belongs to.
+      const days = await Promise.all(boxSportsFor(l.market).map((s) => boxDay(s, t.date)));
+      const found = findInDay(days.flat(), l.player, l.market);
       if (!found || found.status.state === "pre") return;
-      const actual = nflStatOf(found.line, l.market as Parameters<typeof nflStatOf>[1]);
-      boxInfo.set(l, { actual, status: found.status });
+      const actual = found.actual;
+      boxInfo.set(l, { actual, status: found.status, sport: found.sport });
       if (found.status.state === "post") boxRes.set(l, l.side === "over" ? (actual > l.line ? "win" : actual < l.line ? "loss" : "push") : (actual < l.line ? "win" : actual > l.line ? "loss" : "push"));
     })));
   }
@@ -218,7 +222,7 @@ export async function renderMyPlays(view: HTMLElement): Promise<void> {
         const bi = boxInfo.get(l);
         const pl = bi ? propLive(l.side, l.line, bi.actual, bi.status, (MARKETS.find(([k]) => k === l.market)?.[1] ?? l.market).toLowerCase()) : null;
         if (pl) { live.hidden = false; live.className = `s-live live-${pl.tone}`; live.textContent = pl.text; }
-        const meta = [SPORT_OF(l) || (boxLeg ? "NFL" : ""), l.price != null ? odds(l.price) : ""].filter(Boolean).join(" · ");
+        const meta = [SPORT_OF(l) || (bi ? bi.sport.toUpperCase() : ""), l.price != null ? odds(l.price) : ""].filter(Boolean).join(" · ");
         const el = h("div", { class: "tk-leg mp-leg", "data-pick-id": ref?.id ?? "" },
           h("div", { class: "tk-top" }, h("div", {}, h("div", { class: "mp-leg-name" }, `${l.player} ${legLabel(l)}`), meta ? h("div", { class: "mp-leg-meta" }, meta) : null),
             h("span", { class: `mp-pill ${r ?? "open"}` }, r === "win" ? "HIT" : r === "loss" ? "MISSED" : r === "push" ? "PUSH" : "OPEN")),
