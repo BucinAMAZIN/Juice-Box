@@ -227,7 +227,8 @@ export async function renderMyPlays(view: HTMLElement): Promise<void> {
           h("div", { class: "tk-top" }, h("div", {}, h("div", { class: "mp-leg-name" }, `${l.player} ${legLabel(l)}`), meta ? h("div", { class: "mp-leg-meta" }, meta) : null),
             h("span", { class: `mp-pill ${r ?? "open"}` }, r === "win" ? "HIT" : r === "loss" ? "MISSED" : r === "push" ? "PUSH" : "OPEN")),
           live,
-          !ref && open && settled.state === "pending" ? h("div", { class: "tk-manual" }, h("span", { class: "muted" }, isTeamLeg(l) ? "Team bet: grades itself from the final score, or mark it yourself" : boxLeg ? "Grades itself from the box score, or mark it yourself" : "Not a tracked pick: mark it yourself"),
+          // A leg that grades from the box score shows no buttons; only one the box never found after its day is over can be marked by hand.
+          !ref && open && settled.state === "pending" && (!boxLeg || (!bi && ticket.date < easternDate(new Date().toISOString()))) ? h("div", { class: "tk-manual" }, h("span", { class: "muted" }, isTeamLeg(l) ? "Team bet: grades itself from the final score, or mark it yourself" : boxLeg ? "Not found in the box score: mark it yourself" : "Not a tracked pick: mark it yourself"),
             ...(["win", "loss", "push"] as const).map((v) => h("button", { type: "button", class: "chip", onclick: () => { l.manual = v; saveTickets(tickets); void draw(); } }, v === "win" ? "Won" : v === "loss" ? "Lost" : "Push"))) : null);
         if (ref && open && settled.state === "pending") applyCached(el, { ...ref, player: l.player, market: l.market, line: l.line, side: l.side } as unknown as HandedPick);
         return { el, r };
