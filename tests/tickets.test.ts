@@ -98,3 +98,18 @@ describe("real Hard Rock slips", () => {
     expect(d.odds).toBe(-110);
   });
 });
+
+describe("wager and payout off a Hard Rock slip (Dec 20)", () => {
+  const slip = (amounts: string) => `Hard Rock BET\nPARLAY 3-Bet Parlay -107\nWager Payout\n${amounts}\nOver 1.5 -375\nTYLER HERRO - TO RECORD 2+ THREES MADE\nOver 3.5 -400\nBRANDON INGRAM - TO RECORD 4+ REBOUNDS\nOver 3.5 -450\nLAURI MARKKANEN - TO RECORD 4+ REBOUNDS`;
+  it("fills the stake and to win from the amounts under the labels", () => {
+    const d = parseSlip(slip("$10 $19.35"));
+    expect(d).toMatchObject({ stake: 10, toWin: 9.35, odds: -107, expected: 3 });
+    expect(d.legs).toHaveLength(3);
+  });
+  it("still reads them when the dollar signs are lost", () => {
+    expect(parseSlip(slip("10 19.35"))).toMatchObject({ stake: 10, toWin: 9.35 });
+  });
+  it("does not take a leg's line for the stake", () => {
+    expect(parseSlip("Hard Rock\n3 4-Bet Parlay -100\nWager Payout\nOver 2.5\nVJ) EDGECOMBE - TO RECORD 3+ ASSISTS").stake).toBeUndefined();
+  });
+});

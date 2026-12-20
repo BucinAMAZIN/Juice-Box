@@ -189,10 +189,16 @@ export function parseSlip(text: string): Draft {
     legs.push({ player: name, market: mk[0], line: over ? raw - 0.5 : raw, side, ...(price ? { price: Number(price[2]) } : {}) });
   }
   const odds = /(?:parlay|single)\s*([+-]\d{3,5})\b/i.exec(text)?.[1];
-  const amounts = [...(/wager([\s\S]{0,80})/i.exec(text)?.[1] ?? "").matchAll(/\$\s?(\d[\d,]*(?:\.\d{1,2})?)/g)].map((m) => money(m[1]));
+  // Hard Rock prints "Wager  Payout" on one line and "$10  $19.35" under it, so the amounts follow the labels.
+  const after = /wager([\s\S]{0,80})/i.exec(text)?.[1] ?? "";
+  let amounts = [...after.matchAll(/\$\s?(\d[\d,]*(?:\.\d{1,2})?)/g)].map((m) => money(m[1]));
+  // The picture reader sometimes drops the dollar signs: take a line of just two numbers right under the labels.
+  const bare = amounts.length === 0 ? /wager[^\n]*payout[^\n]*\n\s*(\d[\d,]*(?:\.\d{1,2})?)\s+(\d[\d,]*(?:\.\d{1,2})?)\s*(?:\n|$)/i.exec(text) : null;
+  if (bare) amounts = [money(bare[1]), money(bare[2])];
   const wonText = /won on hard rock bet/i.test(text);
-  const stake = money(/(?:wager|stake|risk)[^\d$\n]{0,20}\$\s?(\d[\d,]*(?:\.\d{1,2})?)/i.exec(text)?.[1]) ?? (wonText && amounts.length >= 2 ? amounts[0] : undefined);
-  const returned = wonText && amounts.length >= 2 ? amounts[1] : undefined;
+  const paired = wonText || /^[^\n]*payout/i.test(after);
+  const stake = money(/(?:wager|stake|risk)[^\d$\n]{0,20}\$\s?(\d[\d,]*(?:\.\d{1,2})?)/i.exec(text)?.[1]) ?? (paired && amounts.length >= 1 ? amounts[0] : undefined);
+  const returned = paired && amounts.length >= 2 ? amounts[1] : undefined;
   const oddsNum = odds ? Number(odds) : undefined;
   let toWin: number | undefined;
   if (stake != null && oddsNum != null) {
