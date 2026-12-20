@@ -56,10 +56,10 @@ export type TrendLive = { tone: "hit" | "miss" | "on" | "off"; text: string };
  * on pace to clear its total). Before a tenth of the game has gone there is no pace yet, so an over counts as on track
  * and an under counts by where it stands.
  */
-function onPace(side: "over" | "under", now: number, line: number, frac: number, ok: boolean): boolean {
-  if (frac < 0.1) return side === "over" ? true : ok;
+function onPace(side: string, now: number, line: number, frac: number, ok: boolean): boolean {
+  if (frac < 0.1) return side === "under" ? ok : true;
   const pace = now / frac;
-  return side === "over" ? pace > line : pace < line;
+  return side === "under" ? pace < line : pace > line;
 }
 
 /** What to say about a team trend while its game is on or finished. Totals pace needs the clock, so it is only shown when known. */
