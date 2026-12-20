@@ -18,8 +18,9 @@ export const SEASON_WEIGHT = 4;
 /** Game-to-game spread as a share of the mean. Receivers and runners are boom or bust; passers are steadier. */
 export const NFL_CV: Record<NflMarket, number> = { passYds: 0.3, rushYds: 0.7, recYds: 0.75, receptions: 0.45, rushRecYds: 0.6 };
 
-export function statOf(l: { passYds: number; rushYds: number; recYds: number; receptions: number; passTds?: number; rushTds?: number; recTds?: number }, m: NflMarket | NflTdMarket): number {
+export function statOf(l: { passYds: number; rushYds: number; recYds: number; receptions: number; rushAtt?: number; passTds?: number; rushTds?: number; recTds?: number }, m: NflMarket | NflTdMarket | "rushAtt"): number {
   switch (m) {
+    case "rushAtt": return l.rushAtt ?? 0;
     case "passYds": return l.passYds;
     case "rushYds": return l.rushYds;
     case "recYds": return l.recYds;

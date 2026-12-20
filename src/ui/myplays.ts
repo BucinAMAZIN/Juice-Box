@@ -10,6 +10,9 @@ import { applyCached, watchProps } from "./live";
 import { getJson } from "./picks";
 import { odds } from "./streaks";
 import { syncPanel } from "./syncpanel";
+import { NFL_BOX_MARKETS, findInDay, loadNflDay, type BoxGame } from "../data/boxleg";
+import { statOf as nflStatOf } from "../engine/nfl";
+import { propLive } from "../engine/live";
 
 interface DayData { cands: Candidate[]; grades: Map<string, LegResult> }
 const dayCache = new Map<string, Promise<DayData>>();
@@ -43,10 +46,27 @@ const niceDate = (d: string): string => { const [y, m, day] = d.split("-").map(N
 const TREND_OF: Record<string, "SPREAD" | "GAME_TOTAL" | "TEAM_TOTAL" | "MONEY_LINE"> = { spread: "SPREAD", total: "GAME_TOTAL", teamTotal: "TEAM_TOTAL", moneyline: "MONEY_LINE" };
 const SPORT_OF = (l: TicketLeg): string => l.pick?.sport.toUpperCase() ?? "";
 
+/**
+ * Legs the slip reader saved with the wrong prop, fixed by what the slip really says (the user's word).
+ * Dec 20: "Breece Hall 9+ Points" was 9+ rushing attempts.
+ */
+const LEG_FIXES: Array<{ date: string; player: string; from: string; line: number; to: string }> = [
+  { date: "2026-12-20", player: "breece hall", from: "points", line: 8.5, to: "rushAtt" },
+];
+export function fixLegs(list: Ticket[]): boolean {
+  let changed = false;
+  for (const t of list) for (const l of t.legs) {
+    const fix = LEG_FIXES.find((f) => f.date === t.date && f.player === l.player.trim().toLowerCase() && f.from === l.market && f.line === l.line);
+    if (fix && l.manual == null) { l.market = fix.to; delete l.pick; changed = true; }
+  }
+  return changed;
+}
+
 export async function renderMyPlays(view: HTMLElement): Promise<void> {
   clear(view);
   dayCache.clear();
   let tickets = loadTickets();
+  if (fixLegs(tickets)) saveTickets(tickets);
   let filter: "all" | "open" | "won" | "lost" = "all";
   let adding = false;
   /** A slip picked with the big Add button, waiting for the add panel to read it. */
@@ -95,6 +115,25 @@ export async function renderMyPlays(view: HTMLElement): Promise<void> {
       if (info.status.state === "post") teamRes.set(l, gradeTeamLeg(l, { away: info.score.opp, home: info.score.team }, true));
     })));
   }
+  /** Football props that are not our picks: read from that day's box scores, so they grade themselves. */
+  const boxInfo = new Map<TicketLeg, { actual: number; status: GameStatus }>();
+  const boxRes = new Map<TicketLeg, LegResult>();
+  const nflDays = new Map<string, Promise<BoxGame[]>>();
+  const isBoxLeg = (l: TicketLeg, data: DayData): boolean => !isTeamLeg(l) && NFL_BOX_MARKETS.has(l.market) && !(l.pick ?? matchLeg(l, data.cands));
+  async function loadBoxLegs(list: Ticket[], data: Map<string, DayData>): Promise<void> {
+    nflDays.clear();
+    boxInfo.clear();
+    boxRes.clear();
+    await Promise.all(list.flatMap((t) => t.legs.filter((l) => l.manual == null && isBoxLeg(l, data.get(t.date)!)).map(async (l) => {
+      let day = nflDays.get(t.date);
+      if (!day) { day = loadNflDay(t.date).catch(() => []); nflDays.set(t.date, day); }
+      const found = findInDay(await day, l.player);
+      if (!found || found.status.state === "pre") return;
+      const actual = nflStatOf(found.line, l.market as Parameters<typeof nflStatOf>[1]);
+      boxInfo.set(l, { actual, status: found.status });
+      if (found.status.state === "post") boxRes.set(l, l.side === "over" ? (actual > l.line ? "win" : actual < l.line ? "loss" : "push") : (actual < l.line ? "win" : actual > l.line ? "loss" : "push"));
+    })));
+  }
   /** Fill a team leg's live line and bar: the score, and how far the bet is from landing. */
   function showTeamLeg(box: HTMLElement, l: TicketLeg): void {
     const info = teamInfo.get(l);
@@ -122,6 +161,7 @@ export async function renderMyPlays(view: HTMLElement): Promise<void> {
   }
   const resultOf = (t: Ticket, data: DayData) => (l: TicketLeg): LegResult | undefined => {
     if (isTeamLeg(l)) return teamRes.get(l) ?? l.manual;
+    if (boxRes.has(l)) return l.manual ?? boxRes.get(l);
     const ref = l.pick ?? matchLeg(l, data.cands);
     return ref ? data.grades.get(ref.id) ?? l.manual : l.manual;
   };
@@ -130,7 +170,7 @@ export async function renderMyPlays(view: HTMLElement): Promise<void> {
     const dates = [...new Set(tickets.map((t) => t.date))];
     const data = new Map(await Promise.all(dates.map(async (d) => [d, await getDay(d)] as const)));
     lastData = data;
-    await loadTeamLegs(tickets, data);
+    await Promise.all([loadTeamLegs(tickets, data), loadBoxLegs(tickets, data)]);
     const rows = tickets.map((ticket) => ({ ticket, settled: settleTicket(ticket, resultOf(ticket, data.get(ticket.date)!)) }));
     const rec = recordOf(rows);
     clear(body);
@@ -174,12 +214,16 @@ export async function renderMyPlays(view: HTMLElement): Promise<void> {
         if (ref && open && settled.state === "pending") livePicks.push({ ...ref, player: l.player, market: l.market, line: l.line, side: l.side, kind: "streak", createdAt: "", modelProb: 0, limitOdds: 0, mean: 0 } as unknown as HandedPick);
         const live = h("div", { class: "s-live", hidden: true });
         if (isTeamLeg(l)) { teamBoxes.set(l, live); showTeamLeg(live, l); }
-        const meta = [SPORT_OF(l), l.price != null ? odds(l.price) : ""].filter(Boolean).join(" · ");
+        const boxLeg = isBoxLeg(l, d);
+        const bi = boxInfo.get(l);
+        const pl = bi ? propLive(l.side, l.line, bi.actual, bi.status, (MARKETS.find(([k]) => k === l.market)?.[1] ?? l.market).toLowerCase()) : null;
+        if (pl) { live.hidden = false; live.className = `s-live live-${pl.tone}`; live.textContent = pl.text; }
+        const meta = [SPORT_OF(l) || (boxLeg ? "NFL" : ""), l.price != null ? odds(l.price) : ""].filter(Boolean).join(" · ");
         const el = h("div", { class: "tk-leg mp-leg", "data-pick-id": ref?.id ?? "" },
           h("div", { class: "tk-top" }, h("div", {}, h("div", { class: "mp-leg-name" }, `${l.player} ${legLabel(l)}`), meta ? h("div", { class: "mp-leg-meta" }, meta) : null),
             h("span", { class: `mp-pill ${r ?? "open"}` }, r === "win" ? "HIT" : r === "loss" ? "MISSED" : r === "push" ? "PUSH" : "OPEN")),
           live,
-          !ref && open && settled.state === "pending" ? h("div", { class: "tk-manual" }, h("span", { class: "muted" }, isTeamLeg(l) ? "Team bet: grades itself from the final score, or mark it yourself" : "Not a tracked pick: mark it yourself"),
+          !ref && open && settled.state === "pending" ? h("div", { class: "tk-manual" }, h("span", { class: "muted" }, isTeamLeg(l) ? "Team bet: grades itself from the final score, or mark it yourself" : boxLeg ? "Grades itself from the box score, or mark it yourself" : "Not a tracked pick: mark it yourself"),
             ...(["win", "loss", "push"] as const).map((v) => h("button", { type: "button", class: "chip", onclick: () => { l.manual = v; saveTickets(tickets); void draw(); } }, v === "win" ? "Won" : v === "loss" ? "Lost" : "Push"))) : null);
         if (ref && open && settled.state === "pending") applyCached(el, { ...ref, player: l.player, market: l.market, line: l.line, side: l.side } as unknown as HandedPick);
         return { el, r };

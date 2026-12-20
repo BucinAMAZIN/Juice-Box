@@ -51,6 +51,8 @@ export const MARKETS: Array<[string, string, RegExp]> = [
   ["pa", "Points + Assists", /^(?=.*\b(?:pts?|points?)\b)(?=.*\b(?:ast|asts|assists?)\b)/i],
   ["ra", "Rebounds + Assists", /^(?=.*\b(?:reb|rebs|rebounds?)\b)(?=.*\b(?:ast|asts|assists?)\b)/i],
   ["passTds", "Passing TDs", /pass(ing)?\s*(td|touchdown)s?/i],
+  // Hard Rock: "BREECE HALL - TO RECORD 9+ RUSHING ATTEMPTS" (Dec 20). Read before "points", which an unknown prop falls back to.
+  ["rushAtt", "Rushing Attempts", /rush(ing)?\s*att(empt)?s?|\bcarries\b/i],
   ["tds", "Anytime TD", /any\s*-?\s*time\s*(td|touchdown)|(td|touchdown)\s*scorer|to\s*score\s*(a|an|\d\+?)?\s*(td|touchdown)/i],
   ["rushRecYds", "Rush + Rec Yards", /rush(ing)?\s*\+\s*rec(eiving)?\s*yards?/i],
   ["passYds", "Passing Yards", /pass(ing)?\s*yards?/i],
