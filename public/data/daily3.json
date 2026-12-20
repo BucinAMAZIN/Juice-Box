@@ -3558,6 +3558,468 @@
         "Aydar Suniev 1+ sog",
         "Austin Reaves 20+ points"
       ]
+    },
+    {
+      "date": "2026-12-20",
+      "lockedAt": "2026-12-20T14:03:58.029Z",
+      "rule": 4,
+      "legs": [
+        {
+          "id": "2026-12-20-s-nba-401910149-t-murphy-assists-1.5",
+          "createdAt": "2026-12-20T14:00:54.680Z",
+          "gameStart": "2026-12-20T20:00Z",
+          "gameId": 401910149,
+          "sport": "nba",
+          "kind": "streak",
+          "player": "Trey Murphy",
+          "team": "BKN",
+          "opponent": "WAS",
+          "market": "assists",
+          "line": 1.5,
+          "side": "over",
+          "modelProb": 0.7647058823529411,
+          "limitOdds": -325,
+          "mean": 1.5,
+          "price": -325,
+          "book": "Hard Rock",
+          "streak": 7,
+          "home": true,
+          "alt": true,
+          "h2h": {
+            "games": 4,
+            "hits": 4
+          },
+          "split": {
+            "games": 10,
+            "hits": 10
+          },
+          "avg": 2.57,
+          "teamName": "Nets",
+          "sid": "8147712124704129433",
+          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/8147712124704129433",
+          "note": "Over 1.5 in 7 straight games.",
+          "seasonAvg": 2.8
+        },
+        {
+          "id": "2026-12-20-s-nba-401910154-o-okongwu-assists-1.5",
+          "createdAt": "2026-12-20T14:00:54.680Z",
+          "gameStart": "2026-12-21T00:00Z",
+          "gameId": 401910154,
+          "sport": "nba",
+          "kind": "streak",
+          "player": "Onyeka Okongwu",
+          "team": "ATL",
+          "opponent": "OKC",
+          "market": "assists",
+          "line": 1.5,
+          "side": "over",
+          "modelProb": 0.7647058823529411,
+          "limitOdds": -325,
+          "mean": 1.5,
+          "price": -325,
+          "book": "Hard Rock",
+          "streak": 6,
+          "home": true,
+          "alt": true,
+          "h2h": {
+            "games": 4,
+            "hits": 4
+          },
+          "split": {
+            "games": 5,
+            "hits": 4
+          },
+          "avg": 3.33,
+          "teamName": "Hawks",
+          "sid": "9119989851756822923",
+          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/9119989851756822923",
+          "note": "Over 1.5 in 6 straight games.",
+          "seasonAvg": 2.6,
+          "watch": "hot"
+        },
+        {
+          "id": "2026-12-20-s-nba-401910158-d-garland-assists-5.5",
+          "createdAt": "2026-12-20T14:00:54.680Z",
+          "gameStart": "2026-12-21T03:00Z",
+          "gameId": 401910158,
+          "sport": "nba",
+          "kind": "streak",
+          "player": "Darius Garland",
+          "team": "LAC",
+          "opponent": "IND",
+          "market": "assists",
+          "line": 5.5,
+          "side": "over",
+          "modelProb": 0.7333333333333333,
+          "limitOdds": -275,
+          "mean": 5.5,
+          "price": -275,
+          "book": "Hard Rock",
+          "streak": 9,
+          "home": true,
+          "alt": true,
+          "h2h": {
+            "games": 4,
+            "hits": 3
+          },
+          "split": {
+            "games": 9,
+            "hits": 9
+          },
+          "avg": 7.33,
+          "teamName": "Clippers",
+          "sid": "3391831186428002700",
+          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/3391831186428002700",
+          "note": "Over 5.5 in 9 straight games.",
+          "seasonAvg": 6.7
+        }
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "sport": "nfl",
+      "lockedAt": "2026-12-20T14:03:58.029Z",
+      "rule": 4,
+      "legs": [
+        {
+          "id": "2026-12-20-s-nfl-401873138-j-williams-recYds-24.5",
+          "createdAt": "2026-12-20T14:00:54.680Z",
+          "gameStart": "2026-12-21T01:20Z",
+          "gameId": 401873138,
+          "sport": "nfl",
+          "kind": "streak",
+          "player": "Jameson Williams",
+          "team": "DET",
+          "opponent": "MIN",
+          "market": "recYds",
+          "line": 24.5,
+          "side": "over",
+          "modelProb": 0.8,
+          "limitOdds": -400,
+          "mean": 24.5,
+          "price": -400,
+          "book": "Hard Rock",
+          "streak": 19,
+          "home": false,
+          "alt": true,
+          "h2h": {
+            "games": 4,
+            "hits": 4
+          },
+          "split": {
+            "games": 11,
+            "hits": 11
+          },
+          "avg": 73.37,
+          "teamName": "Lions",
+          "sid": "3689796206552285614",
+          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/3689796206552285614",
+          "note": "Over 24.5 in 19 straight games."
+        },
+        {
+          "id": "2026-12-20-s-nfl-401873131-e-ayomanor-receptions-1.5",
+          "createdAt": "2026-12-20T14:00:54.680Z",
+          "gameStart": "2026-12-20T18:00Z",
+          "gameId": 401873131,
+          "sport": "nfl",
+          "kind": "streak",
+          "player": "Elic Ayomanor",
+          "team": "TEN",
+          "opponent": "IND",
+          "market": "receptions",
+          "line": 1.5,
+          "side": "over",
+          "modelProb": 0.7894736842105263,
+          "limitOdds": -375,
+          "mean": 1.5,
+          "price": -375,
+          "book": "Hard Rock",
+          "streak": 7,
+          "home": true,
+          "alt": true,
+          "h2h": {
+            "games": 3,
+            "hits": 2
+          },
+          "split": {
+            "games": 3,
+            "hits": 3
+          },
+          "avg": 3.14,
+          "teamName": "Titans",
+          "sid": "2731889966406828437",
+          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/2731889966406828437",
+          "note": "Over 1.5 in 7 straight games."
+        },
+        {
+          "id": "2026-12-20-s-nfl-401873132-t-dell-receptions-1.5",
+          "createdAt": "2026-12-20T14:00:54.680Z",
+          "gameStart": "2026-12-20T18:00Z",
+          "gameId": 401873132,
+          "sport": "nfl",
+          "kind": "streak",
+          "player": "Tank Dell",
+          "team": "HOU",
+          "opponent": "JAX",
+          "market": "receptions",
+          "line": 1.5,
+          "side": "over",
+          "modelProb": 0.7894736842105263,
+          "limitOdds": -375,
+          "mean": 1.5,
+          "price": -375,
+          "book": "Hard Rock",
+          "streak": 6,
+          "home": true,
+          "alt": true,
+          "h2h": {
+            "games": 1,
+            "hits": 0
+          },
+          "split": {
+            "games": 2,
+            "hits": 2
+          },
+          "avg": 3.5,
+          "teamName": "Texans",
+          "sid": "3110101128254194087",
+          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/3110101128254194087",
+          "note": "Over 1.5 in 6 straight games."
+        }
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "sport": "multi",
+      "lockedAt": "2026-12-20T14:03:58.029Z",
+      "rule": 4,
+      "legs": [
+        {
+          "id": "2026-12-20-s-nba-401910149-t-murphy-assists-1.5",
+          "createdAt": "2026-12-20T14:00:54.680Z",
+          "gameStart": "2026-12-20T20:00Z",
+          "gameId": 401910149,
+          "sport": "nba",
+          "kind": "streak",
+          "player": "Trey Murphy",
+          "team": "BKN",
+          "opponent": "WAS",
+          "market": "assists",
+          "line": 1.5,
+          "side": "over",
+          "modelProb": 0.7647058823529411,
+          "limitOdds": -325,
+          "mean": 1.5,
+          "price": -325,
+          "book": "Hard Rock",
+          "streak": 7,
+          "home": true,
+          "alt": true,
+          "h2h": {
+            "games": 4,
+            "hits": 4
+          },
+          "split": {
+            "games": 10,
+            "hits": 10
+          },
+          "avg": 2.57,
+          "teamName": "Nets",
+          "sid": "8147712124704129433",
+          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/8147712124704129433",
+          "note": "Over 1.5 in 7 straight games.",
+          "seasonAvg": 2.8
+        },
+        {
+          "id": "2026-12-20-s-nba-401910154-o-okongwu-assists-1.5",
+          "createdAt": "2026-12-20T14:00:54.680Z",
+          "gameStart": "2026-12-21T00:00Z",
+          "gameId": 401910154,
+          "sport": "nba",
+          "kind": "streak",
+          "player": "Onyeka Okongwu",
+          "team": "ATL",
+          "opponent": "OKC",
+          "market": "assists",
+          "line": 1.5,
+          "side": "over",
+          "modelProb": 0.7647058823529411,
+          "limitOdds": -325,
+          "mean": 1.5,
+          "price": -325,
+          "book": "Hard Rock",
+          "streak": 6,
+          "home": true,
+          "alt": true,
+          "h2h": {
+            "games": 4,
+            "hits": 4
+          },
+          "split": {
+            "games": 5,
+            "hits": 4
+          },
+          "avg": 3.33,
+          "teamName": "Hawks",
+          "sid": "9119989851756822923",
+          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/9119989851756822923",
+          "note": "Over 1.5 in 6 straight games.",
+          "seasonAvg": 2.6,
+          "watch": "hot"
+        },
+        {
+          "id": "2026-12-20-s-nba-401910158-d-garland-assists-5.5",
+          "createdAt": "2026-12-20T14:00:54.680Z",
+          "gameStart": "2026-12-21T03:00Z",
+          "gameId": 401910158,
+          "sport": "nba",
+          "kind": "streak",
+          "player": "Darius Garland",
+          "team": "LAC",
+          "opponent": "IND",
+          "market": "assists",
+          "line": 5.5,
+          "side": "over",
+          "modelProb": 0.7333333333333333,
+          "limitOdds": -275,
+          "mean": 5.5,
+          "price": -275,
+          "book": "Hard Rock",
+          "streak": 9,
+          "home": true,
+          "alt": true,
+          "h2h": {
+            "games": 4,
+            "hits": 3
+          },
+          "split": {
+            "games": 9,
+            "hits": 9
+          },
+          "avg": 7.33,
+          "teamName": "Clippers",
+          "sid": "3391831186428002700",
+          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/3391831186428002700",
+          "note": "Over 5.5 in 9 straight games.",
+          "seasonAvg": 6.7
+        }
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "sport": "nhl",
+      "lockedAt": "2026-12-20T14:03:58.029Z",
+      "rule": 2,
+      "legs": [
+        {
+          "id": "2026-12-20-s-nhl-2026020579-a-laferriere-sog-1.5",
+          "createdAt": "2026-12-20T14:00:54.680Z",
+          "gameStart": "2026-12-20T23:00:00Z",
+          "gameId": 2026020579,
+          "sport": "nhl",
+          "kind": "streak",
+          "player": "Alex Laferriere",
+          "team": "LAK",
+          "opponent": "BUF",
+          "market": "sog",
+          "line": 1.5,
+          "side": "over",
+          "modelProb": 0.8098859315589353,
+          "limitOdds": -426,
+          "mean": 1.5,
+          "price": -426,
+          "book": "Hard Rock",
+          "streak": 16,
+          "home": false,
+          "alt": true,
+          "h2h": {
+            "games": 5,
+            "hits": 3
+          },
+          "split": {
+            "games": 11,
+            "hits": 11
+          },
+          "avg": 3.63,
+          "teamName": "Kings",
+          "sid": "5318942789774475667",
+          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/5318942789774475667",
+          "note": "Over 1.5 in 16 straight games.",
+          "watch": "nhl"
+        },
+        {
+          "id": "2026-12-20-s-nhl-2026020581-l-hughes-sog-1.5",
+          "createdAt": "2026-12-20T14:00:54.680Z",
+          "gameStart": "2026-12-21T00:00:00Z",
+          "gameId": 2026020581,
+          "sport": "nhl",
+          "kind": "streak",
+          "player": "Luke Hughes",
+          "team": "NJD",
+          "opponent": "NSH",
+          "market": "sog",
+          "line": 1.5,
+          "side": "over",
+          "modelProb": 0.8098859315589353,
+          "limitOdds": -426,
+          "mean": 1.5,
+          "price": -426,
+          "book": "Hard Rock",
+          "streak": 9,
+          "home": true,
+          "alt": true,
+          "h2h": {
+            "games": 3,
+            "hits": 3
+          },
+          "split": {
+            "games": 5,
+            "hits": 5
+          },
+          "avg": 3.33,
+          "teamName": "Devils",
+          "sid": "4302747755104829840",
+          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/4302747755104829840",
+          "note": "Over 1.5 in 9 straight games.",
+          "watch": "nhl"
+        },
+        {
+          "id": "2026-12-20-s-nhl-2026020583-k-kapanen-sog-0.5",
+          "createdAt": "2026-12-20T14:00:54.680Z",
+          "gameStart": "2026-12-21T00:00:00Z",
+          "gameId": 2026020583,
+          "sport": "nhl",
+          "kind": "streak",
+          "player": "Kasperi Kapanen",
+          "team": "EDM",
+          "opponent": "ANA",
+          "market": "sog",
+          "line": 0.5,
+          "side": "over",
+          "modelProb": 0.7894736842105263,
+          "limitOdds": -375,
+          "mean": 0.5,
+          "price": -375,
+          "book": "Hard Rock",
+          "streak": 9,
+          "home": true,
+          "alt": true,
+          "h2h": {
+            "games": 8,
+            "hits": 8
+          },
+          "split": {
+            "games": 5,
+            "hits": 5
+          },
+          "avg": 2.33,
+          "teamName": "Oilers",
+          "sid": "8857927671957553549",
+          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/8857927671957553549",
+          "note": "Over 0.5 in 9 straight games.",
+          "watch": "nhl"
+        }
+      ]
     }
   ]
 }

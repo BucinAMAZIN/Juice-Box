@@ -72,6 +72,31 @@
       "teamName": "Oilers",
       "home": true,
       "note": "Hard Rock line from the wider NHL pool (not on a streak list)."
+    },
+    {
+      "id": "2026-12-20-w-nhl-2026020580-n-pionk-sog-0.5",
+      "createdAt": "2026-12-20T14:03:58.029Z",
+      "gameStart": "2026-12-20T22:00:00Z",
+      "gameId": 2026020580,
+      "sport": "nhl",
+      "kind": "streak",
+      "player": "Neal Pionk",
+      "team": "WPG",
+      "opponent": "DAL",
+      "market": "sog",
+      "line": 0.5,
+      "side": "over",
+      "modelProb": 0.7777777777777778,
+      "limitOdds": -350,
+      "mean": 0.5,
+      "price": -350,
+      "book": "Hard Rock",
+      "sid": "2664145301352350112",
+      "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/2664145301352350112",
+      "streak": 4,
+      "teamName": "Jets",
+      "home": true,
+      "note": "Hard Rock line from the wider NHL pool (not on a streak list)."
     }
   ]
 }
