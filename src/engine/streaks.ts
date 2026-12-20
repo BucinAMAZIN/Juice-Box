@@ -11,7 +11,7 @@ export const MIN_STREAK = 5;
 export const PRICE_MIN = -1000;
 export const PRICE_MAX = 500;
 /** Safety cap on streaks listed per sport per run. It is far above what a day produces, so in practice every 5+ streak is listed. */
-export const PER_SPORT = 200;
+export const PER_SPORT = 500;
 /** Skip games that start within this many minutes: the list is for bets you can still place. */
 export const LEAD_MINUTES = 10;
 
