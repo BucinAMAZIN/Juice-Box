@@ -2248,12 +2248,12 @@
     {
       "date": "2026-12-20",
       "sport": "nhl",
-      "lockedAt": "2026-12-20T14:03:58.029Z",
+      "lockedAt": "2026-12-20T15:20:49.151Z",
       "rule": 3,
       "legs": [
         {
           "id": "2026-12-20-w-nhl-2026020579-t-moore-sog-0.5",
-          "createdAt": "2026-12-20T14:03:58.029Z",
+          "createdAt": "2026-12-20T15:20:49.151Z",
           "gameStart": "2026-12-20T23:00:00Z",
           "gameId": 2026020579,
           "sport": "nhl",
@@ -2277,7 +2277,7 @@
         },
         {
           "id": "2026-12-20-w-nhl-2026020583-v-podkolzin-sog-0.5",
-          "createdAt": "2026-12-20T14:03:58.029Z",
+          "createdAt": "2026-12-20T15:20:49.151Z",
           "gameStart": "2026-12-21T00:00:00Z",
           "gameId": 2026020583,
           "sport": "nhl",
@@ -2301,7 +2301,7 @@
         },
         {
           "id": "2026-12-20-w-nhl-2026020580-n-pionk-sog-0.5",
-          "createdAt": "2026-12-20T14:03:58.029Z",
+          "createdAt": "2026-12-20T15:20:49.151Z",
           "gameStart": "2026-12-20T22:00:00Z",
           "gameId": 2026020580,
           "sport": "nhl",
@@ -2312,10 +2312,10 @@
           "market": "sog",
           "line": 0.5,
           "side": "over",
-          "modelProb": 0.7777777777777778,
-          "limitOdds": -350,
+          "modelProb": 0.7894736842105263,
+          "limitOdds": -375,
           "mean": 0.5,
-          "price": -350,
+          "price": -375,
           "book": "Hard Rock",
           "sid": "2664145301352350112",
           "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/2664145301352350112",

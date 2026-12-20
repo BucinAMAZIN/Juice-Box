@@ -3561,122 +3561,6 @@
     },
     {
       "date": "2026-12-20",
-      "sport": "nhl",
-      "lockedAt": "2026-12-20T14:03:58.029Z",
-      "rule": 2,
-      "legs": [
-        {
-          "id": "2026-12-20-s-nhl-2026020579-a-laferriere-sog-1.5",
-          "createdAt": "2026-12-20T14:00:54.680Z",
-          "gameStart": "2026-12-20T23:00:00Z",
-          "gameId": 2026020579,
-          "sport": "nhl",
-          "kind": "streak",
-          "player": "Alex Laferriere",
-          "team": "LAK",
-          "opponent": "BUF",
-          "market": "sog",
-          "line": 1.5,
-          "side": "over",
-          "modelProb": 0.8098859315589353,
-          "limitOdds": -426,
-          "mean": 1.5,
-          "price": -426,
-          "book": "Hard Rock",
-          "streak": 16,
-          "home": false,
-          "alt": true,
-          "h2h": {
-            "games": 5,
-            "hits": 3
-          },
-          "split": {
-            "games": 11,
-            "hits": 11
-          },
-          "avg": 3.63,
-          "teamName": "Kings",
-          "sid": "5318942789774475667",
-          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/5318942789774475667",
-          "note": "Over 1.5 in 16 straight games.",
-          "watch": "nhl"
-        },
-        {
-          "id": "2026-12-20-s-nhl-2026020581-l-hughes-sog-1.5",
-          "createdAt": "2026-12-20T14:00:54.680Z",
-          "gameStart": "2026-12-21T00:00:00Z",
-          "gameId": 2026020581,
-          "sport": "nhl",
-          "kind": "streak",
-          "player": "Luke Hughes",
-          "team": "NJD",
-          "opponent": "NSH",
-          "market": "sog",
-          "line": 1.5,
-          "side": "over",
-          "modelProb": 0.8098859315589353,
-          "limitOdds": -426,
-          "mean": 1.5,
-          "price": -426,
-          "book": "Hard Rock",
-          "streak": 9,
-          "home": true,
-          "alt": true,
-          "h2h": {
-            "games": 3,
-            "hits": 3
-          },
-          "split": {
-            "games": 5,
-            "hits": 5
-          },
-          "avg": 3.33,
-          "teamName": "Devils",
-          "sid": "4302747755104829840",
-          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/4302747755104829840",
-          "note": "Over 1.5 in 9 straight games.",
-          "watch": "nhl"
-        },
-        {
-          "id": "2026-12-20-s-nhl-2026020583-k-kapanen-sog-0.5",
-          "createdAt": "2026-12-20T14:00:54.680Z",
-          "gameStart": "2026-12-21T00:00:00Z",
-          "gameId": 2026020583,
-          "sport": "nhl",
-          "kind": "streak",
-          "player": "Kasperi Kapanen",
-          "team": "EDM",
-          "opponent": "ANA",
-          "market": "sog",
-          "line": 0.5,
-          "side": "over",
-          "modelProb": 0.7894736842105263,
-          "limitOdds": -375,
-          "mean": 0.5,
-          "price": -375,
-          "book": "Hard Rock",
-          "streak": 9,
-          "home": true,
-          "alt": true,
-          "h2h": {
-            "games": 8,
-            "hits": 8
-          },
-          "split": {
-            "games": 5,
-            "hits": 5
-          },
-          "avg": 2.33,
-          "teamName": "Oilers",
-          "sid": "8857927671957553549",
-          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/8857927671957553549",
-          "note": "Over 0.5 in 9 straight games.",
-          "watch": "nhl"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-20",
       "lockedAt": "2026-12-20T15:03:14.692Z",
       "rule": 4,
       "legs": [
@@ -4022,6 +3906,125 @@
           "note": "Over 5.5 in 9 straight games.",
           "seasonAvg": 6.7
         }
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "sport": "nhl",
+      "lockedAt": "2026-12-20T15:20:49.151Z",
+      "rule": 2,
+      "legs": [
+        {
+          "id": "2026-12-20-s-nhl-2026020579-a-laferriere-sog-1.5",
+          "createdAt": "2026-12-20T14:00:54.680Z",
+          "gameStart": "2026-12-20T23:00:00Z",
+          "gameId": 2026020579,
+          "sport": "nhl",
+          "kind": "streak",
+          "player": "Alex Laferriere",
+          "team": "LAK",
+          "opponent": "BUF",
+          "market": "sog",
+          "line": 1.5,
+          "side": "over",
+          "modelProb": 0.8098859315589353,
+          "limitOdds": -426,
+          "mean": 1.5,
+          "price": -400,
+          "book": "Hard Rock",
+          "streak": 16,
+          "home": false,
+          "alt": true,
+          "h2h": {
+            "games": 5,
+            "hits": 3
+          },
+          "split": {
+            "games": 11,
+            "hits": 11
+          },
+          "avg": 3.63,
+          "teamName": "Kings",
+          "sid": "5318942789774475667",
+          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/5318942789774475667",
+          "note": "Over 1.5 in 16 straight games.",
+          "watch": "nhl"
+        },
+        {
+          "id": "2026-12-20-s-nhl-2026020583-k-kapanen-sog-0.5",
+          "createdAt": "2026-12-20T14:00:54.680Z",
+          "gameStart": "2026-12-21T00:00:00Z",
+          "gameId": 2026020583,
+          "sport": "nhl",
+          "kind": "streak",
+          "player": "Kasperi Kapanen",
+          "team": "EDM",
+          "opponent": "ANA",
+          "market": "sog",
+          "line": 0.5,
+          "side": "over",
+          "modelProb": 0.7894736842105263,
+          "limitOdds": -375,
+          "mean": 0.5,
+          "price": -375,
+          "book": "Hard Rock",
+          "streak": 9,
+          "home": true,
+          "alt": true,
+          "h2h": {
+            "games": 8,
+            "hits": 8
+          },
+          "split": {
+            "games": 5,
+            "hits": 5
+          },
+          "avg": 2.33,
+          "teamName": "Oilers",
+          "sid": "8857927671957553549",
+          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/8857927671957553549",
+          "note": "Over 0.5 in 9 straight games.",
+          "watch": "nhl"
+        },
+        {
+          "id": "2026-12-20-s-nhl-2026020578-j-carlson-sog-1.5",
+          "createdAt": "2026-12-20T14:00:54.680Z",
+          "gameStart": "2026-12-20T22:00:00Z",
+          "gameId": 2026020578,
+          "sport": "nhl",
+          "kind": "streak",
+          "player": "John Carlson",
+          "team": "TBL",
+          "opponent": "DET",
+          "market": "sog",
+          "line": 1.5,
+          "side": "over",
+          "modelProb": 0.7142857142857143,
+          "limitOdds": -250,
+          "mean": 1.5,
+          "price": -260,
+          "book": "Hard Rock",
+          "streak": 8,
+          "home": false,
+          "alt": false,
+          "h2h": {
+            "games": 8,
+            "hits": 5
+          },
+          "split": {
+            "games": 4,
+            "hits": 4
+          },
+          "avg": 3.38,
+          "teamName": "Lightning",
+          "sid": "3564931472402022812",
+          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/3564931472402022812",
+          "note": "Over 1.5 in 8 straight games.",
+          "watch": "nhl"
+        }
+      ],
+      "swapped": [
+        "Luke Hughes 2+ sog"
       ]
     }
   ]
