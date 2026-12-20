@@ -1,6 +1,6 @@
 {
   "date": "2026-12-19",
-  "gradedAt": "2026-12-20T04:02:56.923Z",
+  "gradedAt": "2026-12-20T04:51:10.003Z",
   "grades": [
     {
       "pickId": "2026-12-19-u-nhl-2026020567-d-pastrnak-sog-3.5",
@@ -1619,6 +1619,72 @@
     {
       "pickId": "2026-12-19-u-nba-401910147-n-marshall-rebounds-2.5",
       "actual": 5,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-19-u-nfl-401873126-k-monangai-receptions-1.5",
+      "actual": 1,
+      "outcome": "win",
+      "profitAtLimit": 0.5882352941176472
+    },
+    {
+      "pickId": "2026-12-19-u-nfl-401873126-k-shakir-receptions-4.5",
+      "actual": 5,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-19-u-nfl-401873126-r-odunze-receptions-4.5",
+      "actual": 5,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-19-u-nfl-401873126-c-williams-passYds-254.5",
+      "actual": 391,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-19-u-nfl-401873126-c-williams-passYds-255.5",
+      "actual": 391,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-19-u-nfl-401873126-c-williams-passYds-256.5",
+      "actual": 391,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-19-u-nfl-401873126-j-allen-passYds-253.5",
+      "actual": 296,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-19-u-nfl-401873126-j-allen-passYds-254.5",
+      "actual": 296,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-19-u-nfl-401873126-j-allen-rushYds-40.5",
+      "actual": 47,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-19-u-nfl-401873126-k-shakir-recYds-56.5",
+      "actual": 130,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-19-u-nfl-401873126-j-allen-rushYds-41.5",
+      "actual": 47,
       "outcome": "loss",
       "profitAtLimit": -1
     }

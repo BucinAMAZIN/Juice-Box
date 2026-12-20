@@ -1,6 +1,6 @@
 {
   "date": "2026-12-19",
-  "gradedAt": "2026-12-20T04:00:59.637Z",
+  "gradedAt": "2026-12-20T04:49:19.593Z",
   "grades": [
     {
       "pickId": "2026-12-19-s-nhl-2026020567-l-hughes-sog-1.5",
@@ -961,6 +961,36 @@
       "actual": 29,
       "outcome": "win",
       "profitAtLimit": 0.3003003003003002
+    },
+    {
+      "pickId": "2026-12-19-s-nfl-401873126-d-swift-rushYds-29.5",
+      "actual": 25,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-19-s-nfl-401873126-j-cook-tds-0.5",
+      "actual": 0,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-19-s-nfl-401873126-r-odunze-receptions-3.5",
+      "actual": 5,
+      "outcome": "win",
+      "profitAtLimit": 0.4444444444444444
+    },
+    {
+      "pickId": "2026-12-19-s-nfl-401873126-r-odunze-recYds-39.5",
+      "actual": 102,
+      "outcome": "win",
+      "profitAtLimit": 0.2857142857142856
+    },
+    {
+      "pickId": "2026-12-19-s-nfl-401873126-c-williams-passTds-1.5",
+      "actual": 1,
+      "outcome": "loss",
+      "profitAtLimit": -1
     }
   ]
 }
