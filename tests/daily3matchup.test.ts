@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { cushion, refreshMatchupDays, selectMatchupDaily3, type MatchupInputs } from "../src/engine/daily3matchup";
+import { MATCHUP_RULE_NBA_MINUS_115, cushion, refreshMatchupDays, selectMatchupDaily3, type MatchupInputs } from "../src/engine/daily3matchup";
 import { breakEven, buildCells, categoryKeys, hitRateFor, type HitRow } from "../src/engine/hitrate";
 import type { HandedPick } from "../src/engine/types";
 
@@ -37,6 +37,18 @@ describe("test daily 3 by the numbers", () => {
     avg.set("ha", 40);
     const legs = selectMatchupDaily3([leg("ha", 1, { price: -550 }), leg("hb", 2, { price: -450 }), leg("hc", 3, { price: -450 }), leg("hd", 4, { price: -260 })], x)!;
     expect(legs.map((p) => p.id)).not.toContain("ha");
+  });
+  it("lets the NBA test ticket pay as little as -115, while Multi keeps +100 (Dec 20)", () => {
+    for (const id of ["ma", "mb", "mc"]) avg.set(id, 20);
+    // -500, -450, -300 pays about -105: short of +100, but better than -115.
+    const picks = [leg("ma", 1, { price: -500 }), leg("mb", 2, { price: -450 }), leg("mc", 3, { price: -300 })];
+    const nba = refreshMatchupDays([], "2026-12-12", picks, ["nba"], x).days;
+    expect(nba[0]!.legs.map((p) => p.id).sort()).toEqual(["ma", "mb", "mc"]);
+    expect(nba[0]!.rule).toBe(MATCHUP_RULE_NBA_MINUS_115);
+    expect(refreshMatchupDays([], "2026-12-12", picks, ["multi"], x).days).toHaveLength(0);
+    // -550, -550, -400 pays about -137: short of -115, so no NBA ticket.
+    const steep = [leg("ma", 1, { price: -550 }), leg("mb", 2, { price: -550 }), leg("mc", 3, { price: -400 })];
+    expect(refreshMatchupDays([], "2026-12-12", steep, ["nba"], x).days).toHaveLength(0);
   });
   it("builds a late ticket from games already started, flags it, and skips games that began over 3 hours ago", () => {
     for (const id of ["la", "lb", "lc", "old"]) avg.set(id, 20);
