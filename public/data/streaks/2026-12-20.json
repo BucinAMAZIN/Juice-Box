@@ -1317,7 +1317,11 @@
       "avg": 14.4,
       "teamName": "Heat",
       "note": "Over 10.5 in 10 straight games.",
-      "seasonAvg": 12.1
+      "seasonAvg": 12.1,
+      "h2h": {
+        "games": 1,
+        "hits": 0
+      }
     },
     {
       "id": "2026-12-20-s-nba-401910156-a-thompson-points-8.5",
@@ -1347,7 +1351,11 @@
       "avg": 12.5,
       "teamName": "Pistons",
       "note": "Over 8.5 in 10 straight games.",
-      "seasonAvg": 11.4
+      "seasonAvg": 11.4,
+      "h2h": {
+        "games": 8,
+        "hits": 3
+      }
     },
     {
       "id": "2026-12-20-s-nba-401910153-r-conwell-pra-9.5",
@@ -2739,7 +2747,11 @@
       "teamName": "Heat",
       "note": "Over 6.5 in 7 straight games.",
       "seasonAvg": 8.7,
-      "watch": "hot"
+      "watch": "hot",
+      "h2h": {
+        "games": 1,
+        "hits": 0
+      }
     },
     {
       "id": "2026-12-20-s-nba-401910150-t-eason-points-6.5",
@@ -3047,7 +3059,11 @@
       "teamName": "Pistons",
       "note": "Over 12.5 in 7 straight games.",
       "seasonAvg": 15,
-      "watch": "hot"
+      "watch": "hot",
+      "h2h": {
+        "games": 6,
+        "hits": 1
+      }
     },
     {
       "id": "2026-12-20-s-nba-401910149-n-clowney-rebounds-2.5",
@@ -3419,7 +3435,11 @@
       "avg": 22.14,
       "teamName": "Pistons",
       "note": "Over 14.5 in 7 straight games.",
-      "seasonAvg": 18.3
+      "seasonAvg": 18.3,
+      "h2h": {
+        "games": 6,
+        "hits": 1
+      }
     },
     {
       "id": "2026-12-20-s-nba-401910149-m-brown-threes-1.5",
@@ -8570,7 +8590,11 @@
       },
       "avg": 70.83,
       "teamName": "Ravens",
-      "note": "Over 34.5 in 6 straight games."
+      "note": "Over 34.5 in 6 straight games.",
+      "h2h": {
+        "games": 2,
+        "hits": 0
+      }
     },
     {
       "id": "2026-12-20-s-nfl-401873131-c-ward-passYds-224.5",
@@ -9344,7 +9368,8 @@
       },
       "avg": 287.8,
       "teamName": "Lions",
-      "note": "Over 239.5 in 5 straight games."
+      "note": "Over 239.5 in 5 straight games.",
+      "underPrice": -115
     },
     {
       "id": "2026-12-20-s-nfl-401873138-j-goff-passYds-241.5",
@@ -12029,7 +12054,11 @@
       "avg": 26.43,
       "teamName": "Pistons",
       "note": "Over 20.5 in 7 straight games.",
-      "seasonAvg": 22.7
+      "seasonAvg": 22.7,
+      "h2h": {
+        "games": 6,
+        "hits": 1
+      }
     },
     {
       "id": "2026-12-20-s-nba-401910156-d-jenkins-pra-18.5",
@@ -12328,6 +12357,839 @@
       "avg": 41.6,
       "teamName": "Browns",
       "note": "Over 9.5 in 5 straight games."
+    },
+    {
+      "id": "2026-12-20-s-nba-401910153-a-wiggins-pr-4.5",
+      "createdAt": "2026-12-20T17:30:55.892Z",
+      "gameStart": "2026-12-20T23:00Z",
+      "gameId": 401910153,
+      "sport": "nba",
+      "kind": "streak",
+      "player": "Andrew Wiggins",
+      "team": "MIA",
+      "opponent": "SAC",
+      "market": "pr",
+      "line": 4.5,
+      "side": "over",
+      "modelProb": 0.8,
+      "limitOdds": -400,
+      "mean": 4.5,
+      "price": -400,
+      "book": "Fanatics",
+      "streak": 20,
+      "home": true,
+      "alt": true,
+      "h2h": {
+        "games": 5,
+        "hits": 5
+      },
+      "split": {
+        "games": 20,
+        "hits": 20
+      },
+      "avg": 10.4,
+      "teamName": "Heat",
+      "note": "Over 4.5 in 20 straight games.",
+      "seasonAvg": 11.2
+    },
+    {
+      "id": "2026-12-20-s-nba-401910153-r-conwell-pr-6.5",
+      "createdAt": "2026-12-20T17:30:55.892Z",
+      "gameStart": "2026-12-20T23:00Z",
+      "gameId": 401910153,
+      "sport": "nba",
+      "kind": "streak",
+      "player": "Ryan Conwell",
+      "team": "MIA",
+      "opponent": "SAC",
+      "market": "pr",
+      "line": 6.5,
+      "side": "over",
+      "modelProb": 0.7613365155131264,
+      "limitOdds": -319,
+      "mean": 6.5,
+      "price": -319,
+      "book": "Fanatics",
+      "streak": 19,
+      "home": true,
+      "alt": true,
+      "h2h": {
+        "games": 1,
+        "hits": 1
+      },
+      "split": {
+        "games": 10,
+        "hits": 10
+      },
+      "avg": 13,
+      "teamName": "Heat",
+      "note": "Over 6.5 in 19 straight games.",
+      "seasonAvg": 10.6
+    },
+    {
+      "id": "2026-12-20-s-nba-401910153-r-conwell-pra-7.5",
+      "createdAt": "2026-12-20T17:30:55.892Z",
+      "gameStart": "2026-12-20T23:00Z",
+      "gameId": 401910153,
+      "sport": "nba",
+      "kind": "streak",
+      "player": "Ryan Conwell",
+      "team": "MIA",
+      "opponent": "SAC",
+      "market": "pra",
+      "line": 7.5,
+      "side": "over",
+      "modelProb": 0.7894736842105263,
+      "limitOdds": -375,
+      "mean": 7.5,
+      "price": -375,
+      "book": "Fanatics",
+      "streak": 19,
+      "home": true,
+      "alt": true,
+      "h2h": {
+        "games": 1,
+        "hits": 1
+      },
+      "split": {
+        "games": 10,
+        "hits": 10
+      },
+      "avg": 14.68,
+      "teamName": "Heat",
+      "note": "Over 7.5 in 19 straight games.",
+      "seasonAvg": 12.1
+    },
+    {
+      "id": "2026-12-20-s-nba-401910156-j-tatum-rebounds-5.5",
+      "createdAt": "2026-12-20T17:30:55.892Z",
+      "gameStart": "2026-12-21T01:00Z",
+      "gameId": 401910156,
+      "sport": "nba",
+      "kind": "streak",
+      "player": "Jayson Tatum",
+      "team": "BOS",
+      "opponent": "DET",
+      "market": "rebounds",
+      "line": 5.5,
+      "side": "over",
+      "modelProb": 0.8098859315589353,
+      "limitOdds": -426,
+      "mean": 5.5,
+      "price": -426,
+      "book": "Hard Rock",
+      "streak": 17,
+      "home": true,
+      "alt": true,
+      "h2h": {
+        "games": 4,
+        "hits": 2
+      },
+      "split": {
+        "games": 8,
+        "hits": 8
+      },
+      "avg": 8.35,
+      "teamName": "Celtics",
+      "sid": "8825297353710895503",
+      "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/8825297353710895503",
+      "note": "Over 5.5 in 17 straight games.",
+      "seasonAvg": 7.1
+    },
+    {
+      "id": "2026-12-20-s-nba-401910155-m-porter-points-12.5",
+      "createdAt": "2026-12-20T17:30:55.892Z",
+      "gameStart": "2026-12-21T00:00Z",
+      "gameId": 401910155,
+      "sport": "nba",
+      "kind": "streak",
+      "player": "Michael Porter",
+      "team": "NOP",
+      "opponent": "SAS",
+      "market": "points",
+      "line": 12.5,
+      "side": "over",
+      "modelProb": 0.7938144329896907,
+      "limitOdds": -385,
+      "mean": 12.5,
+      "price": -385,
+      "book": "Miseojeu",
+      "streak": 10,
+      "home": true,
+      "alt": true,
+      "h2h": {
+        "games": 4,
+        "hits": 4
+      },
+      "split": {
+        "games": 5,
+        "hits": 5
+      },
+      "avg": 22.1,
+      "teamName": "Pelicans",
+      "note": "Over 12.5 in 10 straight games.",
+      "seasonAvg": 20.3
+    },
+    {
+      "id": "2026-12-20-s-nba-401910152-b-sensabaugh-pr-10.5",
+      "createdAt": "2026-12-20T17:30:55.892Z",
+      "gameStart": "2026-12-20T23:00Z",
+      "gameId": 401910152,
+      "sport": "nba",
+      "kind": "streak",
+      "player": "Brice Sensabaugh",
+      "team": "UTA",
+      "opponent": "CLE",
+      "market": "pr",
+      "line": 10.5,
+      "side": "over",
+      "modelProb": 0.8,
+      "limitOdds": -400,
+      "mean": 10.5,
+      "price": -400,
+      "book": "Fanatics",
+      "streak": 10,
+      "home": false,
+      "alt": true,
+      "h2h": {
+        "games": 4,
+        "hits": 2
+      },
+      "split": {
+        "games": 5,
+        "hits": 5
+      },
+      "avg": 20.5,
+      "teamName": "Jazz",
+      "note": "Over 10.5 in 10 straight games.",
+      "seasonAvg": 16.3,
+      "watch": "hot"
+    },
+    {
+      "id": "2026-12-20-s-nba-401910152-b-sensabaugh-pra-11.5",
+      "createdAt": "2026-12-20T17:30:55.892Z",
+      "gameStart": "2026-12-20T23:00Z",
+      "gameId": 401910152,
+      "sport": "nba",
+      "kind": "streak",
+      "player": "Brice Sensabaugh",
+      "team": "UTA",
+      "opponent": "CLE",
+      "market": "pra",
+      "line": 11.5,
+      "side": "over",
+      "modelProb": 0.8,
+      "limitOdds": -400,
+      "mean": 11.5,
+      "price": -400,
+      "book": "Onyxodds",
+      "streak": 10,
+      "home": false,
+      "alt": true,
+      "h2h": {
+        "games": 4,
+        "hits": 2
+      },
+      "split": {
+        "games": 5,
+        "hits": 5
+      },
+      "avg": 22.6,
+      "teamName": "Jazz",
+      "note": "Over 11.5 in 10 straight games.",
+      "seasonAvg": 18.1
+    },
+    {
+      "id": "2026-12-20-s-nba-401910152-m-thomas-pr-6.5",
+      "createdAt": "2026-12-20T17:30:55.892Z",
+      "gameStart": "2026-12-20T23:00Z",
+      "gameId": 401910152,
+      "sport": "nba",
+      "kind": "streak",
+      "player": "Meleek Thomas",
+      "team": "CLE",
+      "opponent": "UTA",
+      "market": "pr",
+      "line": 6.5,
+      "side": "over",
+      "modelProb": 0.7894736842105263,
+      "limitOdds": -375,
+      "mean": 6.5,
+      "price": -375,
+      "book": "Fanatics",
+      "streak": 9,
+      "home": true,
+      "alt": true,
+      "split": {
+        "games": 4,
+        "hits": 4
+      },
+      "avg": 13.22,
+      "teamName": "Cavaliers",
+      "note": "Over 6.5 in 9 straight games.",
+      "seasonAvg": 14.6
+    },
+    {
+      "id": "2026-12-20-s-nba-401910155-s-bey-threes-0.5",
+      "createdAt": "2026-12-20T17:30:55.892Z",
+      "gameStart": "2026-12-21T00:00Z",
+      "gameId": 401910155,
+      "sport": "nba",
+      "kind": "streak",
+      "player": "Saddiq Bey",
+      "team": "NOP",
+      "opponent": "SAS",
+      "market": "threes",
+      "line": 0.5,
+      "side": "over",
+      "modelProb": 0.8,
+      "limitOdds": -400,
+      "mean": 0.5,
+      "price": -400,
+      "book": "Fanatics",
+      "streak": 8,
+      "home": true,
+      "alt": true,
+      "h2h": {
+        "games": 5,
+        "hits": 4
+      },
+      "split": {
+        "games": 20,
+        "hits": 20
+      },
+      "avg": 2,
+      "teamName": "Pelicans",
+      "note": "Over 0.5 in 8 straight games.",
+      "seasonAvg": 2
+    },
+    {
+      "id": "2026-12-20-s-nba-401910157-b-burries-threes-0.5",
+      "createdAt": "2026-12-20T17:30:55.892Z",
+      "gameStart": "2026-12-21T01:00Z",
+      "gameId": 401910157,
+      "sport": "nba",
+      "kind": "streak",
+      "player": "Brayden Burries",
+      "team": "MIL",
+      "opponent": "GSW",
+      "market": "threes",
+      "line": 0.5,
+      "side": "over",
+      "modelProb": 0.7732426303854876,
+      "limitOdds": -341,
+      "mean": 0.5,
+      "price": -341,
+      "book": "Fanduel",
+      "streak": 7,
+      "home": true,
+      "alt": true,
+      "split": {
+        "games": 12,
+        "hits": 10
+      },
+      "avg": 1.43,
+      "teamName": "Bucks",
+      "note": "Over 0.5 in 7 straight games.",
+      "seasonAvg": 1.2
+    },
+    {
+      "id": "2026-12-20-s-nba-401910156-d-robinson-pra-12.5",
+      "createdAt": "2026-12-20T17:30:55.892Z",
+      "gameStart": "2026-12-21T01:00Z",
+      "gameId": 401910156,
+      "sport": "nba",
+      "kind": "streak",
+      "player": "Duncan Robinson",
+      "team": "DET",
+      "opponent": "BOS",
+      "market": "pra",
+      "line": 12.5,
+      "side": "over",
+      "modelProb": 0.7777777777777779,
+      "limitOdds": -350,
+      "mean": 12.5,
+      "price": -350,
+      "book": "Onyxodds",
+      "streak": 7,
+      "home": false,
+      "alt": true,
+      "h2h": {
+        "games": 6,
+        "hits": 5
+      },
+      "split": {
+        "games": 10,
+        "hits": 9
+      },
+      "avg": 17.57,
+      "teamName": "Pistons",
+      "note": "Over 12.5 in 7 straight games.",
+      "seasonAvg": 19.5
+    },
+    {
+      "id": "2026-12-20-s-nba-401910156-d-robinson-points-8.5",
+      "createdAt": "2026-12-20T17:30:55.892Z",
+      "gameStart": "2026-12-21T01:00Z",
+      "gameId": 401910156,
+      "sport": "nba",
+      "kind": "streak",
+      "player": "Duncan Robinson",
+      "team": "DET",
+      "opponent": "BOS",
+      "market": "points",
+      "line": 8.5,
+      "side": "over",
+      "modelProb": 0.7894736842105263,
+      "limitOdds": -375,
+      "mean": 8.5,
+      "price": -375,
+      "book": "Fanatics",
+      "streak": 7,
+      "home": false,
+      "alt": true,
+      "h2h": {
+        "games": 5,
+        "hits": 4
+      },
+      "split": {
+        "games": 10,
+        "hits": 10
+      },
+      "avg": 13.29,
+      "teamName": "Pistons",
+      "note": "Over 8.5 in 7 straight games.",
+      "seasonAvg": 15.4
+    },
+    {
+      "id": "2026-12-20-s-nba-401910156-d-robinson-pr-10.5",
+      "createdAt": "2026-12-20T17:30:55.892Z",
+      "gameStart": "2026-12-21T01:00Z",
+      "gameId": 401910156,
+      "sport": "nba",
+      "kind": "streak",
+      "player": "Duncan Robinson",
+      "team": "DET",
+      "opponent": "BOS",
+      "market": "pr",
+      "line": 10.5,
+      "side": "over",
+      "modelProb": 0.7894736842105263,
+      "limitOdds": -375,
+      "mean": 10.5,
+      "price": -375,
+      "book": "Fanatics",
+      "streak": 7,
+      "home": false,
+      "alt": true,
+      "h2h": {
+        "games": 6,
+        "hits": 5
+      },
+      "split": {
+        "games": 10,
+        "hits": 10
+      },
+      "avg": 15.29,
+      "teamName": "Pistons",
+      "note": "Over 10.5 in 7 straight games.",
+      "seasonAvg": 17.3
+    },
+    {
+      "id": "2026-12-20-s-nba-401910150-t-eason-pr-9.5",
+      "createdAt": "2026-12-20T17:30:55.892Z",
+      "gameStart": "2026-12-20T20:30Z",
+      "gameId": 401910150,
+      "sport": "nba",
+      "kind": "streak",
+      "player": "Tari Eason",
+      "team": "HOU",
+      "opponent": "TOR",
+      "market": "pr",
+      "line": 9.5,
+      "side": "over",
+      "modelProb": 0.8,
+      "limitOdds": -400,
+      "mean": 9.5,
+      "price": -400,
+      "book": "Unibet",
+      "streak": 7,
+      "home": false,
+      "alt": true,
+      "h2h": {
+        "games": 3,
+        "hits": 3
+      },
+      "split": {
+        "games": 7,
+        "hits": 7
+      },
+      "avg": 19.14,
+      "teamName": "Rockets",
+      "note": "Over 9.5 in 7 straight games.",
+      "seasonAvg": 16.5
+    },
+    {
+      "id": "2026-12-20-s-nba-401910153-r-conwell-points-4.5",
+      "createdAt": "2026-12-20T17:30:55.892Z",
+      "gameStart": "2026-12-20T23:00Z",
+      "gameId": 401910153,
+      "sport": "nba",
+      "kind": "streak",
+      "player": "Ryan Conwell",
+      "team": "MIA",
+      "opponent": "SAC",
+      "market": "points",
+      "line": 4.5,
+      "side": "over",
+      "modelProb": 0.8098859315589353,
+      "limitOdds": -426,
+      "mean": 4.5,
+      "price": -426,
+      "book": "Hard Rock",
+      "streak": 7,
+      "home": true,
+      "alt": true,
+      "h2h": {
+        "games": 1,
+        "hits": 1
+      },
+      "split": {
+        "games": 4,
+        "hits": 4
+      },
+      "avg": 12.71,
+      "teamName": "Heat",
+      "sid": "699755761288479136",
+      "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/699755761288479136",
+      "note": "Over 4.5 in 7 straight games.",
+      "seasonAvg": 8.7,
+      "watch": "hot"
+    },
+    {
+      "id": "2026-12-20-s-nba-401910152-b-sensabaugh-ra-3.5",
+      "createdAt": "2026-12-20T17:30:55.892Z",
+      "gameStart": "2026-12-20T23:00Z",
+      "gameId": 401910152,
+      "sport": "nba",
+      "kind": "streak",
+      "player": "Brice Sensabaugh",
+      "team": "UTA",
+      "opponent": "CLE",
+      "market": "ra",
+      "line": 3.5,
+      "side": "over",
+      "modelProb": 0.7777777777777779,
+      "limitOdds": -350,
+      "mean": 3.5,
+      "price": -350,
+      "book": "Fanatics",
+      "streak": 6,
+      "home": false,
+      "alt": true,
+      "h2h": {
+        "games": 4,
+        "hits": 2
+      },
+      "split": {
+        "games": 9,
+        "hits": 8
+      },
+      "avg": 7,
+      "teamName": "Jazz",
+      "note": "Over 3.5 in 6 straight games.",
+      "seasonAvg": 5.7
+    },
+    {
+      "id": "2026-12-20-s-nba-401910149-t-young-points-12.5",
+      "createdAt": "2026-12-20T17:30:55.892Z",
+      "gameStart": "2026-12-20T20:00Z",
+      "gameId": 401910149,
+      "sport": "nba",
+      "kind": "streak",
+      "player": "Trae Young",
+      "team": "WAS",
+      "opponent": "BKN",
+      "market": "points",
+      "line": 12.5,
+      "side": "over",
+      "modelProb": 0.7894736842105263,
+      "limitOdds": -375,
+      "mean": 12.5,
+      "price": -375,
+      "book": "Fanatics",
+      "streak": 6,
+      "home": false,
+      "alt": true,
+      "h2h": {
+        "games": 4,
+        "hits": 3
+      },
+      "split": {
+        "games": 6,
+        "hits": 5
+      },
+      "avg": 17.33,
+      "teamName": "Wizards",
+      "note": "Over 12.5 in 6 straight games.",
+      "seasonAvg": 17.3
+    },
+    {
+      "id": "2026-12-20-s-nfl-401873132-t-dell-recYds-20.5",
+      "createdAt": "2026-12-20T17:30:55.892Z",
+      "gameStart": "2026-12-20T18:00Z",
+      "gameId": 401873132,
+      "sport": "nfl",
+      "kind": "streak",
+      "player": "Tank Dell",
+      "team": "HOU",
+      "opponent": "JAX",
+      "market": "recYds",
+      "line": 20.5,
+      "side": "over",
+      "modelProb": 0.7076023391812866,
+      "limitOdds": -242,
+      "mean": 20.5,
+      "price": -242,
+      "book": "Rebet",
+      "streak": 15,
+      "home": true,
+      "alt": true,
+      "h2h": {
+        "games": 1,
+        "hits": 1
+      },
+      "split": {
+        "games": 8,
+        "hits": 8
+      },
+      "avg": 52.53,
+      "teamName": "Texans",
+      "note": "Over 20.5 in 15 straight games."
+    },
+    {
+      "id": "2026-12-20-s-nfl-401873127-a-williams-receptions-1.5",
+      "createdAt": "2026-12-20T17:30:55.892Z",
+      "gameStart": "2026-12-20T18:00Z",
+      "gameId": 401873127,
+      "sport": "nfl",
+      "kind": "streak",
+      "player": "Antonio Williams",
+      "team": "WAS",
+      "opponent": "ATL",
+      "market": "receptions",
+      "line": 1.5,
+      "side": "over",
+      "modelProb": 0.8333333333333334,
+      "limitOdds": -500,
+      "mean": 1.5,
+      "price": -500,
+      "book": "Hard Rock",
+      "streak": 11,
+      "home": true,
+      "alt": true,
+      "split": {
+        "games": 6,
+        "hits": 6
+      },
+      "avg": 3.73,
+      "teamName": "Commanders",
+      "sid": "4982874902657892785",
+      "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/4982874902657892785",
+      "note": "Over 1.5 in 11 straight games."
+    },
+    {
+      "id": "2026-12-20-s-nfl-401873130-h-fannin-recYds-38.5",
+      "createdAt": "2026-12-20T17:30:55.892Z",
+      "gameStart": "2026-12-20T18:00Z",
+      "gameId": 401873130,
+      "sport": "nfl",
+      "kind": "streak",
+      "player": "Harold Fannin",
+      "team": "CLE",
+      "opponent": "NYG",
+      "market": "recYds",
+      "line": 38.5,
+      "side": "over",
+      "modelProb": 0.7005988023952096,
+      "limitOdds": -234,
+      "mean": 38.5,
+      "price": -234,
+      "book": "Rebet",
+      "streak": 7,
+      "home": false,
+      "alt": true,
+      "split": {
+        "games": 3,
+        "hits": 3
+      },
+      "avg": 76.57,
+      "teamName": "Browns",
+      "note": "Over 38.5 in 7 straight games."
+    },
+    {
+      "id": "2026-12-20-s-nfl-401873131-c-ward-passYds-214.5",
+      "createdAt": "2026-12-20T17:30:55.892Z",
+      "gameStart": "2026-12-20T18:00Z",
+      "gameId": 401873131,
+      "sport": "nfl",
+      "kind": "streak",
+      "player": "Cam Ward",
+      "team": "TEN",
+      "opponent": "IND",
+      "market": "passYds",
+      "line": 214.5,
+      "side": "over",
+      "modelProb": 0.6932515337423313,
+      "limitOdds": -226,
+      "mean": 214.5,
+      "price": -226,
+      "book": "Rebet",
+      "streak": 6,
+      "home": true,
+      "alt": true,
+      "h2h": {
+        "games": 3,
+        "hits": 2
+      },
+      "split": {
+        "games": 2,
+        "hits": 2
+      },
+      "avg": 262.83,
+      "teamName": "Titans",
+      "note": "Over 214.5 in 6 straight games."
+    },
+    {
+      "id": "2026-12-20-s-nfl-401873138-j-mason-rushYds-24.5",
+      "createdAt": "2026-12-20T17:30:55.892Z",
+      "gameStart": "2026-12-21T01:20Z",
+      "gameId": 401873138,
+      "sport": "nfl",
+      "kind": "streak",
+      "player": "Jordan Mason",
+      "team": "MIN",
+      "opponent": "DET",
+      "market": "rushYds",
+      "line": 24.5,
+      "side": "over",
+      "modelProb": 0.8257839721254355,
+      "limitOdds": -474,
+      "mean": 24.5,
+      "price": -474,
+      "book": "Hard Rock",
+      "streak": 6,
+      "home": true,
+      "alt": true,
+      "h2h": {
+        "games": 2,
+        "hits": 1
+      },
+      "split": {
+        "games": 12,
+        "hits": 12
+      },
+      "avg": 47.17,
+      "teamName": "Vikings",
+      "sid": "5175687215445049767",
+      "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/5175687215445049767",
+      "note": "Over 24.5 in 6 straight games."
+    },
+    {
+      "id": "2026-12-20-s-nfl-401873128-j-hill-rushRecYds-35.5",
+      "createdAt": "2026-12-20T17:30:55.892Z",
+      "gameStart": "2026-12-20T18:00Z",
+      "gameId": 401873128,
+      "sport": "nfl",
+      "kind": "streak",
+      "player": "Justice Hill",
+      "team": "BAL",
+      "opponent": "PIT",
+      "market": "rushRecYds",
+      "line": 35.5,
+      "side": "over",
+      "modelProb": 0.5652173913043479,
+      "limitOdds": -130,
+      "mean": 35.5,
+      "price": -130,
+      "book": "Onyxodds",
+      "streak": 5,
+      "home": false,
+      "alt": true,
+      "h2h": {
+        "games": 2,
+        "hits": 0
+      },
+      "split": {
+        "games": 9,
+        "hits": 3
+      },
+      "avg": 78,
+      "teamName": "Ravens",
+      "note": "Over 35.5 in 5 straight games."
+    },
+    {
+      "id": "2026-12-20-s-nfl-401873130-j-mccarthy-passYds-159.5",
+      "createdAt": "2026-12-20T17:30:55.892Z",
+      "gameStart": "2026-12-20T18:00Z",
+      "gameId": 401873130,
+      "sport": "nfl",
+      "kind": "streak",
+      "player": "J.J. McCarthy",
+      "team": "NYG",
+      "opponent": "CLE",
+      "market": "passYds",
+      "line": 159.5,
+      "side": "over",
+      "modelProb": 0.7695852534562212,
+      "limitOdds": -334,
+      "mean": 159.5,
+      "price": -334,
+      "book": "Unibet",
+      "streak": 5,
+      "home": true,
+      "alt": true,
+      "split": {
+        "games": 6,
+        "hits": 6
+      },
+      "avg": 227.6,
+      "teamName": "Giants",
+      "note": "Over 159.5 in 5 straight games."
+    },
+    {
+      "id": "2026-12-20-s-nhl-2026020579-j-zucker-sog-0.5",
+      "createdAt": "2026-12-20T17:30:55.892Z",
+      "gameStart": "2026-12-20T23:00:00Z",
+      "gameId": 2026020579,
+      "sport": "nhl",
+      "kind": "streak",
+      "player": "Jason Zucker",
+      "team": "BUF",
+      "opponent": "LAK",
+      "market": "sog",
+      "line": 0.5,
+      "side": "over",
+      "modelProb": 0.8,
+      "limitOdds": -400,
+      "mean": 0.5,
+      "price": -400,
+      "book": "Fanatics",
+      "streak": 6,
+      "home": true,
+      "alt": true,
+      "h2h": {
+        "games": 5,
+        "hits": 3
+      },
+      "split": {
+        "games": 4,
+        "hits": 4
+      },
+      "avg": 1.67,
+      "teamName": "Sabres",
+      "note": "Over 0.5 in 6 straight games.",
+      "watch": "nhl"
     }
   ],
   "tickets": [],
