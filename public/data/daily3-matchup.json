@@ -2342,247 +2342,6 @@
     },
     {
       "date": "2026-12-21",
-      "lockedAt": "2026-12-21T17:01:46.611Z",
-      "rule": 4,
-      "legs": [
-        {
-          "id": "2026-12-21-s-nba-401910159-l-james-threes-0.5",
-          "createdAt": "2026-12-21T14:01:07.689Z",
-          "gameStart": "2026-12-22T00:00Z",
-          "gameId": 401910159,
-          "sport": "nba",
-          "kind": "streak",
-          "player": "LeBron James",
-          "team": "PHI",
-          "opponent": "CHA",
-          "market": "threes",
-          "line": 0.5,
-          "side": "over",
-          "modelProb": 0.8,
-          "limitOdds": -400,
-          "mean": 0.5,
-          "price": -450,
-          "book": "Hard Rock",
-          "streak": 9,
-          "home": false,
-          "alt": true,
-          "h2h": {
-            "games": 3,
-            "hits": 3
-          },
-          "split": {
-            "games": 5,
-            "hits": 5
-          },
-          "avg": 3,
-          "teamName": "76ers",
-          "sid": "6613984195807150496",
-          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/6613984195807150496",
-          "note": "Over 0.5 in 9 straight games.",
-          "seasonAvg": 1.7,
-          "watch": "hot"
-        },
-        {
-          "id": "2026-12-21-s-nba-401910164-j-kuminga-threes-0.5",
-          "createdAt": "2026-12-21T14:01:07.689Z",
-          "gameStart": "2026-12-22T01:00Z",
-          "gameId": 401910164,
-          "sport": "nba",
-          "kind": "streak",
-          "player": "Jonathan Kuminga",
-          "team": "MIN",
-          "opponent": "PHX",
-          "market": "threes",
-          "line": 0.5,
-          "side": "over",
-          "modelProb": 0.8098859315589353,
-          "limitOdds": -426,
-          "mean": 0.5,
-          "price": -400,
-          "book": "Hard Rock",
-          "streak": 10,
-          "home": true,
-          "alt": true,
-          "h2h": {
-            "games": 4,
-            "hits": 1
-          },
-          "split": {
-            "games": 8,
-            "hits": 8
-          },
-          "avg": 2.1,
-          "teamName": "Timberwolves",
-          "sid": "8536992297204711836",
-          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/8536992297204711836",
-          "note": "Over 0.5 in 10 straight games.",
-          "seasonAvg": 1.7
-        },
-        {
-          "id": "2026-12-21-s-nba-401910167-q-grimes-rebounds-1.5",
-          "createdAt": "2026-12-21T14:01:07.689Z",
-          "gameStart": "2026-12-22T03:00Z",
-          "gameId": 401910167,
-          "sport": "nba",
-          "kind": "streak",
-          "player": "Quentin Grimes",
-          "team": "LAL",
-          "opponent": "IND",
-          "market": "rebounds",
-          "line": 1.5,
-          "side": "over",
-          "modelProb": 0.8098859315589353,
-          "limitOdds": -426,
-          "mean": 1.5,
-          "price": -426,
-          "book": "Hard Rock",
-          "streak": 5,
-          "home": true,
-          "alt": false,
-          "h2h": {
-            "games": 4,
-            "hits": 4
-          },
-          "split": {
-            "games": 6,
-            "hits": 6
-          },
-          "avg": 3.8,
-          "teamName": "Lakers",
-          "sid": "4295689956143268230",
-          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/4295689956143268230",
-          "note": "Over 1.5 in 5 straight games.",
-          "seasonAvg": 3,
-          "watch": "hot"
-        }
-      ],
-      "swapped": [
-        "De'Andre Hunter 1+ assists"
-      ]
-    },
-    {
-      "date": "2026-12-21",
-      "sport": "multi",
-      "lockedAt": "2026-12-21T17:01:46.611Z",
-      "rule": 4,
-      "legs": [
-        {
-          "id": "2026-12-21-s-nba-401910159-l-james-threes-0.5",
-          "createdAt": "2026-12-21T14:01:07.689Z",
-          "gameStart": "2026-12-22T00:00Z",
-          "gameId": 401910159,
-          "sport": "nba",
-          "kind": "streak",
-          "player": "LeBron James",
-          "team": "PHI",
-          "opponent": "CHA",
-          "market": "threes",
-          "line": 0.5,
-          "side": "over",
-          "modelProb": 0.8,
-          "limitOdds": -400,
-          "mean": 0.5,
-          "price": -450,
-          "book": "Hard Rock",
-          "streak": 9,
-          "home": false,
-          "alt": true,
-          "h2h": {
-            "games": 3,
-            "hits": 3
-          },
-          "split": {
-            "games": 5,
-            "hits": 5
-          },
-          "avg": 3,
-          "teamName": "76ers",
-          "sid": "6613984195807150496",
-          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/6613984195807150496",
-          "note": "Over 0.5 in 9 straight games.",
-          "seasonAvg": 1.7,
-          "watch": "hot"
-        },
-        {
-          "id": "2026-12-21-s-nba-401910164-j-kuminga-threes-0.5",
-          "createdAt": "2026-12-21T14:01:07.689Z",
-          "gameStart": "2026-12-22T01:00Z",
-          "gameId": 401910164,
-          "sport": "nba",
-          "kind": "streak",
-          "player": "Jonathan Kuminga",
-          "team": "MIN",
-          "opponent": "PHX",
-          "market": "threes",
-          "line": 0.5,
-          "side": "over",
-          "modelProb": 0.8098859315589353,
-          "limitOdds": -426,
-          "mean": 0.5,
-          "price": -400,
-          "book": "Hard Rock",
-          "streak": 10,
-          "home": true,
-          "alt": true,
-          "h2h": {
-            "games": 4,
-            "hits": 1
-          },
-          "split": {
-            "games": 8,
-            "hits": 8
-          },
-          "avg": 2.1,
-          "teamName": "Timberwolves",
-          "sid": "8536992297204711836",
-          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/8536992297204711836",
-          "note": "Over 0.5 in 10 straight games.",
-          "seasonAvg": 1.7
-        },
-        {
-          "id": "2026-12-21-s-nba-401910167-q-grimes-rebounds-1.5",
-          "createdAt": "2026-12-21T14:01:07.689Z",
-          "gameStart": "2026-12-22T03:00Z",
-          "gameId": 401910167,
-          "sport": "nba",
-          "kind": "streak",
-          "player": "Quentin Grimes",
-          "team": "LAL",
-          "opponent": "IND",
-          "market": "rebounds",
-          "line": 1.5,
-          "side": "over",
-          "modelProb": 0.8098859315589353,
-          "limitOdds": -426,
-          "mean": 1.5,
-          "price": -426,
-          "book": "Hard Rock",
-          "streak": 5,
-          "home": true,
-          "alt": false,
-          "h2h": {
-            "games": 4,
-            "hits": 4
-          },
-          "split": {
-            "games": 6,
-            "hits": 6
-          },
-          "avg": 3.8,
-          "teamName": "Lakers",
-          "sid": "4295689956143268230",
-          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/4295689956143268230",
-          "note": "Over 1.5 in 5 straight games.",
-          "seasonAvg": 3,
-          "watch": "hot"
-        }
-      ],
-      "swapped": [
-        "De'Andre Hunter 1+ assists"
-      ]
-    },
-    {
-      "date": "2026-12-21",
       "sport": "nhl",
       "lockedAt": "2026-12-21T17:32:27.651Z",
       "rule": 3,
@@ -2676,6 +2435,247 @@
         "Shea Theodore 1+ sog",
         "Seth Jarvis 1+ sog",
         "Filip Hronek 1+ sog"
+      ]
+    },
+    {
+      "date": "2026-12-21",
+      "lockedAt": "2026-12-21T17:56:16.147Z",
+      "rule": 4,
+      "legs": [
+        {
+          "id": "2026-12-21-s-nba-401910164-j-kuminga-threes-0.5",
+          "createdAt": "2026-12-21T14:01:07.689Z",
+          "gameStart": "2026-12-22T01:00Z",
+          "gameId": 401910164,
+          "sport": "nba",
+          "kind": "streak",
+          "player": "Jonathan Kuminga",
+          "team": "MIN",
+          "opponent": "PHX",
+          "market": "threes",
+          "line": 0.5,
+          "side": "over",
+          "modelProb": 0.8098859315589353,
+          "limitOdds": -426,
+          "mean": 0.5,
+          "price": -400,
+          "book": "Hard Rock",
+          "streak": 10,
+          "home": true,
+          "alt": true,
+          "h2h": {
+            "games": 4,
+            "hits": 1
+          },
+          "split": {
+            "games": 8,
+            "hits": 8
+          },
+          "avg": 2.1,
+          "teamName": "Timberwolves",
+          "sid": "8536992297204711836",
+          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/8536992297204711836",
+          "note": "Over 0.5 in 10 straight games.",
+          "seasonAvg": 1.7
+        },
+        {
+          "id": "2026-12-21-s-nba-401910167-q-grimes-rebounds-1.5",
+          "createdAt": "2026-12-21T14:01:07.689Z",
+          "gameStart": "2026-12-22T03:00Z",
+          "gameId": 401910167,
+          "sport": "nba",
+          "kind": "streak",
+          "player": "Quentin Grimes",
+          "team": "LAL",
+          "opponent": "IND",
+          "market": "rebounds",
+          "line": 1.5,
+          "side": "over",
+          "modelProb": 0.8098859315589353,
+          "limitOdds": -426,
+          "mean": 1.5,
+          "price": -426,
+          "book": "Hard Rock",
+          "streak": 5,
+          "home": true,
+          "alt": false,
+          "h2h": {
+            "games": 4,
+            "hits": 4
+          },
+          "split": {
+            "games": 6,
+            "hits": 6
+          },
+          "avg": 3.8,
+          "teamName": "Lakers",
+          "sid": "4295689956143268230",
+          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/4295689956143268230",
+          "note": "Over 1.5 in 5 straight games.",
+          "seasonAvg": 3,
+          "watch": "hot"
+        },
+        {
+          "id": "2026-12-21-s-nba-401910159-v-edgecombe-assists-2.5",
+          "createdAt": "2026-12-21T14:01:07.689Z",
+          "gameStart": "2026-12-22T00:00Z",
+          "gameId": 401910159,
+          "sport": "nba",
+          "kind": "streak",
+          "player": "VJ Edgecombe",
+          "team": "PHI",
+          "opponent": "CHA",
+          "market": "assists",
+          "line": 2.5,
+          "side": "over",
+          "modelProb": 0.75,
+          "limitOdds": -300,
+          "mean": 2.5,
+          "price": -300,
+          "book": "Hard Rock",
+          "streak": 18,
+          "home": false,
+          "alt": true,
+          "h2h": {
+            "games": 4,
+            "hits": 3
+          },
+          "split": {
+            "games": 7,
+            "hits": 7
+          },
+          "avg": 5.39,
+          "teamName": "76ers",
+          "sid": "2459287782915441054",
+          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/2459287782915441054",
+          "note": "Over 2.5 in 18 straight games.",
+          "seasonAvg": 4.6
+        }
+      ],
+      "swapped": [
+        "De'Andre Hunter 1+ assists",
+        "LeBron James 1+ threes"
+      ]
+    },
+    {
+      "date": "2026-12-21",
+      "sport": "multi",
+      "lockedAt": "2026-12-21T17:56:16.147Z",
+      "rule": 4,
+      "legs": [
+        {
+          "id": "2026-12-21-s-nba-401910164-j-kuminga-threes-0.5",
+          "createdAt": "2026-12-21T14:01:07.689Z",
+          "gameStart": "2026-12-22T01:00Z",
+          "gameId": 401910164,
+          "sport": "nba",
+          "kind": "streak",
+          "player": "Jonathan Kuminga",
+          "team": "MIN",
+          "opponent": "PHX",
+          "market": "threes",
+          "line": 0.5,
+          "side": "over",
+          "modelProb": 0.8098859315589353,
+          "limitOdds": -426,
+          "mean": 0.5,
+          "price": -400,
+          "book": "Hard Rock",
+          "streak": 10,
+          "home": true,
+          "alt": true,
+          "h2h": {
+            "games": 4,
+            "hits": 1
+          },
+          "split": {
+            "games": 8,
+            "hits": 8
+          },
+          "avg": 2.1,
+          "teamName": "Timberwolves",
+          "sid": "8536992297204711836",
+          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/8536992297204711836",
+          "note": "Over 0.5 in 10 straight games.",
+          "seasonAvg": 1.7
+        },
+        {
+          "id": "2026-12-21-s-nba-401910167-q-grimes-rebounds-1.5",
+          "createdAt": "2026-12-21T14:01:07.689Z",
+          "gameStart": "2026-12-22T03:00Z",
+          "gameId": 401910167,
+          "sport": "nba",
+          "kind": "streak",
+          "player": "Quentin Grimes",
+          "team": "LAL",
+          "opponent": "IND",
+          "market": "rebounds",
+          "line": 1.5,
+          "side": "over",
+          "modelProb": 0.8098859315589353,
+          "limitOdds": -426,
+          "mean": 1.5,
+          "price": -426,
+          "book": "Hard Rock",
+          "streak": 5,
+          "home": true,
+          "alt": false,
+          "h2h": {
+            "games": 4,
+            "hits": 4
+          },
+          "split": {
+            "games": 6,
+            "hits": 6
+          },
+          "avg": 3.8,
+          "teamName": "Lakers",
+          "sid": "4295689956143268230",
+          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/4295689956143268230",
+          "note": "Over 1.5 in 5 straight games.",
+          "seasonAvg": 3,
+          "watch": "hot"
+        },
+        {
+          "id": "2026-12-21-s-nhl-2026020589-w-carrier-sog-0.5",
+          "createdAt": "2026-12-21T17:30:59.737Z",
+          "gameStart": "2026-12-22T03:00:00Z",
+          "gameId": 2026020589,
+          "sport": "nhl",
+          "kind": "streak",
+          "player": "William Carrier",
+          "team": "CAR",
+          "opponent": "VGK",
+          "market": "sog",
+          "line": 0.5,
+          "side": "over",
+          "modelProb": 0.7894736842105263,
+          "limitOdds": -375,
+          "mean": 0.5,
+          "price": -375,
+          "book": "Hard Rock",
+          "streak": 11,
+          "home": false,
+          "alt": true,
+          "h2h": {
+            "games": 8,
+            "hits": 4
+          },
+          "split": {
+            "games": 5,
+            "hits": 5
+          },
+          "avg": 2.18,
+          "teamName": "Hurricanes",
+          "sid": "8341669389537509804",
+          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/8341669389537509804",
+          "note": "Over 0.5 in 11 straight games.",
+          "watch": "nhl"
+        }
+      ],
+      "swapped": [
+        "De'Andre Hunter 1+ assists",
+        "LeBron James 1+ threes"
       ]
     }
   ]
