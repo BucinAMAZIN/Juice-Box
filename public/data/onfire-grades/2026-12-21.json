@@ -1,0 +1,48 @@
+{
+  "date": "2026-12-21",
+  "gradedAt": "2026-12-21T22:02:42.778Z",
+  "grades": [
+    {
+      "pickId": "2026-12-21-f-nhl-2026020585-c-hutson-points-0.5",
+      "actual": 0,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-21-f-nhl-2026020585-d-raddysh-sog-1.5",
+      "actual": 2,
+      "outcome": "win",
+      "profitAtLimit": 0.36363636363636376
+    },
+    {
+      "pickId": "2026-12-21-f-nhl-2026020585-r-leonard-sog-1.5",
+      "actual": 5,
+      "outcome": "win",
+      "profitAtLimit": 0.2666666666666666
+    },
+    {
+      "pickId": "2026-12-21-f-nhl-2026020585-a-matthews-sog-1.5",
+      "actual": 3,
+      "outcome": "win",
+      "profitAtLimit": 0.21097046413502119
+    },
+    {
+      "pickId": "2026-12-21-f-nhl-2026020585-c-hutson-sog-1.5",
+      "actual": 5,
+      "outcome": "win",
+      "profitAtLimit": 0.3076923076923077
+    },
+    {
+      "pickId": "2026-12-21-f-nhl-2026020585-k-marchenko-sog-1.5",
+      "actual": 2,
+      "outcome": "win",
+      "profitAtLimit": 0.5263157894736841
+    },
+    {
+      "pickId": "2026-12-21-f-nhl-2026020585-i-protas-sog-0.5",
+      "actual": 1,
+      "outcome": "win",
+      "profitAtLimit": 0.2666666666666666
+    }
+  ]
+}
