@@ -29,6 +29,9 @@ export function elapsedFraction(sport: string, period: number, clock: string): n
   return Math.max(0, Math.min(1, played / (r.periods * r.minutes)));
 }
 
+/** A pace for people: "0" not "0.0", one decimal only for a small number that is not whole ("2.5"). */
+export const paceNumber = (x: number): string => (x < 10 && Math.abs(x - Math.round(x)) >= 0.05 ? x.toFixed(1) : String(Math.round(x)));
+
 export type PropLive = { tone: "hit" | "miss" | "on" | "off" | "wait"; text: string };
 
 /** What to say about a prop while its game is on: the number so far against the line, and whether it has cleared it. */
@@ -41,7 +44,7 @@ export function propLive(side: "over" | "under", line: number, actual: number | 
   if (side === "over" && actual > line) return { tone: "hit", text: `LIVE ${status.detail} · ${actual} ${unit} (needs ${need}) · HIT` };
   if (side === "under" && actual > line) return { tone: "miss", text: `LIVE ${status.detail} · ${actual} ${unit} (needs ${need}) · MISS` };
   const pace = status.frac >= 0.1 ? actual / status.frac : null;
-  const projected = pace == null ? "" : ` · on pace for ${pace.toFixed(pace < 10 ? 1 : 0)}`;
+  const projected = pace == null ? "" : ` · on pace for ${paceNumber(pace)}`;
   const onPace = pace == null ? true : side === "over" ? pace > line : pace < line;
   return { tone: onPace ? "on" : "off", text: `LIVE ${status.detail} · ${actual} ${unit} (needs ${need})${projected}` };
 }

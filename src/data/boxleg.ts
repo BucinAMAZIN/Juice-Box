@@ -27,7 +27,7 @@ export const boxSportsFor = (market: string): BoxSport[] => (Object.keys(BOX_MAR
 
 /** A player's line in one game: his name and a reader for any market of that sport. */
 export interface BoxRow { name: string; team?: string; stat(market: string): number }
-export interface BoxGame { gameId: string; sport: BoxSport; status: GameStatus; players: BoxRow[] }
+export interface BoxGame { gameId: string; sport: BoxSport; status: GameStatus; players: BoxRow[]; /** Both teams' codes, so a player with no line yet can still be placed in his game. */ teams?: string[] }
 
 async function getJson(url: string): Promise<unknown> {
   const res = await fetch(`${url}${url.includes("?") ? "&" : "?"}_=${Date.now()}`, { headers: { accept: "application/json" } });
@@ -47,10 +47,12 @@ function rowsOf(sport: BoxSport, json: unknown, id: string): BoxRow[] {
 export async function loadBoxDay(sport: BoxSport, date: string): Promise<BoxGame[]> {
   const board = await getJson(`${SITES[sport]}/scoreboard?dates=${date.replace(/-/g, "")}`);
   const ids = (isObj(board) && Array.isArray(board.events) ? board.events.filter(isObj) : []).map((e) => (typeof e.id === "string" ? e.id : "")).filter(Boolean);
-  const games = await Promise.all(ids.map(async (id) => {
+  const games = await Promise.all(ids.map(async (id): Promise<BoxGame | null> => {
     try {
       const json = await getJson(`${SITES[sport]}/summary?event=${id}`);
-      return { gameId: id, sport, status: espnStatus(json, sport), players: rowsOf(sport, json, id) };
+      const comps = isObj(json) && isObj(json.header) && Array.isArray(json.header.competitions) && isObj(json.header.competitions[0]) && Array.isArray(json.header.competitions[0].competitors) ? json.header.competitions[0].competitors.filter(isObj) : [];
+      const teams = comps.map((c) => (isObj(c.team) && typeof c.team.abbreviation === "string" ? c.team.abbreviation.toUpperCase() : "")).filter(Boolean);
+      return { gameId: id, sport, status: espnStatus(json, sport), players: rowsOf(sport, json, id), teams };
     } catch {
       return null;
     }
@@ -59,10 +61,14 @@ export async function loadBoxDay(sport: BoxSport, date: string): Promise<BoxGame
 }
 
 /** The player's game status and his number for the market, or null when no game that day lists him (or the name is unclear). */
-export function findInDay(games: BoxGame[], player: string, market: string): { sport: BoxSport; status: GameStatus; actual: number } | null {
+export function findInDay(games: BoxGame[], player: string, market: string, team?: string): { sport: BoxSport; status: GameStatus; actual: number } | null {
   for (const g of games) {
     const l = matchPlayer(g.players, player);
     if (typeof l !== "string") return { sport: g.sport, status: g.status, actual: l.stat(market) };
   }
-  return null;
+  // A football player with no line yet (his team has not had the ball): place him by his team, at zero so far.
+  // Dec 20: Kirk Cousins showed no live box until the Vikings' first pass.
+  const t = team?.toUpperCase();
+  const g = t ? games.find((x) => x.sport === "nfl" && x.teams?.includes(t)) : undefined;
+  return g ? { sport: g.sport, status: g.status, actual: 0 } : null;
 }

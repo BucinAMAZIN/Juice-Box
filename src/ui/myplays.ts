@@ -6,12 +6,12 @@ import { clear, h } from "./dom";
 import { loadGameLive } from "../data/live";
 import { trendLive } from "../engine/live";
 import type { GameStatus } from "../engine/live";
-import { applyCached, watchProps } from "./live";
+import { applyCached, showProp, watchProps } from "./live";
+import { fullNameKey } from "../data/names";
 import { getJson } from "./picks";
 import { odds } from "./streaks";
 import { syncPanel } from "./syncpanel";
 import { boxSportsFor, findInDay, loadBoxDay, type BoxGame, type BoxSport } from "../data/boxleg";
-import { propLive } from "../engine/live";
 
 interface DayData { cands: Candidate[]; grades: Map<string, LegResult> }
 const dayCache = new Map<string, Promise<DayData>>();
@@ -139,12 +139,35 @@ export async function renderMyPlays(view: HTMLElement): Promise<void> {
     await Promise.all(list.flatMap((t) => t.legs.filter((l) => l.manual == null && isBoxLeg(l, data.get(t.date)!)).map(async (l) => {
       // Points and assists could be basketball or hockey: look in each sport the market belongs to.
       const days = await Promise.all(boxSportsFor(l.market).map((s) => boxDay(s, t.date)));
-      const found = findInDay(days.flat(), l.player, l.market);
+      // His team from any of our lists that day, so he is placed in his game before he has a line in the box score.
+      const team = data.get(t.date)!.cands.find((c) => fullNameKey(c.player) === fullNameKey(l.player))?.team;
+      const found = findInDay(days.flat(), l.player, l.market, team);
       if (!found || found.status.state === "pre") return;
       const actual = found.actual;
       boxInfo.set(l, { actual, status: found.status, sport: found.sport });
       if (found.status.state === "post") boxRes.set(l, l.side === "over" ? (actual > l.line ? "win" : actual < l.line ? "loss" : "push") : (actual < l.line ? "win" : actual > l.line ? "loss" : "push"));
     })));
+  }
+  const boxEls = new Map<TicketLeg, HTMLElement>();
+  function drawBoxLeg(el: HTMLElement, l: TicketLeg): void {
+    const bi = boxInfo.get(l);
+    if (!bi) return;
+    showProp(el, { id: "", sport: bi.sport, player: l.player, market: l.market, line: l.line, side: l.side } as unknown as HandedPick, { status: bi.status, stat: () => bi.actual });
+  }
+  /** Refresh box-score legs while their games are on, as our picks' rows are. */
+  let boxTimer: ReturnType<typeof setInterval> | undefined;
+  function watchBoxLegs(): void {
+    if (boxTimer) clearInterval(boxTimer);
+    boxTimer = setInterval(() => {
+      if (!view.isConnected) { clearInterval(boxTimer); return; }
+      if (![...boxInfo.values()].some((b) => b.status.state === "in")) return;
+      const wasFinal = new Set([...boxRes.keys()]);
+      void loadBoxLegs(tickets, lastData).then(() => {
+        // A leg that just went final changes the ticket, so redraw; otherwise just update the live lines.
+        if ([...boxRes.keys()].some((l) => !wasFinal.has(l))) { void draw(); return; }
+        for (const [l, el] of boxEls) if (el.isConnected) drawBoxLeg(el, l);
+      });
+    }, 30_000);
   }
   /** Fill a team leg's live line and bar: the score, and how far the bet is from landing. */
   function showTeamLeg(box: HTMLElement, l: TicketLeg): void {
@@ -215,6 +238,7 @@ export async function renderMyPlays(view: HTMLElement): Promise<void> {
       .sort((a, b) => b.ticket.date.localeCompare(a.ticket.date) || b.ticket.createdAt.localeCompare(a.ticket.createdAt));
     if (shown.length === 0) body.append(h("p", { class: "empty" }, tickets.length ? "No tickets in this filter." : "No tickets yet. Tap Add slip from photo."));
     const livePicks: HandedPick[] = [];
+    boxEls.clear();
     teamBoxes.clear();
     for (const { ticket, settled } of shown) {
       const d = data.get(ticket.date)!;
@@ -228,8 +252,7 @@ export async function renderMyPlays(view: HTMLElement): Promise<void> {
         if (isTeamLeg(l)) { teamBoxes.set(l, live); showTeamLeg(live, l); }
         const boxLeg = isBoxLeg(l, d);
         const bi = boxInfo.get(l);
-        const pl = bi ? propLive(l.side, l.line, bi.actual, bi.status, (MARKETS.find(([k]) => k === l.market)?.[1] ?? l.market).toLowerCase()) : null;
-        if (pl) { live.hidden = false; live.className = `s-live live-${pl.tone}`; live.textContent = pl.text; }
+
         // Before the game the box has no line yet, but a prop that only one sport has (receiving yards) names it anyway.
         const only = boxLeg ? boxSportsFor(l.market) : [];
         const meta = [SPORT_OF(l) || (bi ? bi.sport.toUpperCase() : only.length === 1 ? only[0]!.toUpperCase() : ""), l.price != null ? odds(l.price) : ""].filter(Boolean).join(" · ");
@@ -241,6 +264,8 @@ export async function renderMyPlays(view: HTMLElement): Promise<void> {
           !ref && open && settled.state === "pending" && (!boxLeg || (!bi && ticket.date < easternDate(new Date().toISOString()))) ? h("div", { class: "tk-manual" }, h("span", { class: "muted" }, isTeamLeg(l) ? "Team bet: grades itself from the final score, or mark it yourself" : boxLeg ? "Not found in the box score: mark it yourself" : "Not a tracked pick: mark it yourself"),
             ...(["win", "loss", "push"] as const).map((v) => h("button", { type: "button", class: "chip", onclick: () => { l.manual = v; saveTickets(tickets); void draw(); } }, v === "win" ? "Won" : v === "loss" ? "Lost" : "Push"))) : null);
         if (ref && open && settled.state === "pending") applyCached(el, { ...ref, player: l.player, market: l.market, line: l.line, side: l.side } as unknown as HandedPick);
+        // Box-score legs draw the same live line as our picks: the number so far, the bar and the score.
+        if (bi) { boxEls.set(l, el); drawBoxLeg(el, l); }
         return { el, r };
       });
       const kind = ticket.legs.length === 1 ? "Single" : `${ticket.legs.length}-leg parlay`;
@@ -255,6 +280,7 @@ export async function renderMyPlays(view: HTMLElement): Promise<void> {
           h("button", { type: "button", class: "mp-del", onclick: () => { if (confirm("Delete this ticket?")) { tickets = tickets.filter((t) => t.id !== ticket.id); saveTickets(tickets); void draw(); } } }, "Delete"))));
     }
     watchProps(view, () => livePicks);
+    watchBoxLegs();
     body.append(h("div", { class: "tk-backup" },
       h("button", { type: "button", class: "chip", onclick: () => {
         const a = h("a", { href: URL.createObjectURL(new Blob([JSON.stringify({ tickets }, null, 1)], { type: "application/json" })), download: `juice-box-tickets-${easternDate(new Date().toISOString())}.json` });

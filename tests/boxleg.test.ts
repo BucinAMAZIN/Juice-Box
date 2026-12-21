@@ -42,3 +42,14 @@ describe("football slip legs graded from the box score (Dec 20)", () => {
     expect(fixLegs([t as never])).toBe(false);
   });
 });
+
+describe("box-score legs before a player has a line (Dec 20)", () => {
+  it("places a football player by his team at zero, and reads pace without a stray decimal", async () => {
+    const { paceNumber } = await import("../src/engine/live");
+    const status = { state: "in" as const, detail: "8:27 - 1st", frac: 0.11, score: "DET 3 - MIN 0" };
+    const games = [{ gameId: "9", sport: "nfl" as const, status, players: [], teams: ["DET", "MIN"] }];
+    expect(findInDay(games, "Kirk Cousins", "passYds", "MIN")).toMatchObject({ sport: "nfl", actual: 0 });
+    expect(findInDay(games, "Kirk Cousins", "passYds")).toBeNull();
+    expect([paceNumber(0), paceNumber(2.5), paceNumber(37.2), paceNumber(4)]).toEqual(["0", "2.5", "37", "4"]);
+  });
+});
