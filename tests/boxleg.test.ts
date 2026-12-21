@@ -53,3 +53,33 @@ describe("box-score legs before a player has a line (Dec 20)", () => {
     expect([paceNumber(0), paceNumber(2.5), paceNumber(37.2), paceNumber(4)]).toEqual(["0", "2.5", "37", "4"]);
   });
 });
+
+describe("injury voids (Dec 20: Herro out with back spasms)", () => {
+  it("drops a void leg and reprices on the legs left", async () => {
+    const { repriceVoid } = await import("../src/engine/tickets");
+    const legs = [
+      { player: "Tyler Herro", market: "threes", line: 1.5, side: "over" as const, price: -250 },
+      { player: "Brandon Ingram", market: "rebounds", line: 3.5, side: "over" as const, price: -400 },
+      { player: "Lauri Markkanen", market: "rebounds", line: 3.5, side: "over" as const, price: -450 },
+    ];
+    const t = { stake: 10, toWin: 9.35, legs };
+    const rp = repriceVoid(t, (l) => l.player === "Tyler Herro");
+    expect(rp?.toWin).toBe(5.28);
+    expect(rp?.odds).toBeLessThan(-185);
+    expect(rp?.odds).toBeGreaterThan(-195);
+    expect(rp?.left.map((l) => l.player)).toEqual(["Brandon Ingram", "Lauri Markkanen"]);
+    expect(repriceVoid(t, () => false)).toBeNull();
+    expect(repriceVoid(t, () => true)?.left).toEqual([]);
+    expect(repriceVoid({ ...t, legs: [legs[0]!, { ...legs[1]!, price: undefined }, legs[2]!] }, (l) => l.player === "Tyler Herro")?.toWin).toBeUndefined();
+  });
+  it("finds a player on a game's injury report and places a bench player by team", async () => {
+    const { injuryInDay } = await import("../src/data/boxleg");
+    const status = { state: "pre", detail: "", score: "" } as never;
+    const games = [{ gameId: "9", sport: "nba" as const, status, players: [], teams: ["MIA", "GS"], injuries: new Map([["tyler herro", { name: "Tyler Herro", status: "Out", reason: "Back" }]]) }];
+    expect(injuryInDay(games, "Tyler Herro")?.injury.status).toBe("Out");
+    expect(injuryInDay(games, "Bam Adebayo")).toBeNull();
+    expect(findInDay(games, "Bam Adebayo", "rebounds", "MIA", "nba")).toMatchObject({ gameId: "9", played: false, actual: 0 });
+    expect(findInDay(games, "Steph Curry", "points", "GSW", "nba")).toMatchObject({ gameId: "9" });
+    expect(findInDay(games, "Bam Adebayo", "rebounds", "MIA")).toBeNull();
+  });
+});

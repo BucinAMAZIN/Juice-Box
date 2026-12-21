@@ -32,6 +32,8 @@ export interface TicketLeg {
   pick?: PickRef;
   /** Set by hand for a leg that is not a tracked pick. */
   manual?: LegResult;
+  /** Saved once the game is under way and the player is out or never played: Hard Rock voids the leg. Holds the reason. */
+  voided?: string;
 }
 export interface Ticket {
   id: string;
@@ -279,6 +281,22 @@ export function settleTicket(t: Ticket, result: (leg: TicketLeg) => LegResult | 
   if (won.length === rs.length) return { state: "win", profit: t.toWin };
   const p = profitFromLegs(t.stake, won.map((x) => x.l));
   return { state: "win", profit: p ?? t.toWin, ...(p == null ? { approx: true } : {}) };
+}
+
+/**
+ * What a ticket pays once its void legs drop out: Hard Rock reprices it on the legs that are left.
+ * null when no leg is void. toWin is missing when a leg left has no saved price. estimate is true when the slip's own
+ * price was lower than its legs multiplied (a same-game parlay), so Hard Rock's new price will be a little lower too.
+ */
+export function repriceVoid(t: Pick<Ticket, "stake" | "toWin" | "legs">, isVoid: (l: TicketLeg) => boolean): { left: TicketLeg[]; odds?: number; toWin?: number; estimate: boolean } | null {
+  const left = t.legs.filter((l) => !isVoid(l));
+  if (left.length === t.legs.length) return null;
+  if (left.length === 0) return { left, toWin: 0, estimate: false };
+  const p = profitFromLegs(t.stake, left);
+  if (p == null) return { left, estimate: true };
+  const all = profitFromLegs(t.stake, t.legs);
+  const sgp = all != null && Math.abs((1 + all / t.stake) / (1 + t.toWin / t.stake) - 1) > 0.03;
+  return { left, odds: decimalToAmerican(1 + p / t.stake), toWin: p, estimate: sgp };
 }
 
 export interface TicketRecord { won: number; lost: number; voided: number; open: number; staked: number; profit: number; units: number }

@@ -1,5 +1,5 @@
 import { easternDate } from "../data/autograde";
-import { gradeTeamLeg, isTeamLeg, parseScore, legLabel, loadTickets, MARKETS, matchLeg, parseBackup, parseSlip, profitAt, profitFromLegs, recordOf, saveTickets, settleTicket, ticketOdds, type Candidate, type Draft, type LegResult, type Ticket, type TicketLeg } from "../engine/tickets";
+import { gradeTeamLeg, isTeamLeg, parseScore, legLabel, loadTickets, MARKETS, matchLeg, parseBackup, parseSlip, profitAt, profitFromLegs, recordOf, repriceVoid, saveTickets, settleTicket, ticketOdds, type Candidate, type Draft, type LegResult, type Ticket, type TicketLeg } from "../engine/tickets";
 import type { DayGrades, DayFile, HandedPick } from "../engine/types";
 import type { UnderDay } from "../engine/unders";
 import { clear, h } from "./dom";
@@ -11,7 +11,8 @@ import { fullNameKey } from "../data/names";
 import { getJson } from "./picks";
 import { odds } from "./streaks";
 import { syncPanel } from "./syncpanel";
-import { boxSportsFor, findInDay, loadBoxDay, type BoxGame, type BoxSport } from "../data/boxleg";
+import { boxSportsFor, findInDay, injuryInDay, loadBoxDay, type BoxGame, type BoxSport } from "../data/boxleg";
+import { injuryLevel, injuryText, type Injury } from "../engine/injury";
 
 interface DayData { cands: Candidate[]; grades: Map<string, LegResult> }
 const dayCache = new Map<string, Promise<DayData>>();
@@ -140,13 +141,61 @@ export async function renderMyPlays(view: HTMLElement): Promise<void> {
       // Points and assists could be basketball or hockey: look in each sport the market belongs to.
       const days = await Promise.all(boxSportsFor(l.market).map((s) => boxDay(s, t.date)));
       // His team from any of our lists that day, so he is placed in his game before he has a line in the box score.
-      const team = data.get(t.date)!.cands.find((c) => fullNameKey(c.player) === fullNameKey(l.player))?.team;
-      const found = findInDay(days.flat(), l.player, l.market, team);
+      const cand = data.get(t.date)!.cands.find((c) => fullNameKey(c.player) === fullNameKey(l.player));
+      const sport = cand && boxSportsFor(l.market).includes(cand.sport as BoxSport) ? cand.sport as BoxSport : undefined;
+      const found = findInDay(days.flat(), l.player, l.market, cand?.team, sport);
       if (!found || found.status.state === "pre") return;
       const actual = found.actual;
       boxInfo.set(l, { actual, status: found.status, sport: found.sport });
-      if (found.status.state === "post") boxRes.set(l, l.side === "over" ? (actual > l.line ? "win" : actual < l.line ? "loss" : "push") : (actual < l.line ? "win" : actual > l.line ? "loss" : "push"));
+      // Only football grades a player the box never listed (no catch is zero catches); in basketball and hockey he did not play.
+      if (found.status.state === "post" && (found.played || found.sport === "nfl")) boxRes.set(l, l.side === "over" ? (actual > l.line ? "win" : actual < l.line ? "loss" : "push") : (actual < l.line ? "win" : actual > l.line ? "loss" : "push"));
     })));
+  }
+  /**
+   * Each NBA and NFL leg's line on the game's injury report, and whether he has played yet, for recent tickets.
+   * Dec 20: "Herro is out with back spasms ... he will void from ticket and the price will readjust for remaining plays".
+   */
+  interface LegStatus { inj?: Injury; known: boolean; played: boolean; state: GameStatus["state"]; sport: BoxSport }
+  const legStatus = new Map<TicketLeg, LegStatus>();
+  const INJ_SPORTS: BoxSport[] = ["nba", "nfl"];
+  async function loadLegStatus(list: Ticket[], data: Map<string, DayData>): Promise<void> {
+    legStatus.clear();
+    const since = easternDate(new Date(Date.now() - 86_400_000).toISOString());
+    await Promise.all(list.filter((t) => t.date >= since).flatMap((t) => t.legs.filter((l) => !isTeamLeg(l) && !l.voided).map(async (l) => {
+      const d = data.get(t.date)!;
+      const ref = l.pick ?? matchLeg(l, d.cands);
+      const sports = ref ? INJ_SPORTS.filter((s) => s === ref.sport) : boxSportsFor(l.market).filter((s) => INJ_SPORTS.includes(s));
+      if (!sports.length) return;
+      const games = (await Promise.all(sports.map((s) => boxDay(s, t.date)))).flat();
+      if (!games.length) return;
+      const cand = d.cands.find((c) => fullNameKey(c.player) === fullNameKey(l.player));
+      const sport = (cand && INJ_SPORTS.includes(cand.sport as BoxSport) ? cand.sport : sports[0]) as BoxSport;
+      const found = findInDay(games, l.player, l.market, ref?.team ?? cand?.team, sport);
+      const inj = injuryInDay(games, l.player);
+      const game = games.find((g) => g.gameId === (ref ? String(ref.gameId) : found?.gameId)) ?? inj?.game;
+      if (!game) return;
+      legStatus.set(l, { inj: inj?.injury, known: !!game.injuries, played: !!found?.played, state: game.status.state, sport: game.sport });
+    })));
+  }
+  /** Why a leg is void (the player is out, or the game ended without him), or undefined while he can still play. */
+  const voidReason = (l: TicketLeg): string | undefined => {
+    if (l.voided) return l.voided;
+    const st = legStatus.get(l);
+    if (!st || st.played) return undefined;
+    if (st.inj && injuryLevel(st.inj.status) === "out") return injuryText(st.inj);
+    // An NBA box score lists everyone who logged minutes, so a final without him means he never played.
+    if (st.sport === "nba" && st.state === "post" && st.known) return "Did not play";
+    return undefined;
+  };
+  /** Keep a void once his game is under way, so the ticket stays settled the same way after the injury list is gone. */
+  function saveVoids(list: Ticket[]): void {
+    let changed = false;
+    for (const t of list) for (const l of t.legs) {
+      const st = legStatus.get(l);
+      const why = voidReason(l);
+      if (why && !l.voided && l.manual == null && st && st.state !== "pre") { l.voided = why; changed = true; }
+    }
+    if (changed) saveTickets(list);
   }
   const boxEls = new Map<TicketLeg, HTMLElement>();
   function drawBoxLeg(el: HTMLElement, l: TicketLeg): void {
@@ -168,6 +217,16 @@ export async function renderMyPlays(view: HTMLElement): Promise<void> {
         for (const [l, el] of boxEls) if (el.isConnected) drawBoxLeg(el, l);
       });
     }, 30_000);
+  }
+  /** Read the injury reports again every five minutes while a recent ticket is open. */
+  let injTimer: ReturnType<typeof setInterval> | undefined;
+  function watchInjuryReport(): void {
+    if (injTimer) return;
+    injTimer = setInterval(() => {
+      if (!view.isConnected) { clearInterval(injTimer); injTimer = undefined; return; }
+      if (adding || document.hidden || legStatus.size === 0) return;
+      void draw();
+    }, 300_000);
   }
   /** Fill a team leg's live line and bar: the score, and how far the bet is from landing. */
   function showTeamLeg(box: HTMLElement, l: TicketLeg): void {
@@ -196,6 +255,7 @@ export async function renderMyPlays(view: HTMLElement): Promise<void> {
   }
   const resultOf = (t: Ticket, data: DayData) => (l: TicketLeg): LegResult | undefined => {
     if (isTeamLeg(l)) return teamRes.get(l) ?? l.manual;
+    if (voidReason(l)) return l.manual ?? "push";
     if (boxRes.has(l)) return l.manual ?? boxRes.get(l);
     const ref = l.pick ?? matchLeg(l, data.cands);
     return ref ? data.grades.get(ref.id) ?? l.manual : l.manual;
@@ -205,7 +265,8 @@ export async function renderMyPlays(view: HTMLElement): Promise<void> {
     const dates = [...new Set(tickets.map((t) => t.date))];
     const data = new Map(await Promise.all(dates.map(async (d) => [d, await getDay(d)] as const)));
     lastData = data;
-    await Promise.all([loadTeamLegs(tickets, data), loadBoxLegs(tickets, data)]);
+    await Promise.all([loadTeamLegs(tickets, data), loadBoxLegs(tickets, data).then(() => loadLegStatus(tickets, data))]);
+    saveVoids(tickets);
     const rows = tickets.map((ticket) => ({ ticket, settled: settleTicket(ticket, resultOf(ticket, data.get(ticket.date)!)) }));
     const rec = recordOf(rows);
     clear(body);
@@ -251,14 +312,22 @@ export async function renderMyPlays(view: HTMLElement): Promise<void> {
         const live = h("div", { class: "s-live", hidden: true });
         if (isTeamLeg(l)) { teamBoxes.set(l, live); showTeamLeg(live, l); }
         const boxLeg = isBoxLeg(l, d);
-        const bi = boxInfo.get(l);
+        const why = r === "push" ? voidReason(l) : undefined;
+        const bi = why ? undefined : boxInfo.get(l);
+        // His game status from the injury report: red OUT, yellow doubtful or questionable, green when the report does not list him.
+        const st = legStatus.get(l);
+        const lvl = st?.inj ? injuryLevel(st.inj.status) : null;
+        const tag = why ? h("span", { class: "s-inj inj-out" }, `VOID · ${why}`)
+          : settled.state !== "pending" || !st || st.played ? null
+          : lvl ? h("span", { class: `s-inj inj-${lvl}` }, injuryText(st.inj!))
+          : st.known ? h("span", { class: "s-inj inj-ok" }, st.inj ? `Active · ${st.inj.status}` : "Active") : null;
 
         // Before the game the box has no line yet, but a prop that only one sport has (receiving yards) names it anyway.
         const only = boxLeg ? boxSportsFor(l.market) : [];
         const meta = [SPORT_OF(l) || (bi ? bi.sport.toUpperCase() : only.length === 1 ? only[0]!.toUpperCase() : ""), l.price != null ? odds(l.price) : ""].filter(Boolean).join(" · ");
         const el = h("div", { class: "tk-leg mp-leg", "data-pick-id": ref?.id ?? "" },
-          h("div", { class: "tk-top" }, h("div", {}, h("div", { class: "mp-leg-name" }, `${l.player} ${legLabel(l)}`), meta ? h("div", { class: "mp-leg-meta" }, meta) : null),
-            h("span", { class: `mp-pill ${r ?? "open"}` }, r === "win" ? "HIT" : r === "loss" ? "MISSED" : r === "push" ? "PUSH" : "OPEN")),
+          h("div", { class: "tk-top" }, h("div", {}, h("div", { class: "mp-leg-name" }, `${l.player} ${legLabel(l)}`), meta ? h("div", { class: "mp-leg-meta" }, meta) : null, tag),
+            h("span", { class: `mp-pill ${r ?? "open"}` }, r === "win" ? "HIT" : r === "loss" ? "MISSED" : r === "push" ? (why ? "VOID" : "PUSH") : "OPEN")),
           live,
           // A leg that grades from the box score shows no buttons; only one the box never found after its day is over can be marked by hand.
           !ref && open && settled.state === "pending" && (!boxLeg || (!bi && ticket.date < easternDate(new Date().toISOString()))) ? h("div", { class: "tk-manual" }, h("span", { class: "muted" }, isTeamLeg(l) ? "Team bet: grades itself from the final score, or mark it yourself" : boxLeg ? "Not found in the box score: mark it yourself" : "Not a tracked pick: mark it yourself"),
@@ -269,18 +338,26 @@ export async function renderMyPlays(view: HTMLElement): Promise<void> {
         return { el, r };
       });
       const kind = ticket.legs.length === 1 ? "Single" : `${ticket.legs.length}-leg parlay`;
+      // A void leg drops out and the ticket pays on the legs left, as Hard Rock reprices it.
+      const rp = settled.state === "loss" ? null : repriceVoid(ticket, (l) => res(l) === "push" && !!voidReason(l));
+      const gone = rp ? ticket.legs.filter((l) => !rp.left.includes(l)).map((l) => l.player).join(" and ") : "";
+      const foot = !rp ? `$${ticket.stake.toFixed(2)} to win $${ticket.toWin.toFixed(2)}${settled.approx ? " · payout estimated after a pushed leg" : ""}`
+        : rp.left.length === 0 ? `Every leg is void, so the $${ticket.stake.toFixed(2)} stake comes back`
+        : rp.toWin != null ? `$${ticket.stake.toFixed(2)} to win ${rp.estimate ? "about " : ""}$${rp.toWin.toFixed(2)} (was $${ticket.toWin.toFixed(2)}) · ${gone} void, paid on the ${rp.left.length} leg${rp.left.length === 1 ? "" : "s"} left${rp.estimate ? " · Hard Rock prices a same-game parlay a little lower, so check the slip" : ""}`
+        : `$${ticket.stake.toFixed(2)} stake · ${gone} void · Hard Rock sets the new payout, and a leg left has no saved price to work it out`;
       const status = settled.state === "pending" ? "OPEN" : settled.state === "void" ? "VOID" : money(settled.profit);
       body.append(h("article", { class: `tk mp-tk ${settled.state}` },
         h("div", { class: "mp-tk-head" },
           h("div", {}, h("div", { class: "mp-tk-kind" }, kind), h("div", { class: "mp-tk-date" }, niceDate(ticket.date))),
-          h("div", { class: "mp-tk-right" }, h("div", { class: "mp-tk-odds" }, odds(ticketOdds(ticket))), h("div", { class: "mp-tk-status" }, status))),
+          h("div", { class: "mp-tk-right" }, h("div", { class: "mp-tk-odds" }, odds(rp?.odds ?? ticketOdds(ticket)), rp?.odds != null ? h("span", { class: "mp-was" }, ` was ${odds(ticketOdds(ticket))}`) : null), h("div", { class: "mp-tk-status" }, status))),
         h("div", { class: "mp-strip", "aria-hidden": "true" }, ...legRows.map(({ r }) => h("div", { class: r ?? "open" }))),
         ...legRows.map(({ el }) => el),
-        h("div", { class: "mp-tk-foot" }, h("span", {}, `$${ticket.stake.toFixed(2)} to win $${ticket.toWin.toFixed(2)}${settled.approx ? " · payout estimated after a pushed leg" : ""}`),
+        h("div", { class: "mp-tk-foot" }, h("span", {}, foot),
           h("button", { type: "button", class: "mp-del", onclick: () => { if (confirm("Delete this ticket?")) { tickets = tickets.filter((t) => t.id !== ticket.id); saveTickets(tickets); void draw(); } } }, "Delete"))));
     }
     watchProps(view, () => livePicks);
     watchBoxLegs();
+    watchInjuryReport();
     body.append(h("div", { class: "tk-backup" },
       h("button", { type: "button", class: "chip", onclick: () => {
         const a = h("a", { href: URL.createObjectURL(new Blob([JSON.stringify({ tickets }, null, 1)], { type: "application/json" })), download: `juice-box-tickets-${easternDate(new Date().toISOString())}.json` });

@@ -5,7 +5,10 @@
  */
 import { NFL_SITE, SITE as NBA_SITE, parseNbaBox, parseNflBox } from "./espn";
 import { espnStatus, parseEspnNhlBox } from "./live";
-import { matchPlayer } from "./names";
+import { lookupByName, matchPlayer } from "./names";
+import { normalizeTeam } from "./linemate";
+import { parseInjuries } from "./injuries";
+import type { Injury } from "../engine/injury";
 import type { GameStatus } from "../engine/live";
 import { statOf as nbaStat } from "../engine/nba";
 import { statOf as nflStat } from "../engine/nfl";
@@ -27,7 +30,7 @@ export const boxSportsFor = (market: string): BoxSport[] => (Object.keys(BOX_MAR
 
 /** A player's line in one game: his name and a reader for any market of that sport. */
 export interface BoxRow { name: string; team?: string; stat(market: string): number }
-export interface BoxGame { gameId: string; sport: BoxSport; status: GameStatus; players: BoxRow[]; /** Both teams' codes, so a player with no line yet can still be placed in his game. */ teams?: string[] }
+export interface BoxGame { gameId: string; sport: BoxSport; status: GameStatus; players: BoxRow[]; /** Both teams' codes, so a player with no line yet can still be placed in his game. */ teams?: string[]; /** The game's injury report (NBA and NFL), by full name. */ injuries?: Map<string, Injury> }
 
 async function getJson(url: string): Promise<unknown> {
   const res = await fetch(`${url}${url.includes("?") ? "&" : "?"}_=${Date.now()}`, { headers: { accept: "application/json" } });
@@ -52,7 +55,7 @@ export async function loadBoxDay(sport: BoxSport, date: string): Promise<BoxGame
       const json = await getJson(`${SITES[sport]}/summary?event=${id}`);
       const comps = isObj(json) && isObj(json.header) && Array.isArray(json.header.competitions) && isObj(json.header.competitions[0]) && Array.isArray(json.header.competitions[0].competitors) ? json.header.competitions[0].competitors.filter(isObj) : [];
       const teams = comps.map((c) => (isObj(c.team) && typeof c.team.abbreviation === "string" ? c.team.abbreviation.toUpperCase() : "")).filter(Boolean);
-      return { gameId: id, sport, status: espnStatus(json, sport), players: rowsOf(sport, json, id), teams };
+      return { gameId: id, sport, status: espnStatus(json, sport), players: rowsOf(sport, json, id), teams, ...(sport === "nhl" ? {} : { injuries: parseInjuries(json) }) };
     } catch {
       return null;
     }
@@ -60,15 +63,27 @@ export async function loadBoxDay(sport: BoxSport, date: string): Promise<BoxGame
   return games.filter((g): g is BoxGame => g != null);
 }
 
-/** The player's game status and his number for the market, or null when no game that day lists him (or the name is unclear). */
-export function findInDay(games: BoxGame[], player: string, market: string, team?: string): { sport: BoxSport; status: GameStatus; actual: number } | null {
+/**
+ * The player's game status and his number for the market, or null when no game that day lists him (or the name is unclear).
+ * played is true when the box score lists him: in the NBA that means he has logged minutes.
+ */
+export function findInDay(games: BoxGame[], player: string, market: string, team?: string, sport: BoxSport = "nfl"): { sport: BoxSport; status: GameStatus; actual: number; gameId: string; played: boolean } | null {
   for (const g of games) {
     const l = matchPlayer(g.players, player);
-    if (typeof l !== "string") return { sport: g.sport, status: g.status, actual: l.stat(market) };
+    if (typeof l !== "string") return { sport: g.sport, status: g.status, actual: l.stat(market), gameId: g.gameId, played: true };
   }
-  // A football player with no line yet (his team has not had the ball): place him by his team, at zero so far.
+  // A player with no line yet (no catch yet, or still on the bench): place him by his team, at zero so far.
   // Dec 20: Kirk Cousins showed no live box until the Vikings' first pass.
-  const t = team?.toUpperCase();
-  const g = t ? games.find((x) => x.sport === "nfl" && x.teams?.includes(t)) : undefined;
-  return g ? { sport: g.sport, status: g.status, actual: 0 } : null;
+  const t = team ? normalizeTeam(team.toUpperCase()) : "";
+  const g = t ? games.find((x) => x.sport === sport && x.teams?.some((c) => normalizeTeam(c) === t)) : undefined;
+  return g ? { sport: g.sport, status: g.status, actual: 0, gameId: g.gameId, played: false } : null;
+}
+
+/** The player's entry on any injury report in these games, with the game it is for. */
+export function injuryInDay(games: BoxGame[], player: string): { injury: Injury; game: BoxGame } | null {
+  for (const g of games) {
+    const i = g.injuries ? lookupByName(g.injuries, player) : undefined;
+    if (i) return { injury: i, game: g };
+  }
+  return null;
 }
