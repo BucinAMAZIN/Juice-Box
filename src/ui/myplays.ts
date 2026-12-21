@@ -222,7 +222,9 @@ export async function renderMyPlays(view: HTMLElement): Promise<void> {
         const bi = boxInfo.get(l);
         const pl = bi ? propLive(l.side, l.line, bi.actual, bi.status, (MARKETS.find(([k]) => k === l.market)?.[1] ?? l.market).toLowerCase()) : null;
         if (pl) { live.hidden = false; live.className = `s-live live-${pl.tone}`; live.textContent = pl.text; }
-        const meta = [SPORT_OF(l) || (bi ? bi.sport.toUpperCase() : ""), l.price != null ? odds(l.price) : ""].filter(Boolean).join(" · ");
+        // Before the game the box has no line yet, but a prop that only one sport has (receiving yards) names it anyway.
+        const only = boxLeg ? boxSportsFor(l.market) : [];
+        const meta = [SPORT_OF(l) || (bi ? bi.sport.toUpperCase() : only.length === 1 ? only[0]!.toUpperCase() : ""), l.price != null ? odds(l.price) : ""].filter(Boolean).join(" · ");
         const el = h("div", { class: "tk-leg mp-leg", "data-pick-id": ref?.id ?? "" },
           h("div", { class: "tk-top" }, h("div", {}, h("div", { class: "mp-leg-name" }, `${l.player} ${legLabel(l)}`), meta ? h("div", { class: "mp-leg-meta" }, meta) : null),
             h("span", { class: `mp-pill ${r ?? "open"}` }, r === "win" ? "HIT" : r === "loss" ? "MISSED" : r === "push" ? "PUSH" : "OPEN")),

@@ -191,15 +191,27 @@ export function parseSlip(text: string): Draft {
   const odds = /(?:parlay|single)\s*([+-]\d{3,5})\b/i.exec(text)?.[1];
   // Hard Rock prints "Wager  Payout" on one line and "$10  $19.35" under it, so the amounts follow the labels.
   const after = /wager([\s\S]{0,80})/i.exec(text)?.[1] ?? "";
-  let amounts = [...after.matchAll(/\$\s?(\d[\d,]*(?:\.\d{1,2})?)/g)].map((m) => money(m[1]));
+  // A "$" can come back as "S" from the picture reader ("S20").
+  let amounts = [...after.matchAll(/(?:\$|\bS)\s?(\d[\d,]*(?:\.\d{1,2})?)\b/g)].map((m) => money(m[1]));
   // The picture reader sometimes drops the dollar signs: take a line of just two numbers right under the labels.
   const bare = amounts.length === 0 ? /wager[^\n]*payout[^\n]*\n\s*(\d[\d,]*(?:\.\d{1,2})?)\s+(\d[\d,]*(?:\.\d{1,2})?)\s*(?:\n|$)/i.exec(text) : null;
   if (bare) amounts = [money(bare[1]), money(bare[2])];
   const wonText = /won on hard rock bet/i.test(text);
   const paired = wonText || /^[^\n]*payout/i.test(after);
-  const stake = money(/(?:wager|stake|risk)[^\d$\n]{0,20}\$\s?(\d[\d,]*(?:\.\d{1,2})?)/i.exec(text)?.[1]) ?? (paired && amounts.length >= 1 ? amounts[0] : undefined);
-  const returned = paired && amounts.length >= 2 ? amounts[1] : undefined;
   const oddsNum = odds ? Number(odds) : undefined;
+  const dec = oddsNum != null && Math.abs(oddsNum) >= 100 ? (oddsNum > 0 ? 1 + oddsNum / 100 : 1 + 100 / -oddsNum) : undefined;
+  let found = paired ? amounts.filter((x): x is number => x != null) : [];
+  // Wager is always the smaller of the two; a slip read out of order is put back.
+  if (found.length >= 2 && found[0]! > found[1]!) found = [found[1]!, found[0]!, ...found.slice(2)];
+  // Only one amount read (Dec 20: "$20" was lost and "$37.47" read alone). A wager is whole dollars and a payout has cents:
+  // when the one amount has cents and dividing it by the odds gives a whole wager, it is the payout.
+  if (found.length === 1 && dec != null) {
+    const x = found[0]!;
+    const asStake = x / dec;
+    if (Math.round(x * 100) % 100 !== 0 && Math.abs(asStake - Math.round(asStake)) <= 0.05 && Math.round(asStake) > 0) found = [Math.round(asStake), x];
+  }
+  const stake = money(/(?:wager|stake|risk)[^\d$\n]{0,20}\$\s?(\d[\d,]*(?:\.\d{1,2})?)/i.exec(text)?.[1]) ?? found[0];
+  const returned = found.length >= 2 && found[1]! > stake! ? found[1] : undefined;
   let toWin: number | undefined;
   if (stake != null && oddsNum != null) {
     toWin = profitAt(stake, oddsNum);

@@ -113,3 +113,15 @@ describe("wager and payout off a Hard Rock slip (Dec 20)", () => {
     expect(parseSlip("Hard Rock\n3 4-Bet Parlay -100\nWager Payout\nOver 2.5\nVJ) EDGECOMBE - TO RECORD 3+ ASSISTS").stake).toBeUndefined();
   });
 });
+
+describe("wager and payout on a Hard Rock same-game parlay (Dec 20)", () => {
+  const slip = (amounts: string) => `Hard Rock BET\nSGP 3-Bet Parlay -114\nWager Payout\n${amounts}\nOver 19.5\nSAM LAPORTA - RECEIVING YARDS\nOver 24.5\nT.J. HOCKENSON - RECEIVING YARDS\nOver 214.5\nKIRK COUSINS - PASSING YARDS`;
+  it.each(["$20 $37.47", "S20 $37.47", "$37.47", "$37.47 $20"])("takes the wager as stake and the payout for to win (%s)", (amounts) => {
+    const d = parseSlip(slip(amounts));
+    expect(d).toMatchObject({ stake: 20, toWin: 17.47, odds: -114, expected: 3 });
+    expect(d.legs.map((l) => [l.player, l.market, l.line])).toEqual([["Sam Laporta", "recYds", 19.5], ["T.j. Hockenson", "recYds", 24.5], ["Kirk Cousins", "passYds", 214.5]]);
+  });
+  it("keeps a whole-dollar amount read alone as the stake", () => {
+    expect(parseSlip(slip("$20"))).toMatchObject({ stake: 20, toWin: 17.54 });
+  });
+});
