@@ -1,6 +1,6 @@
 {
   "date": "2026-12-20",
-  "gradedAt": "2026-12-21T02:06:35.780Z",
+  "gradedAt": "2026-12-21T03:03:04.487Z",
   "grades": [
     {
       "pickId": "2026-12-20-w-nhl-2026020578-b-point-sog-0.5",
@@ -19,6 +19,18 @@
       "actual": 2,
       "outcome": "win",
       "profitAtLimit": 0.21097046413502119
+    },
+    {
+      "pickId": "2026-12-20-w-nhl-2026020583-v-podkolzin-sog-0.5",
+      "actual": 3,
+      "outcome": "win",
+      "profitAtLimit": 0.1901140684410647
+    },
+    {
+      "pickId": "2026-12-20-w-nhl-2026020582-b-schenn-sog-0.5",
+      "actual": 3,
+      "outcome": "win",
+      "profitAtLimit": 0.1901140684410647
     }
   ]
 }
