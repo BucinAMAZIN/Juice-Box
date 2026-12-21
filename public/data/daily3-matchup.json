@@ -2342,103 +2342,6 @@
     },
     {
       "date": "2026-12-21",
-      "sport": "nhl",
-      "lockedAt": "2026-12-21T17:32:27.651Z",
-      "rule": 3,
-      "legs": [
-        {
-          "id": "2026-12-21-w-nhl-2026020589-t-hall-sog-0.5",
-          "createdAt": "2026-12-21T17:32:27.651Z",
-          "gameStart": "2026-12-22T03:00:00Z",
-          "gameId": 2026020589,
-          "sport": "nhl",
-          "kind": "streak",
-          "player": "Taylor Hall",
-          "team": "CAR",
-          "opponent": "VGK",
-          "market": "sog",
-          "line": 0.5,
-          "side": "over",
-          "modelProb": 0.8459167950693375,
-          "limitOdds": -549,
-          "mean": 0.5,
-          "price": -549,
-          "book": "Hard Rock",
-          "sid": "3417980678734741934",
-          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/3417980678734741934",
-          "teamName": "Hurricanes",
-          "home": false,
-          "note": "Hard Rock line from the wider NHL pool (not on a streak list)."
-        },
-        {
-          "id": "2026-12-21-w-nhl-2026020587-c-dvorak-sog-0.5",
-          "createdAt": "2026-12-21T17:32:27.651Z",
-          "gameStart": "2026-12-22T00:00:00Z",
-          "gameId": 2026020587,
-          "sport": "nhl",
-          "kind": "streak",
-          "player": "Christian Dvorak",
-          "team": "PHI",
-          "opponent": "CBJ",
-          "market": "sog",
-          "line": 0.5,
-          "side": "over",
-          "modelProb": 0.8333333333333334,
-          "limitOdds": -500,
-          "mean": 0.5,
-          "price": -500,
-          "book": "Hard Rock",
-          "sid": "3765135966078108042",
-          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/3765135966078108042",
-          "teamName": "Flyers",
-          "home": true,
-          "note": "Hard Rock line from the wider NHL pool (not on a streak list)."
-        },
-        {
-          "id": "2026-12-21-s-nhl-2026020586-c-mcmichael-sog-0.5",
-          "createdAt": "2026-12-21T14:01:07.689Z",
-          "gameStart": "2026-12-22T00:00:00Z",
-          "gameId": 2026020586,
-          "sport": "nhl",
-          "kind": "streak",
-          "player": "Connor McMichael",
-          "team": "STL",
-          "opponent": "FLA",
-          "market": "sog",
-          "line": 0.5,
-          "side": "over",
-          "modelProb": 0.8333333333333334,
-          "limitOdds": -500,
-          "mean": 0.5,
-          "price": -500,
-          "book": "Hard Rock",
-          "streak": 8,
-          "home": false,
-          "alt": true,
-          "h2h": {
-            "games": 4,
-            "hits": 1
-          },
-          "split": {
-            "games": 6,
-            "hits": 5
-          },
-          "avg": 1.75,
-          "teamName": "Blues",
-          "sid": "4228992605844799890",
-          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/4228992605844799890",
-          "note": "Over 0.5 in 8 straight games.",
-          "watch": "nhl"
-        }
-      ],
-      "swapped": [
-        "Shea Theodore 1+ sog",
-        "Seth Jarvis 1+ sog",
-        "Filip Hronek 1+ sog"
-      ]
-    },
-    {
-      "date": "2026-12-21",
       "lockedAt": "2026-12-21T17:56:16.147Z",
       "rule": 4,
       "legs": [
@@ -2560,9 +2463,45 @@
     {
       "date": "2026-12-21",
       "sport": "multi",
-      "lockedAt": "2026-12-21T17:56:16.147Z",
+      "lockedAt": "2026-12-21T18:31:40.528Z",
       "rule": 4,
       "legs": [
+        {
+          "id": "2026-12-21-s-nhl-2026020589-w-carrier-sog-0.5",
+          "createdAt": "2026-12-21T17:30:59.737Z",
+          "gameStart": "2026-12-22T03:00:00Z",
+          "gameId": 2026020589,
+          "sport": "nhl",
+          "kind": "streak",
+          "player": "William Carrier",
+          "team": "CAR",
+          "opponent": "VGK",
+          "market": "sog",
+          "line": 0.5,
+          "side": "over",
+          "modelProb": 0.7894736842105263,
+          "limitOdds": -375,
+          "mean": 0.5,
+          "price": -350,
+          "book": "Hard Rock",
+          "streak": 11,
+          "home": false,
+          "alt": true,
+          "h2h": {
+            "games": 8,
+            "hits": 4
+          },
+          "split": {
+            "games": 5,
+            "hits": 5
+          },
+          "avg": 2.18,
+          "teamName": "Hurricanes",
+          "sid": "8341669389537509804",
+          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/8341669389537509804",
+          "note": "Over 0.5 in 11 straight games.",
+          "watch": "nhl"
+        },
         {
           "id": "2026-12-21-s-nba-401910164-j-kuminga-threes-0.5",
           "createdAt": "2026-12-21T14:01:07.689Z",
@@ -2635,47 +2574,108 @@
           "note": "Over 1.5 in 5 straight games.",
           "seasonAvg": 3,
           "watch": "hot"
-        },
-        {
-          "id": "2026-12-21-s-nhl-2026020589-w-carrier-sog-0.5",
-          "createdAt": "2026-12-21T17:30:59.737Z",
-          "gameStart": "2026-12-22T03:00:00Z",
-          "gameId": 2026020589,
-          "sport": "nhl",
-          "kind": "streak",
-          "player": "William Carrier",
-          "team": "CAR",
-          "opponent": "VGK",
-          "market": "sog",
-          "line": 0.5,
-          "side": "over",
-          "modelProb": 0.7894736842105263,
-          "limitOdds": -375,
-          "mean": 0.5,
-          "price": -375,
-          "book": "Hard Rock",
-          "streak": 11,
-          "home": false,
-          "alt": true,
-          "h2h": {
-            "games": 8,
-            "hits": 4
-          },
-          "split": {
-            "games": 5,
-            "hits": 5
-          },
-          "avg": 2.18,
-          "teamName": "Hurricanes",
-          "sid": "8341669389537509804",
-          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/8341669389537509804",
-          "note": "Over 0.5 in 11 straight games.",
-          "watch": "nhl"
         }
       ],
       "swapped": [
         "De'Andre Hunter 1+ assists",
         "LeBron James 1+ threes"
+      ]
+    },
+    {
+      "date": "2026-12-21",
+      "sport": "nhl",
+      "lockedAt": "2026-12-21T18:31:40.528Z",
+      "rule": 3,
+      "legs": [
+        {
+          "id": "2026-12-21-w-nhl-2026020589-t-hall-sog-0.5",
+          "createdAt": "2026-12-21T18:31:40.528Z",
+          "gameStart": "2026-12-22T03:00:00Z",
+          "gameId": 2026020589,
+          "sport": "nhl",
+          "kind": "streak",
+          "player": "Taylor Hall",
+          "team": "CAR",
+          "opponent": "VGK",
+          "market": "sog",
+          "line": 0.5,
+          "side": "over",
+          "modelProb": 0.8402555910543131,
+          "limitOdds": -526,
+          "mean": 0.5,
+          "price": -526,
+          "book": "Hard Rock",
+          "sid": "3417980678734741934",
+          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/3417980678734741934",
+          "teamName": "Hurricanes",
+          "home": false,
+          "note": "Hard Rock line from the wider NHL pool (not on a streak list)."
+        },
+        {
+          "id": "2026-12-21-w-nhl-2026020587-c-dvorak-sog-0.5",
+          "createdAt": "2026-12-21T18:31:40.528Z",
+          "gameStart": "2026-12-22T00:00:00Z",
+          "gameId": 2026020587,
+          "sport": "nhl",
+          "kind": "streak",
+          "player": "Christian Dvorak",
+          "team": "PHI",
+          "opponent": "CBJ",
+          "market": "sog",
+          "line": 0.5,
+          "side": "over",
+          "modelProb": 0.8257839721254355,
+          "limitOdds": -474,
+          "mean": 0.5,
+          "price": -474,
+          "book": "Hard Rock",
+          "sid": "3765135966078108042",
+          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/3765135966078108042",
+          "teamName": "Flyers",
+          "home": true,
+          "note": "Hard Rock line from the wider NHL pool (not on a streak list)."
+        },
+        {
+          "id": "2026-12-21-s-nhl-2026020586-c-mcmichael-sog-0.5",
+          "createdAt": "2026-12-21T14:01:07.689Z",
+          "gameStart": "2026-12-22T00:00:00Z",
+          "gameId": 2026020586,
+          "sport": "nhl",
+          "kind": "streak",
+          "player": "Connor McMichael",
+          "team": "STL",
+          "opponent": "FLA",
+          "market": "sog",
+          "line": 0.5,
+          "side": "over",
+          "modelProb": 0.8333333333333334,
+          "limitOdds": -500,
+          "mean": 0.5,
+          "price": -500,
+          "book": "Hard Rock",
+          "streak": 8,
+          "home": false,
+          "alt": true,
+          "h2h": {
+            "games": 4,
+            "hits": 1
+          },
+          "split": {
+            "games": 6,
+            "hits": 5
+          },
+          "avg": 1.75,
+          "teamName": "Blues",
+          "sid": "4228992605844799890",
+          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/4228992605844799890",
+          "note": "Over 0.5 in 8 straight games.",
+          "watch": "nhl"
+        }
+      ],
+      "swapped": [
+        "Shea Theodore 1+ sog",
+        "Seth Jarvis 1+ sog",
+        "Filip Hronek 1+ sog"
       ]
     }
   ]
