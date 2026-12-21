@@ -1,6 +1,6 @@
 {
   "date": "2026-12-20",
-  "gradedAt": "2026-12-21T00:15:47.227Z",
+  "gradedAt": "2026-12-21T00:34:55.347Z",
   "grades": [
     {
       "pickId": "2026-12-20-u-nhl-2026020576-d-pastrnak-points-1.5",
@@ -1289,6 +1289,102 @@
     {
       "pickId": "2026-12-20-u-nfl-401873135-t-mcbride-recYds-63.5",
       "actual": 71,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-20-u-nfl-401873137-c-sutton-recYds-22.5",
+      "actual": 26,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-20-u-nfl-401873137-a-jeanty-rushYds-43.5",
+      "actual": 39,
+      "outcome": "win",
+      "profitAtLimit": 0.8695652173913042
+    },
+    {
+      "pickId": "2026-12-20-u-nfl-401873137-b-nix-passYds-231.5",
+      "actual": 326,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-20-u-nfl-401873137-b-nix-passYds-233.5",
+      "actual": 326,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-20-u-nfl-401873137-b-nix-passYds-234.5",
+      "actual": 326,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-20-u-nfl-401873137-f-mendoza-passYds-189.5",
+      "actual": 224,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-20-u-nfl-401873137-f-mendoza-passYds-190.5",
+      "actual": 224,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-20-u-nfl-401873137-f-mendoza-passYds-193.5",
+      "actual": 224,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-20-u-nfl-401873137-f-mendoza-passYds-194.5",
+      "actual": 224,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-20-u-nfl-401873137-j-coleman-rushRecYds-84.5",
+      "actual": 82,
+      "outcome": "win",
+      "profitAtLimit": 0.8695652173913042
+    },
+    {
+      "pickId": "2026-12-20-u-nfl-401873137-j-coleman-rushRecYds-85.5",
+      "actual": 82,
+      "outcome": "win",
+      "profitAtLimit": 0.8695652173913042
+    },
+    {
+      "pickId": "2026-12-20-u-nfl-401873137-j-coleman-rushYds-71.5",
+      "actual": 48,
+      "outcome": "win",
+      "profitAtLimit": 0.8695652173913042
+    },
+    {
+      "pickId": "2026-12-20-u-nfl-401873137-j-coleman-rushYds-72.5",
+      "actual": 48,
+      "outcome": "win",
+      "profitAtLimit": 0.8695652173913042
+    },
+    {
+      "pickId": "2026-12-20-u-nfl-401873137-j-waddle-recYds-44.5",
+      "actual": 14,
+      "outcome": "win",
+      "profitAtLimit": 0.8695652173913042
+    },
+    {
+      "pickId": "2026-12-20-u-nfl-401873137-r-harvey-rushYds-15.5",
+      "actual": 18,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-20-u-nfl-401873137-f-mendoza-rushYds-17.5",
+      "actual": 70,
       "outcome": "loss",
       "profitAtLimit": -1
     }
