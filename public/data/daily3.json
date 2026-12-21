@@ -4040,6 +4040,237 @@
         "Luke Hughes 2+ sog",
         "John Carlson 2+ sog"
       ]
+    },
+    {
+      "date": "2026-12-21",
+      "lockedAt": "2026-12-21T14:02:24.469Z",
+      "rule": 4,
+      "legs": [
+        {
+          "id": "2026-12-21-s-nba-401910159-v-edgecombe-assists-2.5",
+          "createdAt": "2026-12-21T14:01:07.689Z",
+          "gameStart": "2026-12-22T00:00Z",
+          "gameId": 401910159,
+          "sport": "nba",
+          "kind": "streak",
+          "player": "VJ Edgecombe",
+          "team": "PHI",
+          "opponent": "CHA",
+          "market": "assists",
+          "line": 2.5,
+          "side": "over",
+          "modelProb": 0.75,
+          "limitOdds": -300,
+          "mean": 2.5,
+          "price": -300,
+          "book": "Hard Rock",
+          "streak": 18,
+          "home": false,
+          "alt": true,
+          "h2h": {
+            "games": 4,
+            "hits": 3
+          },
+          "split": {
+            "games": 7,
+            "hits": 7
+          },
+          "avg": 5.39,
+          "teamName": "76ers",
+          "sid": "2459287782915441054",
+          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/2459287782915441054",
+          "note": "Over 2.5 in 18 straight games.",
+          "seasonAvg": 4.6
+        },
+        {
+          "id": "2026-12-21-s-nba-401910161-d-hunter-assists-0.5",
+          "createdAt": "2026-12-21T14:01:07.689Z",
+          "gameStart": "2026-12-22T00:00Z",
+          "gameId": 401910161,
+          "sport": "nba",
+          "kind": "streak",
+          "player": "De'Andre Hunter",
+          "team": "SAC",
+          "opponent": "ORL",
+          "market": "assists",
+          "line": 0.5,
+          "side": "over",
+          "modelProb": 0.7894736842105263,
+          "limitOdds": -375,
+          "mean": 0.5,
+          "price": -375,
+          "book": "Hard Rock",
+          "streak": 19,
+          "home": false,
+          "alt": true,
+          "h2h": {
+            "games": 3,
+            "hits": 3
+          },
+          "split": {
+            "games": 8,
+            "hits": 8
+          },
+          "avg": 2.47,
+          "teamName": "Kings",
+          "sid": "6474398838871425426",
+          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/6474398838871425426",
+          "note": "Over 0.5 in 19 straight games.",
+          "seasonAvg": 2.1
+        },
+        {
+          "id": "2026-12-21-s-nba-401910167-a-reaves-assists-3.5",
+          "createdAt": "2026-12-21T14:01:07.689Z",
+          "gameStart": "2026-12-22T03:00Z",
+          "gameId": 401910167,
+          "sport": "nba",
+          "kind": "streak",
+          "player": "Austin Reaves",
+          "team": "LAL",
+          "opponent": "IND",
+          "market": "assists",
+          "line": 3.5,
+          "side": "over",
+          "modelProb": 0.7894736842105263,
+          "limitOdds": -375,
+          "mean": 3.5,
+          "price": -375,
+          "book": "Hard Rock",
+          "streak": 9,
+          "home": true,
+          "alt": true,
+          "h2h": {
+            "games": 4,
+            "hits": 4
+          },
+          "split": {
+            "games": 19,
+            "hits": 18
+          },
+          "avg": 6.33,
+          "teamName": "Lakers",
+          "sid": "8228026347228889475",
+          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/8228026347228889475",
+          "note": "Over 3.5 in 9 straight games.",
+          "seasonAvg": 5.2
+        }
+      ]
+    },
+    {
+      "date": "2026-12-21",
+      "sport": "multi",
+      "lockedAt": "2026-12-21T14:02:24.469Z",
+      "rule": 4,
+      "legs": [
+        {
+          "id": "2026-12-21-s-nba-401910159-v-edgecombe-assists-2.5",
+          "createdAt": "2026-12-21T14:01:07.689Z",
+          "gameStart": "2026-12-22T00:00Z",
+          "gameId": 401910159,
+          "sport": "nba",
+          "kind": "streak",
+          "player": "VJ Edgecombe",
+          "team": "PHI",
+          "opponent": "CHA",
+          "market": "assists",
+          "line": 2.5,
+          "side": "over",
+          "modelProb": 0.75,
+          "limitOdds": -300,
+          "mean": 2.5,
+          "price": -300,
+          "book": "Hard Rock",
+          "streak": 18,
+          "home": false,
+          "alt": true,
+          "h2h": {
+            "games": 4,
+            "hits": 3
+          },
+          "split": {
+            "games": 7,
+            "hits": 7
+          },
+          "avg": 5.39,
+          "teamName": "76ers",
+          "sid": "2459287782915441054",
+          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/2459287782915441054",
+          "note": "Over 2.5 in 18 straight games.",
+          "seasonAvg": 4.6
+        },
+        {
+          "id": "2026-12-21-s-nba-401910161-d-hunter-assists-0.5",
+          "createdAt": "2026-12-21T14:01:07.689Z",
+          "gameStart": "2026-12-22T00:00Z",
+          "gameId": 401910161,
+          "sport": "nba",
+          "kind": "streak",
+          "player": "De'Andre Hunter",
+          "team": "SAC",
+          "opponent": "ORL",
+          "market": "assists",
+          "line": 0.5,
+          "side": "over",
+          "modelProb": 0.7894736842105263,
+          "limitOdds": -375,
+          "mean": 0.5,
+          "price": -375,
+          "book": "Hard Rock",
+          "streak": 19,
+          "home": false,
+          "alt": true,
+          "h2h": {
+            "games": 3,
+            "hits": 3
+          },
+          "split": {
+            "games": 8,
+            "hits": 8
+          },
+          "avg": 2.47,
+          "teamName": "Kings",
+          "sid": "6474398838871425426",
+          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/6474398838871425426",
+          "note": "Over 0.5 in 19 straight games.",
+          "seasonAvg": 2.1
+        },
+        {
+          "id": "2026-12-21-s-nba-401910167-a-reaves-assists-3.5",
+          "createdAt": "2026-12-21T14:01:07.689Z",
+          "gameStart": "2026-12-22T03:00Z",
+          "gameId": 401910167,
+          "sport": "nba",
+          "kind": "streak",
+          "player": "Austin Reaves",
+          "team": "LAL",
+          "opponent": "IND",
+          "market": "assists",
+          "line": 3.5,
+          "side": "over",
+          "modelProb": 0.7894736842105263,
+          "limitOdds": -375,
+          "mean": 3.5,
+          "price": -375,
+          "book": "Hard Rock",
+          "streak": 9,
+          "home": true,
+          "alt": true,
+          "h2h": {
+            "games": 4,
+            "hits": 4
+          },
+          "split": {
+            "games": 19,
+            "hits": 18
+          },
+          "avg": 6.33,
+          "teamName": "Lakers",
+          "sid": "8228026347228889475",
+          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/8228026347228889475",
+          "note": "Over 3.5 in 9 straight games.",
+          "seasonAvg": 5.2
+        }
+      ]
     }
   ]
 }
