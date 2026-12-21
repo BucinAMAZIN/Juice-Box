@@ -2342,45 +2342,9 @@
     },
     {
       "date": "2026-12-21",
-      "lockedAt": "2026-12-21T15:02:34.686Z",
+      "lockedAt": "2026-12-21T17:01:46.611Z",
       "rule": 4,
       "legs": [
-        {
-          "id": "2026-12-21-s-nba-401910161-d-hunter-assists-0.5",
-          "createdAt": "2026-12-21T14:01:07.689Z",
-          "gameStart": "2026-12-22T00:00Z",
-          "gameId": 401910161,
-          "sport": "nba",
-          "kind": "streak",
-          "player": "De'Andre Hunter",
-          "team": "SAC",
-          "opponent": "ORL",
-          "market": "assists",
-          "line": 0.5,
-          "side": "over",
-          "modelProb": 0.7894736842105263,
-          "limitOdds": -375,
-          "mean": 0.5,
-          "price": -400,
-          "book": "Hard Rock",
-          "streak": 19,
-          "home": false,
-          "alt": true,
-          "h2h": {
-            "games": 3,
-            "hits": 3
-          },
-          "split": {
-            "games": 8,
-            "hits": 8
-          },
-          "avg": 2.47,
-          "teamName": "Kings",
-          "sid": "6474398838871425426",
-          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/6474398838871425426",
-          "note": "Over 0.5 in 19 straight games.",
-          "seasonAvg": 2.1
-        },
         {
           "id": "2026-12-21-s-nba-401910159-l-james-threes-0.5",
           "createdAt": "2026-12-21T14:01:07.689Z",
@@ -2397,7 +2361,7 @@
           "modelProb": 0.8,
           "limitOdds": -400,
           "mean": 0.5,
-          "price": -400,
+          "price": -450,
           "book": "Hard Rock",
           "streak": 9,
           "home": false,
@@ -2453,51 +2417,55 @@
           "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/8536992297204711836",
           "note": "Over 0.5 in 10 straight games.",
           "seasonAvg": 1.7
+        },
+        {
+          "id": "2026-12-21-s-nba-401910167-q-grimes-rebounds-1.5",
+          "createdAt": "2026-12-21T14:01:07.689Z",
+          "gameStart": "2026-12-22T03:00Z",
+          "gameId": 401910167,
+          "sport": "nba",
+          "kind": "streak",
+          "player": "Quentin Grimes",
+          "team": "LAL",
+          "opponent": "IND",
+          "market": "rebounds",
+          "line": 1.5,
+          "side": "over",
+          "modelProb": 0.8098859315589353,
+          "limitOdds": -426,
+          "mean": 1.5,
+          "price": -426,
+          "book": "Hard Rock",
+          "streak": 5,
+          "home": true,
+          "alt": false,
+          "h2h": {
+            "games": 4,
+            "hits": 4
+          },
+          "split": {
+            "games": 6,
+            "hits": 6
+          },
+          "avg": 3.8,
+          "teamName": "Lakers",
+          "sid": "4295689956143268230",
+          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/4295689956143268230",
+          "note": "Over 1.5 in 5 straight games.",
+          "seasonAvg": 3,
+          "watch": "hot"
         }
+      ],
+      "swapped": [
+        "De'Andre Hunter 1+ assists"
       ]
     },
     {
       "date": "2026-12-21",
       "sport": "multi",
-      "lockedAt": "2026-12-21T15:02:34.686Z",
+      "lockedAt": "2026-12-21T17:01:46.611Z",
       "rule": 4,
       "legs": [
-        {
-          "id": "2026-12-21-s-nba-401910161-d-hunter-assists-0.5",
-          "createdAt": "2026-12-21T14:01:07.689Z",
-          "gameStart": "2026-12-22T00:00Z",
-          "gameId": 401910161,
-          "sport": "nba",
-          "kind": "streak",
-          "player": "De'Andre Hunter",
-          "team": "SAC",
-          "opponent": "ORL",
-          "market": "assists",
-          "line": 0.5,
-          "side": "over",
-          "modelProb": 0.7894736842105263,
-          "limitOdds": -375,
-          "mean": 0.5,
-          "price": -400,
-          "book": "Hard Rock",
-          "streak": 19,
-          "home": false,
-          "alt": true,
-          "h2h": {
-            "games": 3,
-            "hits": 3
-          },
-          "split": {
-            "games": 8,
-            "hits": 8
-          },
-          "avg": 2.47,
-          "teamName": "Kings",
-          "sid": "6474398838871425426",
-          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/6474398838871425426",
-          "note": "Over 0.5 in 19 straight games.",
-          "seasonAvg": 2.1
-        },
         {
           "id": "2026-12-21-s-nba-401910159-l-james-threes-0.5",
           "createdAt": "2026-12-21T14:01:07.689Z",
@@ -2514,7 +2482,7 @@
           "modelProb": 0.8,
           "limitOdds": -400,
           "mean": 0.5,
-          "price": -400,
+          "price": -450,
           "book": "Hard Rock",
           "streak": 9,
           "home": false,
@@ -2570,18 +2538,82 @@
           "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/8536992297204711836",
           "note": "Over 0.5 in 10 straight games.",
           "seasonAvg": 1.7
+        },
+        {
+          "id": "2026-12-21-s-nba-401910167-q-grimes-rebounds-1.5",
+          "createdAt": "2026-12-21T14:01:07.689Z",
+          "gameStart": "2026-12-22T03:00Z",
+          "gameId": 401910167,
+          "sport": "nba",
+          "kind": "streak",
+          "player": "Quentin Grimes",
+          "team": "LAL",
+          "opponent": "IND",
+          "market": "rebounds",
+          "line": 1.5,
+          "side": "over",
+          "modelProb": 0.8098859315589353,
+          "limitOdds": -426,
+          "mean": 1.5,
+          "price": -426,
+          "book": "Hard Rock",
+          "streak": 5,
+          "home": true,
+          "alt": false,
+          "h2h": {
+            "games": 4,
+            "hits": 4
+          },
+          "split": {
+            "games": 6,
+            "hits": 6
+          },
+          "avg": 3.8,
+          "teamName": "Lakers",
+          "sid": "4295689956143268230",
+          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/4295689956143268230",
+          "note": "Over 1.5 in 5 straight games.",
+          "seasonAvg": 3,
+          "watch": "hot"
         }
+      ],
+      "swapped": [
+        "De'Andre Hunter 1+ assists"
       ]
     },
     {
       "date": "2026-12-21",
       "sport": "nhl",
-      "lockedAt": "2026-12-21T15:02:34.686Z",
+      "lockedAt": "2026-12-21T17:01:46.611Z",
       "rule": 3,
       "legs": [
         {
+          "id": "2026-12-21-w-nhl-2026020589-t-hall-sog-0.5",
+          "createdAt": "2026-12-21T17:01:46.611Z",
+          "gameStart": "2026-12-22T03:00:00Z",
+          "gameId": 2026020589,
+          "sport": "nhl",
+          "kind": "streak",
+          "player": "Taylor Hall",
+          "team": "CAR",
+          "opponent": "VGK",
+          "market": "sog",
+          "line": 0.5,
+          "side": "over",
+          "modelProb": 0.8333333333333334,
+          "limitOdds": -500,
+          "mean": 0.5,
+          "price": -500,
+          "book": "Hard Rock",
+          "sid": "3417980678734741934",
+          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/3417980678734741934",
+          "teamName": "Hurricanes",
+          "home": false,
+          "note": "Hard Rock line from the wider NHL pool (not on a streak list)."
+        },
+        {
           "id": "2026-12-21-w-nhl-2026020587-c-dvorak-sog-0.5",
-          "createdAt": "2026-12-21T15:02:34.686Z",
+          "createdAt": "2026-12-21T17:01:46.611Z",
           "gameStart": "2026-12-22T00:00:00Z",
           "gameId": 2026020587,
           "sport": "nhl",
@@ -2601,30 +2633,6 @@
           "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/3765135966078108042",
           "teamName": "Flyers",
           "home": true,
-          "note": "Hard Rock line from the wider NHL pool (not on a streak list)."
-        },
-        {
-          "id": "2026-12-21-w-nhl-2026020589-t-hall-sog-0.5",
-          "createdAt": "2026-12-21T15:02:34.686Z",
-          "gameStart": "2026-12-22T03:00:00Z",
-          "gameId": 2026020589,
-          "sport": "nhl",
-          "kind": "streak",
-          "player": "Taylor Hall",
-          "team": "CAR",
-          "opponent": "VGK",
-          "market": "sog",
-          "line": 0.5,
-          "side": "over",
-          "modelProb": 0.8402555910543131,
-          "limitOdds": -526,
-          "mean": 0.5,
-          "price": -526,
-          "book": "Hard Rock",
-          "sid": "3417980678734741934",
-          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/3417980678734741934",
-          "teamName": "Hurricanes",
-          "home": false,
           "note": "Hard Rock line from the wider NHL pool (not on a streak list)."
         },
         {

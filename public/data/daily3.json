@@ -4043,7 +4043,7 @@
     },
     {
       "date": "2026-12-21",
-      "lockedAt": "2026-12-21T15:02:34.686Z",
+      "lockedAt": "2026-12-21T17:01:46.611Z",
       "rule": 4,
       "legs": [
         {
@@ -4083,42 +4083,6 @@
           "seasonAvg": 4.6
         },
         {
-          "id": "2026-12-21-s-nba-401910161-d-hunter-assists-0.5",
-          "createdAt": "2026-12-21T14:01:07.689Z",
-          "gameStart": "2026-12-22T00:00Z",
-          "gameId": 401910161,
-          "sport": "nba",
-          "kind": "streak",
-          "player": "De'Andre Hunter",
-          "team": "SAC",
-          "opponent": "ORL",
-          "market": "assists",
-          "line": 0.5,
-          "side": "over",
-          "modelProb": 0.7894736842105263,
-          "limitOdds": -375,
-          "mean": 0.5,
-          "price": -400,
-          "book": "Hard Rock",
-          "streak": 19,
-          "home": false,
-          "alt": true,
-          "h2h": {
-            "games": 3,
-            "hits": 3
-          },
-          "split": {
-            "games": 8,
-            "hits": 8
-          },
-          "avg": 2.47,
-          "teamName": "Kings",
-          "sid": "6474398838871425426",
-          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/6474398838871425426",
-          "note": "Over 0.5 in 19 straight games.",
-          "seasonAvg": 2.1
-        },
-        {
           "id": "2026-12-21-s-nba-401910167-a-reaves-assists-3.5",
           "createdAt": "2026-12-21T14:01:07.689Z",
           "gameStart": "2026-12-22T03:00Z",
@@ -4153,13 +4117,52 @@
           "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/8228026347228889475",
           "note": "Over 3.5 in 9 straight games.",
           "seasonAvg": 5.2
+        },
+        {
+          "id": "2026-12-21-s-nba-401910161-d-acuff-assists-4.5",
+          "createdAt": "2026-12-21T14:01:07.689Z",
+          "gameStart": "2026-12-22T00:00Z",
+          "gameId": 401910161,
+          "sport": "nba",
+          "kind": "streak",
+          "player": "Darius Acuff",
+          "team": "SAC",
+          "opponent": "ORL",
+          "market": "assists",
+          "line": 4.5,
+          "side": "over",
+          "modelProb": 0.8,
+          "limitOdds": -400,
+          "mean": 4.5,
+          "price": -400,
+          "book": "Hard Rock",
+          "streak": 6,
+          "home": false,
+          "alt": true,
+          "h2h": {
+            "games": 1,
+            "hits": 1
+          },
+          "split": {
+            "games": 4,
+            "hits": 4
+          },
+          "avg": 8,
+          "teamName": "Kings",
+          "sid": "6766956955067089305",
+          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/6766956955067089305",
+          "note": "Over 4.5 in 6 straight games.",
+          "seasonAvg": 7.2
         }
+      ],
+      "swapped": [
+        "De'Andre Hunter 1+ assists"
       ]
     },
     {
       "date": "2026-12-21",
       "sport": "multi",
-      "lockedAt": "2026-12-21T15:02:34.686Z",
+      "lockedAt": "2026-12-21T17:01:46.611Z",
       "rule": 4,
       "legs": [
         {
@@ -4199,42 +4202,6 @@
           "seasonAvg": 4.6
         },
         {
-          "id": "2026-12-21-s-nba-401910161-d-hunter-assists-0.5",
-          "createdAt": "2026-12-21T14:01:07.689Z",
-          "gameStart": "2026-12-22T00:00Z",
-          "gameId": 401910161,
-          "sport": "nba",
-          "kind": "streak",
-          "player": "De'Andre Hunter",
-          "team": "SAC",
-          "opponent": "ORL",
-          "market": "assists",
-          "line": 0.5,
-          "side": "over",
-          "modelProb": 0.7894736842105263,
-          "limitOdds": -375,
-          "mean": 0.5,
-          "price": -400,
-          "book": "Hard Rock",
-          "streak": 19,
-          "home": false,
-          "alt": true,
-          "h2h": {
-            "games": 3,
-            "hits": 3
-          },
-          "split": {
-            "games": 8,
-            "hits": 8
-          },
-          "avg": 2.47,
-          "teamName": "Kings",
-          "sid": "6474398838871425426",
-          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/6474398838871425426",
-          "note": "Over 0.5 in 19 straight games.",
-          "seasonAvg": 2.1
-        },
-        {
           "id": "2026-12-21-s-nba-401910167-a-reaves-assists-3.5",
           "createdAt": "2026-12-21T14:01:07.689Z",
           "gameStart": "2026-12-22T03:00Z",
@@ -4269,7 +4236,46 @@
           "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/8228026347228889475",
           "note": "Over 3.5 in 9 straight games.",
           "seasonAvg": 5.2
+        },
+        {
+          "id": "2026-12-21-s-nba-401910161-d-acuff-assists-4.5",
+          "createdAt": "2026-12-21T14:01:07.689Z",
+          "gameStart": "2026-12-22T00:00Z",
+          "gameId": 401910161,
+          "sport": "nba",
+          "kind": "streak",
+          "player": "Darius Acuff",
+          "team": "SAC",
+          "opponent": "ORL",
+          "market": "assists",
+          "line": 4.5,
+          "side": "over",
+          "modelProb": 0.8,
+          "limitOdds": -400,
+          "mean": 4.5,
+          "price": -400,
+          "book": "Hard Rock",
+          "streak": 6,
+          "home": false,
+          "alt": true,
+          "h2h": {
+            "games": 1,
+            "hits": 1
+          },
+          "split": {
+            "games": 4,
+            "hits": 4
+          },
+          "avg": 8,
+          "teamName": "Kings",
+          "sid": "6766956955067089305",
+          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/6766956955067089305",
+          "note": "Over 4.5 in 6 straight games.",
+          "seasonAvg": 7.2
         }
+      ],
+      "swapped": [
+        "De'Andre Hunter 1+ assists"
       ]
     }
   ]
