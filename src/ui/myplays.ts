@@ -14,7 +14,7 @@ import { syncPanel } from "./syncpanel";
 import { boxSportsFor, findInDay, injuryInDay, loadBoxDay, type BoxGame, type BoxSport } from "../data/boxleg";
 import { injuryLevel, injuryText, type Injury } from "../engine/injury";
 
-interface DayData { cands: Candidate[]; grades: Map<string, LegResult> }
+interface DayData { cands: Candidate[]; grades: Map<string, LegResult>; /** Each graded pick's final number, so a finished leg keeps its bar. */ actual: Map<string, number> }
 const dayCache = new Map<string, Promise<DayData>>();
 /** Tracked picks and their grades for one day. Not cached for a day that is still open, so a new grade shows on the next visit. */
 async function dayData(date: string): Promise<DayData> {
@@ -29,8 +29,12 @@ async function dayData(date: string): Promise<DayData> {
     ...(unders?.picks ?? []).map((p) => ({ id: p.id, player: p.player, market: p.market, line: p.line, side: "under" as const, sport: p.sport, gameId: p.gameId, team: p.team, opponent: p.opponent, gameStart: p.gameStart, source: "under" as const, ...(p.home != null ? { home: p.home } : {}), ...(p.teamName ? { teamName: p.teamName } : {}) })),
   ];
   const grades = new Map<string, LegResult>();
-  for (const g of [...(sg?.grades ?? []), ...(ug?.grades ?? [])]) grades.set(g.pickId, g.outcome as LegResult);
-  return { cands, grades };
+  const actual = new Map<string, number>();
+  for (const g of [...(sg?.grades ?? []), ...(ug?.grades ?? [])]) {
+    grades.set(g.pickId, g.outcome as LegResult);
+    if (typeof g.actual === "number") actual.set(g.pickId, g.actual);
+  }
+  return { cands, grades, actual };
 }
 const getDay = (date: string): Promise<DayData> => {
   let p = dayCache.get(date);
@@ -299,6 +303,8 @@ export async function renderMyPlays(view: HTMLElement): Promise<void> {
       .sort((a, b) => b.ticket.date.localeCompare(a.ticket.date) || b.ticket.createdAt.localeCompare(a.ticket.createdAt));
     if (shown.length === 0) body.append(h("p", { class: "empty" }, tickets.length ? "No tickets in this filter." : "No tickets yet. Tap Add slip from photo."));
     const livePicks: HandedPick[] = [];
+    // Games already read for recent tickets, so a finished leg's bar can show the final score too.
+    const games = new Map((await Promise.all([...boxDays.values()])).flat().map((g) => [g.gameId, g] as const));
     boxEls.clear();
     teamBoxes.clear();
     for (const { ticket, settled } of shown) {
@@ -335,6 +341,13 @@ export async function renderMyPlays(view: HTMLElement): Promise<void> {
         if (ref && open && settled.state === "pending") applyCached(el, { ...ref, player: l.player, market: l.market, line: l.line, side: l.side } as unknown as HandedPick);
         // Box-score legs draw the same live line as our picks: the number so far, the bar and the score.
         if (bi) { boxEls.set(l, el); drawBoxLeg(el, l); }
+        // A graded pick keeps its bar with the final number. Dec 21: "Why are all these prop tracking Bars missing".
+        else if (ref && r != null && !why && d.actual.has(ref.id)) {
+          const g = games.get(String(ref.gameId));
+          const status: GameStatus = g && g.status.state === "post" ? g.status : { state: "post", detail: "Final", frac: 1 };
+          const n = d.actual.get(ref.id)!;
+          showProp(el, { id: ref.id, sport: ref.sport, player: l.player, market: l.market, line: l.line, side: l.side } as unknown as HandedPick, { status, stat: () => n });
+        }
         return { el, r };
       });
       const kind = ticket.legs.length === 1 ? "Single" : `${ticket.legs.length}-leg parlay`;
