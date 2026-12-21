@@ -1,0 +1,18 @@
+{
+  "date": "2026-12-20",
+  "gradedAt": "2026-12-21T01:04:48.881Z",
+  "grades": [
+    {
+      "pickId": "2026-12-20-w-nhl-2026020578-b-point-sog-0.5",
+      "actual": 2,
+      "outcome": "win",
+      "profitAtLimit": 0.19999999999999996
+    },
+    {
+      "pickId": "2026-12-20-w-nhl-2026020580-n-pionk-sog-0.5",
+      "actual": 1,
+      "outcome": "win",
+      "profitAtLimit": 0.2857142857142856
+    }
+  ]
+}

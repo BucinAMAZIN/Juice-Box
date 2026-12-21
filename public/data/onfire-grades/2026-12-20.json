@@ -1,6 +1,6 @@
 {
   "date": "2026-12-20",
-  "gradedAt": "2026-12-21T00:34:58.183Z",
+  "gradedAt": "2026-12-21T01:04:53.182Z",
   "grades": [
     {
       "pickId": "2026-12-20-f-nfl-401873127-r-white-rushYds-11.5",
@@ -3325,6 +3325,84 @@
       "actual": 10,
       "outcome": "win",
       "profitAtLimit": 0.26178010471204183
+    },
+    {
+      "pickId": "2026-12-20-f-nhl-2026020580-t-harley-sog-1.5",
+      "actual": 4,
+      "outcome": "win",
+      "profitAtLimit": 0.6896551724137931
+    },
+    {
+      "pickId": "2026-12-20-f-nhl-2026020578-b-point-sog-1.5",
+      "actual": 2,
+      "outcome": "win",
+      "profitAtLimit": 0.5555555555555556
+    },
+    {
+      "pickId": "2026-12-20-f-nhl-2026020580-j-robertson-points-0.5",
+      "actual": 1,
+      "outcome": "win",
+      "profitAtLimit": 0.41666666666666674
+    },
+    {
+      "pickId": "2026-12-20-f-nhl-2026020578-j-carlson-sog-1.5",
+      "actual": 5,
+      "outcome": "win",
+      "profitAtLimit": 0.3999999999999999
+    },
+    {
+      "pickId": "2026-12-20-f-nhl-2026020578-s-oreilly-sog-0.5",
+      "actual": 1,
+      "outcome": "win",
+      "profitAtLimit": 0.25
+    },
+    {
+      "pickId": "2026-12-20-f-nhl-2026020578-m-seider-sog-1.5",
+      "actual": 2,
+      "outcome": "win",
+      "profitAtLimit": 0.5405405405405406
+    },
+    {
+      "pickId": "2026-12-20-f-nhl-2026020580-j-robertson-sog-2.5",
+      "actual": 6,
+      "outcome": "win",
+      "profitAtLimit": 0.3076923076923077
+    },
+    {
+      "pickId": "2026-12-20-f-nhl-2026020580-n-pionk-sog-0.5",
+      "actual": 1,
+      "outcome": "win",
+      "profitAtLimit": 0.2857142857142856
+    },
+    {
+      "pickId": "2026-12-20-f-nhl-2026020580-m-scheifele-sog-1.5",
+      "actual": 3,
+      "outcome": "win",
+      "profitAtLimit": 0.5128205128205128
+    },
+    {
+      "pickId": "2026-12-20-f-nhl-2026020580-w-johnston-points-0.5",
+      "actual": 2,
+      "outcome": "win",
+      "profitAtLimit": 0.4761904761904763
+    },
+    {
+      "pickId": "2026-12-20-f-nhl-2026020578-v-arvidsson-sog-1.5",
+      "actual": 0,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-20-f-nhl-2026020578-i-mikheyev-sog-0.5",
+      "actual": 1,
+      "outcome": "win",
+      "profitAtLimit": 0.23474178403755874
+    },
+    {
+      "pickId": "2026-12-20-f-nhl-2026020578-j-faulk-sog-0.5",
+      "actual": 4,
+      "outcome": "win",
+      "profitAtLimit": 0.25
     }
   ]
 }
