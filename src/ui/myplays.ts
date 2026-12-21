@@ -52,8 +52,16 @@ const SPORT_OF = (l: TicketLeg): string => l.pick?.sport.toUpperCase() ?? "";
 const LEG_FIXES: Array<{ date: string; player: string; from: string; line: number; to: string }> = [
   { date: "2026-12-20", player: "breece hall", from: "points", line: 8.5, to: "rushAtt" },
 ];
+/** Ticket amounts fixed on the user's word. Dec 20: the $20 SGP (LaPorta, Hockenson, Cousins) pays $37.47, so it wins $17.47. */
+const TICKET_FIXES: Array<{ date: string; stake: number; leg: string; from: number; to: number }> = [
+  { date: "2026-12-20", stake: 20, leg: "hockenson", from: 17.54, to: 17.47 },
+];
 export function fixLegs(list: Ticket[]): boolean {
   let changed = false;
+  for (const t of list) {
+    const fix = TICKET_FIXES.find((f) => f.date === t.date && f.stake === t.stake && Math.abs(t.toWin - f.from) < 0.005 && t.legs.some((l) => l.player.toLowerCase().includes(f.leg)));
+    if (fix) { t.toWin = fix.to; changed = true; }
+  }
   for (const t of list) for (const l of t.legs) {
     const fix = LEG_FIXES.find((f) => f.date === t.date && f.player === l.player.trim().toLowerCase() && f.from === l.market && f.line === l.line);
     if (fix && l.manual == null) { l.market = fix.to; delete l.pick; changed = true; }

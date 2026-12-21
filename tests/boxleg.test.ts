@@ -34,4 +34,11 @@ describe("football slip legs graded from the box score (Dec 20)", () => {
     expect(t.legs[1]!.market).toBe("recYds");
     expect(fixLegs([t as never])).toBe(false);
   });
+  it("corrects the Dec 20 $20 SGP's to win to $17.47, once, and nothing else", () => {
+    const t = { id: "s", date: "2026-12-20", createdAt: "", stake: 20, toWin: 17.54, legs: [{ player: "Sam Laporta", market: "recYds", line: 19.5, side: "over" as const }, { player: "T.j. Hockenson", market: "recYds", line: 24.5, side: "over" as const }] };
+    expect(fixLegs([t as never])).toBe(true);
+    expect(t).toMatchObject({ stake: 20, toWin: 17.47 });
+    expect(t.legs[0]).toEqual({ player: "Sam Laporta", market: "recYds", line: 19.5, side: "over" });
+    expect(fixLegs([t as never])).toBe(false);
+  });
 });
