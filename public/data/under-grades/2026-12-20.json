@@ -1,6 +1,6 @@
 {
   "date": "2026-12-20",
-  "gradedAt": "2026-12-21T00:04:53.512Z",
+  "gradedAt": "2026-12-21T00:15:47.227Z",
   "grades": [
     {
       "pickId": "2026-12-20-u-nhl-2026020576-d-pastrnak-points-1.5",
@@ -1243,6 +1243,54 @@
       "actual": 1,
       "outcome": "win",
       "profitAtLimit": 1.25
+    },
+    {
+      "pickId": "2026-12-20-u-nfl-401873135-k-slovis-rushYds-10.5",
+      "actual": 0,
+      "outcome": "win",
+      "profitAtLimit": 0.8333333333333335
+    },
+    {
+      "pickId": "2026-12-20-u-nfl-401873135-g-smith-passYds-228.5",
+      "actual": 261,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-20-u-nfl-401873135-g-smith-passYds-229.5",
+      "actual": 261,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-20-u-nfl-401873135-h-wallace-recYds-43.5",
+      "actual": 84,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-20-u-nfl-401873135-h-wallace-recYds-44.5",
+      "actual": 84,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-20-u-nfl-401873135-t-allgeier-rushRecYds-67.5",
+      "actual": 54,
+      "outcome": "win",
+      "profitAtLimit": 0.8695652173913042
+    },
+    {
+      "pickId": "2026-12-20-u-nfl-401873135-t-allgeier-rushYds-53.5",
+      "actual": 48,
+      "outcome": "win",
+      "profitAtLimit": 0.8695652173913042
+    },
+    {
+      "pickId": "2026-12-20-u-nfl-401873135-t-mcbride-recYds-63.5",
+      "actual": 71,
+      "outcome": "loss",
+      "profitAtLimit": -1
     }
   ]
 }
