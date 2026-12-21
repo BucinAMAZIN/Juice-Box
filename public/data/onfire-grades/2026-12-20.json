@@ -1,6 +1,6 @@
 {
   "date": "2026-12-20",
-  "gradedAt": "2026-12-20T23:34:36.571Z",
+  "gradedAt": "2026-12-21T00:04:56.604Z",
   "grades": [
     {
       "pickId": "2026-12-20-f-nfl-401873127-r-white-rushYds-11.5",
@@ -2785,6 +2785,90 @@
       "actual": 12,
       "outcome": "loss",
       "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-20-f-nba-401910151-i-stewart-rebounds-3.5",
+      "actual": 5,
+      "outcome": "win",
+      "profitAtLimit": 0.5
+    },
+    {
+      "pickId": "2026-12-20-f-nba-401910151-z-edey-rebounds-5.5",
+      "actual": 8,
+      "outcome": "win",
+      "profitAtLimit": 0.2857142857142856
+    },
+    {
+      "pickId": "2026-12-20-f-nba-401910151-m-bridges-assists-1.5",
+      "actual": 1,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-20-f-nba-401910151-i-stewart-rebounds-2.5",
+      "actual": 5,
+      "outcome": "win",
+      "profitAtLimit": 0.22222222222222232
+    },
+    {
+      "pickId": "2026-12-20-f-nba-401910151-j-wells-rebounds-2.5",
+      "actual": 5,
+      "outcome": "win",
+      "profitAtLimit": 0.6666666666666665
+    },
+    {
+      "pickId": "2026-12-20-f-nba-401910151-j-wells-ra-3.5",
+      "actual": 5,
+      "outcome": "win",
+      "profitAtLimit": 0.4761904761904763
+    },
+    {
+      "pickId": "2026-12-20-f-nba-401910151-o-ighodaro-pra-8.5",
+      "actual": 15,
+      "outcome": "win",
+      "profitAtLimit": 0.2941176470588236
+    },
+    {
+      "pickId": "2026-12-20-f-nba-401910151-m-bridges-points-11.5",
+      "actual": 19,
+      "outcome": "win",
+      "profitAtLimit": 0.2762430939226519
+    },
+    {
+      "pickId": "2026-12-20-f-nba-401910151-j-grant-threes-0.5",
+      "actual": 1,
+      "outcome": "win",
+      "profitAtLimit": 0.2666666666666666
+    },
+    {
+      "pickId": "2026-12-20-f-nba-401910151-j-grant-assists-0.5",
+      "actual": 0,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-20-f-nba-401910151-j-wells-rebounds-1.5",
+      "actual": 5,
+      "outcome": "win",
+      "profitAtLimit": 0.23474178403755874
+    },
+    {
+      "pickId": "2026-12-20-f-nba-401910151-o-ighodaro-ra-4.5",
+      "actual": 9,
+      "outcome": "win",
+      "profitAtLimit": 0.3278688524590163
+    },
+    {
+      "pickId": "2026-12-20-f-nba-401910151-k-maluach-rebounds-6.5",
+      "actual": 6,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-20-f-nba-401910151-i-stewart-pr-10.5",
+      "actual": 19,
+      "outcome": "win",
+      "profitAtLimit": 0.2857142857142856
     }
   ]
 }
