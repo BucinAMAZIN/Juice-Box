@@ -2343,12 +2343,12 @@
     {
       "date": "2026-12-21",
       "sport": "nhl",
-      "lockedAt": "2026-12-21T08:01:31.192Z",
+      "lockedAt": "2026-12-21T09:31:42.533Z",
       "rule": 3,
       "legs": [
         {
           "id": "2026-12-21-w-nhl-2026020589-s-jarvis-sog-0.5",
-          "createdAt": "2026-12-21T08:01:31.192Z",
+          "createdAt": "2026-12-21T09:31:42.533Z",
           "gameStart": "2026-12-22T03:00:00Z",
           "gameId": 2026020589,
           "sport": "nhl",
@@ -2372,7 +2372,7 @@
         },
         {
           "id": "2026-12-21-w-nhl-2026020587-c-dvorak-sog-0.5",
-          "createdAt": "2026-12-21T08:01:31.192Z",
+          "createdAt": "2026-12-21T09:31:42.533Z",
           "gameStart": "2026-12-22T00:00:00Z",
           "gameId": 2026020587,
           "sport": "nhl",
@@ -2395,29 +2395,32 @@
           "note": "Hard Rock line from the wider NHL pool (not on a streak list)."
         },
         {
-          "id": "2026-12-21-w-nhl-2026020589-s-theodore-sog-0.5",
-          "createdAt": "2026-12-21T08:01:31.192Z",
-          "gameStart": "2026-12-22T03:00:00Z",
-          "gameId": 2026020589,
+          "id": "2026-12-21-w-nhl-2026020588-f-hronek-sog-0.5",
+          "createdAt": "2026-12-21T09:31:42.533Z",
+          "gameStart": "2026-12-22T02:00:00Z",
+          "gameId": 2026020588,
           "sport": "nhl",
           "kind": "streak",
-          "player": "Shea Theodore",
-          "team": "VGK",
-          "opponent": "CAR",
+          "player": "Filip Hronek",
+          "team": "VAN",
+          "opponent": "UTA",
           "market": "sog",
           "line": 0.5,
           "side": "over",
-          "modelProb": 0.8257839721254355,
-          "limitOdds": -474,
+          "modelProb": 0.8181818181818182,
+          "limitOdds": -450,
           "mean": 0.5,
-          "price": -474,
+          "price": -450,
           "book": "Hard Rock",
-          "sid": "6849723594791059885",
-          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/6849723594791059885",
-          "teamName": "Golden Knights",
+          "sid": "8550850634102997398",
+          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/8550850634102997398",
+          "teamName": "Canucks",
           "home": true,
           "note": "Hard Rock line from the wider NHL pool (not on a streak list)."
         }
+      ],
+      "swapped": [
+        "Shea Theodore 1+ sog"
       ]
     }
   ]
