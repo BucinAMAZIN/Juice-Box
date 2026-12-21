@@ -13693,6 +13693,76 @@
       "teamName": "Hurricanes",
       "note": "Over 19.5 in 5 straight games.",
       "watch": "nhl"
+    },
+    {
+      "id": "2026-12-21-s-nhl-2026020589-b-bussi-saves-18.5",
+      "createdAt": "2026-12-21T22:13:24.254Z",
+      "gameStart": "2026-12-22T03:00:00Z",
+      "gameId": 2026020589,
+      "sport": "nhl",
+      "kind": "streak",
+      "player": "Brandon Bussi",
+      "team": "CAR",
+      "opponent": "VGK",
+      "market": "saves",
+      "line": 18.5,
+      "side": "over",
+      "modelProb": 0.7925311203319503,
+      "limitOdds": -382,
+      "mean": 18.5,
+      "price": -382,
+      "book": "Fanduel",
+      "streak": 5,
+      "home": false,
+      "alt": true,
+      "h2h": {
+        "games": 4,
+        "hits": 2
+      },
+      "split": {
+        "games": 5,
+        "hits": 4
+      },
+      "avg": 27.2,
+      "teamName": "Hurricanes",
+      "note": "Over 18.5 in 5 straight games.",
+      "watch": "nhl"
+    },
+    {
+      "id": "2026-12-21-s-nhl-2026020587-c-dvorak-sog-0.5",
+      "createdAt": "2026-12-21T22:13:24.254Z",
+      "gameStart": "2026-12-22T00:00:00Z",
+      "gameId": 2026020587,
+      "sport": "nhl",
+      "kind": "streak",
+      "player": "Christian Dvorak",
+      "team": "PHI",
+      "opponent": "CBJ",
+      "market": "sog",
+      "line": 0.5,
+      "side": "over",
+      "modelProb": 0.8569384835479256,
+      "limitOdds": -599,
+      "mean": 0.5,
+      "price": -599,
+      "book": "Hard Rock",
+      "streak": 5,
+      "home": true,
+      "alt": true,
+      "h2h": {
+        "games": 8,
+        "hits": 5
+      },
+      "split": {
+        "games": 14,
+        "hits": 14
+      },
+      "avg": 2,
+      "teamName": "Flyers",
+      "sid": "3765135966078108042",
+      "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/3765135966078108042",
+      "note": "Over 0.5 in 5 straight games.",
+      "watch": "nhl"
     }
   ],
   "tickets": [],
