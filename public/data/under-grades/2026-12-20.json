@@ -1,6 +1,6 @@
 {
   "date": "2026-12-20",
-  "gradedAt": "2026-12-21T04:32:41.683Z",
+  "gradedAt": "2026-12-21T08:01:32.931Z",
   "grades": [
     {
       "pickId": "2026-12-20-u-nhl-2026020576-d-pastrnak-points-1.5",
@@ -3307,6 +3307,456 @@
       "actual": 28,
       "outcome": "win",
       "profitAtLimit": 0.8695652173913042
+    },
+    {
+      "pickId": "2026-12-20-u-nba-401910158-k-sanders-points-11.5",
+      "actual": 9,
+      "outcome": "win",
+      "profitAtLimit": 0.7692307692307692
+    },
+    {
+      "pickId": "2026-12-20-u-nba-401910158-k-sanders-pr-13.5",
+      "actual": 9,
+      "outcome": "win",
+      "profitAtLimit": 0.7692307692307692
+    },
+    {
+      "pickId": "2026-12-20-u-nba-401910158-k-sanders-points-9.5",
+      "actual": 9,
+      "outcome": "win",
+      "profitAtLimit": 0.9090909090909092
+    },
+    {
+      "pickId": "2026-12-20-u-nba-401910158-k-sanders-pr-12.5",
+      "actual": 9,
+      "outcome": "win",
+      "profitAtLimit": 0.9523809523809523
+    },
+    {
+      "pickId": "2026-12-20-u-nba-401910158-k-sanders-pr-14.5",
+      "actual": 9,
+      "outcome": "win",
+      "profitAtLimit": 0.9523809523809523
+    },
+    {
+      "pickId": "2026-12-20-u-nba-401910158-k-sanders-pra-16.5",
+      "actual": 11,
+      "outcome": "win",
+      "profitAtLimit": 0.6896551724137931
+    },
+    {
+      "pickId": "2026-12-20-u-nba-401910158-k-sanders-pra-15.5",
+      "actual": 11,
+      "outcome": "win",
+      "profitAtLimit": 0.8695652173913042
+    },
+    {
+      "pickId": "2026-12-20-u-nba-401910158-k-sanders-pra-17.5",
+      "actual": 11,
+      "outcome": "win",
+      "profitAtLimit": 0.9523809523809523
+    },
+    {
+      "pickId": "2026-12-20-u-nba-401910158-m-strus-pr-16.5",
+      "actual": 30,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-20-u-nba-401910158-m-strus-pra-19.5",
+      "actual": 32,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-20-u-nba-401910158-m-strus-pr-15.5",
+      "actual": 30,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-20-u-nba-401910158-k-sanders-assists-2.5",
+      "actual": 2,
+      "outcome": "win",
+      "profitAtLimit": 1
+    },
+    {
+      "pickId": "2026-12-20-u-nba-401910158-a-nembhard-pra-24.5",
+      "actual": 36,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-20-u-nba-401910158-a-nembhard-points-13.5",
+      "actual": 21,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-20-u-nba-401910158-a-nembhard-pr-16.5",
+      "actual": 26,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-20-u-nba-401910158-m-strus-threes-2.5",
+      "actual": 7,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-20-u-nba-401910158-m-strus-points-10.5",
+      "actual": 25,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-20-u-nba-401910158-m-strus-pr-14.5",
+      "actual": 30,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-20-u-nba-401910158-p-siakam-ra-9.5",
+      "actual": 8,
+      "outcome": "win",
+      "profitAtLimit": 0.7142857142857144
+    },
+    {
+      "pickId": "2026-12-20-u-nba-401910158-p-siakam-pr-28.5",
+      "actual": 29,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-20-u-nba-401910158-k-sanders-ra-6.5",
+      "actual": 2,
+      "outcome": "win",
+      "profitAtLimit": 0.8333333333333335
+    },
+    {
+      "pickId": "2026-12-20-u-nba-401910158-p-siakam-points-22.5",
+      "actual": 24,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-20-u-nba-401910158-k-sanders-ra-5.5",
+      "actual": 2,
+      "outcome": "win",
+      "profitAtLimit": 0.8695652173913042
+    },
+    {
+      "pickId": "2026-12-20-u-nba-401910158-k-sanders-rebounds-3.5",
+      "actual": 0,
+      "outcome": "win",
+      "profitAtLimit": 0.8695652173913042
+    },
+    {
+      "pickId": "2026-12-20-u-nba-401910158-p-siakam-pra-31.5",
+      "actual": 32,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-20-u-nba-401910158-p-siakam-pr-27.5",
+      "actual": 29,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-20-u-nba-401910158-k-oubre-assists-1.5",
+      "actual": 2,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-20-u-nba-401910158-a-nesmith-threes-2.5",
+      "actual": 3,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-20-u-nba-401910158-a-nembhard-rebounds-3.5",
+      "actual": 5,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-20-u-nba-401910158-k-wagler-threes-1.5",
+      "actual": 1,
+      "outcome": "win",
+      "profitAtLimit": 0.5882352941176472
+    },
+    {
+      "pickId": "2026-12-20-u-nba-401910158-m-strus-assists-3.5",
+      "actual": 2,
+      "outcome": "win",
+      "profitAtLimit": 0.6451612903225805
+    },
+    {
+      "pickId": "2026-12-20-u-nba-401910158-a-nembhard-ra-11.5",
+      "actual": 15,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-20-u-nba-401910158-a-nesmith-rebounds-4.5",
+      "actual": 4,
+      "outcome": "win",
+      "profitAtLimit": 0.7142857142857144
+    },
+    {
+      "pickId": "2026-12-20-u-nba-401910158-k-oubre-rebounds-4.5",
+      "actual": 1,
+      "outcome": "win",
+      "profitAtLimit": 0.7142857142857144
+    },
+    {
+      "pickId": "2026-12-20-u-nba-401910158-i-zubac-assists-2.5",
+      "actual": 1,
+      "outcome": "win",
+      "profitAtLimit": 0.7407407407407407
+    },
+    {
+      "pickId": "2026-12-20-u-nba-401910158-i-zubac-ra-14.5",
+      "actual": 14,
+      "outcome": "win",
+      "profitAtLimit": 0.7407407407407407
+    },
+    {
+      "pickId": "2026-12-20-u-nba-401910158-a-nesmith-assists-2.5",
+      "actual": 2,
+      "outcome": "win",
+      "profitAtLimit": 0.7692307692307692
+    },
+    {
+      "pickId": "2026-12-20-u-nba-401910158-a-nesmith-points-14.5",
+      "actual": 16,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-20-u-nba-401910158-i-zubac-points-14.5",
+      "actual": 16,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-20-u-nba-401910158-m-strus-rebounds-5.5",
+      "actual": 5,
+      "outcome": "win",
+      "profitAtLimit": 0.7692307692307692
+    },
+    {
+      "pickId": "2026-12-20-u-nba-401910158-a-nesmith-pra-21.5",
+      "actual": 22,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-20-u-nba-401910158-d-garland-threes-2.5",
+      "actual": 1,
+      "outcome": "win",
+      "profitAtLimit": 0.8
+    },
+    {
+      "pickId": "2026-12-20-u-nba-401910158-k-oubre-points-13.5",
+      "actual": 12,
+      "outcome": "win",
+      "profitAtLimit": 0.8
+    },
+    {
+      "pickId": "2026-12-20-u-nba-401910158-d-garland-points-20.5",
+      "actual": 18,
+      "outcome": "win",
+      "profitAtLimit": 0.8333333333333335
+    },
+    {
+      "pickId": "2026-12-20-u-nba-401910158-i-zubac-pra-28.5",
+      "actual": 30,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-20-u-nba-401910158-k-wagler-points-12.5",
+      "actual": 9,
+      "outcome": "win",
+      "profitAtLimit": 0.8333333333333335
+    },
+    {
+      "pickId": "2026-12-20-u-nba-401910158-k-wagler-pr-17.5",
+      "actual": 12,
+      "outcome": "win",
+      "profitAtLimit": 0.8333333333333335
+    },
+    {
+      "pickId": "2026-12-20-u-nba-401910158-k-wagler-pra-20.5",
+      "actual": 14,
+      "outcome": "win",
+      "profitAtLimit": 0.8333333333333335
+    },
+    {
+      "pickId": "2026-12-20-u-nba-401910158-m-strus-points-9.5",
+      "actual": 25,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-20-u-nba-401910158-a-nesmith-pr-18.5",
+      "actual": 20,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-20-u-nba-401910158-d-garland-pra-28.5",
+      "actual": 34,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-20-u-nba-401910158-d-garland-pra-30.5",
+      "actual": 34,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-20-u-nba-401910158-d-garland-rebounds-2.5",
+      "actual": 3,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-20-u-nba-401910158-k-wagler-points-13.5",
+      "actual": 9,
+      "outcome": "win",
+      "profitAtLimit": 0.8695652173913042
+    },
+    {
+      "pickId": "2026-12-20-u-nba-401910158-k-wagler-pra-18.5",
+      "actual": 14,
+      "outcome": "win",
+      "profitAtLimit": 0.8695652173913042
+    },
+    {
+      "pickId": "2026-12-20-u-nba-401910158-k-wagler-ra-6.5",
+      "actual": 5,
+      "outcome": "win",
+      "profitAtLimit": 0.8695652173913042
+    },
+    {
+      "pickId": "2026-12-20-u-nba-401910158-k-wagler-rebounds-3.5",
+      "actual": 3,
+      "outcome": "win",
+      "profitAtLimit": 0.8695652173913042
+    },
+    {
+      "pickId": "2026-12-20-u-nba-401910158-m-strus-pra-17.5",
+      "actual": 32,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-20-u-nba-401910158-m-strus-ra-8.5",
+      "actual": 7,
+      "outcome": "win",
+      "profitAtLimit": 0.8695652173913042
+    },
+    {
+      "pickId": "2026-12-20-u-nba-401910158-a-nembhard-assists-7.5",
+      "actual": 10,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-20-u-nba-401910158-i-zubac-pr-25.5",
+      "actual": 29,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-20-u-nba-401910158-i-zubac-rebounds-11.5",
+      "actual": 13,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-20-u-nba-401910158-k-oubre-pr-17.5",
+      "actual": 13,
+      "outcome": "win",
+      "profitAtLimit": 0.9090909090909092
+    },
+    {
+      "pickId": "2026-12-20-u-nba-401910158-m-strus-ra-7.5",
+      "actual": 7,
+      "outcome": "win",
+      "profitAtLimit": 0.9090909090909092
+    },
+    {
+      "pickId": "2026-12-20-u-nba-401910158-p-siakam-rebounds-5.5",
+      "actual": 5,
+      "outcome": "win",
+      "profitAtLimit": 0.9090909090909092
+    },
+    {
+      "pickId": "2026-12-20-u-nba-401910158-a-nesmith-points-13.5",
+      "actual": 16,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-20-u-nba-401910158-a-nesmith-pra-20.5",
+      "actual": 22,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-20-u-nba-401910158-d-garland-pr-22.5",
+      "actual": 21,
+      "outcome": "win",
+      "profitAtLimit": 0.9523809523809523
+    },
+    {
+      "pickId": "2026-12-20-u-nba-401910158-d-garland-ra-9.5",
+      "actual": 16,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-20-u-nba-401910158-k-wagler-pr-15.5",
+      "actual": 12,
+      "outcome": "win",
+      "profitAtLimit": 0.9523809523809523
+    },
+    {
+      "pickId": "2026-12-20-u-nba-401910158-a-nembhard-ra-10.5",
+      "actual": 15,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-20-u-nba-401910158-a-nesmith-ra-6.5",
+      "actual": 6,
+      "outcome": "win",
+      "profitAtLimit": 1
+    },
+    {
+      "pickId": "2026-12-20-u-nba-401910158-i-zubac-ra-13.5",
+      "actual": 14,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-20-u-nba-401910158-m-strus-rebounds-4.5",
+      "actual": 5,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-20-u-nba-401910158-k-sanders-threes-1.5",
+      "actual": 1,
+      "outcome": "win",
+      "profitAtLimit": 1.4
     }
   ]
 }

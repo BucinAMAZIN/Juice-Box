@@ -1,6 +1,6 @@
 {
   "date": "2026-12-20",
-  "gradedAt": "2026-12-21T04:32:44.872Z",
+  "gradedAt": "2026-12-21T08:01:35.866Z",
   "grades": [
     {
       "pickId": "2026-12-20-f-nfl-401873127-r-white-rushYds-11.5",
@@ -7309,6 +7309,156 @@
       "actual": 19,
       "outcome": "win",
       "profitAtLimit": 0.303030303030303
+    },
+    {
+      "pickId": "2026-12-20-f-nba-401910158-a-nesmith-threes-1.5",
+      "actual": 3,
+      "outcome": "win",
+      "profitAtLimit": 0.5263157894736841
+    },
+    {
+      "pickId": "2026-12-20-f-nba-401910158-o-toppin-points-8.5",
+      "actual": 16,
+      "outcome": "win",
+      "profitAtLimit": 0.4504504504504505
+    },
+    {
+      "pickId": "2026-12-20-f-nba-401910158-o-toppin-points-7.5",
+      "actual": 16,
+      "outcome": "win",
+      "profitAtLimit": 0.37735849056603765
+    },
+    {
+      "pickId": "2026-12-20-f-nba-401910158-d-garland-assists-5.5",
+      "actual": 13,
+      "outcome": "win",
+      "profitAtLimit": 0.36363636363636376
+    },
+    {
+      "pickId": "2026-12-20-f-nba-401910158-a-nesmith-points-9.5",
+      "actual": 16,
+      "outcome": "win",
+      "profitAtLimit": 0.2666666666666666
+    },
+    {
+      "pickId": "2026-12-20-f-nba-401910158-o-toppin-threes-0.5",
+      "actual": 4,
+      "outcome": "win",
+      "profitAtLimit": 0.2666666666666666
+    },
+    {
+      "pickId": "2026-12-20-f-nba-401910158-a-nembhard-rebounds-1.5",
+      "actual": 5,
+      "outcome": "win",
+      "profitAtLimit": 0.19999999999999996
+    },
+    {
+      "pickId": "2026-12-20-f-nba-401910158-b-ingram-rebounds-3.5",
+      "actual": 3,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-20-f-nba-401910158-b-ingram-assists-2.5",
+      "actual": 2,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-20-f-nba-401910158-k-oubre-rebounds-2.5",
+      "actual": 1,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-20-f-nba-401910158-b-lopez-threes-0.5",
+      "actual": 3,
+      "outcome": "win",
+      "profitAtLimit": 0.2666666666666666
+    },
+    {
+      "pickId": "2026-12-20-f-nba-401910158-d-garland-assists-6.5",
+      "actual": 13,
+      "outcome": "win",
+      "profitAtLimit": 0.6666666666666665
+    },
+    {
+      "pickId": "2026-12-20-f-nba-401910158-o-toppin-pra-11.5",
+      "actual": 25,
+      "outcome": "win",
+      "profitAtLimit": 0.2298850574712643
+    },
+    {
+      "pickId": "2026-12-20-f-nba-401910158-k-oubre-pra-13.5",
+      "actual": 15,
+      "outcome": "win",
+      "profitAtLimit": 0.19999999999999996
+    },
+    {
+      "pickId": "2026-12-20-f-nba-401910158-d-garland-assists-4.5",
+      "actual": 13,
+      "outcome": "win",
+      "profitAtLimit": 0.21097046413502119
+    },
+    {
+      "pickId": "2026-12-20-f-nba-401910158-i-zubac-rebounds-9.5",
+      "actual": 13,
+      "outcome": "win",
+      "profitAtLimit": 0.36363636363636376
+    },
+    {
+      "pickId": "2026-12-20-f-nba-401910158-d-garland-ra-7.5",
+      "actual": 16,
+      "outcome": "win",
+      "profitAtLimit": 0.36363636363636376
+    },
+    {
+      "pickId": "2026-12-20-f-nba-401910158-k-oubre-points-9.5",
+      "actual": 12,
+      "outcome": "win",
+      "profitAtLimit": 0.33333333333333326
+    },
+    {
+      "pickId": "2026-12-20-f-nba-401910158-i-zubac-ra-11.5",
+      "actual": 14,
+      "outcome": "win",
+      "profitAtLimit": 0.33333333333333326
+    },
+    {
+      "pickId": "2026-12-20-f-nba-401910158-t-mcconnell-points-4.5",
+      "actual": 13,
+      "outcome": "win",
+      "profitAtLimit": 0.3076923076923077
+    },
+    {
+      "pickId": "2026-12-20-f-nba-401910158-b-ingram-ra-7.5",
+      "actual": 5,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-20-f-nba-401910158-p-siakam-points-17.5",
+      "actual": 24,
+      "outcome": "win",
+      "profitAtLimit": 0.29940119760479034
+    },
+    {
+      "pickId": "2026-12-20-f-nba-401910158-d-garland-pr-16.5",
+      "actual": 21,
+      "outcome": "win",
+      "profitAtLimit": 0.25
+    },
+    {
+      "pickId": "2026-12-20-f-nba-401910158-i-zubac-rebounds-8.5",
+      "actual": 13,
+      "outcome": "win",
+      "profitAtLimit": 0.21097046413502119
+    },
+    {
+      "pickId": "2026-12-20-f-nba-401910158-k-oubre-threes-0.5",
+      "actual": 1,
+      "outcome": "win",
+      "profitAtLimit": 0.21097046413502119
     }
   ]
 }

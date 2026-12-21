@@ -1,6 +1,6 @@
 {
   "date": "2026-12-20",
-  "gradedAt": "2026-12-21T04:30:46.432Z",
+  "gradedAt": "2026-12-21T08:00:56.184Z",
   "grades": [
     {
       "pickId": "2026-12-20-s-nfl-401873132-t-dell-recYds-19.5",
@@ -2887,6 +2887,90 @@
       "actual": 8,
       "outcome": "win",
       "profitAtLimit": 0.25
+    },
+    {
+      "pickId": "2026-12-20-s-nba-401910158-d-garland-assists-5.5",
+      "actual": 13,
+      "outcome": "win",
+      "profitAtLimit": 0.36363636363636376
+    },
+    {
+      "pickId": "2026-12-20-s-nba-401910158-o-toppin-points-7.5",
+      "actual": 16,
+      "outcome": "win",
+      "profitAtLimit": 0.37735849056603765
+    },
+    {
+      "pickId": "2026-12-20-s-nba-401910158-a-nesmith-threes-1.5",
+      "actual": 3,
+      "outcome": "win",
+      "profitAtLimit": 0.5263157894736841
+    },
+    {
+      "pickId": "2026-12-20-s-nba-401910158-a-nesmith-points-9.5",
+      "actual": 16,
+      "outcome": "win",
+      "profitAtLimit": 0.2666666666666666
+    },
+    {
+      "pickId": "2026-12-20-s-nba-401910158-o-toppin-threes-0.5",
+      "actual": 4,
+      "outcome": "win",
+      "profitAtLimit": 0.2666666666666666
+    },
+    {
+      "pickId": "2026-12-20-s-nba-401910158-b-ingram-rebounds-3.5",
+      "actual": 3,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-20-s-nba-401910158-a-nembhard-steals-0.5",
+      "actual": 0,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-20-s-nba-401910158-a-nembhard-stocks-0.5",
+      "actual": 0,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-20-s-nba-401910158-t-mcconnell-stocks-0.5",
+      "actual": 1,
+      "outcome": "win",
+      "profitAtLimit": 0.4545454545454546
+    },
+    {
+      "pickId": "2026-12-20-s-nba-401910158-t-mcconnell-steals-0.5",
+      "actual": 1,
+      "outcome": "win",
+      "profitAtLimit": 0.4444444444444444
+    },
+    {
+      "pickId": "2026-12-20-s-nba-401910158-b-lopez-stocks-0.5",
+      "actual": 1,
+      "outcome": "win",
+      "profitAtLimit": 0.303030303030303
+    },
+    {
+      "pickId": "2026-12-20-s-nba-401910158-o-toppin-points-8.5",
+      "actual": 16,
+      "outcome": "win",
+      "profitAtLimit": 0.4694835680751175
+    },
+    {
+      "pickId": "2026-12-20-s-nba-401910158-a-nembhard-rebounds-1.5",
+      "actual": 5,
+      "outcome": "win",
+      "profitAtLimit": 0.19999999999999996
+    },
+    {
+      "pickId": "2026-12-20-s-nba-401910158-o-toppin-pra-11.5",
+      "actual": 25,
+      "outcome": "win",
+      "profitAtLimit": 0.2597402597402598
     }
   ]
 }
