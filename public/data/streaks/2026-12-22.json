@@ -282,7 +282,8 @@
       "sid": "186868715736924551",
       "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/186868715736924551",
       "note": "Over 6.5 in 9 straight games.",
-      "seasonAvg": 6.8
+      "seasonAvg": 6.8,
+      "underPrice": 115
     },
     {
       "id": "2026-12-22-s-nba-401910169-a-davis-ra-11.5",
@@ -3181,7 +3182,8 @@
       "avg": 1.75,
       "teamName": "Canadiens",
       "note": "Over 0.5 in 8 straight games.",
-      "watch": "nhl"
+      "watch": "nhl",
+      "underPrice": 175
     },
     {
       "id": "2026-12-22-s-nhl-2026020591-j-peterka-sog-1.5",
@@ -4838,6 +4840,110 @@
       "teamName": "Pistons",
       "note": "Over 10.5 in 6 straight games.",
       "seasonAvg": 11.9
+    },
+    {
+      "id": "2026-12-22-s-nba-401910171-c-flagg-ra-12.5",
+      "createdAt": "2026-12-22T20:11:42.006Z",
+      "gameStart": "2026-12-23T03:30Z",
+      "gameId": 401910171,
+      "sport": "nba",
+      "kind": "streak",
+      "player": "Cooper Flagg",
+      "team": "DAL",
+      "opponent": "GSW",
+      "market": "ra",
+      "line": 12.5,
+      "side": "over",
+      "modelProb": 0.8,
+      "limitOdds": -400,
+      "mean": 12.5,
+      "price": -400,
+      "book": "Fanatics",
+      "streak": 7,
+      "home": false,
+      "alt": true,
+      "h2h": {
+        "games": 4,
+        "hits": 3
+      },
+      "split": {
+        "games": 4,
+        "hits": 4
+      },
+      "avg": 18.57,
+      "teamName": "Mavericks",
+      "note": "Over 12.5 in 7 straight games.",
+      "seasonAvg": 14.5,
+      "watch": "hot"
+    },
+    {
+      "id": "2026-12-22-s-nba-401910170-j-collins-assists-0.5",
+      "createdAt": "2026-12-22T20:11:42.006Z",
+      "gameStart": "2026-12-23T01:00Z",
+      "gameId": 401910170,
+      "sport": "nba",
+      "kind": "streak",
+      "player": "John Collins",
+      "team": "DET",
+      "opponent": "OKC",
+      "market": "assists",
+      "line": 0.5,
+      "side": "over",
+      "modelProb": 0.8,
+      "limitOdds": -400,
+      "mean": 0.5,
+      "price": -400,
+      "book": "Betano",
+      "streak": 6,
+      "home": false,
+      "alt": true,
+      "h2h": {
+        "games": 6,
+        "hits": 6
+      },
+      "split": {
+        "games": 20,
+        "hits": 11
+      },
+      "avg": 2.33,
+      "teamName": "Pistons",
+      "note": "Over 0.5 in 6 straight games.",
+      "seasonAvg": 1,
+      "watch": "hot"
+    },
+    {
+      "id": "2026-12-22-s-nba-401910170-j-mccain-pra-15.5",
+      "createdAt": "2026-12-22T20:11:42.006Z",
+      "gameStart": "2026-12-23T01:00Z",
+      "gameId": 401910170,
+      "sport": "nba",
+      "kind": "streak",
+      "player": "Jared McCain",
+      "team": "OKC",
+      "opponent": "DET",
+      "market": "pra",
+      "line": 15.5,
+      "side": "over",
+      "modelProb": 0.8,
+      "limitOdds": -400,
+      "mean": 15.5,
+      "price": -400,
+      "book": "Onyxodds",
+      "streak": 6,
+      "home": true,
+      "alt": true,
+      "h2h": {
+        "games": 4,
+        "hits": 1
+      },
+      "split": {
+        "games": 8,
+        "hits": 6
+      },
+      "avg": 24.33,
+      "teamName": "Thunder",
+      "note": "Over 15.5 in 6 straight games.",
+      "seasonAvg": 19.9
     }
   ],
   "tickets": [],

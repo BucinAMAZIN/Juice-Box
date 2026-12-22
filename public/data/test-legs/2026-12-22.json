@@ -96,6 +96,30 @@
       "teamName": "Blues",
       "home": false,
       "note": "Hard Rock line from the wider NHL pool (not on a streak list)."
+    },
+    {
+      "id": "2026-12-22-w-nhl-2026020590-m-mctavish-sog-0.5",
+      "createdAt": "2026-12-22T20:14:45.669Z",
+      "gameStart": "2026-12-23T00:00:00Z",
+      "gameId": 2026020590,
+      "sport": "nhl",
+      "kind": "streak",
+      "player": "Mason McTavish",
+      "team": "STL",
+      "opponent": "TBL",
+      "market": "sog",
+      "line": 0.5,
+      "side": "over",
+      "modelProb": 0.8257839721254355,
+      "limitOdds": -474,
+      "mean": 0.5,
+      "price": -474,
+      "book": "Hard Rock",
+      "sid": "5340391994158088581",
+      "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/5340391994158088581",
+      "teamName": "Blues",
+      "home": false,
+      "note": "Hard Rock line from the wider NHL pool (not on a streak list)."
     }
   ]
 }

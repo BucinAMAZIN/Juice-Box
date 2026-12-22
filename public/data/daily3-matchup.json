@@ -2671,7 +2671,7 @@
     {
       "date": "2026-12-22",
       "sport": "multi",
-      "lockedAt": "2026-12-22T19:32:25.957Z",
+      "lockedAt": "2026-12-22T20:14:45.669Z",
       "rule": 4,
       "legs": [
         {
@@ -2690,7 +2690,7 @@
           "modelProb": 0.8257839721254355,
           "limitOdds": -474,
           "mean": 0.5,
-          "price": -526,
+          "price": -500,
           "book": "Hard Rock",
           "streak": 5,
           "home": false,
@@ -2762,7 +2762,7 @@
           "modelProb": 0.8098859315589353,
           "limitOdds": -426,
           "mean": 0.5,
-          "price": -450,
+          "price": -426,
           "book": "Hard Rock",
           "streak": 6,
           "home": false,
@@ -2790,12 +2790,12 @@
     {
       "date": "2026-12-22",
       "sport": "nhl",
-      "lockedAt": "2026-12-22T19:32:25.957Z",
+      "lockedAt": "2026-12-22T20:14:45.669Z",
       "rule": 3,
       "legs": [
         {
           "id": "2026-12-22-w-nhl-2026020592-t-kartye-sog-0.5",
-          "createdAt": "2026-12-22T19:32:25.957Z",
+          "createdAt": "2026-12-22T20:14:45.669Z",
           "gameStart": "2026-12-23T00:00:00Z",
           "gameId": 2026020592,
           "sport": "nhl",
@@ -2806,38 +2806,14 @@
           "market": "sog",
           "line": 0.5,
           "side": "over",
-          "modelProb": 0.8333333333333334,
-          "limitOdds": -500,
+          "modelProb": 0.8257839721254355,
+          "limitOdds": -474,
           "mean": 0.5,
-          "price": -500,
+          "price": -474,
           "book": "Hard Rock",
           "sid": "7107535466095837605",
           "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/7107535466095837605",
           "teamName": "Rangers",
-          "home": true,
-          "note": "Hard Rock line from the wider NHL pool (not on a streak list)."
-        },
-        {
-          "id": "2026-12-22-w-nhl-2026020593-k-letang-sog-0.5",
-          "createdAt": "2026-12-22T19:32:25.957Z",
-          "gameStart": "2026-12-23T00:00:00Z",
-          "gameId": 2026020593,
-          "sport": "nhl",
-          "kind": "streak",
-          "player": "Kris Letang",
-          "team": "PIT",
-          "opponent": "BUF",
-          "market": "sog",
-          "line": 0.5,
-          "side": "over",
-          "modelProb": 0.8181818181818182,
-          "limitOdds": -450,
-          "mean": 0.5,
-          "price": -450,
-          "book": "Hard Rock",
-          "sid": "665514843459158422",
-          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/665514843459158422",
-          "teamName": "Penguins",
           "home": true,
           "note": "Hard Rock line from the wider NHL pool (not on a streak list)."
         },
@@ -2857,7 +2833,7 @@
           "modelProb": 0.8257839721254355,
           "limitOdds": -474,
           "mean": 0.5,
-          "price": -526,
+          "price": -500,
           "book": "Hard Rock",
           "streak": 5,
           "home": false,
@@ -2876,11 +2852,36 @@
           "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/1011952815429517731",
           "note": "Over 0.5 in 5 straight games.",
           "watch": "nhl"
+        },
+        {
+          "id": "2026-12-22-w-nhl-2026020590-m-mctavish-sog-0.5",
+          "createdAt": "2026-12-22T20:14:45.669Z",
+          "gameStart": "2026-12-23T00:00:00Z",
+          "gameId": 2026020590,
+          "sport": "nhl",
+          "kind": "streak",
+          "player": "Mason McTavish",
+          "team": "STL",
+          "opponent": "TBL",
+          "market": "sog",
+          "line": 0.5,
+          "side": "over",
+          "modelProb": 0.8257839721254355,
+          "limitOdds": -474,
+          "mean": 0.5,
+          "price": -474,
+          "book": "Hard Rock",
+          "sid": "5340391994158088581",
+          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/5340391994158088581",
+          "teamName": "Blues",
+          "home": false,
+          "note": "Hard Rock line from the wider NHL pool (not on a streak list)."
         }
       ],
       "swapped": [
         "Neal Pionk 1+ sog",
-        "Philip Broberg 1+ sog"
+        "Philip Broberg 1+ sog",
+        "Kris Letang 1+ sog"
       ]
     }
   ]
