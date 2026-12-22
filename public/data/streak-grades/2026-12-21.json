@@ -1,6 +1,6 @@
 {
   "date": "2026-12-21",
-  "gradedAt": "2026-12-22T04:01:03.835Z",
+  "gradedAt": "2026-12-22T04:31:00.155Z",
   "grades": [
     {
       "pickId": "2026-12-21-s-nba-401910160-k-towns-dd-0.5",
@@ -1603,6 +1603,144 @@
       "actual": 7,
       "outcome": "win",
       "profitAtLimit": 0.1329787234042552
+    },
+    {
+      "pickId": "2026-12-21-s-nfl-401873139-m-hollins-receptions-1.5",
+      "actual": 5,
+      "outcome": "win",
+      "profitAtLimit": 0.28985507246376807
+    },
+    {
+      "pickId": "2026-12-21-s-nfl-401873139-n-gray-recYds-4.5",
+      "actual": 10,
+      "outcome": "win",
+      "profitAtLimit": 0.3597122302158273
+    },
+    {
+      "pickId": "2026-12-21-s-nfl-401873139-h-henry-recYds-19.5",
+      "actual": 40,
+      "outcome": "win",
+      "profitAtLimit": 0.5714285714285714
+    },
+    {
+      "pickId": "2026-12-21-s-nfl-401873139-h-henry-recYds-14.5",
+      "actual": 40,
+      "outcome": "win",
+      "profitAtLimit": 0.3861003861003862
+    },
+    {
+      "pickId": "2026-12-21-s-nfl-401873139-h-henry-recYds-16.5",
+      "actual": 40,
+      "outcome": "win",
+      "profitAtLimit": 0.33333333333333326
+    },
+    {
+      "pickId": "2026-12-21-s-nfl-401873139-h-henry-receptions-1.5",
+      "actual": 5,
+      "outcome": "win",
+      "profitAtLimit": 0.3058103975535169
+    },
+    {
+      "pickId": "2026-12-21-s-nfl-401873139-p-mahomes-passAtt-28.5",
+      "actual": 27,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-21-s-nfl-401873139-r-doubs-recYds-14.5",
+      "actual": 27,
+      "outcome": "win",
+      "profitAtLimit": 0.37735849056603765
+    },
+    {
+      "pickId": "2026-12-21-s-nfl-401873139-k-walker-recYds-9.5",
+      "actual": 5,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-21-s-nfl-401873139-k-walker-receptions-1.5",
+      "actual": 1,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-21-s-nfl-401873139-k-walker-receptions-2.5",
+      "actual": 1,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-21-s-nfl-401873139-k-walker-recYds-14.5",
+      "actual": 5,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-21-s-nfl-401873139-c-allen-recYds-14.5",
+      "actual": 9,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-21-s-nfl-401873139-c-allen-recYds-9.5",
+      "actual": 9,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-21-s-nfl-401873139-c-allen-receptions-0.5",
+      "actual": 1,
+      "outcome": "win",
+      "profitAtLimit": 0.3322259136212624
+    },
+    {
+      "pickId": "2026-12-21-s-nfl-401873139-c-allen-recYds-4.5",
+      "actual": 9,
+      "outcome": "win",
+      "profitAtLimit": 0.2816901408450705
+    },
+    {
+      "pickId": "2026-12-21-s-nfl-401873139-h-henry-recYds-9.5",
+      "actual": 40,
+      "outcome": "win",
+      "profitAtLimit": 0.25
+    },
+    {
+      "pickId": "2026-12-21-s-nfl-401873139-r-doubs-recYds-9.5",
+      "actual": 27,
+      "outcome": "win",
+      "profitAtLimit": 0.25
+    },
+    {
+      "pickId": "2026-12-21-s-nfl-401873139-r-rice-recYds-14.5",
+      "actual": 7,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-21-s-nfl-401873139-c-kiner-rushYds-9.5",
+      "actual": 22,
+      "outcome": "win",
+      "profitAtLimit": 0.3134796238244515
+    },
+    {
+      "pickId": "2026-12-21-s-nfl-401873139-n-gray-receptions-0.5",
+      "actual": 2,
+      "outcome": "win",
+      "profitAtLimit": 0.25
+    },
+    {
+      "pickId": "2026-12-21-s-nfl-401873139-r-doubs-recYds-15.5",
+      "actual": 27,
+      "outcome": "win",
+      "profitAtLimit": 0.3571428571428572
+    },
+    {
+      "pickId": "2026-12-21-s-nfl-401873139-p-mahomes-passAtt-27.5",
+      "actual": 27,
+      "outcome": "loss",
+      "profitAtLimit": -1
     }
   ]
 }
