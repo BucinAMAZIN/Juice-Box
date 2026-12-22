@@ -24,7 +24,7 @@ export const STADIUMS: Record<string, Stadium> = {
   SEA: { lat: 47.5952, lon: -122.3316, roof: "open" }, TB: { lat: 27.9759, lon: -82.5033, roof: "open" },
   TEN: { lat: 36.1665, lon: -86.7713, roof: "open" }, WAS: { lat: 38.9076, lon: -76.8645, roof: "open" },
 };
-const ALIAS: Record<string, string> = { LA: "LAR", WSH: "WAS", JAC: "JAX", LVR: "LV", OAK: "LV", SD: "LAC", STL: "LAR" };
+const ALIAS: Record<string, string> = { LA: "LAR", WSH: "WAS", NOP: "NO", JAC: "JAX", LVR: "LV", OAK: "LV", SD: "LAC", STL: "LAR" };
 export const stadiumFor = (home: string): Stadium | undefined => STADIUMS[ALIAS[home] ?? home];
 
 export interface WeatherGame {
