@@ -5086,6 +5086,42 @@
       "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/678410911725257104",
       "note": "Over 0.5 in 9 straight games.",
       "watch": "nhl"
+    },
+    {
+      "id": "2026-12-22-s-nhl-2026020599-m-wood-sog-0.5",
+      "createdAt": "2026-12-22T22:13:03.796Z",
+      "gameStart": "2026-12-23T02:40:00Z",
+      "gameId": 2026020599,
+      "sport": "nhl",
+      "kind": "streak",
+      "player": "Matthew Wood",
+      "team": "SEA",
+      "opponent": "SJS",
+      "market": "sog",
+      "line": 0.5,
+      "side": "over",
+      "modelProb": 0.8257839721254355,
+      "limitOdds": -474,
+      "mean": 0.5,
+      "price": -474,
+      "book": "Hard Rock",
+      "streak": 5,
+      "home": true,
+      "alt": true,
+      "h2h": {
+        "games": 6,
+        "hits": 5
+      },
+      "split": {
+        "games": 9,
+        "hits": 8
+      },
+      "avg": 1.6,
+      "teamName": "Kraken",
+      "sid": "635623597118980525",
+      "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/635623597118980525",
+      "note": "Over 0.5 in 5 straight games.",
+      "watch": "nhl"
     }
   ],
   "tickets": [],
