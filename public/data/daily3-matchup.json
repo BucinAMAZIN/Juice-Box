@@ -2671,7 +2671,7 @@
     {
       "date": "2026-12-22",
       "sport": "multi",
-      "lockedAt": "2026-12-22T17:33:45.332Z",
+      "lockedAt": "2026-12-22T18:32:37.948Z",
       "rule": 4,
       "legs": [
         {
@@ -2762,7 +2762,7 @@
           "modelProb": 0.8098859315589353,
           "limitOdds": -426,
           "mean": 0.5,
-          "price": -426,
+          "price": -450,
           "book": "Hard Rock",
           "streak": 6,
           "home": false,
@@ -2790,12 +2790,12 @@
     {
       "date": "2026-12-22",
       "sport": "nhl",
-      "lockedAt": "2026-12-22T17:33:45.332Z",
+      "lockedAt": "2026-12-22T18:32:37.948Z",
       "rule": 3,
       "legs": [
         {
           "id": "2026-12-22-w-nhl-2026020592-t-kartye-sog-0.5",
-          "createdAt": "2026-12-22T17:33:45.332Z",
+          "createdAt": "2026-12-22T18:32:37.948Z",
           "gameStart": "2026-12-23T00:00:00Z",
           "gameId": 2026020592,
           "sport": "nhl",
@@ -2806,10 +2806,10 @@
           "market": "sog",
           "line": 0.5,
           "side": "over",
-          "modelProb": 0.8402555910543131,
-          "limitOdds": -526,
+          "modelProb": 0.8257839721254355,
+          "limitOdds": -474,
           "mean": 0.5,
-          "price": -526,
+          "price": -474,
           "book": "Hard Rock",
           "sid": "7107535466095837605",
           "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/7107535466095837605",
@@ -2819,7 +2819,7 @@
         },
         {
           "id": "2026-12-22-w-nhl-2026020593-k-letang-sog-0.5",
-          "createdAt": "2026-12-22T17:33:45.332Z",
+          "createdAt": "2026-12-22T18:32:37.948Z",
           "gameStart": "2026-12-23T00:00:00Z",
           "gameId": 2026020593,
           "sport": "nhl",
