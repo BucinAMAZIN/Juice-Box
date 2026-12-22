@@ -4280,126 +4280,6 @@
     },
     {
       "date": "2026-12-22",
-      "sport": "nhl",
-      "lockedAt": "2026-12-22T22:15:36.024Z",
-      "rule": 2,
-      "legs": [
-        {
-          "id": "2026-12-22-s-nhl-2026020598-d-yurov-sog-0.5",
-          "createdAt": "2026-12-22T17:30:57.405Z",
-          "gameStart": "2026-12-23T01:00:00Z",
-          "gameId": 2026020598,
-          "sport": "nhl",
-          "kind": "streak",
-          "player": "Danila Yurov",
-          "team": "MIN",
-          "opponent": "LAK",
-          "market": "sog",
-          "line": 0.5,
-          "side": "over",
-          "modelProb": 0.7894736842105263,
-          "limitOdds": -375,
-          "mean": 0.5,
-          "price": -450,
-          "book": "Hard Rock",
-          "streak": 12,
-          "home": true,
-          "alt": true,
-          "h2h": {
-            "games": 3,
-            "hits": 3
-          },
-          "split": {
-            "games": 7,
-            "hits": 7
-          },
-          "avg": 2.33,
-          "teamName": "Wild",
-          "note": "Over 0.5 in 12 straight games.",
-          "watch": "nhl",
-          "sid": "448442737606394286",
-          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/448442737606394286"
-        },
-        {
-          "id": "2026-12-22-s-nhl-2026020592-l-hughes-sog-1.5",
-          "createdAt": "2026-12-22T14:00:56.634Z",
-          "gameStart": "2026-12-23T00:00:00Z",
-          "gameId": 2026020592,
-          "sport": "nhl",
-          "kind": "streak",
-          "player": "Luke Hughes",
-          "team": "NJD",
-          "opponent": "NYR",
-          "market": "sog",
-          "line": 1.5,
-          "side": "over",
-          "modelProb": 0.8257839721254355,
-          "limitOdds": -474,
-          "mean": 1.5,
-          "price": -350,
-          "book": "Hard Rock",
-          "streak": 10,
-          "home": false,
-          "alt": true,
-          "h2h": {
-            "games": 7,
-            "hits": 7
-          },
-          "split": {
-            "games": 4,
-            "hits": 4
-          },
-          "avg": 3.4,
-          "teamName": "Devils",
-          "sid": "2964646021380047268",
-          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/2964646021380047268",
-          "note": "Over 1.5 in 10 straight games.",
-          "watch": "nhl"
-        },
-        {
-          "id": "2026-12-22-s-nhl-2026020590-b-point-sog-1.5",
-          "createdAt": "2026-12-22T14:00:56.634Z",
-          "gameStart": "2026-12-23T00:00:00Z",
-          "gameId": 2026020590,
-          "sport": "nhl",
-          "kind": "streak",
-          "player": "Brayden Point",
-          "team": "TBL",
-          "opponent": "STL",
-          "market": "sog",
-          "line": 1.5,
-          "side": "over",
-          "modelProb": 0.7777777777777779,
-          "limitOdds": -350,
-          "mean": 1.5,
-          "price": -275,
-          "book": "Hard Rock",
-          "streak": 9,
-          "home": true,
-          "alt": true,
-          "h2h": {
-            "games": 3,
-            "hits": 3
-          },
-          "split": {
-            "games": 9,
-            "hits": 9
-          },
-          "avg": 2.78,
-          "teamName": "Lightning",
-          "sid": "7083707262415536562",
-          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/7083707262415536562",
-          "note": "Over 1.5 in 9 straight games.",
-          "watch": "nhl"
-        }
-      ],
-      "swapped": [
-        "Morgan Frost 1+ sog",
-        "Alex Laferriere 2+ sog"
-      ]
-    },
-    {
-      "date": "2026-12-22",
       "lockedAt": "2026-12-22T23:03:09.518Z",
       "rule": 4,
       "legs": [
@@ -4629,6 +4509,127 @@
           "note": "Over 9.5 in 8 straight games.",
           "seasonAvg": 15.4
         }
+      ]
+    },
+    {
+      "date": "2026-12-22",
+      "sport": "nhl",
+      "lockedAt": "2026-12-22T23:32:39.475Z",
+      "rule": 2,
+      "legs": [
+        {
+          "id": "2026-12-22-s-nhl-2026020598-d-yurov-sog-0.5",
+          "createdAt": "2026-12-22T17:30:57.405Z",
+          "gameStart": "2026-12-23T01:00:00Z",
+          "gameId": 2026020598,
+          "sport": "nhl",
+          "kind": "streak",
+          "player": "Danila Yurov",
+          "team": "MIN",
+          "opponent": "LAK",
+          "market": "sog",
+          "line": 0.5,
+          "side": "over",
+          "modelProb": 0.7894736842105263,
+          "limitOdds": -375,
+          "mean": 0.5,
+          "price": -450,
+          "book": "Hard Rock",
+          "streak": 12,
+          "home": true,
+          "alt": true,
+          "h2h": {
+            "games": 3,
+            "hits": 3
+          },
+          "split": {
+            "games": 7,
+            "hits": 7
+          },
+          "avg": 2.33,
+          "teamName": "Wild",
+          "note": "Over 0.5 in 12 straight games.",
+          "watch": "nhl",
+          "sid": "448442737606394286",
+          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/448442737606394286"
+        },
+        {
+          "id": "2026-12-22-s-nhl-2026020592-l-hughes-sog-1.5",
+          "createdAt": "2026-12-22T14:00:56.634Z",
+          "gameStart": "2026-12-23T00:00:00Z",
+          "gameId": 2026020592,
+          "sport": "nhl",
+          "kind": "streak",
+          "player": "Luke Hughes",
+          "team": "NJD",
+          "opponent": "NYR",
+          "market": "sog",
+          "line": 1.5,
+          "side": "over",
+          "modelProb": 0.8257839721254355,
+          "limitOdds": -474,
+          "mean": 1.5,
+          "price": -350,
+          "book": "Hard Rock",
+          "streak": 10,
+          "home": false,
+          "alt": true,
+          "h2h": {
+            "games": 7,
+            "hits": 7
+          },
+          "split": {
+            "games": 4,
+            "hits": 4
+          },
+          "avg": 3.4,
+          "teamName": "Devils",
+          "sid": "2964646021380047268",
+          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/2964646021380047268",
+          "note": "Over 1.5 in 10 straight games.",
+          "watch": "nhl"
+        },
+        {
+          "id": "2026-12-22-s-nhl-2026020597-m-frost-sog-0.5",
+          "createdAt": "2026-12-22T14:00:56.634Z",
+          "gameStart": "2026-12-23T01:00:00Z",
+          "gameId": 2026020597,
+          "sport": "nhl",
+          "kind": "streak",
+          "player": "Morgan Frost",
+          "team": "CGY",
+          "opponent": "DAL",
+          "market": "sog",
+          "line": 0.5,
+          "side": "over",
+          "modelProb": 0.8181818181818181,
+          "limitOdds": -450,
+          "mean": 0.5,
+          "price": -450,
+          "book": "Hard Rock",
+          "streak": 14,
+          "home": false,
+          "alt": true,
+          "h2h": {
+            "games": 6,
+            "hits": 6
+          },
+          "split": {
+            "games": 9,
+            "hits": 9
+          },
+          "avg": 1.79,
+          "teamName": "Flames",
+          "sid": "3842273316452827565",
+          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/3842273316452827565",
+          "note": "Over 0.5 in 14 straight games.",
+          "watch": "nhl"
+        }
+      ],
+      "swapped": [
+        "Morgan Frost 1+ sog",
+        "Alex Laferriere 2+ sog",
+        "Brayden Point 2+ sog"
       ]
     }
   ]
