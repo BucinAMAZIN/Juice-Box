@@ -72,6 +72,30 @@
       "teamName": "Jets",
       "home": false,
       "note": "Hard Rock line from the wider NHL pool (not on a streak list)."
+    },
+    {
+      "id": "2026-12-22-w-nhl-2026020590-p-broberg-sog-0.5",
+      "createdAt": "2026-12-22T14:03:00.166Z",
+      "gameStart": "2026-12-23T00:00:00Z",
+      "gameId": 2026020590,
+      "sport": "nhl",
+      "kind": "streak",
+      "player": "Philip Broberg",
+      "team": "STL",
+      "opponent": "TBL",
+      "market": "sog",
+      "line": 0.5,
+      "side": "over",
+      "modelProb": 0.8459167950693375,
+      "limitOdds": -549,
+      "mean": 0.5,
+      "price": -549,
+      "book": "Hard Rock",
+      "sid": "4521159074441724299",
+      "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/4521159074441724299",
+      "teamName": "Blues",
+      "home": false,
+      "note": "Hard Rock line from the wider NHL pool (not on a streak list)."
     }
   ]
 }
