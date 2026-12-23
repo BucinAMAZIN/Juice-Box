@@ -1,6 +1,6 @@
 {
   "date": "2026-12-22",
-  "gradedAt": "2026-12-23T03:01:01.296Z",
+  "gradedAt": "2026-12-23T03:30:55.092Z",
   "grades": [
     {
       "pickId": "2026-12-22-s-nba-401910169-a-dybantsa-pra-22.5",
@@ -217,6 +217,36 @@
       "actual": 2,
       "outcome": "win",
       "profitAtLimit": 0.2941176470588236
+    },
+    {
+      "pickId": "2026-12-22-s-nhl-2026020590-b-point-sog-1.5",
+      "actual": 4,
+      "outcome": "win",
+      "profitAtLimit": 0.2857142857142856
+    },
+    {
+      "pickId": "2026-12-22-s-nhl-2026020590-j-carlson-sog-1.5",
+      "actual": 2,
+      "outcome": "win",
+      "profitAtLimit": 0.19999999999999996
+    },
+    {
+      "pickId": "2026-12-22-s-nhl-2026020590-c-mcmichael-sog-0.5",
+      "actual": 0,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-22-s-nhl-2026020590-s-oreilly-sog-0.5",
+      "actual": 4,
+      "outcome": "win",
+      "profitAtLimit": 0.29761904761904767
+    },
+    {
+      "pickId": "2026-12-22-s-nhl-2026020590-m-crozier-sog-0.5",
+      "actual": 1,
+      "outcome": "win",
+      "profitAtLimit": 0.1901140684410647
     }
   ]
 }
