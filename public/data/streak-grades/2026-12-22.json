@@ -1,6 +1,6 @@
 {
   "date": "2026-12-22",
-  "gradedAt": "2026-12-23T05:51:55.849Z",
+  "gradedAt": "2026-12-23T08:01:13.540Z",
   "grades": [
     {
       "pickId": "2026-12-22-s-nba-401910169-a-dybantsa-pra-22.5",
@@ -697,6 +697,156 @@
       "actual": 1,
       "outcome": "win",
       "profitAtLimit": 0.21097046413502119
+    },
+    {
+      "pickId": "2026-12-22-s-nba-401910171-c-martin-assists-1.5",
+      "actual": 4,
+      "outcome": "win",
+      "profitAtLimit": 0.25
+    },
+    {
+      "pickId": "2026-12-22-s-nba-401910171-c-flagg-rebounds-5.5",
+      "actual": 8,
+      "outcome": "win",
+      "profitAtLimit": 0.3846153846153846
+    },
+    {
+      "pickId": "2026-12-22-s-nba-401910171-c-flagg-rebounds-6.5",
+      "actual": 8,
+      "outcome": "win",
+      "profitAtLimit": 0.6666666666666665
+    },
+    {
+      "pickId": "2026-12-22-s-nba-401910171-b-podziemski-ra-7.5",
+      "actual": 15,
+      "outcome": "win",
+      "profitAtLimit": 0.37037037037037024
+    },
+    {
+      "pickId": "2026-12-22-s-nba-401910171-c-flagg-pra-42.5",
+      "actual": 44,
+      "outcome": "win",
+      "profitAtLimit": 0.6711409395973154
+    },
+    {
+      "pickId": "2026-12-22-s-nba-401910171-c-flagg-pra-41.5",
+      "actual": 44,
+      "outcome": "win",
+      "profitAtLimit": 0.5714285714285714
+    },
+    {
+      "pickId": "2026-12-22-s-nba-401910171-c-flagg-ra-14.5",
+      "actual": 15,
+      "outcome": "win",
+      "profitAtLimit": 0.5208333333333335
+    },
+    {
+      "pickId": "2026-12-22-s-nba-401910171-c-flagg-pra-40.5",
+      "actual": 44,
+      "outcome": "win",
+      "profitAtLimit": 0.4694835680751175
+    },
+    {
+      "pickId": "2026-12-22-s-nba-401910171-c-flagg-pr-31.5",
+      "actual": 37,
+      "outcome": "win",
+      "profitAtLimit": 0.4545454545454546
+    },
+    {
+      "pickId": "2026-12-22-s-nba-401910171-c-flagg-assists-7.5",
+      "actual": 7,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-22-s-nba-401910171-c-flagg-pra-39.5",
+      "actual": 44,
+      "outcome": "win",
+      "profitAtLimit": 0.4201680672268908
+    },
+    {
+      "pickId": "2026-12-22-s-nba-401910171-c-flagg-pr-30.5",
+      "actual": 37,
+      "outcome": "win",
+      "profitAtLimit": 0.3571428571428572
+    },
+    {
+      "pickId": "2026-12-22-s-nba-401910171-c-flagg-ra-13.5",
+      "actual": 15,
+      "outcome": "win",
+      "profitAtLimit": 0.34013605442176864
+    },
+    {
+      "pickId": "2026-12-22-s-nba-401910171-c-flagg-pr-29.5",
+      "actual": 37,
+      "outcome": "win",
+      "profitAtLimit": 0.31746031746031744
+    },
+    {
+      "pickId": "2026-12-22-s-nba-401910171-b-podziemski-rebounds-3.5",
+      "actual": 4,
+      "outcome": "win",
+      "profitAtLimit": 0.3076923076923077
+    },
+    {
+      "pickId": "2026-12-22-s-nba-401910171-c-flagg-pra-38.5",
+      "actual": 44,
+      "outcome": "win",
+      "profitAtLimit": 0.303030303030303
+    },
+    {
+      "pickId": "2026-12-22-s-nba-401910171-c-flagg-pra-37.5",
+      "actual": 44,
+      "outcome": "win",
+      "profitAtLimit": 0.25
+    },
+    {
+      "pickId": "2026-12-22-s-nba-401910171-c-flagg-assists-6.5",
+      "actual": 7,
+      "outcome": "win",
+      "profitAtLimit": 0.23474178403755874
+    },
+    {
+      "pickId": "2026-12-22-s-nba-401910171-d-gafford-rebounds-4.5",
+      "actual": 13,
+      "outcome": "win",
+      "profitAtLimit": 0.22222222222222232
+    },
+    {
+      "pickId": "2026-12-22-s-nba-401910171-g-santos-assists-1.5",
+      "actual": 3,
+      "outcome": "win",
+      "profitAtLimit": 0.41666666666666674
+    },
+    {
+      "pickId": "2026-12-22-s-nba-401910171-b-podziemski-assists-2.5",
+      "actual": 11,
+      "outcome": "win",
+      "profitAtLimit": 0.25
+    },
+    {
+      "pickId": "2026-12-22-s-nba-401910171-c-flagg-stocks-2.5",
+      "actual": 3,
+      "outcome": "win",
+      "profitAtLimit": 0.6666666666666665
+    },
+    {
+      "pickId": "2026-12-22-s-nba-401910171-z-risacher-threes-0.5",
+      "actual": 2,
+      "outcome": "win",
+      "profitAtLimit": 0.2666666666666666
+    },
+    {
+      "pickId": "2026-12-22-s-nba-401910171-y-lendeborg-assists-2.5",
+      "actual": 6,
+      "outcome": "win",
+      "profitAtLimit": 0.25
+    },
+    {
+      "pickId": "2026-12-22-s-nba-401910171-c-flagg-ra-12.5",
+      "actual": 15,
+      "outcome": "win",
+      "profitAtLimit": 0.25
     }
   ]
 }
