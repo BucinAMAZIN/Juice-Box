@@ -2883,6 +2883,237 @@
         "Philip Broberg 1+ sog",
         "Kris Letang 1+ sog"
       ]
+    },
+    {
+      "date": "2026-12-23",
+      "lockedAt": "2026-12-23T14:04:33.428Z",
+      "rule": 4,
+      "legs": [
+        {
+          "id": "2026-12-23-s-nba-401910176-j-randle-threes-0.5",
+          "createdAt": "2026-12-23T14:01:00.521Z",
+          "gameStart": "2026-12-24T00:30Z",
+          "gameId": 401910176,
+          "sport": "nba",
+          "kind": "streak",
+          "player": "Julius Randle",
+          "team": "BKN",
+          "opponent": "SAS",
+          "market": "threes",
+          "line": 0.5,
+          "side": "over",
+          "modelProb": 0.8181818181818181,
+          "limitOdds": -450,
+          "mean": 0.5,
+          "price": -450,
+          "book": "Hard Rock",
+          "streak": 8,
+          "home": true,
+          "alt": true,
+          "h2h": {
+            "games": 5,
+            "hits": 1
+          },
+          "split": {
+            "games": 12,
+            "hits": 12
+          },
+          "avg": 2,
+          "teamName": "Nets",
+          "sid": "6623757007610577328",
+          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/6623757007610577328",
+          "note": "Over 0.5 in 8 straight games.",
+          "seasonAvg": 1.8
+        },
+        {
+          "id": "2026-12-23-s-nba-401910173-a-black-rebounds-2.5",
+          "createdAt": "2026-12-23T14:01:00.521Z",
+          "gameStart": "2026-12-24T00:00Z",
+          "gameId": 401910173,
+          "sport": "nba",
+          "kind": "streak",
+          "player": "Anthony Black",
+          "team": "ORL",
+          "opponent": "CHA",
+          "market": "rebounds",
+          "line": 2.5,
+          "side": "over",
+          "modelProb": 0.7894736842105263,
+          "limitOdds": -375,
+          "mean": 2.5,
+          "price": -375,
+          "book": "Hard Rock",
+          "streak": 9,
+          "home": true,
+          "alt": true,
+          "h2h": {
+            "games": 8,
+            "hits": 6
+          },
+          "split": {
+            "games": 5,
+            "hits": 5
+          },
+          "avg": 5.44,
+          "teamName": "Magic",
+          "sid": "8195033616689004934",
+          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/8195033616689004934",
+          "note": "Over 2.5 in 9 straight games.",
+          "seasonAvg": 5
+        },
+        {
+          "id": "2026-12-23-s-nba-401910172-d-robinson-points-9.5",
+          "createdAt": "2026-12-23T14:01:00.521Z",
+          "gameStart": "2026-12-24T00:00Z",
+          "gameId": 401910172,
+          "sport": "nba",
+          "kind": "streak",
+          "player": "Duncan Robinson",
+          "team": "DET",
+          "opponent": "ATL",
+          "market": "points",
+          "line": 9.5,
+          "side": "over",
+          "modelProb": 0.7777777777777779,
+          "limitOdds": -350,
+          "mean": 9.5,
+          "price": -350,
+          "book": "Hard Rock",
+          "streak": 9,
+          "home": false,
+          "alt": true,
+          "h2h": {
+            "games": 5,
+            "hits": 4
+          },
+          "split": {
+            "games": 12,
+            "hits": 12
+          },
+          "avg": 14.44,
+          "teamName": "Pistons",
+          "sid": "2399859377271079314",
+          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/2399859377271079314",
+          "note": "Over 9.5 in 9 straight games.",
+          "seasonAvg": 15.4
+        }
+      ]
+    },
+    {
+      "date": "2026-12-23",
+      "sport": "multi",
+      "lockedAt": "2026-12-23T14:04:33.428Z",
+      "rule": 4,
+      "legs": [
+        {
+          "id": "2026-12-23-s-nba-401910176-j-randle-threes-0.5",
+          "createdAt": "2026-12-23T14:01:00.521Z",
+          "gameStart": "2026-12-24T00:30Z",
+          "gameId": 401910176,
+          "sport": "nba",
+          "kind": "streak",
+          "player": "Julius Randle",
+          "team": "BKN",
+          "opponent": "SAS",
+          "market": "threes",
+          "line": 0.5,
+          "side": "over",
+          "modelProb": 0.8181818181818181,
+          "limitOdds": -450,
+          "mean": 0.5,
+          "price": -450,
+          "book": "Hard Rock",
+          "streak": 8,
+          "home": true,
+          "alt": true,
+          "h2h": {
+            "games": 5,
+            "hits": 1
+          },
+          "split": {
+            "games": 12,
+            "hits": 12
+          },
+          "avg": 2,
+          "teamName": "Nets",
+          "sid": "6623757007610577328",
+          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/6623757007610577328",
+          "note": "Over 0.5 in 8 straight games.",
+          "seasonAvg": 1.8
+        },
+        {
+          "id": "2026-12-23-s-nba-401910173-a-black-rebounds-2.5",
+          "createdAt": "2026-12-23T14:01:00.521Z",
+          "gameStart": "2026-12-24T00:00Z",
+          "gameId": 401910173,
+          "sport": "nba",
+          "kind": "streak",
+          "player": "Anthony Black",
+          "team": "ORL",
+          "opponent": "CHA",
+          "market": "rebounds",
+          "line": 2.5,
+          "side": "over",
+          "modelProb": 0.7894736842105263,
+          "limitOdds": -375,
+          "mean": 2.5,
+          "price": -375,
+          "book": "Hard Rock",
+          "streak": 9,
+          "home": true,
+          "alt": true,
+          "h2h": {
+            "games": 8,
+            "hits": 6
+          },
+          "split": {
+            "games": 5,
+            "hits": 5
+          },
+          "avg": 5.44,
+          "teamName": "Magic",
+          "sid": "8195033616689004934",
+          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/8195033616689004934",
+          "note": "Over 2.5 in 9 straight games.",
+          "seasonAvg": 5
+        },
+        {
+          "id": "2026-12-23-s-nba-401910172-d-robinson-points-9.5",
+          "createdAt": "2026-12-23T14:01:00.521Z",
+          "gameStart": "2026-12-24T00:00Z",
+          "gameId": 401910172,
+          "sport": "nba",
+          "kind": "streak",
+          "player": "Duncan Robinson",
+          "team": "DET",
+          "opponent": "ATL",
+          "market": "points",
+          "line": 9.5,
+          "side": "over",
+          "modelProb": 0.7777777777777779,
+          "limitOdds": -350,
+          "mean": 9.5,
+          "price": -350,
+          "book": "Hard Rock",
+          "streak": 9,
+          "home": false,
+          "alt": true,
+          "h2h": {
+            "games": 5,
+            "hits": 4
+          },
+          "split": {
+            "games": 12,
+            "hits": 12
+          },
+          "avg": 14.44,
+          "teamName": "Pistons",
+          "sid": "2399859377271079314",
+          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/2399859377271079314",
+          "note": "Over 9.5 in 9 straight games.",
+          "seasonAvg": 15.4
+        }
+      ]
     }
   ]
 }

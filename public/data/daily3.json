@@ -4631,6 +4631,231 @@
           "seasonAvg": 15.4
         }
       ]
+    },
+    {
+      "date": "2026-12-23",
+      "lockedAt": "2026-12-23T14:04:33.428Z",
+      "rule": 4,
+      "legs": [
+        {
+          "id": "2026-12-23-s-nba-401910184-a-reaves-assists-3.5",
+          "createdAt": "2026-12-23T14:01:00.521Z",
+          "gameStart": "2026-12-24T03:00Z",
+          "gameId": 401910184,
+          "sport": "nba",
+          "kind": "streak",
+          "player": "Austin Reaves",
+          "team": "LAL",
+          "opponent": "DEN",
+          "market": "assists",
+          "line": 3.5,
+          "side": "over",
+          "modelProb": 0.8,
+          "limitOdds": -400,
+          "mean": 3.5,
+          "price": -400,
+          "book": "Hard Rock",
+          "streak": 10,
+          "home": true,
+          "alt": true,
+          "h2h": {
+            "games": 7,
+            "hits": 7
+          },
+          "split": {
+            "games": 20,
+            "hits": 19
+          },
+          "avg": 6.3,
+          "teamName": "Lakers",
+          "sid": "407444737514144166",
+          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/407444737514144166",
+          "note": "Over 3.5 in 10 straight games.",
+          "seasonAvg": 5.2
+        },
+        {
+          "id": "2026-12-23-s-nba-401910185-c-flagg-assists-6.5",
+          "createdAt": "2026-12-23T14:01:00.521Z",
+          "gameStart": "2026-12-24T03:00Z",
+          "gameId": 401910185,
+          "sport": "nba",
+          "kind": "streak",
+          "player": "Cooper Flagg",
+          "team": "DAL",
+          "opponent": "SAC",
+          "market": "assists",
+          "line": 6.5,
+          "side": "over",
+          "modelProb": 0.7647058823529411,
+          "limitOdds": -325,
+          "mean": 6.5,
+          "price": -325,
+          "book": "Hard Rock",
+          "streak": 8,
+          "home": false,
+          "alt": true,
+          "split": {
+            "games": 5,
+            "hits": 5
+          },
+          "avg": 10,
+          "teamName": "Mavericks",
+          "sid": "8236188370202657158",
+          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/8236188370202657158",
+          "note": "Over 6.5 in 8 straight games.",
+          "seasonAvg": 7.7,
+          "watch": "hot"
+        },
+        {
+          "id": "2026-12-23-s-nba-401910177-d-mitchell-assists-6.5",
+          "createdAt": "2026-12-23T14:01:00.521Z",
+          "gameStart": "2026-12-24T00:30Z",
+          "gameId": 401910177,
+          "sport": "nba",
+          "kind": "streak",
+          "player": "Davion Mitchell",
+          "team": "MIA",
+          "opponent": "CHI",
+          "market": "assists",
+          "line": 6.5,
+          "side": "over",
+          "modelProb": 0.75,
+          "limitOdds": -300,
+          "mean": 6.5,
+          "price": -300,
+          "book": "Hard Rock",
+          "streak": 5,
+          "home": true,
+          "alt": true,
+          "h2h": {
+            "games": 9,
+            "hits": 5
+          },
+          "split": {
+            "games": 6,
+            "hits": 5
+          },
+          "avg": 9.8,
+          "teamName": "Heat",
+          "sid": "5674851882697359764",
+          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/5674851882697359764",
+          "note": "Over 6.5 in 5 straight games.",
+          "seasonAvg": 8.9
+        }
+      ]
+    },
+    {
+      "date": "2026-12-23",
+      "sport": "multi",
+      "lockedAt": "2026-12-23T14:04:33.428Z",
+      "rule": 4,
+      "legs": [
+        {
+          "id": "2026-12-23-s-nba-401910184-a-reaves-assists-3.5",
+          "createdAt": "2026-12-23T14:01:00.521Z",
+          "gameStart": "2026-12-24T03:00Z",
+          "gameId": 401910184,
+          "sport": "nba",
+          "kind": "streak",
+          "player": "Austin Reaves",
+          "team": "LAL",
+          "opponent": "DEN",
+          "market": "assists",
+          "line": 3.5,
+          "side": "over",
+          "modelProb": 0.8,
+          "limitOdds": -400,
+          "mean": 3.5,
+          "price": -400,
+          "book": "Hard Rock",
+          "streak": 10,
+          "home": true,
+          "alt": true,
+          "h2h": {
+            "games": 7,
+            "hits": 7
+          },
+          "split": {
+            "games": 20,
+            "hits": 19
+          },
+          "avg": 6.3,
+          "teamName": "Lakers",
+          "sid": "407444737514144166",
+          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/407444737514144166",
+          "note": "Over 3.5 in 10 straight games.",
+          "seasonAvg": 5.2
+        },
+        {
+          "id": "2026-12-23-s-nba-401910185-c-flagg-assists-6.5",
+          "createdAt": "2026-12-23T14:01:00.521Z",
+          "gameStart": "2026-12-24T03:00Z",
+          "gameId": 401910185,
+          "sport": "nba",
+          "kind": "streak",
+          "player": "Cooper Flagg",
+          "team": "DAL",
+          "opponent": "SAC",
+          "market": "assists",
+          "line": 6.5,
+          "side": "over",
+          "modelProb": 0.7647058823529411,
+          "limitOdds": -325,
+          "mean": 6.5,
+          "price": -325,
+          "book": "Hard Rock",
+          "streak": 8,
+          "home": false,
+          "alt": true,
+          "split": {
+            "games": 5,
+            "hits": 5
+          },
+          "avg": 10,
+          "teamName": "Mavericks",
+          "sid": "8236188370202657158",
+          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/8236188370202657158",
+          "note": "Over 6.5 in 8 straight games.",
+          "seasonAvg": 7.7,
+          "watch": "hot"
+        },
+        {
+          "id": "2026-12-23-s-nba-401910177-d-mitchell-assists-6.5",
+          "createdAt": "2026-12-23T14:01:00.521Z",
+          "gameStart": "2026-12-24T00:30Z",
+          "gameId": 401910177,
+          "sport": "nba",
+          "kind": "streak",
+          "player": "Davion Mitchell",
+          "team": "MIA",
+          "opponent": "CHI",
+          "market": "assists",
+          "line": 6.5,
+          "side": "over",
+          "modelProb": 0.75,
+          "limitOdds": -300,
+          "mean": 6.5,
+          "price": -300,
+          "book": "Hard Rock",
+          "streak": 5,
+          "home": true,
+          "alt": true,
+          "h2h": {
+            "games": 9,
+            "hits": 5
+          },
+          "split": {
+            "games": 6,
+            "hits": 5
+          },
+          "avg": 9.8,
+          "teamName": "Heat",
+          "sid": "5674851882697359764",
+          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/5674851882697359764",
+          "note": "Over 6.5 in 5 straight games.",
+          "seasonAvg": 8.9
+        }
+      ]
     }
   ]
 }
