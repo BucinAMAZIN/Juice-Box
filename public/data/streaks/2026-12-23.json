@@ -4460,7 +4460,11 @@
       "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/8236188370202657158",
       "note": "Over 6.5 in 8 straight games.",
       "seasonAvg": 7.7,
-      "watch": "hot"
+      "watch": "hot",
+      "h2h": {
+        "games": 3,
+        "hits": 0
+      }
     },
     {
       "id": "2026-12-23-s-nba-401910175-t-camara-ra-4.5",
@@ -7915,7 +7919,8 @@
       "sid": "8661617224607465903",
       "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/8661617224607465903",
       "note": "Over 6.5 in 6 straight games.",
-      "seasonAvg": 6.6
+      "seasonAvg": 6.6,
+      "underPrice": 115
     },
     {
       "id": "2026-12-23-s-nba-401910183-m-bridges-threes-1.5",
@@ -10695,7 +10700,8 @@
       "avg": 29.4,
       "teamName": "Pistons",
       "note": "Over 25.5 in 5 straight games.",
-      "seasonAvg": 25.6
+      "seasonAvg": 25.6,
+      "underPrice": -110
     },
     {
       "id": "2026-12-23-s-nba-401910175-b-scheierman-pr-10.5",
@@ -11508,7 +11514,8 @@
       "teamName": "Pistons",
       "note": "Over 0.5 in 5 straight games.",
       "seasonAvg": 0.9,
-      "watch": "hot"
+      "watch": "hot",
+      "underPrice": 135
     },
     {
       "id": "2026-12-23-s-nba-401910182-j-green-pr-19.5",
@@ -11749,7 +11756,8 @@
       "avg": 13.2,
       "teamName": "Pistons",
       "note": "Over 11.5 in 5 straight games.",
-      "seasonAvg": 11.4
+      "seasonAvg": 11.4,
+      "underPrice": -110
     },
     {
       "id": "2026-12-23-s-nba-401910182-j-green-pra-23.5",
@@ -12722,7 +12730,11 @@
       "teamName": "Bucks",
       "note": "Over 13.5 in 5 straight games.",
       "seasonAvg": 12.6,
-      "watch": "hot"
+      "watch": "hot",
+      "h2h": {
+        "games": 5,
+        "hits": 1
+      }
     },
     {
       "id": "2026-12-23-s-nba-401910172-z-ejiofor-pr-9.5",
@@ -13611,7 +13623,11 @@
       "avg": 16.2,
       "teamName": "Pistons",
       "note": "Over 11.5 in 5 straight games.",
-      "seasonAvg": 14.2
+      "seasonAvg": 14.2,
+      "h2h": {
+        "games": 8,
+        "hits": 1
+      }
     },
     {
       "id": "2026-12-23-s-nba-401910184-j-laravia-points-5.5",
@@ -20037,6 +20053,341 @@
       "teamName": "Lakers",
       "note": "Over 5.5 in 8 straight games.",
       "seasonAvg": 10.1
+    },
+    {
+      "id": "2026-12-23-s-nba-401910176-v-wembanyama-pra-37.5",
+      "createdAt": "2026-12-23T22:00:10.944Z",
+      "gameStart": "2026-12-24T00:30Z",
+      "gameId": 401910176,
+      "sport": "nba",
+      "kind": "streak",
+      "player": "Victor Wembanyama",
+      "team": "SAS",
+      "opponent": "BKN",
+      "market": "pra",
+      "line": 37.5,
+      "side": "over",
+      "modelProb": 0.7975708502024291,
+      "limitOdds": -394,
+      "mean": 37.5,
+      "price": -394,
+      "book": "Fanduel",
+      "streak": 16,
+      "home": false,
+      "alt": true,
+      "split": {
+        "games": 13,
+        "hits": 13
+      },
+      "avg": 50.38,
+      "teamName": "Spurs",
+      "note": "Over 37.5 in 16 straight games.",
+      "seasonAvg": 47.5
+    },
+    {
+      "id": "2026-12-23-s-nba-401910172-k-huerter-pra-11.5",
+      "createdAt": "2026-12-23T22:00:10.944Z",
+      "gameStart": "2026-12-24T00:00Z",
+      "gameId": 401910172,
+      "sport": "nba",
+      "kind": "streak",
+      "player": "Kevin Huerter",
+      "team": "DET",
+      "opponent": "ATL",
+      "market": "pra",
+      "line": 11.5,
+      "side": "over",
+      "modelProb": 0.8,
+      "limitOdds": -400,
+      "mean": 11.5,
+      "price": -400,
+      "book": "Fanatics",
+      "streak": 12,
+      "home": false,
+      "alt": true,
+      "h2h": {
+        "games": 7,
+        "hits": 6
+      },
+      "split": {
+        "games": 5,
+        "hits": 5
+      },
+      "avg": 17.5,
+      "teamName": "Pistons",
+      "note": "Over 11.5 in 12 straight games.",
+      "seasonAvg": 16.2
+    },
+    {
+      "id": "2026-12-23-s-nba-401910172-k-huerter-pr-8.5",
+      "createdAt": "2026-12-23T22:00:10.944Z",
+      "gameStart": "2026-12-24T00:00Z",
+      "gameId": 401910172,
+      "sport": "nba",
+      "kind": "streak",
+      "player": "Kevin Huerter",
+      "team": "DET",
+      "opponent": "ATL",
+      "market": "pr",
+      "line": 8.5,
+      "side": "over",
+      "modelProb": 0.8,
+      "limitOdds": -400,
+      "mean": 8.5,
+      "price": -400,
+      "book": "Sportsbet",
+      "streak": 10,
+      "home": false,
+      "alt": true,
+      "h2h": {
+        "games": 7,
+        "hits": 6
+      },
+      "split": {
+        "games": 5,
+        "hits": 5
+      },
+      "avg": 13.7,
+      "teamName": "Pistons",
+      "note": "Over 8.5 in 10 straight games.",
+      "seasonAvg": 13.1
+    },
+    {
+      "id": "2026-12-23-s-nba-401910172-a-thompson-pr-15.5",
+      "createdAt": "2026-12-23T22:00:10.944Z",
+      "gameStart": "2026-12-24T00:00Z",
+      "gameId": 401910172,
+      "sport": "nba",
+      "kind": "streak",
+      "player": "Ausar Thompson",
+      "team": "DET",
+      "opponent": "ATL",
+      "market": "pr",
+      "line": 15.5,
+      "side": "over",
+      "modelProb": 0.76905311778291,
+      "limitOdds": -333,
+      "mean": 15.5,
+      "price": -333,
+      "book": "Fanduel",
+      "streak": 8,
+      "home": false,
+      "alt": true,
+      "h2h": {
+        "games": 8,
+        "hits": 6
+      },
+      "split": {
+        "games": 13,
+        "hits": 13
+      },
+      "avg": 22.88,
+      "teamName": "Pistons",
+      "note": "Over 15.5 in 8 straight games.",
+      "seasonAvg": 20
+    },
+    {
+      "id": "2026-12-23-s-nba-401910177-n-jovic-pr-5.5",
+      "createdAt": "2026-12-23T22:00:10.944Z",
+      "gameStart": "2026-12-24T00:30Z",
+      "gameId": 401910177,
+      "sport": "nba",
+      "kind": "streak",
+      "player": "Nikola Jovic",
+      "team": "MIA",
+      "opponent": "CHI",
+      "market": "pr",
+      "line": 5.5,
+      "side": "over",
+      "modelProb": 0.7894736842105263,
+      "limitOdds": -375,
+      "mean": 5.5,
+      "price": -375,
+      "book": "Onyxodds",
+      "streak": 8,
+      "home": true,
+      "alt": true,
+      "h2h": {
+        "games": 5,
+        "hits": 4
+      },
+      "split": {
+        "games": 5,
+        "hits": 5
+      },
+      "avg": 12.63,
+      "teamName": "Heat",
+      "note": "Over 5.5 in 8 straight games.",
+      "seasonAvg": 8.6,
+      "watch": "hot"
+    },
+    {
+      "id": "2026-12-23-s-nba-401910183-a-nesmith-pr-13.5",
+      "createdAt": "2026-12-23T22:00:10.944Z",
+      "gameStart": "2026-12-24T02:00Z",
+      "gameId": 401910183,
+      "sport": "nba",
+      "kind": "streak",
+      "player": "Aaron Nesmith",
+      "team": "IND",
+      "opponent": "PHX",
+      "market": "pr",
+      "line": 13.5,
+      "side": "over",
+      "modelProb": 0.8,
+      "limitOdds": -400,
+      "mean": 13.5,
+      "price": -400,
+      "book": "Fanatics",
+      "streak": 8,
+      "home": false,
+      "alt": true,
+      "split": {
+        "games": 4,
+        "hits": 4
+      },
+      "avg": 22.25,
+      "teamName": "Pacers",
+      "note": "Over 13.5 in 8 straight games.",
+      "seasonAvg": 16.6,
+      "watch": "hot"
+    },
+    {
+      "id": "2026-12-23-s-nba-401910175-j-tatum-pra-35.5",
+      "createdAt": "2026-12-23T22:00:10.944Z",
+      "gameStart": "2026-12-24T00:30Z",
+      "gameId": 401910175,
+      "sport": "nba",
+      "kind": "streak",
+      "player": "Jayson Tatum",
+      "team": "BOS",
+      "opponent": "POR",
+      "market": "pra",
+      "line": 35.5,
+      "side": "over",
+      "modelProb": 0.76905311778291,
+      "limitOdds": -333,
+      "mean": 35.5,
+      "price": -333,
+      "book": "Fanduel",
+      "streak": 7,
+      "home": true,
+      "alt": true,
+      "h2h": {
+        "games": 1,
+        "hits": 1
+      },
+      "split": {
+        "games": 4,
+        "hits": 4
+      },
+      "avg": 46.57,
+      "teamName": "Celtics",
+      "note": "Over 35.5 in 7 straight games.",
+      "seasonAvg": 41.8
+    },
+    {
+      "id": "2026-12-23-s-nba-401910176-v-wembanyama-ra-11.5",
+      "createdAt": "2026-12-23T22:00:10.944Z",
+      "gameStart": "2026-12-24T00:30Z",
+      "gameId": 401910176,
+      "sport": "nba",
+      "kind": "streak",
+      "player": "Victor Wembanyama",
+      "team": "SAS",
+      "opponent": "BKN",
+      "market": "ra",
+      "line": 11.5,
+      "side": "over",
+      "modelProb": 0.7963340122199593,
+      "limitOdds": -391,
+      "mean": 11.5,
+      "price": -391,
+      "book": "Draftkings",
+      "streak": 7,
+      "home": false,
+      "alt": true,
+      "h2h": {
+        "games": 3,
+        "hits": 2
+      },
+      "split": {
+        "games": 5,
+        "hits": 5
+      },
+      "avg": 16.29,
+      "teamName": "Spurs",
+      "note": "Over 11.5 in 7 straight games.",
+      "seasonAvg": 15.6
+    },
+    {
+      "id": "2026-12-23-s-nba-401910177-k-thompson-pra-12.5",
+      "createdAt": "2026-12-23T22:00:10.944Z",
+      "gameStart": "2026-12-24T00:30Z",
+      "gameId": 401910177,
+      "sport": "nba",
+      "kind": "streak",
+      "player": "Klay Thompson",
+      "team": "MIA",
+      "opponent": "CHI",
+      "market": "pra",
+      "line": 12.5,
+      "side": "over",
+      "modelProb": 0.8,
+      "limitOdds": -400,
+      "mean": 12.5,
+      "price": -400,
+      "book": "Fanatics",
+      "streak": 7,
+      "home": true,
+      "alt": true,
+      "h2h": {
+        "games": 6,
+        "hits": 6
+      },
+      "split": {
+        "games": 12,
+        "hits": 12
+      },
+      "avg": 18,
+      "teamName": "Heat",
+      "note": "Over 12.5 in 7 straight games.",
+      "seasonAvg": 18.5
+    },
+    {
+      "id": "2026-12-23-s-nba-401910183-a-nesmith-points-10.5",
+      "createdAt": "2026-12-23T22:00:10.944Z",
+      "gameStart": "2026-12-24T02:00Z",
+      "gameId": 401910183,
+      "sport": "nba",
+      "kind": "streak",
+      "player": "Aaron Nesmith",
+      "team": "IND",
+      "opponent": "PHX",
+      "market": "points",
+      "line": 10.5,
+      "side": "over",
+      "modelProb": 0.75,
+      "limitOdds": -300,
+      "mean": 10.5,
+      "price": -300,
+      "book": "Fanatics",
+      "streak": 5,
+      "home": false,
+      "alt": true,
+      "h2h": {
+        "games": 1,
+        "hits": 0
+      },
+      "split": {
+        "games": 4,
+        "hits": 3
+      },
+      "avg": 21.2,
+      "teamName": "Pacers",
+      "note": "Over 10.5 in 5 straight games.",
+      "seasonAvg": 13.1,
+      "watch": "hot"
     }
   ],
   "tickets": [],
