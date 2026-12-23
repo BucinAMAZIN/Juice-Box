@@ -1,6 +1,6 @@
 {
   "date": "2026-12-22",
-  "gradedAt": "2026-12-23T04:02:57.444Z",
+  "gradedAt": "2026-12-23T05:53:41.219Z",
   "grades": [
     {
       "pickId": "2026-12-22-f-nba-401910169-j-battle-pr-10.5",
@@ -1783,6 +1783,72 @@
       "actual": 11,
       "outcome": "win",
       "profitAtLimit": 0.3322259136212624
+    },
+    {
+      "pickId": "2026-12-22-f-nhl-2026020599-m-celebrini-assists-0.5",
+      "actual": 1,
+      "outcome": "win",
+      "profitAtLimit": 0.6896551724137931
+    },
+    {
+      "pickId": "2026-12-22-f-nhl-2026020599-w-smith-points-0.5",
+      "actual": 2,
+      "outcome": "win",
+      "profitAtLimit": 0.625
+    },
+    {
+      "pickId": "2026-12-22-f-nhl-2026020600-l-carlsson-points-0.5",
+      "actual": 1,
+      "outcome": "win",
+      "profitAtLimit": 0.4545454545454546
+    },
+    {
+      "pickId": "2026-12-22-f-nhl-2026020599-m-celebrini-points-0.5",
+      "actual": 2,
+      "outcome": "win",
+      "profitAtLimit": 0.3076923076923077
+    },
+    {
+      "pickId": "2026-12-22-f-nhl-2026020600-j-lacombe-points-0.5",
+      "actual": 0,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-22-f-nhl-2026020600-m-marner-points-0.5",
+      "actual": 1,
+      "outcome": "win",
+      "profitAtLimit": 0.3999999999999999
+    },
+    {
+      "pickId": "2026-12-22-f-nhl-2026020600-j-eichel-points-0.5",
+      "actual": 0,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-22-f-nhl-2026020599-w-smith-sog-1.5",
+      "actual": 4,
+      "outcome": "win",
+      "profitAtLimit": 0.3076923076923077
+    },
+    {
+      "pickId": "2026-12-22-f-nhl-2026020600-b-sennecke-sog-1.5",
+      "actual": 4,
+      "outcome": "win",
+      "profitAtLimit": 0.19999999999999996
+    },
+    {
+      "pickId": "2026-12-22-f-nhl-2026020599-m-wood-sog-0.5",
+      "actual": 1,
+      "outcome": "win",
+      "profitAtLimit": 0.21097046413502119
+    },
+    {
+      "pickId": "2026-12-22-f-nhl-2026020599-m-misa-sog-0.5",
+      "actual": 0,
+      "outcome": "loss",
+      "profitAtLimit": -1
     }
   ]
 }

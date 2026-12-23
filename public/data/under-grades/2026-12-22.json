@@ -1,6 +1,6 @@
 {
   "date": "2026-12-22",
-  "gradedAt": "2026-12-23T04:02:52.879Z",
+  "gradedAt": "2026-12-23T05:53:36.457Z",
   "grades": [
     {
       "pickId": "2026-12-22-u-nhl-2026020595-k-marchenko-sog-2.5",
@@ -1351,6 +1351,132 @@
       "actual": 1,
       "outcome": "win",
       "profitAtLimit": 1.35
+    },
+    {
+      "pickId": "2026-12-22-u-nhl-2026020600-j-eichel-points-1.5",
+      "actual": 0,
+      "outcome": "win",
+      "profitAtLimit": 0.5128205128205128
+    },
+    {
+      "pickId": "2026-12-22-u-nhl-2026020600-m-marner-points-1.5",
+      "actual": 1,
+      "outcome": "win",
+      "profitAtLimit": 0.41666666666666674
+    },
+    {
+      "pickId": "2026-12-22-u-nhl-2026020599-v-dunn-sog-2.5",
+      "actual": 2,
+      "outcome": "win",
+      "profitAtLimit": 0.4347826086956521
+    },
+    {
+      "pickId": "2026-12-22-u-nhl-2026020600-m-granlund-sog-2.5",
+      "actual": 0,
+      "outcome": "win",
+      "profitAtLimit": 0.4545454545454546
+    },
+    {
+      "pickId": "2026-12-22-u-nhl-2026020599-b-mcmann-sog-2.5",
+      "actual": 1,
+      "outcome": "win",
+      "profitAtLimit": 0.5128205128205128
+    },
+    {
+      "pickId": "2026-12-22-u-nhl-2026020599-m-celebrini-points-1.5",
+      "actual": 2,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-22-u-nhl-2026020600-t-hertl-sog-2.5",
+      "actual": 1,
+      "outcome": "win",
+      "profitAtLimit": 0.5128205128205128
+    },
+    {
+      "pickId": "2026-12-22-u-nhl-2026020600-m-stone-sog-2.5",
+      "actual": 0,
+      "outcome": "win",
+      "profitAtLimit": 0.5555555555555556
+    },
+    {
+      "pickId": "2026-12-22-u-nhl-2026020599-m-beniers-sog-2.5",
+      "actual": 3,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-22-u-nhl-2026020599-b-montour-sog-2.5",
+      "actual": 3,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-22-u-nhl-2026020600-j-eichel-sog-3.5",
+      "actual": 2,
+      "outcome": "win",
+      "profitAtLimit": 0.625
+    },
+    {
+      "pickId": "2026-12-22-u-nhl-2026020600-c-gauthier-sog-4.5",
+      "actual": 4,
+      "outcome": "win",
+      "profitAtLimit": 0.6666666666666665
+    },
+    {
+      "pickId": "2026-12-22-u-nhl-2026020600-l-carlsson-sog-2.5",
+      "actual": 2,
+      "outcome": "win",
+      "profitAtLimit": 0.7407407407407407
+    },
+    {
+      "pickId": "2026-12-22-u-nhl-2026020599-w-smith-sog-2.5",
+      "actual": 4,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-22-u-nhl-2026020600-t-connelly-sog-2.5",
+      "actual": 0,
+      "outcome": "win",
+      "profitAtLimit": 0.8
+    },
+    {
+      "pickId": "2026-12-22-u-nhl-2026020600-m-marner-sog-2.5",
+      "actual": 4,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-22-u-nhl-2026020599-j-mccann-sog-2.5",
+      "actual": 4,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-22-u-nhl-2026020599-m-celebrini-sog-3.5",
+      "actual": 2,
+      "outcome": "win",
+      "profitAtLimit": 0.8
+    },
+    {
+      "pickId": "2026-12-22-u-nhl-2026020600-b-sennecke-sog-2.5",
+      "actual": 4,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-22-u-nhl-2026020600-j-eichel-sog-2.5",
+      "actual": 2,
+      "outcome": "win",
+      "profitAtLimit": 1.15
+    },
+    {
+      "pickId": "2026-12-22-u-nhl-2026020600-c-gauthier-sog-3.5",
+      "actual": 4,
+      "outcome": "loss",
+      "profitAtLimit": -1
     }
   ]
 }
