@@ -4634,7 +4634,7 @@
     },
     {
       "date": "2026-12-23",
-      "lockedAt": "2026-12-23T15:50:43.722Z",
+      "lockedAt": "2026-12-23T23:03:33.280Z",
       "rule": 4,
       "legs": [
         {
@@ -4653,7 +4653,7 @@
           "modelProb": 0.8,
           "limitOdds": -400,
           "mean": 3.5,
-          "price": -375,
+          "price": -400,
           "book": "Hard Rock",
           "streak": 10,
           "home": true,
@@ -4689,7 +4689,7 @@
           "modelProb": 0.7647058823529411,
           "limitOdds": -325,
           "mean": 6.5,
-          "price": -325,
+          "price": -300,
           "book": "Hard Rock",
           "streak": 8,
           "home": false,
@@ -4704,7 +4704,11 @@
           "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/8236188370202657158",
           "note": "Over 6.5 in 8 straight games.",
           "seasonAvg": 7.7,
-          "watch": "hot"
+          "watch": "hot",
+          "h2h": {
+            "games": 3,
+            "hits": 0
+          }
         },
         {
           "id": "2026-12-23-s-nba-401910177-d-mitchell-assists-6.5",
@@ -4722,7 +4726,7 @@
           "modelProb": 0.75,
           "limitOdds": -300,
           "mean": 6.5,
-          "price": -300,
+          "price": -325,
           "book": "Hard Rock",
           "streak": 5,
           "home": true,
@@ -4747,7 +4751,7 @@
     {
       "date": "2026-12-23",
       "sport": "multi",
-      "lockedAt": "2026-12-23T15:50:43.722Z",
+      "lockedAt": "2026-12-23T23:03:33.280Z",
       "rule": 4,
       "legs": [
         {
@@ -4766,7 +4770,7 @@
           "modelProb": 0.8,
           "limitOdds": -400,
           "mean": 3.5,
-          "price": -375,
+          "price": -400,
           "book": "Hard Rock",
           "streak": 10,
           "home": true,
@@ -4802,7 +4806,7 @@
           "modelProb": 0.7647058823529411,
           "limitOdds": -325,
           "mean": 6.5,
-          "price": -325,
+          "price": -300,
           "book": "Hard Rock",
           "streak": 8,
           "home": false,
@@ -4817,7 +4821,11 @@
           "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/8236188370202657158",
           "note": "Over 6.5 in 8 straight games.",
           "seasonAvg": 7.7,
-          "watch": "hot"
+          "watch": "hot",
+          "h2h": {
+            "games": 3,
+            "hits": 0
+          }
         },
         {
           "id": "2026-12-23-s-nba-401910177-d-mitchell-assists-6.5",
@@ -4835,7 +4843,7 @@
           "modelProb": 0.75,
           "limitOdds": -300,
           "mean": 6.5,
-          "price": -300,
+          "price": -325,
           "book": "Hard Rock",
           "streak": 5,
           "home": true,
