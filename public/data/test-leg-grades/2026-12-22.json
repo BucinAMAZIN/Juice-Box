@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-22",
+  "gradedAt": "2026-12-23T03:03:09.827Z",
+  "grades": [
+    {
+      "pickId": "2026-12-22-w-nhl-2026020592-t-kartye-sog-0.5",
+      "actual": 1,
+      "outcome": "win",
+      "profitAtLimit": 0.19999999999999996
+    },
+    {
+      "pickId": "2026-12-22-w-nhl-2026020593-k-letang-sog-0.5",
+      "actual": 0,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-22-w-nhl-2026020590-p-broberg-sog-0.5",
+      "actual": 3,
+      "outcome": "win",
+      "profitAtLimit": 0.18214936247723124
+    },
+    {
+      "pickId": "2026-12-22-w-nhl-2026020590-m-mctavish-sog-0.5",
+      "actual": 4,
+      "outcome": "win",
+      "profitAtLimit": 0.21097046413502119
+    }
+  ]
+}
