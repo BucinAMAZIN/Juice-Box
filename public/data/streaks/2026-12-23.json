@@ -10405,7 +10405,11 @@
       "teamName": "Suns",
       "note": "Over 33.5 in 5 straight games.",
       "seasonAvg": 29.6,
-      "watch": "hot"
+      "watch": "hot",
+      "split": {
+        "games": 20,
+        "hits": 7
+      }
     },
     {
       "id": "2026-12-23-s-nba-401910173-n-reid-assists-2.5",
@@ -15084,7 +15088,11 @@
       "avg": 1.2,
       "teamName": "Mavericks",
       "note": "Over 0.5 in 5 straight games.",
-      "seasonAvg": 1.3
+      "seasonAvg": 1.3,
+      "h2h": {
+        "games": 5,
+        "hits": 1
+      }
     },
     {
       "id": "2026-12-23-s-nba-401910186-a-gordon-stocks-0.5",
@@ -19961,6 +19969,74 @@
       "teamName": "Grizzlies",
       "note": "Over 6.5 in 6 straight games.",
       "seasonAvg": 10.7
+    },
+    {
+      "id": "2026-12-23-s-nba-401910183-k-oubre-points-4.5",
+      "createdAt": "2026-12-23T20:10:54.423Z",
+      "gameStart": "2026-12-24T02:00Z",
+      "gameId": 401910183,
+      "sport": "nba",
+      "kind": "streak",
+      "player": "Kelly Oubre",
+      "team": "IND",
+      "opponent": "PHX",
+      "market": "points",
+      "line": 4.5,
+      "side": "over",
+      "modelProb": 0.45248868778280543,
+      "limitOdds": 121,
+      "mean": 4.5,
+      "price": 121,
+      "book": "Polymarket",
+      "streak": 19,
+      "home": false,
+      "alt": false,
+      "h2h": {
+        "games": 4,
+        "hits": 4
+      },
+      "split": {
+        "games": 13,
+        "hits": 13
+      },
+      "avg": 15.26,
+      "teamName": "Pacers",
+      "note": "Over 4.5 in 19 straight games.",
+      "seasonAvg": 13.3
+    },
+    {
+      "id": "2026-12-23-s-nba-401910184-c-sexton-points-5.5",
+      "createdAt": "2026-12-23T20:10:54.423Z",
+      "gameStart": "2026-12-24T03:00Z",
+      "gameId": 401910184,
+      "sport": "nba",
+      "kind": "streak",
+      "player": "Collin Sexton",
+      "team": "LAL",
+      "opponent": "DEN",
+      "market": "points",
+      "line": 5.5,
+      "side": "over",
+      "modelProb": 0.7777777777777779,
+      "limitOdds": -350,
+      "mean": 5.5,
+      "price": -350,
+      "book": "Fanatics",
+      "streak": 8,
+      "home": true,
+      "alt": true,
+      "h2h": {
+        "games": 7,
+        "hits": 7
+      },
+      "split": {
+        "games": 7,
+        "hits": 7
+      },
+      "avg": 9.88,
+      "teamName": "Lakers",
+      "note": "Over 5.5 in 8 straight games.",
+      "seasonAvg": 10.1
     }
   ],
   "tickets": [],
