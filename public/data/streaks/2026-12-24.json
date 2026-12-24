@@ -538,6 +538,37 @@
       "sid": "6845814762234839448",
       "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/6845814762234839448",
       "note": "Over 1.5 in 5 straight games."
+    },
+    {
+      "id": "2026-12-24-s-nfl-401873140-n-collins-receptions-2.5",
+      "createdAt": "2026-12-24T17:31:16.289Z",
+      "gameStart": "2026-12-25T01:15Z",
+      "gameId": 401873140,
+      "sport": "nfl",
+      "kind": "streak",
+      "player": "Nico Collins",
+      "team": "HOU",
+      "opponent": "PHI",
+      "market": "receptions",
+      "line": 2.5,
+      "side": "over",
+      "modelProb": 0.840255591054313,
+      "limitOdds": -526,
+      "mean": 2.5,
+      "price": -526,
+      "book": "Hard Rock",
+      "streak": 7,
+      "home": false,
+      "alt": true,
+      "split": {
+        "games": 20,
+        "hits": 20
+      },
+      "avg": 5.29,
+      "teamName": "Texans",
+      "sid": "262809168784785819",
+      "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/262809168784785819",
+      "note": "Over 2.5 in 7 straight games."
     }
   ],
   "tickets": [],
