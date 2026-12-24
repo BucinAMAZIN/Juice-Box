@@ -1,6 +1,6 @@
 {
   "date": "2026-12-24",
-  "generatedAt": "2026-12-24T22:28:56.098Z",
+  "generatedAt": "2026-12-24T23:19:38.975Z",
   "picks": [
     {
       "id": "2026-12-24-u-nfl-401873140-w-marks-rushRecYds-67.5",
@@ -116,6 +116,33 @@
       "overPrice": -110,
       "home": false,
       "note": "Under 41.5: line is above his season average of 38.2."
+    },
+    {
+      "id": "2026-12-24-u-nfl-401873140-t-mckee-passYds-169.5",
+      "createdAt": "2026-12-24T23:19:38.975Z",
+      "gameStart": "2026-12-25T01:15Z",
+      "gameId": 401873140,
+      "sport": "nfl",
+      "kind": "under",
+      "player": "Tanner McKee",
+      "team": "PHI",
+      "opponent": "HOU",
+      "teamName": "Eagles",
+      "market": "passYds",
+      "line": 169.5,
+      "side": "under",
+      "price": -115,
+      "limitOdds": -115,
+      "modelProb": 0.5348837209302326,
+      "mean": 169.5,
+      "book": "Hard Rock",
+      "sid": "2700660503954456978",
+      "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/2700660503954456978",
+      "seasonAvg": 140.8,
+      "aboveAvg": true,
+      "recentAvg": 157.5,
+      "home": true,
+      "note": "Under 169.5: line is above his season average of 140.8."
     },
     {
       "id": "2026-12-24-u-nfl-401873140-t-mckee-passYds-171.5",
