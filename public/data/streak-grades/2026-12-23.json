@@ -1,6 +1,6 @@
 {
   "date": "2026-12-23",
-  "gradedAt": "2026-12-24T04:01:01.442Z",
+  "gradedAt": "2026-12-24T05:55:48.042Z",
   "grades": [
     {
       "pickId": "2026-12-23-s-nba-401910173-w-carter-rebounds-5.5",
@@ -2533,6 +2533,246 @@
       "actual": 0,
       "outcome": "loss",
       "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-23-s-nba-401910183-o-toppin-points-7.5",
+      "actual": 25,
+      "outcome": "win",
+      "profitAtLimit": 0.4201680672268908
+    },
+    {
+      "pickId": "2026-12-23-s-nba-401910183-o-toppin-points-6.5",
+      "actual": 25,
+      "outcome": "win",
+      "profitAtLimit": 0.3003003003003002
+    },
+    {
+      "pickId": "2026-12-23-s-nba-401910183-a-nembhard-rebounds-1.5",
+      "actual": 5,
+      "outcome": "win",
+      "profitAtLimit": 0.23474178403755874
+    },
+    {
+      "pickId": "2026-12-23-s-nba-401910183-a-nesmith-threes-1.5",
+      "actual": 3,
+      "outcome": "win",
+      "profitAtLimit": 0.5263157894736841
+    },
+    {
+      "pickId": "2026-12-23-s-nba-401910183-a-nesmith-points-9.5",
+      "actual": 24,
+      "outcome": "win",
+      "profitAtLimit": 0.2666666666666666
+    },
+    {
+      "pickId": "2026-12-23-s-nba-401910183-o-toppin-points-8.5",
+      "actual": 25,
+      "outcome": "win",
+      "profitAtLimit": 0.5813953488372094
+    },
+    {
+      "pickId": "2026-12-23-s-nba-401910183-i-zubac-rebounds-7.5",
+      "actual": 8,
+      "outcome": "win",
+      "profitAtLimit": 0.21097046413502119
+    },
+    {
+      "pickId": "2026-12-23-s-nba-401910183-m-bridges-threes-1.5",
+      "actual": 0,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-23-s-nba-401910183-m-bridges-points-11.5",
+      "actual": 8,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-23-s-nba-401910183-a-nesmith-threes-2.5",
+      "actual": 3,
+      "outcome": "win",
+      "profitAtLimit": 1.5
+    },
+    {
+      "pickId": "2026-12-23-s-nba-401910183-d-booker-points-30.5",
+      "actual": 26,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-23-s-nba-401910183-o-toppin-assists-1.5",
+      "actual": 0,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-23-s-nba-401910183-d-booker-pr-33.5",
+      "actual": 28,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-23-s-nba-401910183-d-booker-points-28.5",
+      "actual": 26,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-23-s-nba-401910183-d-booker-pr-32.5",
+      "actual": 28,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-23-s-nba-401910183-d-booker-pr-31.5",
+      "actual": 28,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-23-s-nba-401910183-d-booker-pa-34.5",
+      "actual": 27,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-23-s-nba-401910183-d-booker-points-29",
+      "actual": 26,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-23-s-nba-401910183-d-booker-points-27.5",
+      "actual": 26,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-23-s-nba-401910183-d-booker-points-26.5",
+      "actual": 26,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-23-s-nba-401910183-d-booker-pra-35.5",
+      "actual": 29,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-23-s-nba-401910183-a-nesmith-points-12.5",
+      "actual": 24,
+      "outcome": "win",
+      "profitAtLimit": 0.5714285714285714
+    },
+    {
+      "pickId": "2026-12-23-s-nba-401910183-d-booker-pra-34.5",
+      "actual": 29,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-23-s-nba-401910183-d-booker-pr-30.5",
+      "actual": 28,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-23-s-nba-401910183-d-booker-pr-29.5",
+      "actual": 28,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-23-s-nba-401910183-a-nesmith-points-11.5",
+      "actual": 24,
+      "outcome": "win",
+      "profitAtLimit": 0.4545454545454546
+    },
+    {
+      "pickId": "2026-12-23-s-nba-401910183-d-booker-points-25.5",
+      "actual": 26,
+      "outcome": "win",
+      "profitAtLimit": 0.4545454545454546
+    },
+    {
+      "pickId": "2026-12-23-s-nba-401910183-d-booker-pra-33.5",
+      "actual": 29,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-23-s-nba-401910183-d-booker-pr-28.5",
+      "actual": 28,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-23-s-nba-401910183-d-booker-pra-32.5",
+      "actual": 29,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-23-s-nba-401910183-k-maluach-rebounds-5.5",
+      "actual": 4,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-23-s-nba-401910183-d-booker-pr-27.5",
+      "actual": 28,
+      "outcome": "win",
+      "profitAtLimit": 0.2857142857142856
+    },
+    {
+      "pickId": "2026-12-23-s-nba-401910183-o-toppin-threes-0.5",
+      "actual": 5,
+      "outcome": "win",
+      "profitAtLimit": 0.2666666666666666
+    },
+    {
+      "pickId": "2026-12-23-s-nba-401910183-m-bridges-pra-19.5",
+      "actual": 12,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-23-s-nba-401910183-d-booker-points-24.5",
+      "actual": 26,
+      "outcome": "win",
+      "profitAtLimit": 0.36363636363636376
+    },
+    {
+      "pickId": "2026-12-23-s-nba-401910183-k-oubre-points-4.5",
+      "actual": 6,
+      "outcome": "win",
+      "profitAtLimit": 1.21
+    },
+    {
+      "pickId": "2026-12-23-s-nba-401910183-a-nesmith-pr-13.5",
+      "actual": 27,
+      "outcome": "win",
+      "profitAtLimit": 0.25
+    },
+    {
+      "pickId": "2026-12-23-s-nba-401910183-a-nesmith-points-10.5",
+      "actual": 24,
+      "outcome": "win",
+      "profitAtLimit": 0.33333333333333326
+    },
+    {
+      "pickId": "2026-12-23-s-nba-401910183-k-maluach-ra-6.5",
+      "actual": 4,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-23-s-nba-401910183-a-nembhard-assists-5.5",
+      "actual": 9,
+      "outcome": "win",
+      "profitAtLimit": 0.25
     }
   ]
 }
