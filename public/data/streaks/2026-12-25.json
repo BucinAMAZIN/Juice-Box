@@ -8749,6 +8749,40 @@
       "note": "Over 1.5 in 5 straight games.",
       "seasonAvg": 3.9,
       "watch": "hot"
+    },
+    {
+      "id": "2026-12-25-s-nba-401909100-k-williams-points-5.5",
+      "createdAt": "2026-12-25T19:29:06.252Z",
+      "gameStart": "2026-12-26T01:00Z",
+      "gameId": 401909100,
+      "sport": "nba",
+      "kind": "streak",
+      "player": "Kenrich Williams",
+      "team": "OKC",
+      "opponent": "MIN",
+      "market": "points",
+      "line": 5.5,
+      "side": "over",
+      "modelProb": 0.7950819672131147,
+      "limitOdds": -388,
+      "mean": 5.5,
+      "price": -388,
+      "book": "Draftkings",
+      "streak": 19,
+      "home": false,
+      "alt": true,
+      "h2h": {
+        "games": 13,
+        "hits": 5
+      },
+      "split": {
+        "games": 11,
+        "hits": 11
+      },
+      "avg": 10.32,
+      "teamName": "Thunder",
+      "note": "Over 5.5 in 19 straight games.",
+      "seasonAvg": 8.9
     }
   ],
   "tickets": [],
