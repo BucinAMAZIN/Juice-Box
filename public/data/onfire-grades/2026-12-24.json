@@ -1,0 +1,282 @@
+{
+  "date": "2026-12-24",
+  "gradedAt": "2026-12-25T04:32:54.354Z",
+  "grades": [
+    {
+      "pickId": "2026-12-24-f-nfl-401873140-t-dell-receptions-2.5",
+      "actual": 0,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-24-f-nfl-401873140-t-dell-recYds-24.5",
+      "actual": 0,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-24-f-nfl-401873140-m-harrison-recYds-19.5",
+      "actual": 66,
+      "outcome": "win",
+      "profitAtLimit": 0.5319148936170213
+    },
+    {
+      "pickId": "2026-12-24-f-nfl-401873140-c-stroud-passYds-189.5",
+      "actual": 114,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-24-f-nfl-401873140-t-dell-recYds-14.5",
+      "actual": 0,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-24-f-nfl-401873140-c-stroud-passYds-179.5",
+      "actual": 114,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-24-f-nfl-401873140-m-harrison-recYds-14.5",
+      "actual": 66,
+      "outcome": "win",
+      "profitAtLimit": 0.3448275862068966
+    },
+    {
+      "pickId": "2026-12-24-f-nfl-401873140-m-harrison-recYds-17.5",
+      "actual": 66,
+      "outcome": "win",
+      "profitAtLimit": 0.3134796238244515
+    },
+    {
+      "pickId": "2026-12-24-f-nfl-401873140-m-harrison-receptions-1.5",
+      "actual": 6,
+      "outcome": "win",
+      "profitAtLimit": 0.2857142857142856
+    },
+    {
+      "pickId": "2026-12-24-f-nfl-401873140-c-stroud-passYds-174.5",
+      "actual": 114,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-24-f-nfl-401873140-c-stroud-passYds-169.5",
+      "actual": 114,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-24-f-nfl-401873140-c-stroud-passTds-0.5",
+      "actual": 2,
+      "outcome": "win",
+      "profitAtLimit": 0.25773195876288657
+    },
+    {
+      "pickId": "2026-12-24-f-nfl-401873140-t-dell-receptions-1.5",
+      "actual": 0,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-24-f-nfl-401873140-m-lemon-receptions-2.5",
+      "actual": 4,
+      "outcome": "win",
+      "profitAtLimit": 0.5434782608695652
+    },
+    {
+      "pickId": "2026-12-24-f-nfl-401873140-d-smith-recYds-39.5",
+      "actual": 44,
+      "outcome": "win",
+      "profitAtLimit": 0.3999999999999999
+    },
+    {
+      "pickId": "2026-12-24-f-nfl-401873140-d-schultz-recYds-9.5",
+      "actual": 0,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-24-f-nfl-401873140-x-hutchinson-receptions-1.5",
+      "actual": 3,
+      "outcome": "win",
+      "profitAtLimit": 0.2197802197802199
+    },
+    {
+      "pickId": "2026-12-24-f-nfl-401873140-d-schultz-receptions-1.5",
+      "actual": 0,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-24-f-nfl-401873140-c-stroud-passYds-209.5",
+      "actual": 114,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-24-f-nfl-401873140-d-smith-recYds-49.5",
+      "actual": 44,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-24-f-nfl-401873140-c-stroud-passYds-210.5",
+      "actual": 114,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-24-f-nfl-401873140-c-stroud-passYds-206.5",
+      "actual": 114,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-24-f-nfl-401873140-c-stroud-passYds-199.5",
+      "actual": 114,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-24-f-nfl-401873140-w-marks-rushRecYds-44.5",
+      "actual": 79,
+      "outcome": "win",
+      "profitAtLimit": 0.5
+    },
+    {
+      "pickId": "2026-12-24-f-nfl-401873140-d-smith-recYds-47.5",
+      "actual": 44,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-24-f-nfl-401873140-d-smith-recYds-44.5",
+      "actual": 44,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-24-f-nfl-401873140-c-stroud-passYds-196.5",
+      "actual": 114,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-24-f-nfl-401873140-w-marks-rushRecYds-47.5",
+      "actual": 79,
+      "outcome": "win",
+      "profitAtLimit": 0.35460992907801425
+    },
+    {
+      "pickId": "2026-12-24-f-nfl-401873140-w-marks-rushRecYds-39.5",
+      "actual": 79,
+      "outcome": "win",
+      "profitAtLimit": 0.3496503496503496
+    },
+    {
+      "pickId": "2026-12-24-f-nfl-401873140-m-lemon-receptions-1.5",
+      "actual": 4,
+      "outcome": "win",
+      "profitAtLimit": 0.19999999999999996
+    },
+    {
+      "pickId": "2026-12-24-f-nfl-401873140-c-stroud-passYds-207.5",
+      "actual": 114,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-24-f-nfl-401873140-d-smith-recYds-46.5",
+      "actual": 44,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-24-f-nfl-401873140-c-stroud-passYds-197.5",
+      "actual": 114,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-24-f-nfl-401873140-d-schultz-recYds-12.5",
+      "actual": 0,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-24-f-nfl-401873140-n-collins-recYds-29.5",
+      "actual": 8,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-24-f-nfl-401873140-n-collins-recYds-24.5",
+      "actual": 8,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-24-f-nfl-401873140-c-stroud-rushYds-4.5",
+      "actual": 15,
+      "outcome": "win",
+      "profitAtLimit": 0.25
+    },
+    {
+      "pickId": "2026-12-24-f-nfl-401873140-c-stroud-passYds-208.5",
+      "actual": 114,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-24-f-nfl-401873140-c-stroud-passYds-159.5",
+      "actual": 114,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-24-f-nfl-401873140-n-collins-receptions-2.5",
+      "actual": 3,
+      "outcome": "win",
+      "profitAtLimit": 0.19999999999999996
+    },
+    {
+      "pickId": "2026-12-24-f-nfl-401873140-c-stroud-passYds-205.5",
+      "actual": 114,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-24-f-nfl-401873140-c-stroud-passYds-195.5",
+      "actual": 114,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-24-f-nfl-401873140-d-schultz-recYds-11.5",
+      "actual": 0,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-24-f-nfl-401873140-t-dell-recYds-9.5",
+      "actual": 0,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-24-f-nfl-401873140-c-stroud-passYds-204.5",
+      "actual": 114,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-24-f-nfl-401873140-c-stroud-passYds-194.5",
+      "actual": 114,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    }
+  ]
+}

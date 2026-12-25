@@ -1,0 +1,78 @@
+{
+  "date": "2026-12-24",
+  "gradedAt": "2026-12-25T04:32:49.214Z",
+  "grades": [
+    {
+      "pickId": "2026-12-24-u-nfl-401873140-w-marks-rushRecYds-67.5",
+      "actual": 79,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-24-u-nfl-401873140-w-marks-rushYds-51.5",
+      "actual": 68,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-24-u-nfl-401873140-w-marks-rushYds-52.5",
+      "actual": 68,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-24-u-nfl-401873140-w-marks-rushYds-41.5",
+      "actual": 68,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-24-u-nfl-401873140-t-mckee-passYds-169.5",
+      "actual": 119,
+      "outcome": "win",
+      "profitAtLimit": 0.8695652173913042
+    },
+    {
+      "pickId": "2026-12-24-u-nfl-401873140-t-mckee-passYds-171.5",
+      "actual": 119,
+      "outcome": "win",
+      "profitAtLimit": 0.8695652173913042
+    },
+    {
+      "pickId": "2026-12-24-u-nfl-401873140-t-mckee-passYds-172.5",
+      "actual": 119,
+      "outcome": "win",
+      "profitAtLimit": 0.8695652173913042
+    },
+    {
+      "pickId": "2026-12-24-u-nfl-401873140-t-mckee-passYds-173.5",
+      "actual": 119,
+      "outcome": "win",
+      "profitAtLimit": 0.8695652173913042
+    },
+    {
+      "pickId": "2026-12-24-u-nfl-401873140-w-marks-rushRecYds-53.5",
+      "actual": 79,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-24-u-nfl-401873140-w-marks-rushRecYds-55.5",
+      "actual": 79,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-24-u-nfl-401873140-w-marks-rushYds-38.5",
+      "actual": 68,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-24-u-nfl-401873140-w-marks-rushYds-40.5",
+      "actual": 68,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    }
+  ]
+}
