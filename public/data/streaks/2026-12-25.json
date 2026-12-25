@@ -4170,7 +4170,11 @@
       "sid": "1651190578821595532",
       "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/1651190578821595532",
       "note": "Over 6.5 in 6 straight games.",
-      "seasonAvg": 8.9
+      "seasonAvg": 8.9,
+      "h2h": {
+        "games": 8,
+        "hits": 2
+      }
     },
     {
       "id": "2026-12-25-s-nba-401909098-d-mitchell-pra-19.5",
@@ -5274,7 +5278,11 @@
       "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/4394928912507994537",
       "note": "Over 9.5 in 5 straight games.",
       "seasonAvg": 8.6,
-      "watch": "hot"
+      "watch": "hot",
+      "h2h": {
+        "games": 9,
+        "hits": 2
+      }
     },
     {
       "id": "2026-12-25-s-nba-401909098-d-mitchell-assists-7.5",
@@ -8339,6 +8347,204 @@
       "teamName": "Spurs",
       "note": "Over 23.5 in 17 straight games.",
       "seasonAvg": 31.6
+    },
+    {
+      "id": "2026-12-25-s-nba-401909098-d-white-pr-13.5",
+      "createdAt": "2026-12-25T17:30:49.358Z",
+      "gameStart": "2026-12-25T19:30Z",
+      "gameId": 401909098,
+      "sport": "nba",
+      "kind": "streak",
+      "player": "Derrick White",
+      "team": "BOS",
+      "opponent": "MIA",
+      "market": "pr",
+      "line": 13.5,
+      "side": "over",
+      "modelProb": 0.8,
+      "limitOdds": -400,
+      "mean": 13.5,
+      "price": -400,
+      "book": "Sportsbet",
+      "streak": 9,
+      "home": true,
+      "alt": true,
+      "h2h": {
+        "games": 8,
+        "hits": 7
+      },
+      "split": {
+        "games": 7,
+        "hits": 7
+      },
+      "avg": 21,
+      "teamName": "Celtics",
+      "note": "Over 13.5 in 9 straight games.",
+      "seasonAvg": 17.1
+    },
+    {
+      "id": "2026-12-25-s-nba-401909101-s-curry-points-9.5",
+      "createdAt": "2026-12-25T17:30:49.358Z",
+      "gameStart": "2026-12-26T03:30Z",
+      "gameId": 401909101,
+      "sport": "nba",
+      "kind": "streak",
+      "player": "Stephen Curry",
+      "team": "GSW",
+      "opponent": "DEN",
+      "market": "points",
+      "line": 9.5,
+      "side": "over",
+      "modelProb": 0.5833333333333333,
+      "limitOdds": -140,
+      "mean": 9.5,
+      "price": -140,
+      "book": "Polymarket",
+      "streak": 7,
+      "home": true,
+      "alt": true,
+      "h2h": {
+        "games": 6,
+        "hits": 6
+      },
+      "split": {
+        "games": 14,
+        "hits": 14
+      },
+      "avg": 30.86,
+      "teamName": "Warriors",
+      "note": "Over 9.5 in 7 straight games.",
+      "seasonAvg": 29.1
+    },
+    {
+      "id": "2026-12-25-s-nba-401909101-s-curry-points-14.5",
+      "createdAt": "2026-12-25T17:30:49.358Z",
+      "gameStart": "2026-12-26T03:30Z",
+      "gameId": 401909101,
+      "sport": "nba",
+      "kind": "streak",
+      "player": "Stephen Curry",
+      "team": "GSW",
+      "opponent": "DEN",
+      "market": "points",
+      "line": 14.5,
+      "side": "over",
+      "modelProb": 0.5833333333333333,
+      "limitOdds": -140,
+      "mean": 14.5,
+      "price": -140,
+      "book": "Polymarket",
+      "streak": 7,
+      "home": true,
+      "alt": true,
+      "h2h": {
+        "games": 6,
+        "hits": 6
+      },
+      "split": {
+        "games": 12,
+        "hits": 12
+      },
+      "avg": 30.86,
+      "teamName": "Warriors",
+      "note": "Over 14.5 in 7 straight games.",
+      "seasonAvg": 29.1
+    },
+    {
+      "id": "2026-12-25-s-nba-401909100-b-stirtz-ra-2.5",
+      "createdAt": "2026-12-25T17:30:49.358Z",
+      "gameStart": "2026-12-26T01:00Z",
+      "gameId": 401909100,
+      "sport": "nba",
+      "kind": "streak",
+      "player": "Bennett Stirtz",
+      "team": "OKC",
+      "opponent": "MIN",
+      "market": "ra",
+      "line": 2.5,
+      "side": "over",
+      "modelProb": 0.7894736842105263,
+      "limitOdds": -375,
+      "mean": 2.5,
+      "price": -375,
+      "book": "Thescore",
+      "streak": 7,
+      "home": false,
+      "alt": true,
+      "h2h": {
+        "games": 1,
+        "hits": 1
+      },
+      "split": {
+        "games": 5,
+        "hits": 5
+      },
+      "avg": 5.43,
+      "teamName": "Thunder",
+      "note": "Over 2.5 in 7 straight games.",
+      "seasonAvg": 3.6,
+      "watch": "hot"
+    },
+    {
+      "id": "2026-12-25-s-nba-401909098-b-scheierman-ra-4.5",
+      "createdAt": "2026-12-25T17:30:49.358Z",
+      "gameStart": "2026-12-25T19:30Z",
+      "gameId": 401909098,
+      "sport": "nba",
+      "kind": "streak",
+      "player": "Baylor Scheierman",
+      "team": "BOS",
+      "opponent": "MIA",
+      "market": "ra",
+      "line": 4.5,
+      "side": "over",
+      "modelProb": 0.6753246753246753,
+      "limitOdds": -208,
+      "mean": 4.5,
+      "price": -208,
+      "book": "Dabble",
+      "streak": 6,
+      "home": true,
+      "alt": false,
+      "split": {
+        "games": 5,
+        "hits": 5
+      },
+      "avg": 10.5,
+      "teamName": "Celtics",
+      "note": "Over 4.5 in 6 straight games.",
+      "seasonAvg": 5.9,
+      "watch": "hot"
+    },
+    {
+      "id": "2026-12-25-s-nba-401909098-b-portis-assists-0.5",
+      "createdAt": "2026-12-25T17:30:49.358Z",
+      "gameStart": "2026-12-25T19:30Z",
+      "gameId": 401909098,
+      "sport": "nba",
+      "kind": "streak",
+      "player": "Bobby Portis",
+      "team": "MIA",
+      "opponent": "BOS",
+      "market": "assists",
+      "line": 0.5,
+      "side": "over",
+      "modelProb": 0.6551724137931035,
+      "limitOdds": -190,
+      "mean": 0.5,
+      "price": -190,
+      "book": "Bet99",
+      "streak": 5,
+      "home": false,
+      "alt": true,
+      "h2h": {
+        "games": 4,
+        "hits": 3
+      },
+      "avg": 1.2,
+      "teamName": "Heat",
+      "note": "Over 0.5 in 5 straight games.",
+      "seasonAvg": 1.1
     }
   ],
   "tickets": [],
