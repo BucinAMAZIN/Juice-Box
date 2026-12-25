@@ -1,6 +1,6 @@
 {
   "date": "2026-12-25",
-  "gradedAt": "2026-12-25T21:33:28.106Z",
+  "gradedAt": "2026-12-25T22:32:52.884Z",
   "grades": [
     {
       "pickId": "2026-12-25-u-nba-401909097-j-brunson-threes-2.5",
@@ -211,6 +211,216 @@
       "actual": 105,
       "outcome": "loss",
       "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-25-u-nba-401909098-p-pritchard-threes-2.5",
+      "actual": 3,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-25-u-nba-401909098-n-queta-threes-0.5",
+      "actual": 1,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-25-u-nba-401909098-k-thompson-rebounds-2.5",
+      "actual": 2,
+      "outcome": "win",
+      "profitAtLimit": 0.5714285714285714
+    },
+    {
+      "pickId": "2026-12-25-u-nba-401909098-b-adebayo-threes-1.5",
+      "actual": 0,
+      "outcome": "win",
+      "profitAtLimit": 0.5882352941176472
+    },
+    {
+      "pickId": "2026-12-25-u-nba-401909098-j-tatum-threes-3.5",
+      "actual": 5,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-25-u-nba-401909098-j-walsh-rebounds-3.5",
+      "actual": 7,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-25-u-nba-401909098-b-adebayo-assists-3.5",
+      "actual": 2,
+      "outcome": "win",
+      "profitAtLimit": 0.6451612903225805
+    },
+    {
+      "pickId": "2026-12-25-u-nba-401909098-b-scheierman-threes-1.5",
+      "actual": 3,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-25-u-nba-401909098-d-white-assists-5.5",
+      "actual": 2,
+      "outcome": "win",
+      "profitAtLimit": 0.7142857142857144
+    },
+    {
+      "pickId": "2026-12-25-u-nba-401909098-j-tatum-rebounds-8.5",
+      "actual": 4,
+      "outcome": "win",
+      "profitAtLimit": 0.7142857142857144
+    },
+    {
+      "pickId": "2026-12-25-u-nba-401909098-m-robinson-rebounds-7.5",
+      "actual": 6,
+      "outcome": "win",
+      "profitAtLimit": 0.7142857142857144
+    },
+    {
+      "pickId": "2026-12-25-u-nba-401909098-d-white-threes-2.5",
+      "actual": 2,
+      "outcome": "win",
+      "profitAtLimit": 0.7407407407407407
+    },
+    {
+      "pickId": "2026-12-25-u-nba-401909098-p-larsson-rebounds-3.5",
+      "actual": 1,
+      "outcome": "win",
+      "profitAtLimit": 0.7407407407407407
+    },
+    {
+      "pickId": "2026-12-25-u-nba-401909098-j-tatum-ra-15.5",
+      "actual": 13,
+      "outcome": "win",
+      "profitAtLimit": 0.8
+    },
+    {
+      "pickId": "2026-12-25-u-nba-401909098-p-pritchard-points-15.5",
+      "actual": 19,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-25-u-nba-401909098-p-pritchard-pra-23.5",
+      "actual": 27,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-25-u-nba-401909098-b-adebayo-ra-12.5",
+      "actual": 9,
+      "outcome": "win",
+      "profitAtLimit": 0.8333333333333335
+    },
+    {
+      "pickId": "2026-12-25-u-nba-401909098-j-tatum-points-28.5",
+      "actual": 30,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-25-u-nba-401909098-p-pritchard-pr-18.5",
+      "actual": 21,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-25-u-nba-401909098-d-white-pr-18.5",
+      "actual": 26,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-25-u-nba-401909098-j-tatum-pr-36.5",
+      "actual": 34,
+      "outcome": "win",
+      "profitAtLimit": 0.8695652173913042
+    },
+    {
+      "pickId": "2026-12-25-u-nba-401909098-p-george-points-19.5",
+      "actual": 6,
+      "outcome": "win",
+      "profitAtLimit": 0.8695652173913042
+    },
+    {
+      "pickId": "2026-12-25-u-nba-401909098-p-george-pr-24.5",
+      "actual": 9,
+      "outcome": "win",
+      "profitAtLimit": 0.8695652173913042
+    },
+    {
+      "pickId": "2026-12-25-u-nba-401909098-p-george-pra-28.5",
+      "actual": 11,
+      "outcome": "win",
+      "profitAtLimit": 0.8695652173913042
+    },
+    {
+      "pickId": "2026-12-25-u-nba-401909098-p-pritchard-assists-4.5",
+      "actual": 6,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-25-u-nba-401909098-p-pritchard-pra-22.5",
+      "actual": 27,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-25-u-nba-401909098-p-pritchard-ra-7.5",
+      "actual": 8,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-25-u-nba-401909098-j-tatum-pra-43.5",
+      "actual": 43,
+      "outcome": "win",
+      "profitAtLimit": 0.9090909090909092
+    },
+    {
+      "pickId": "2026-12-25-u-nba-401909098-p-pritchard-pr-17.5",
+      "actual": 21,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-25-u-nba-401909098-d-white-points-14.5",
+      "actual": 20,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-25-u-nba-401909098-d-white-pr-17.5",
+      "actual": 26,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-25-u-nba-401909098-d-white-pra-23.5",
+      "actual": 28,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-25-u-nba-401909098-m-robinson-pr-12.5",
+      "actual": 6,
+      "outcome": "win",
+      "profitAtLimit": 0.9523809523809523
+    },
+    {
+      "pickId": "2026-12-25-u-nba-401909098-j-tatum-ra-14.5",
+      "actual": 13,
+      "outcome": "win",
+      "profitAtLimit": 1.0499999999999998
+    },
+    {
+      "pickId": "2026-12-25-u-nba-401909098-j-tatum-rebounds-7.5",
+      "actual": 4,
+      "outcome": "win",
+      "profitAtLimit": 1.1
     }
   ]
 }
