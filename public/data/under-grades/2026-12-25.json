@@ -1,6 +1,6 @@
 {
   "date": "2026-12-25",
-  "gradedAt": "2026-12-25T20:04:08.066Z",
+  "gradedAt": "2026-12-25T21:33:28.106Z",
   "grades": [
     {
       "pickId": "2026-12-25-u-nba-401909097-j-brunson-threes-2.5",
@@ -137,6 +137,78 @@
     {
       "pickId": "2026-12-25-u-nba-401909097-j-hart-ra-11.5",
       "actual": 13,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-25-u-nfl-401873141-k-monangai-receptions-1.5",
+      "actual": 2,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-25-u-nfl-401873141-s-williams-receptions-3.5",
+      "actual": 6,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-25-u-nfl-401873141-m-golden-receptions-5.5",
+      "actual": 4,
+      "outcome": "win",
+      "profitAtLimit": 0.6451612903225805
+    },
+    {
+      "pickId": "2026-12-25-u-nfl-401873141-c-williams-rushYds-22.5",
+      "actual": 6,
+      "outcome": "win",
+      "profitAtLimit": 0.8333333333333335
+    },
+    {
+      "pickId": "2026-12-25-u-nfl-401873141-j-love-rushYds-6.5",
+      "actual": 4,
+      "outcome": "win",
+      "profitAtLimit": 0.8333333333333335
+    },
+    {
+      "pickId": "2026-12-25-u-nfl-401873141-j-jacobs-rushRecYds-78.5",
+      "actual": 36,
+      "outcome": "win",
+      "profitAtLimit": 0.8695652173913042
+    },
+    {
+      "pickId": "2026-12-25-u-nfl-401873141-j-jacobs-rushRecYds-79.5",
+      "actual": 36,
+      "outcome": "win",
+      "profitAtLimit": 0.8695652173913042
+    },
+    {
+      "pickId": "2026-12-25-u-nfl-401873141-j-jacobs-rushYds-55.5",
+      "actual": 29,
+      "outcome": "win",
+      "profitAtLimit": 0.8695652173913042
+    },
+    {
+      "pickId": "2026-12-25-u-nfl-401873141-j-jacobs-rushYds-56.5",
+      "actual": 29,
+      "outcome": "win",
+      "profitAtLimit": 0.8695652173913042
+    },
+    {
+      "pickId": "2026-12-25-u-nfl-401873141-j-jacobs-rushYds-57.5",
+      "actual": 29,
+      "outcome": "win",
+      "profitAtLimit": 0.8695652173913042
+    },
+    {
+      "pickId": "2026-12-25-u-nfl-401873141-s-williams-recYds-34.5",
+      "actual": 105,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-25-u-nfl-401873141-s-williams-rushRecYds-42.5",
+      "actual": 105,
       "outcome": "loss",
       "profitAtLimit": -1
     }

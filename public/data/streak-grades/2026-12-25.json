@@ -1,6 +1,6 @@
 {
   "date": "2026-12-25",
-  "gradedAt": "2026-12-25T20:00:58.587Z",
+  "gradedAt": "2026-12-25T21:30:57.502Z",
   "grades": [
     {
       "pickId": "2026-12-25-s-nba-401909097-k-towns-ra-13.5",
@@ -343,6 +343,36 @@
       "actual": 41,
       "outcome": "win",
       "profitAtLimit": 0.25
+    },
+    {
+      "pickId": "2026-12-25-s-nfl-401873141-d-swift-rushAtt-8.5",
+      "actual": 19,
+      "outcome": "win",
+      "profitAtLimit": 0.2857142857142856
+    },
+    {
+      "pickId": "2026-12-25-s-nfl-401873141-r-odunze-recYds-29.5",
+      "actual": 16,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-25-s-nfl-401873141-r-odunze-receptions-2.5",
+      "actual": 2,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-25-s-nfl-401873141-r-odunze-receptions-3.5",
+      "actual": 2,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-25-s-nfl-401873141-r-odunze-recYds-39.5",
+      "actual": 16,
+      "outcome": "loss",
+      "profitAtLimit": -1
     }
   ]
 }
