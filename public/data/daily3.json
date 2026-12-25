@@ -4864,6 +4864,239 @@
           "seasonAvg": 8.9
         }
       ]
+    },
+    {
+      "date": "2026-12-25",
+      "lockedAt": "2026-12-25T14:03:45.949Z",
+      "rule": 4,
+      "legs": [
+        {
+          "id": "2026-12-25-s-nba-401909099-v-edgecombe-assists-2.5",
+          "createdAt": "2026-12-25T14:00:49.647Z",
+          "gameStart": "2026-12-25T22:00Z",
+          "gameId": 401909099,
+          "sport": "nba",
+          "kind": "streak",
+          "player": "VJ Edgecombe",
+          "team": "PHI",
+          "opponent": "LAL",
+          "market": "assists",
+          "line": 2.5,
+          "side": "over",
+          "modelProb": 0.8,
+          "limitOdds": -400,
+          "mean": 2.5,
+          "price": -400,
+          "book": "Hard Rock",
+          "streak": 20,
+          "home": false,
+          "alt": true,
+          "h2h": {
+            "games": 2,
+            "hits": 1
+          },
+          "split": {
+            "games": 8,
+            "hits": 8
+          },
+          "avg": 5.25,
+          "teamName": "76ers",
+          "sid": "4939799802929086885",
+          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/4939799802929086885",
+          "note": "Over 2.5 in 20 straight games.",
+          "seasonAvg": 4.5
+        },
+        {
+          "id": "2026-12-25-s-nba-401909100-s-gilgeousalexander-assists-3.5",
+          "createdAt": "2026-12-25T14:00:49.647Z",
+          "gameStart": "2026-12-26T01:00Z",
+          "gameId": 401909100,
+          "sport": "nba",
+          "kind": "streak",
+          "player": "Shai Gilgeous-Alexander",
+          "team": "OKC",
+          "opponent": "MIN",
+          "market": "assists",
+          "line": 3.5,
+          "side": "over",
+          "modelProb": 0.7894736842105263,
+          "limitOdds": -375,
+          "mean": 3.5,
+          "price": -375,
+          "book": "Hard Rock",
+          "streak": 6,
+          "home": false,
+          "alt": true,
+          "h2h": {
+            "games": 13,
+            "hits": 13
+          },
+          "split": {
+            "games": 7,
+            "hits": 6
+          },
+          "avg": 4.5,
+          "teamName": "Thunder",
+          "sid": "5928210463742624164",
+          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/5928210463742624164",
+          "note": "Over 3.5 in 6 straight games.",
+          "seasonAvg": 5.1
+        },
+        {
+          "id": "2026-12-25-s-nba-401909098-d-mitchell-rebounds-1.5",
+          "createdAt": "2026-12-25T14:00:49.647Z",
+          "gameStart": "2026-12-25T19:30Z",
+          "gameId": 401909098,
+          "sport": "nba",
+          "kind": "streak",
+          "player": "Davion Mitchell",
+          "team": "MIA",
+          "opponent": "BOS",
+          "market": "rebounds",
+          "line": 1.5,
+          "side": "over",
+          "modelProb": 0.7647058823529411,
+          "limitOdds": -325,
+          "mean": 1.5,
+          "price": -325,
+          "book": "Hard Rock",
+          "streak": 5,
+          "home": false,
+          "alt": true,
+          "h2h": {
+            "games": 8,
+            "hits": 8
+          },
+          "split": {
+            "games": 10,
+            "hits": 8
+          },
+          "avg": 3.6,
+          "teamName": "Heat",
+          "sid": "583362478111588752",
+          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/583362478111588752",
+          "note": "Over 1.5 in 5 straight games.",
+          "seasonAvg": 2.6,
+          "watch": "hot"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-25",
+      "sport": "multi",
+      "lockedAt": "2026-12-25T14:03:45.949Z",
+      "rule": 4,
+      "legs": [
+        {
+          "id": "2026-12-25-s-nba-401909099-v-edgecombe-assists-2.5",
+          "createdAt": "2026-12-25T14:00:49.647Z",
+          "gameStart": "2026-12-25T22:00Z",
+          "gameId": 401909099,
+          "sport": "nba",
+          "kind": "streak",
+          "player": "VJ Edgecombe",
+          "team": "PHI",
+          "opponent": "LAL",
+          "market": "assists",
+          "line": 2.5,
+          "side": "over",
+          "modelProb": 0.8,
+          "limitOdds": -400,
+          "mean": 2.5,
+          "price": -400,
+          "book": "Hard Rock",
+          "streak": 20,
+          "home": false,
+          "alt": true,
+          "h2h": {
+            "games": 2,
+            "hits": 1
+          },
+          "split": {
+            "games": 8,
+            "hits": 8
+          },
+          "avg": 5.25,
+          "teamName": "76ers",
+          "sid": "4939799802929086885",
+          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/4939799802929086885",
+          "note": "Over 2.5 in 20 straight games.",
+          "seasonAvg": 4.5
+        },
+        {
+          "id": "2026-12-25-s-nba-401909100-s-gilgeousalexander-assists-3.5",
+          "createdAt": "2026-12-25T14:00:49.647Z",
+          "gameStart": "2026-12-26T01:00Z",
+          "gameId": 401909100,
+          "sport": "nba",
+          "kind": "streak",
+          "player": "Shai Gilgeous-Alexander",
+          "team": "OKC",
+          "opponent": "MIN",
+          "market": "assists",
+          "line": 3.5,
+          "side": "over",
+          "modelProb": 0.7894736842105263,
+          "limitOdds": -375,
+          "mean": 3.5,
+          "price": -375,
+          "book": "Hard Rock",
+          "streak": 6,
+          "home": false,
+          "alt": true,
+          "h2h": {
+            "games": 13,
+            "hits": 13
+          },
+          "split": {
+            "games": 7,
+            "hits": 6
+          },
+          "avg": 4.5,
+          "teamName": "Thunder",
+          "sid": "5928210463742624164",
+          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/5928210463742624164",
+          "note": "Over 3.5 in 6 straight games.",
+          "seasonAvg": 5.1
+        },
+        {
+          "id": "2026-12-25-s-nba-401909098-d-mitchell-rebounds-1.5",
+          "createdAt": "2026-12-25T14:00:49.647Z",
+          "gameStart": "2026-12-25T19:30Z",
+          "gameId": 401909098,
+          "sport": "nba",
+          "kind": "streak",
+          "player": "Davion Mitchell",
+          "team": "MIA",
+          "opponent": "BOS",
+          "market": "rebounds",
+          "line": 1.5,
+          "side": "over",
+          "modelProb": 0.7647058823529411,
+          "limitOdds": -325,
+          "mean": 1.5,
+          "price": -325,
+          "book": "Hard Rock",
+          "streak": 5,
+          "home": false,
+          "alt": true,
+          "h2h": {
+            "games": 8,
+            "hits": 8
+          },
+          "split": {
+            "games": 10,
+            "hits": 8
+          },
+          "avg": 3.6,
+          "teamName": "Heat",
+          "sid": "583362478111588752",
+          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/583362478111588752",
+          "note": "Over 1.5 in 5 straight games.",
+          "seasonAvg": 2.6,
+          "watch": "hot"
+        }
+      ]
     }
   ]
 }

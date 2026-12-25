@@ -3114,6 +3114,236 @@
           "seasonAvg": 15.4
         }
       ]
+    },
+    {
+      "date": "2026-12-25",
+      "lockedAt": "2026-12-25T14:03:45.949Z",
+      "rule": 4,
+      "legs": [
+        {
+          "id": "2026-12-25-s-nba-401909101-r-hachimura-rebounds-3.5",
+          "createdAt": "2026-12-25T14:00:49.647Z",
+          "gameStart": "2026-12-26T03:30Z",
+          "gameId": 401909101,
+          "sport": "nba",
+          "kind": "streak",
+          "player": "Rui Hachimura",
+          "team": "DEN",
+          "opponent": "GSW",
+          "market": "rebounds",
+          "line": 3.5,
+          "side": "over",
+          "modelProb": 0.8,
+          "limitOdds": -400,
+          "mean": 3.5,
+          "price": -400,
+          "book": "Hard Rock",
+          "streak": 5,
+          "home": false,
+          "alt": true,
+          "h2h": {
+            "games": 8,
+            "hits": 6
+          },
+          "split": {
+            "games": 16,
+            "hits": 13
+          },
+          "avg": 7,
+          "teamName": "Nuggets",
+          "sid": "8316316178899403142",
+          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/8316316178899403142",
+          "note": "Over 3.5 in 5 straight games.",
+          "seasonAvg": 6.1
+        },
+        {
+          "id": "2026-12-25-s-nba-401909099-v-edgecombe-assists-2.5",
+          "createdAt": "2026-12-25T14:00:49.647Z",
+          "gameStart": "2026-12-25T22:00Z",
+          "gameId": 401909099,
+          "sport": "nba",
+          "kind": "streak",
+          "player": "VJ Edgecombe",
+          "team": "PHI",
+          "opponent": "LAL",
+          "market": "assists",
+          "line": 2.5,
+          "side": "over",
+          "modelProb": 0.8,
+          "limitOdds": -400,
+          "mean": 2.5,
+          "price": -400,
+          "book": "Hard Rock",
+          "streak": 20,
+          "home": false,
+          "alt": true,
+          "h2h": {
+            "games": 2,
+            "hits": 1
+          },
+          "split": {
+            "games": 8,
+            "hits": 8
+          },
+          "avg": 5.25,
+          "teamName": "76ers",
+          "sid": "4939799802929086885",
+          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/4939799802929086885",
+          "note": "Over 2.5 in 20 straight games.",
+          "seasonAvg": 4.5
+        },
+        {
+          "id": "2026-12-25-s-nba-401909098-d-mitchell-assists-5.5",
+          "createdAt": "2026-12-25T14:00:49.647Z",
+          "gameStart": "2026-12-25T19:30Z",
+          "gameId": 401909098,
+          "sport": "nba",
+          "kind": "streak",
+          "player": "Davion Mitchell",
+          "team": "MIA",
+          "opponent": "BOS",
+          "market": "assists",
+          "line": 5.5,
+          "side": "over",
+          "modelProb": 0.8098859315589353,
+          "limitOdds": -426,
+          "mean": 5.5,
+          "price": -426,
+          "book": "Hard Rock",
+          "streak": 6,
+          "home": false,
+          "alt": true,
+          "h2h": {
+            "games": 8,
+            "hits": 3
+          },
+          "split": {
+            "games": 17,
+            "hits": 17
+          },
+          "avg": 9.67,
+          "teamName": "Heat",
+          "sid": "3839939997723656592",
+          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/3839939997723656592",
+          "note": "Over 5.5 in 6 straight games.",
+          "seasonAvg": 8.9
+        }
+      ]
+    },
+    {
+      "date": "2026-12-25",
+      "sport": "multi",
+      "lockedAt": "2026-12-25T14:03:45.949Z",
+      "rule": 4,
+      "legs": [
+        {
+          "id": "2026-12-25-s-nfl-401873141-r-odunze-recYds-39.5",
+          "createdAt": "2026-12-25T14:00:49.647Z",
+          "gameStart": "2026-12-25T18:00Z",
+          "gameId": 401873141,
+          "sport": "nfl",
+          "kind": "streak",
+          "player": "Rome Odunze",
+          "team": "CHI",
+          "opponent": "GB",
+          "market": "recYds",
+          "line": 39.5,
+          "side": "over",
+          "modelProb": 0.7333333333333333,
+          "limitOdds": -275,
+          "mean": 39.5,
+          "price": -275,
+          "book": "Hard Rock",
+          "streak": 8,
+          "home": true,
+          "alt": false,
+          "h2h": {
+            "games": 2,
+            "hits": 2
+          },
+          "split": {
+            "games": 11,
+            "hits": 11
+          },
+          "avg": 80.25,
+          "teamName": "Bears",
+          "sid": "1869827998558060940",
+          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/1869827998558060940",
+          "note": "Over 39.5 in 8 straight games."
+        },
+        {
+          "id": "2026-12-25-s-nba-401909101-r-hachimura-rebounds-3.5",
+          "createdAt": "2026-12-25T14:00:49.647Z",
+          "gameStart": "2026-12-26T03:30Z",
+          "gameId": 401909101,
+          "sport": "nba",
+          "kind": "streak",
+          "player": "Rui Hachimura",
+          "team": "DEN",
+          "opponent": "GSW",
+          "market": "rebounds",
+          "line": 3.5,
+          "side": "over",
+          "modelProb": 0.8,
+          "limitOdds": -400,
+          "mean": 3.5,
+          "price": -400,
+          "book": "Hard Rock",
+          "streak": 5,
+          "home": false,
+          "alt": true,
+          "h2h": {
+            "games": 8,
+            "hits": 6
+          },
+          "split": {
+            "games": 16,
+            "hits": 13
+          },
+          "avg": 7,
+          "teamName": "Nuggets",
+          "sid": "8316316178899403142",
+          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/8316316178899403142",
+          "note": "Over 3.5 in 5 straight games.",
+          "seasonAvg": 6.1
+        },
+        {
+          "id": "2026-12-25-s-nba-401909099-v-edgecombe-assists-2.5",
+          "createdAt": "2026-12-25T14:00:49.647Z",
+          "gameStart": "2026-12-25T22:00Z",
+          "gameId": 401909099,
+          "sport": "nba",
+          "kind": "streak",
+          "player": "VJ Edgecombe",
+          "team": "PHI",
+          "opponent": "LAL",
+          "market": "assists",
+          "line": 2.5,
+          "side": "over",
+          "modelProb": 0.8,
+          "limitOdds": -400,
+          "mean": 2.5,
+          "price": -400,
+          "book": "Hard Rock",
+          "streak": 20,
+          "home": false,
+          "alt": true,
+          "h2h": {
+            "games": 2,
+            "hits": 1
+          },
+          "split": {
+            "games": 8,
+            "hits": 8
+          },
+          "avg": 5.25,
+          "teamName": "76ers",
+          "sid": "4939799802929086885",
+          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/4939799802929086885",
+          "note": "Over 2.5 in 20 straight games.",
+          "seasonAvg": 4.5
+        }
+      ]
     }
   ]
 }
