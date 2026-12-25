@@ -4507,7 +4507,11 @@
       "teamName": "Celtics",
       "note": "Over 4.5 in 6 straight games.",
       "seasonAvg": 8.7,
-      "watch": "hot"
+      "watch": "hot",
+      "h2h": {
+        "games": 6,
+        "hits": 2
+      }
     },
     {
       "id": "2026-12-25-s-nba-401909100-i-hartenstein-points-6.5",
@@ -8268,6 +8272,73 @@
       "avg": 64,
       "teamName": "Broncos",
       "note": "Over 46.5 in 5 straight games."
+    },
+    {
+      "id": "2026-12-25-s-nba-401909097-t-harris-ra-4.5",
+      "createdAt": "2026-12-25T15:01:03.857Z",
+      "gameStart": "2026-12-25T17:00Z",
+      "gameId": 401909097,
+      "sport": "nba",
+      "kind": "streak",
+      "player": "Tobias Harris",
+      "team": "SAS",
+      "opponent": "NYK",
+      "market": "ra",
+      "line": 4.5,
+      "side": "over",
+      "modelProb": 0.7938144329896907,
+      "limitOdds": -385,
+      "mean": 4.5,
+      "price": -385,
+      "book": "Dabble",
+      "streak": 20,
+      "home": false,
+      "alt": true,
+      "h2h": {
+        "games": 8,
+        "hits": 8
+      },
+      "split": {
+        "games": 16,
+        "hits": 16
+      },
+      "avg": 8.6,
+      "teamName": "Spurs",
+      "note": "Over 4.5 in 20 straight games."
+    },
+    {
+      "id": "2026-12-25-s-nba-401909097-v-wembanyama-points-23.5",
+      "createdAt": "2026-12-25T15:01:03.857Z",
+      "gameStart": "2026-12-25T17:00Z",
+      "gameId": 401909097,
+      "sport": "nba",
+      "kind": "streak",
+      "player": "Victor Wembanyama",
+      "team": "SAS",
+      "opponent": "NYK",
+      "market": "points",
+      "line": 23.5,
+      "side": "over",
+      "modelProb": 0.8,
+      "limitOdds": -400,
+      "mean": 23.5,
+      "price": -400,
+      "book": "Unibet",
+      "streak": 17,
+      "home": false,
+      "alt": true,
+      "h2h": {
+        "games": 7,
+        "hits": 6
+      },
+      "split": {
+        "games": 14,
+        "hits": 14
+      },
+      "avg": 33.65,
+      "teamName": "Spurs",
+      "note": "Over 23.5 in 17 straight games.",
+      "seasonAvg": 31.6
     }
   ],
   "tickets": [],
