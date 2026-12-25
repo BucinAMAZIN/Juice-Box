@@ -2204,7 +2204,11 @@
       "avg": 24.63,
       "teamName": "Thunder",
       "note": "Over 17.5 in 8 straight games.",
-      "seasonAvg": 20.3
+      "seasonAvg": 20.3,
+      "h2h": {
+        "games": 2,
+        "hits": 0
+      }
     },
     {
       "id": "2026-12-25-s-nba-401909097-v-wembanyama-rebounds-10.5",
@@ -2717,7 +2721,11 @@
       "avg": 24.63,
       "teamName": "Thunder",
       "note": "Over 16.5 in 8 straight games.",
-      "seasonAvg": 20.3
+      "seasonAvg": 20.3,
+      "h2h": {
+        "games": 2,
+        "hits": 0
+      }
     },
     {
       "id": "2026-12-25-s-nba-401909098-m-robinson-points-3.5",
@@ -3228,7 +3236,11 @@
       "avg": 24.63,
       "teamName": "Thunder",
       "note": "Over 15.5 in 8 straight games.",
-      "seasonAvg": 20.3
+      "seasonAvg": 20.3,
+      "h2h": {
+        "games": 2,
+        "hits": 0
+      }
     },
     {
       "id": "2026-12-25-s-nba-401909100-a-caruso-rebounds-1.5",
@@ -4068,7 +4080,11 @@
       "teamName": "Celtics",
       "note": "Over 8.5 in 6 straight games.",
       "seasonAvg": 11.2,
-      "watch": "hot"
+      "watch": "hot",
+      "h2h": {
+        "games": 7,
+        "hits": 2
+      }
     },
     {
       "id": "2026-12-25-s-nba-401909098-p-pritchard-stocks-0.5",
@@ -4103,7 +4119,8 @@
       "teamName": "Celtics",
       "note": "Over 0.5 in 6 straight games.",
       "seasonAvg": 0.8,
-      "watch": "hot"
+      "watch": "hot",
+      "underPrice": 145
     },
     {
       "id": "2026-12-25-s-nba-401909100-i-hartenstein-points-7.5",
@@ -4308,7 +4325,11 @@
       "teamName": "Celtics",
       "note": "Over 5.5 in 6 straight games.",
       "seasonAvg": 8.7,
-      "watch": "hot"
+      "watch": "hot",
+      "h2h": {
+        "games": 6,
+        "hits": 2
+      }
     },
     {
       "id": "2026-12-25-s-nba-401909098-b-scheierman-pr-7.5",
@@ -4339,7 +4360,11 @@
       "teamName": "Celtics",
       "note": "Over 7.5 in 6 straight games.",
       "seasonAvg": 11.2,
-      "watch": "hot"
+      "watch": "hot",
+      "h2h": {
+        "games": 7,
+        "hits": 2
+      }
     },
     {
       "id": "2026-12-25-s-nba-401909097-k-towns-rebounds-10.5",
@@ -6449,7 +6474,11 @@
       "avg": 17.2,
       "teamName": "Heat",
       "note": "Over 10.5 in 5 straight games.",
-      "seasonAvg": 14.4
+      "seasonAvg": 14.4,
+      "h2h": {
+        "games": 7,
+        "hits": 2
+      }
     },
     {
       "id": "2026-12-25-s-nba-401909098-p-larsson-threes-0.5",
@@ -8545,6 +8574,181 @@
       "teamName": "Heat",
       "note": "Over 0.5 in 5 straight games.",
       "seasonAvg": 1.1
+    },
+    {
+      "id": "2026-12-25-s-nba-401909098-d-white-points-9.5",
+      "createdAt": "2026-12-25T19:01:03.639Z",
+      "gameStart": "2026-12-25T19:30Z",
+      "gameId": 401909098,
+      "sport": "nba",
+      "kind": "streak",
+      "player": "Derrick White",
+      "team": "BOS",
+      "opponent": "MIA",
+      "market": "points",
+      "line": 9.5,
+      "side": "over",
+      "modelProb": 0.8181818181818181,
+      "limitOdds": -450,
+      "mean": 9.5,
+      "price": -450,
+      "book": "Hard Rock",
+      "streak": 12,
+      "home": true,
+      "alt": true,
+      "h2h": {
+        "games": 8,
+        "hits": 6
+      },
+      "split": {
+        "games": 7,
+        "hits": 7
+      },
+      "avg": 15.92,
+      "teamName": "Celtics",
+      "sid": "3019678236845146503",
+      "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/3019678236845146503",
+      "note": "Over 9.5 in 12 straight games.",
+      "seasonAvg": 13.6
+    },
+    {
+      "id": "2026-12-25-s-nba-401909101-d-jones-pra-11.5",
+      "createdAt": "2026-12-25T19:01:03.639Z",
+      "gameStart": "2026-12-26T03:30Z",
+      "gameId": 401909101,
+      "sport": "nba",
+      "kind": "streak",
+      "player": "Derrick Jones",
+      "team": "DEN",
+      "opponent": "GSW",
+      "market": "pra",
+      "line": 11.5,
+      "side": "over",
+      "modelProb": 0.6296296296296295,
+      "limitOdds": -170,
+      "mean": 11.5,
+      "price": -170,
+      "book": "Fanatics",
+      "streak": 10,
+      "home": false,
+      "alt": true,
+      "h2h": {
+        "games": 5,
+        "hits": 4
+      },
+      "split": {
+        "games": 6,
+        "hits": 6
+      },
+      "avg": 19,
+      "teamName": "Nuggets",
+      "note": "Over 11.5 in 10 straight games.",
+      "seasonAvg": 16.6
+    },
+    {
+      "id": "2026-12-25-s-nba-401909101-d-jones-pra-9.5",
+      "createdAt": "2026-12-25T19:01:03.639Z",
+      "gameStart": "2026-12-26T03:30Z",
+      "gameId": 401909101,
+      "sport": "nba",
+      "kind": "streak",
+      "player": "Derrick Jones",
+      "team": "DEN",
+      "opponent": "GSW",
+      "market": "pra",
+      "line": 9.5,
+      "side": "over",
+      "modelProb": 0.7340425531914894,
+      "limitOdds": -276,
+      "mean": 9.5,
+      "price": -276,
+      "book": "Kalshi",
+      "streak": 10,
+      "home": false,
+      "alt": true,
+      "h2h": {
+        "games": 5,
+        "hits": 4
+      },
+      "split": {
+        "games": 6,
+        "hits": 6
+      },
+      "avg": 19,
+      "teamName": "Nuggets",
+      "note": "Over 9.5 in 10 straight games.",
+      "seasonAvg": 16.6
+    },
+    {
+      "id": "2026-12-25-s-nba-401909101-d-jones-pra-8.5",
+      "createdAt": "2026-12-25T19:01:03.639Z",
+      "gameStart": "2026-12-26T03:30Z",
+      "gameId": 401909101,
+      "sport": "nba",
+      "kind": "streak",
+      "player": "Derrick Jones",
+      "team": "DEN",
+      "opponent": "GSW",
+      "market": "pra",
+      "line": 8.5,
+      "side": "over",
+      "modelProb": 0.8,
+      "limitOdds": -400,
+      "mean": 8.5,
+      "price": -400,
+      "book": "Fanatics",
+      "streak": 10,
+      "home": false,
+      "alt": true,
+      "h2h": {
+        "games": 10,
+        "hits": 8
+      },
+      "split": {
+        "games": 6,
+        "hits": 6
+      },
+      "avg": 19,
+      "teamName": "Nuggets",
+      "note": "Over 8.5 in 10 straight games.",
+      "seasonAvg": 16.6
+    },
+    {
+      "id": "2026-12-25-s-nba-401909101-s-curry-rebounds-1.5",
+      "createdAt": "2026-12-25T19:01:03.639Z",
+      "gameStart": "2026-12-26T03:30Z",
+      "gameId": 401909101,
+      "sport": "nba",
+      "kind": "streak",
+      "player": "Stephen Curry",
+      "team": "GSW",
+      "opponent": "DEN",
+      "market": "rebounds",
+      "line": 1.5,
+      "side": "over",
+      "modelProb": 0.9090909090909091,
+      "limitOdds": -1000,
+      "mean": 1.5,
+      "price": -1000,
+      "book": "Hard Rock",
+      "streak": 5,
+      "home": true,
+      "alt": true,
+      "h2h": {
+        "games": 6,
+        "hits": 5
+      },
+      "split": {
+        "games": 16,
+        "hits": 13
+      },
+      "avg": 5.4,
+      "teamName": "Warriors",
+      "sid": "2865505431409787277",
+      "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/2865505431409787277",
+      "note": "Over 1.5 in 5 straight games.",
+      "seasonAvg": 3.9,
+      "watch": "hot"
     }
   ],
   "tickets": [],
