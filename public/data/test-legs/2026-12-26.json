@@ -120,6 +120,30 @@
       "teamName": "Kings",
       "home": true,
       "note": "Hard Rock line from the wider NHL pool (not on a streak list)."
+    },
+    {
+      "id": "2026-12-26-w-nhl-2026020605-d-strome-sog-0.5",
+      "createdAt": "2026-12-26T21:03:10.499Z",
+      "gameStart": "2026-12-27T01:00:00Z",
+      "gameId": 2026020605,
+      "sport": "nhl",
+      "kind": "streak",
+      "player": "Dylan Strome",
+      "team": "WAS",
+      "opponent": "CBJ",
+      "market": "sog",
+      "line": 0.5,
+      "side": "over",
+      "modelProb": 0.8402555910543131,
+      "limitOdds": -526,
+      "mean": 0.5,
+      "price": -526,
+      "book": "Hard Rock",
+      "sid": "3968576944003482004",
+      "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/3968576944003482004",
+      "teamName": "Capitals",
+      "home": true,
+      "note": "Hard Rock line from the wider NHL pool (not on a streak list)."
     }
   ]
 }

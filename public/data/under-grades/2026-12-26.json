@@ -1,0 +1,192 @@
+{
+  "date": "2026-12-26",
+  "gradedAt": "2026-12-26T21:06:20.504Z",
+  "grades": [
+    {
+      "pickId": "2026-12-26-u-nba-401910187-d-clingan-rebounds-11.5",
+      "actual": 14,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-26-u-nba-401910187-d-clingan-ra-13.5",
+      "actual": 15,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-26-u-nba-401910187-a-dybantsa-threes-1.5",
+      "actual": 0,
+      "outcome": "win",
+      "profitAtLimit": 0.4545454545454546
+    },
+    {
+      "pickId": "2026-12-26-u-nba-401910187-t-young-threes-2.5",
+      "actual": 1,
+      "outcome": "win",
+      "profitAtLimit": 0.5405405405405406
+    },
+    {
+      "pickId": "2026-12-26-u-nba-401910187-a-dybantsa-assists-3.5",
+      "actual": 5,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-26-u-nba-401910187-a-dybantsa-points-18.5",
+      "actual": 25,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-26-u-nba-401910187-d-avdija-assists-6.5",
+      "actual": 4,
+      "outcome": "win",
+      "profitAtLimit": 0.8
+    },
+    {
+      "pickId": "2026-12-26-u-nba-401910187-s-henderson-assists-2.5",
+      "actual": 0,
+      "outcome": "win",
+      "profitAtLimit": 0.8
+    },
+    {
+      "pickId": "2026-12-26-u-nba-401910187-a-dybantsa-points-20.5",
+      "actual": 25,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-26-u-nba-401910187-d-avdija-ra-14.5",
+      "actual": 10,
+      "outcome": "win",
+      "profitAtLimit": 0.8333333333333335
+    },
+    {
+      "pickId": "2026-12-26-u-nba-401910187-s-henderson-points-12.5",
+      "actual": 9,
+      "outcome": "win",
+      "profitAtLimit": 0.8333333333333335
+    },
+    {
+      "pickId": "2026-12-26-u-nba-401910187-s-henderson-pra-18.5",
+      "actual": 12,
+      "outcome": "win",
+      "profitAtLimit": 0.8333333333333335
+    },
+    {
+      "pickId": "2026-12-26-u-nba-401910187-t-young-pr-21.5",
+      "actual": 18,
+      "outcome": "win",
+      "profitAtLimit": 0.8333333333333335
+    },
+    {
+      "pickId": "2026-12-26-u-nba-401910187-a-dybantsa-pra-28.5",
+      "actual": 33,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-26-u-nba-401910187-a-dybantsa-pra-31.5",
+      "actual": 33,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-26-u-nba-401910187-d-avdija-pra-38.5",
+      "actual": 19,
+      "outcome": "win",
+      "profitAtLimit": 0.8695652173913042
+    },
+    {
+      "pickId": "2026-12-26-u-nba-401910187-s-henderson-pr-15.5",
+      "actual": 12,
+      "outcome": "win",
+      "profitAtLimit": 0.8695652173913042
+    },
+    {
+      "pickId": "2026-12-26-u-nba-401910187-s-henderson-ra-5.5",
+      "actual": 3,
+      "outcome": "win",
+      "profitAtLimit": 0.8695652173913042
+    },
+    {
+      "pickId": "2026-12-26-u-nba-401910187-t-camara-pr-18.5",
+      "actual": 23,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-26-u-nba-401910187-t-camara-pra-20.5",
+      "actual": 25,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-26-u-nba-401910187-t-camara-ra-6.5",
+      "actual": 9,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-26-u-nba-401910187-t-young-points-17.5",
+      "actual": 13,
+      "outcome": "win",
+      "profitAtLimit": 0.8695652173913042
+    },
+    {
+      "pickId": "2026-12-26-u-nba-401910187-a-dybantsa-pr-27.5",
+      "actual": 28,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-26-u-nba-401910187-d-avdija-pr-31.5",
+      "actual": 15,
+      "outcome": "win",
+      "profitAtLimit": 0.9090909090909092
+    },
+    {
+      "pickId": "2026-12-26-u-nba-401910187-a-dybantsa-pr-24.5",
+      "actual": 28,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-26-u-nba-401910187-d-avdija-points-23.5",
+      "actual": 9,
+      "outcome": "win",
+      "profitAtLimit": 0.9523809523809523
+    },
+    {
+      "pickId": "2026-12-26-u-nba-401910187-t-camara-rebounds-4.5",
+      "actual": 7,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-26-u-nba-401910187-t-young-points-18.5",
+      "actual": 13,
+      "outcome": "win",
+      "profitAtLimit": 0.9523809523809523
+    },
+    {
+      "pickId": "2026-12-26-u-nba-401910187-t-young-pra-29.5",
+      "actual": 28,
+      "outcome": "win",
+      "profitAtLimit": 0.9523809523809523
+    },
+    {
+      "pickId": "2026-12-26-u-nba-401910187-a-dybantsa-points-17.5",
+      "actual": 25,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-26-u-nba-401910187-s-henderson-pra-17.5",
+      "actual": 12,
+      "outcome": "win",
+      "profitAtLimit": 1
+    }
+  ]
+}
