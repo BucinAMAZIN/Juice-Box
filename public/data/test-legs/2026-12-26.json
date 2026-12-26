@@ -96,6 +96,30 @@
       "teamName": "Panthers",
       "home": true,
       "note": "Hard Rock line from the wider NHL pool (not on a streak list)."
+    },
+    {
+      "id": "2026-12-26-w-nhl-2026020610-t-moore-sog-0.5",
+      "createdAt": "2026-12-26T19:04:21.778Z",
+      "gameStart": "2026-12-27T03:00:00Z",
+      "gameId": 2026020610,
+      "sport": "nhl",
+      "kind": "streak",
+      "player": "Trevor Moore",
+      "team": "LAK",
+      "opponent": "UTA",
+      "market": "sog",
+      "line": 0.5,
+      "side": "over",
+      "modelProb": 0.8459167950693375,
+      "limitOdds": -549,
+      "mean": 0.5,
+      "price": -549,
+      "book": "Hard Rock",
+      "sid": "317898795077730708",
+      "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/317898795077730708",
+      "teamName": "Kings",
+      "home": true,
+      "note": "Hard Rock line from the wider NHL pool (not on a streak list)."
     }
   ]
 }

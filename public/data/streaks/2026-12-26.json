@@ -5792,7 +5792,8 @@
       "sid": "707076612602069403",
       "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/707076612602069403",
       "note": "Over 1.5 in 5 straight games.",
-      "seasonAvg": 2.1
+      "seasonAvg": 2.1,
+      "underPrice": 145
     },
     {
       "id": "2026-12-26-s-nba-401910193-j-goodwin-points-5.5",
@@ -9077,7 +9078,11 @@
       "sid": "3794403362882060684",
       "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/3794403362882060684",
       "note": "Over 0.5 in 8 straight games.",
-      "watch": "nhl"
+      "watch": "nhl",
+      "h2h": {
+        "games": 7,
+        "hits": 3
+      }
     },
     {
       "id": "2026-12-26-s-nhl-2026020611-m-celebrini-assists-0.5",
@@ -9659,7 +9664,8 @@
       "sid": "930345992532918666",
       "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/930345992532918666",
       "note": "Over 1.5 in 5 straight games.",
-      "watch": "nhl"
+      "watch": "nhl",
+      "underPrice": 125
     },
     {
       "id": "2026-12-26-s-nhl-2026020608-q-hughes-points-0.5",
@@ -10714,6 +10720,185 @@
       "avg": 2,
       "teamName": "Jets",
       "note": "Over 0.5 in 6 straight games.",
+      "watch": "nhl"
+    },
+    {
+      "id": "2026-12-26-s-nba-401910192-t-jones-points-9.5",
+      "createdAt": "2026-12-26T19:01:14.886Z",
+      "gameStart": "2026-12-27T01:00Z",
+      "gameId": 401910192,
+      "sport": "nba",
+      "kind": "streak",
+      "player": "Tre Jones",
+      "team": "CHI",
+      "opponent": "DET",
+      "market": "points",
+      "line": 9.5,
+      "side": "over",
+      "modelProb": 0.7058823529411764,
+      "limitOdds": -240,
+      "mean": 9.5,
+      "price": -240,
+      "book": "Hard Rock",
+      "streak": 14,
+      "home": true,
+      "alt": true,
+      "h2h": {
+        "games": 6,
+        "hits": 3
+      },
+      "split": {
+        "games": 8,
+        "hits": 8
+      },
+      "avg": 14.5,
+      "teamName": "Bulls",
+      "sid": "2419294487443538334",
+      "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/2419294487443538334",
+      "note": "Over 9.5 in 14 straight games.",
+      "seasonAvg": 12.5
+    },
+    {
+      "id": "2026-12-26-s-nba-401910192-m-buzelis-points-9.5",
+      "createdAt": "2026-12-26T19:01:14.886Z",
+      "gameStart": "2026-12-27T01:00Z",
+      "gameId": 401910192,
+      "sport": "nba",
+      "kind": "streak",
+      "player": "Matas Buzelis",
+      "team": "CHI",
+      "opponent": "DET",
+      "market": "points",
+      "line": 9.5,
+      "side": "over",
+      "modelProb": 0.8181818181818181,
+      "limitOdds": -450,
+      "mean": 9.5,
+      "price": -450,
+      "book": "Hard Rock",
+      "streak": 8,
+      "home": true,
+      "alt": true,
+      "h2h": {
+        "games": 7,
+        "hits": 7
+      },
+      "split": {
+        "games": 20,
+        "hits": 18
+      },
+      "avg": 14.5,
+      "teamName": "Bulls",
+      "sid": "1067232641396375964",
+      "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/1067232641396375964",
+      "note": "Over 9.5 in 8 straight games.",
+      "seasonAvg": 15.6
+    },
+    {
+      "id": "2026-12-26-s-nba-401910192-t-jones-assists-3.5",
+      "createdAt": "2026-12-26T19:01:14.886Z",
+      "gameStart": "2026-12-27T01:00Z",
+      "gameId": 401910192,
+      "sport": "nba",
+      "kind": "streak",
+      "player": "Tre Jones",
+      "team": "CHI",
+      "opponent": "DET",
+      "market": "assists",
+      "line": 3.5,
+      "side": "over",
+      "modelProb": 0.7041420118343195,
+      "limitOdds": -238,
+      "mean": 3.5,
+      "price": -238,
+      "book": "Fanduel",
+      "streak": 7,
+      "home": true,
+      "alt": true,
+      "h2h": {
+        "games": 4,
+        "hits": 4
+      },
+      "split": {
+        "games": 4,
+        "hits": 4
+      },
+      "avg": 5.57,
+      "teamName": "Bulls",
+      "note": "Over 3.5 in 7 straight games.",
+      "seasonAvg": 4.6
+    },
+    {
+      "id": "2026-12-26-s-nhl-2026020611-i-stenberg-points-0.5",
+      "createdAt": "2026-12-26T19:01:14.886Z",
+      "gameStart": "2026-12-27T03:00:00Z",
+      "gameId": 2026020611,
+      "sport": "nhl",
+      "kind": "streak",
+      "player": "Ivar Stenberg",
+      "team": "SJS",
+      "opponent": "VGK",
+      "market": "points",
+      "line": 0.5,
+      "side": "over",
+      "modelProb": 0.607843137254902,
+      "limitOdds": -155,
+      "mean": 0.5,
+      "price": -155,
+      "book": "Hard Rock",
+      "streak": 12,
+      "home": true,
+      "alt": false,
+      "h2h": {
+        "games": 2,
+        "hits": 2
+      },
+      "split": {
+        "games": 4,
+        "hits": 4
+      },
+      "avg": 1.33,
+      "teamName": "Sharks",
+      "underPrice": 115,
+      "sid": "2225250407630897552",
+      "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/2225250407630897552",
+      "note": "Over 0.5 in 12 straight games.",
+      "watch": "nhl"
+    },
+    {
+      "id": "2026-12-26-s-nhl-2026020611-l-cagnoni-sog-0.5",
+      "createdAt": "2026-12-26T19:01:14.886Z",
+      "gameStart": "2026-12-27T03:00:00Z",
+      "gameId": 2026020611,
+      "sport": "nhl",
+      "kind": "streak",
+      "player": "Luca Cagnoni",
+      "team": "SJS",
+      "opponent": "VGK",
+      "market": "sog",
+      "line": 0.5,
+      "side": "over",
+      "modelProb": 0.8,
+      "limitOdds": -400,
+      "mean": 0.5,
+      "price": -400,
+      "book": "Hard Rock",
+      "streak": 5,
+      "home": true,
+      "alt": true,
+      "h2h": {
+        "games": 2,
+        "hits": 2
+      },
+      "split": {
+        "games": 6,
+        "hits": 6
+      },
+      "avg": 1.8,
+      "teamName": "Sharks",
+      "sid": "225279988392395145",
+      "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/225279988392395145",
+      "note": "Over 0.5 in 5 straight games.",
       "watch": "nhl"
     }
   ],

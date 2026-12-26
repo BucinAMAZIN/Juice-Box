@@ -5342,7 +5342,7 @@
     {
       "date": "2026-12-26",
       "sport": "nhl",
-      "lockedAt": "2026-12-26T18:02:56.459Z",
+      "lockedAt": "2026-12-26T19:04:21.778Z",
       "rule": 2,
       "legs": [
         {
@@ -5361,7 +5361,7 @@
           "modelProb": 0.8181818181818181,
           "limitOdds": -450,
           "mean": 1.5,
-          "price": -450,
+          "price": -400,
           "book": "Hard Rock",
           "streak": 10,
           "home": true,
@@ -5397,7 +5397,7 @@
           "modelProb": 0.7222222222222222,
           "limitOdds": -260,
           "mean": 1.5,
-          "price": -275,
+          "price": -300,
           "book": "Hard Rock",
           "streak": 10,
           "home": false,
@@ -5433,7 +5433,7 @@
           "modelProb": 0.7222222222222222,
           "limitOdds": -260,
           "mean": 1.5,
-          "price": -275,
+          "price": -260,
           "book": "Hard Rock",
           "streak": 8,
           "home": true,
