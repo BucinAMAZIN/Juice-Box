@@ -871,7 +871,11 @@
       "avg": 51.44,
       "teamName": "Mavericks",
       "note": "Over 42.5 in 9 straight games.",
-      "seasonAvg": 41.9
+      "seasonAvg": 41.9,
+      "h2h": {
+        "games": 4,
+        "hits": 1
+      }
     },
     {
       "id": "2026-12-26-s-nba-401910192-k-huerter-points-7.5",
@@ -1517,7 +1521,11 @@
       "avg": 51.44,
       "teamName": "Mavericks",
       "note": "Over 38.5 in 9 straight games.",
-      "seasonAvg": 41.9
+      "seasonAvg": 41.9,
+      "h2h": {
+        "games": 4,
+        "hits": 1
+      }
     },
     {
       "id": "2026-12-26-s-nba-401910194-c-spencer-steals-0.5",
@@ -2006,7 +2014,11 @@
       "teamName": "Raptors",
       "note": "Over 6.5 in 7 straight games.",
       "seasonAvg": 9.8,
-      "watch": "hot"
+      "watch": "hot",
+      "h2h": {
+        "games": 4,
+        "hits": 1
+      }
     },
     {
       "id": "2026-12-26-s-nba-401910187-t-camara-pra-17.5",
@@ -3695,7 +3707,11 @@
       "teamName": "Mavericks",
       "note": "Over 15.5 in 6 straight games.",
       "seasonAvg": 15.3,
-      "watch": "hot"
+      "watch": "hot",
+      "split": {
+        "games": 20,
+        "hits": 7
+      }
     },
     {
       "id": "2026-12-26-s-nba-401910188-k-flemings-points-9.5",
@@ -5636,7 +5652,11 @@
       "teamName": "Raptors",
       "note": "Over 17.5 in 5 straight games.",
       "seasonAvg": 16.9,
-      "watch": "hot"
+      "watch": "hot",
+      "split": {
+        "games": 20,
+        "hits": 9
+      }
     },
     {
       "id": "2026-12-26-s-nba-401910189-a-bailey-points-12.5",
@@ -11253,7 +11273,8 @@
       "avg": 14.88,
       "teamName": "Bulls",
       "note": "Over 10.5 in 8 straight games.",
-      "seasonAvg": 12.5
+      "seasonAvg": 12.5,
+      "underPrice": -105
     },
     {
       "id": "2026-12-26-s-nba-401910192-t-jones-assists-2.5",
