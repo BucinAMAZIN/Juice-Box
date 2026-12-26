@@ -2870,7 +2870,11 @@
       "teamName": "Pelicans",
       "note": "Over 18.5 in 6 straight games.",
       "seasonAvg": 17.7,
-      "watch": "hot"
+      "watch": "hot",
+      "h2h": {
+        "games": 3,
+        "hits": 1
+      }
     },
     {
       "id": "2026-12-26-s-nba-401910193-z-risacher-points-11.5",
@@ -3101,7 +3105,11 @@
       "teamName": "Mavericks",
       "note": "Over 43.5 in 6 straight games.",
       "seasonAvg": 41.9,
-      "watch": "hot"
+      "watch": "hot",
+      "h2h": {
+        "games": 4,
+        "hits": 1
+      }
     },
     {
       "id": "2026-12-26-s-nba-401910188-n-reid-assists-2.5",
@@ -11526,6 +11534,74 @@
       "sid": "4252380456292581779",
       "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/4252380456292581779",
       "note": "Over 0.5 in 5 straight games.",
+      "watch": "nhl"
+    },
+    {
+      "id": "2026-12-26-s-nba-401910190-e-demin-pra-10.5",
+      "createdAt": "2026-12-26T22:00:50.177Z",
+      "gameStart": "2026-12-26T23:00Z",
+      "gameId": 401910190,
+      "sport": "nba",
+      "kind": "streak",
+      "player": "Egor Demin",
+      "team": "BKN",
+      "opponent": "NOP",
+      "market": "pra",
+      "line": 10.5,
+      "side": "over",
+      "modelProb": 0.8,
+      "limitOdds": -400,
+      "mean": 10.5,
+      "price": -400,
+      "book": "Fanatics",
+      "streak": 6,
+      "home": true,
+      "alt": true,
+      "h2h": {
+        "games": 4,
+        "hits": 3
+      },
+      "split": {
+        "games": 5,
+        "hits": 5
+      },
+      "avg": 20.17,
+      "teamName": "Nets",
+      "note": "Over 10.5 in 6 straight games.",
+      "seasonAvg": 16.5
+    },
+    {
+      "id": "2026-12-26-s-nhl-2026020601-i-mikheyev-sog-0.5",
+      "createdAt": "2026-12-26T22:00:50.177Z",
+      "gameStart": "2026-12-26T23:00:00Z",
+      "gameId": 2026020601,
+      "sport": "nhl",
+      "kind": "streak",
+      "player": "Ilya Mikheyev",
+      "team": "TBL",
+      "opponent": "FLA",
+      "market": "sog",
+      "line": 0.5,
+      "side": "over",
+      "modelProb": 0.8,
+      "limitOdds": -400,
+      "mean": 0.5,
+      "price": -400,
+      "book": "Novig",
+      "streak": 7,
+      "home": false,
+      "alt": true,
+      "h2h": {
+        "games": 5,
+        "hits": 3
+      },
+      "split": {
+        "games": 6,
+        "hits": 6
+      },
+      "avg": 2.14,
+      "teamName": "Lightning",
+      "note": "Over 0.5 in 7 straight games.",
       "watch": "nhl"
     }
   ],
