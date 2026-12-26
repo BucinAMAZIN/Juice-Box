@@ -1,6 +1,6 @@
 {
   "date": "2026-12-25",
-  "gradedAt": "2026-12-25T22:32:52.884Z",
+  "gradedAt": "2026-12-26T01:02:56.921Z",
   "grades": [
     {
       "pickId": "2026-12-25-u-nba-401909097-j-brunson-threes-2.5",
@@ -421,6 +421,456 @@
       "actual": 4,
       "outcome": "win",
       "profitAtLimit": 1.1
+    },
+    {
+      "pickId": "2026-12-25-u-nba-401909099-m-thybulle-threes-1.5",
+      "actual": 3,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-25-u-nba-401909099-t-maxey-ra-8.5",
+      "actual": 8,
+      "outcome": "win",
+      "profitAtLimit": 0.7692307692307692
+    },
+    {
+      "pickId": "2026-12-25-u-nba-401909099-c-sexton-pr-16.5",
+      "actual": 18,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-25-u-nfl-401873142-c-sutton-receptions-2.5",
+      "actual": 1,
+      "outcome": "win",
+      "profitAtLimit": 0.5405405405405406
+    },
+    {
+      "pickId": "2026-12-25-u-nba-401909099-j-brown-pr-28.5",
+      "actual": 15,
+      "outcome": "win",
+      "profitAtLimit": 0.8333333333333335
+    },
+    {
+      "pickId": "2026-12-25-u-nba-401909099-j-brown-pra-31.5",
+      "actual": 18,
+      "outcome": "win",
+      "profitAtLimit": 0.8695652173913042
+    },
+    {
+      "pickId": "2026-12-25-u-nba-401909099-j-laravia-threes-1.5",
+      "actual": 1,
+      "outcome": "win",
+      "profitAtLimit": 0.4761904761904763
+    },
+    {
+      "pickId": "2026-12-25-u-nba-401909099-c-sexton-rebounds-2.5",
+      "actual": 4,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-25-u-nba-401909099-q-grimes-threes-2.5",
+      "actual": 3,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-25-u-nba-401909099-w-kessler-assists-2.5",
+      "actual": 1,
+      "outcome": "win",
+      "profitAtLimit": 0.6451612903225805
+    },
+    {
+      "pickId": "2026-12-25-u-nba-401909099-c-sexton-ra-5.5",
+      "actual": 9,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-25-u-nba-401909099-j-brown-assists-3.5",
+      "actual": 3,
+      "outcome": "win",
+      "profitAtLimit": 0.6666666666666665
+    },
+    {
+      "pickId": "2026-12-25-u-nba-401909099-t-maxey-threes-2.5",
+      "actual": 2,
+      "outcome": "win",
+      "profitAtLimit": 0.6666666666666665
+    },
+    {
+      "pickId": "2026-12-25-u-nba-401909099-l-james-assists-7.5",
+      "actual": 6,
+      "outcome": "win",
+      "profitAtLimit": 0.6896551724137931
+    },
+    {
+      "pickId": "2026-12-25-u-nfl-401873142-j-cook-receptions-1.5",
+      "actual": 4,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-25-u-nba-401909099-w-kessler-ra-14.5",
+      "actual": 16,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-25-u-nba-401909099-a-reaves-ra-11.5",
+      "actual": 13,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-25-u-nba-401909099-c-sexton-threes-1.5",
+      "actual": 2,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-25-u-nba-401909099-j-laravia-points-8.5",
+      "actual": 5,
+      "outcome": "win",
+      "profitAtLimit": 0.7692307692307692
+    },
+    {
+      "pickId": "2026-12-25-u-nba-401909099-m-thybulle-points-6.5",
+      "actual": 13,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-25-u-nba-401909099-m-thybulle-pr-9.5",
+      "actual": 15,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-25-u-nba-401909099-t-maxey-rebounds-3.5",
+      "actual": 4,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-25-u-nba-401909099-a-reaves-pr-33.5",
+      "actual": 32,
+      "outcome": "win",
+      "profitAtLimit": 0.8
+    },
+    {
+      "pickId": "2026-12-25-u-nba-401909099-q-grimes-pr-22.5",
+      "actual": 20,
+      "outcome": "win",
+      "profitAtLimit": 0.8
+    },
+    {
+      "pickId": "2026-12-25-u-nfl-401873142-t-johnson-rushYds-2.5",
+      "actual": 0,
+      "outcome": "win",
+      "profitAtLimit": 0.8
+    },
+    {
+      "pickId": "2026-12-25-u-nba-401909099-a-reaves-pra-40.5",
+      "actual": 38,
+      "outcome": "win",
+      "profitAtLimit": 0.8333333333333335
+    },
+    {
+      "pickId": "2026-12-25-u-nba-401909099-a-reaves-rebounds-4.5",
+      "actual": 7,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-25-u-nba-401909099-c-sexton-pra-19.5",
+      "actual": 23,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-25-u-nba-401909099-j-brown-points-22.5",
+      "actual": 12,
+      "outcome": "win",
+      "profitAtLimit": 0.8333333333333335
+    },
+    {
+      "pickId": "2026-12-25-u-nba-401909099-l-james-pr-26.5",
+      "actual": 36,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-25-u-nba-401909099-l-james-pra-33.5",
+      "actual": 42,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-25-u-nba-401909099-l-james-ra-13.5",
+      "actual": 18,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-25-u-nba-401909099-q-grimes-points-18.5",
+      "actual": 18,
+      "outcome": "win",
+      "profitAtLimit": 0.8333333333333335
+    },
+    {
+      "pickId": "2026-12-25-u-nba-401909099-q-grimes-pra-26.5",
+      "actual": 25,
+      "outcome": "win",
+      "profitAtLimit": 0.8333333333333335
+    },
+    {
+      "pickId": "2026-12-25-u-nba-401909099-t-maxey-points-25.5",
+      "actual": 29,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-25-u-nba-401909099-z-williams-pr-11.5",
+      "actual": 6,
+      "outcome": "win",
+      "profitAtLimit": 0.8333333333333335
+    },
+    {
+      "pickId": "2026-12-25-u-nba-401909099-a-bona-pr-11.5",
+      "actual": 6,
+      "outcome": "win",
+      "profitAtLimit": 0.8695652173913042
+    },
+    {
+      "pickId": "2026-12-25-u-nba-401909099-a-bona-rebounds-5.5",
+      "actual": 2,
+      "outcome": "win",
+      "profitAtLimit": 0.8695652173913042
+    },
+    {
+      "pickId": "2026-12-25-u-nba-401909099-a-reaves-assists-6.5",
+      "actual": 6,
+      "outcome": "win",
+      "profitAtLimit": 0.8695652173913042
+    },
+    {
+      "pickId": "2026-12-25-u-nba-401909099-a-reaves-points-28.5",
+      "actual": 25,
+      "outcome": "win",
+      "profitAtLimit": 0.8695652173913042
+    },
+    {
+      "pickId": "2026-12-25-u-nba-401909099-l-james-points-19.5",
+      "actual": 24,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-25-u-nba-401909099-l-james-rebounds-6.5",
+      "actual": 12,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-25-u-nba-401909099-w-kessler-pr-24.5",
+      "actual": 22,
+      "outcome": "win",
+      "profitAtLimit": 0.8695652173913042
+    },
+    {
+      "pickId": "2026-12-25-u-nba-401909099-w-kessler-rebounds-11.5",
+      "actual": 15,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-25-u-nfl-401873142-b-nix-passYds-233.5",
+      "actual": 311,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-25-u-nfl-401873142-b-nix-passYds-236.5",
+      "actual": 311,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-25-u-nfl-401873142-b-nix-passYds-237.5",
+      "actual": 311,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-25-u-nfl-401873142-j-allen-rushYds-41.5",
+      "actual": 25,
+      "outcome": "win",
+      "profitAtLimit": 0.8695652173913042
+    },
+    {
+      "pickId": "2026-12-25-u-nfl-401873142-j-allen-rushYds-42.5",
+      "actual": 25,
+      "outcome": "win",
+      "profitAtLimit": 0.8695652173913042
+    },
+    {
+      "pickId": "2026-12-25-u-nfl-401873142-p-bryant-recYds-60.5",
+      "actual": 131,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-25-u-nfl-401873142-p-bryant-recYds-61.5",
+      "actual": 131,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-25-u-nfl-401873142-r-harvey-rushRecYds-56.5",
+      "actual": 82,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-25-u-nfl-401873142-r-harvey-rushRecYds-57.5",
+      "actual": 82,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-25-u-nba-401909099-a-bona-points-5.5",
+      "actual": 4,
+      "outcome": "win",
+      "profitAtLimit": 0.9090909090909092
+    },
+    {
+      "pickId": "2026-12-25-u-nba-401909099-c-sexton-pr-15.5",
+      "actual": 18,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-25-u-nba-401909099-c-sexton-pra-18.5",
+      "actual": 23,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-25-u-nba-401909099-m-thybulle-rebounds-2.5",
+      "actual": 2,
+      "outcome": "win",
+      "profitAtLimit": 0.9090909090909092
+    },
+    {
+      "pickId": "2026-12-25-u-nba-401909099-q-grimes-pr-21.5",
+      "actual": 20,
+      "outcome": "win",
+      "profitAtLimit": 0.9090909090909092
+    },
+    {
+      "pickId": "2026-12-25-u-nba-401909099-t-maxey-pr-28.5",
+      "actual": 33,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-25-u-nba-401909099-t-maxey-pra-33.5",
+      "actual": 37,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-25-u-nba-401909099-w-kessler-points-12.5",
+      "actual": 7,
+      "outcome": "win",
+      "profitAtLimit": 0.9090909090909092
+    },
+    {
+      "pickId": "2026-12-25-u-nfl-401873142-r-harvey-rushYds-19.5",
+      "actual": 33,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-25-u-nba-401909099-a-reaves-pra-39.5",
+      "actual": 38,
+      "outcome": "win",
+      "profitAtLimit": 0.9523809523809523
+    },
+    {
+      "pickId": "2026-12-25-u-nba-401909099-c-sexton-points-13.5",
+      "actual": 14,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-25-u-nba-401909099-j-laravia-points-7.5",
+      "actual": 5,
+      "outcome": "win",
+      "profitAtLimit": 0.9523809523809523
+    },
+    {
+      "pickId": "2026-12-25-u-nba-401909099-q-grimes-pra-25.5",
+      "actual": 25,
+      "outcome": "win",
+      "profitAtLimit": 0.9523809523809523
+    },
+    {
+      "pickId": "2026-12-25-u-nba-401909099-q-grimes-ra-7.5",
+      "actual": 7,
+      "outcome": "win",
+      "profitAtLimit": 0.9523809523809523
+    },
+    {
+      "pickId": "2026-12-25-u-nba-401909099-w-kessler-pra-26.5",
+      "actual": 23,
+      "outcome": "win",
+      "profitAtLimit": 0.9523809523809523
+    },
+    {
+      "pickId": "2026-12-25-u-nba-401909099-j-laravia-pr-12.5",
+      "actual": 10,
+      "outcome": "win",
+      "profitAtLimit": 1
+    },
+    {
+      "pickId": "2026-12-25-u-nba-401909099-q-grimes-rebounds-3.5",
+      "actual": 2,
+      "outcome": "win",
+      "profitAtLimit": 1
+    },
+    {
+      "pickId": "2026-12-25-u-nba-401909099-w-kessler-ra-13.5",
+      "actual": 16,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-25-u-nba-401909099-j-laravia-rebounds-4.5",
+      "actual": 5,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-25-u-nba-401909099-c-sexton-ra-4.5",
+      "actual": 9,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-25-u-nba-401909099-q-grimes-assists-3.5",
+      "actual": 5,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-25-u-nba-401909099-c-sexton-assists-2.5",
+      "actual": 5,
+      "outcome": "loss",
+      "profitAtLimit": -1
     }
   ]
 }

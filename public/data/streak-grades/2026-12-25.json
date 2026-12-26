@@ -1,6 +1,6 @@
 {
   "date": "2026-12-25",
-  "gradedAt": "2026-12-25T22:30:54.121Z",
+  "gradedAt": "2026-12-26T01:00:53.496Z",
   "grades": [
     {
       "pickId": "2026-12-25-s-nba-401909097-k-towns-ra-13.5",
@@ -841,6 +841,192 @@
       "actual": 20,
       "outcome": "win",
       "profitAtLimit": 0.22222222222222232
+    },
+    {
+      "pickId": "2026-12-25-s-nba-401909099-v-edgecombe-assists-2.5",
+      "actual": 4,
+      "outcome": "win",
+      "profitAtLimit": 0.25
+    },
+    {
+      "pickId": "2026-12-25-s-nba-401909099-w-kessler-stocks-1.5",
+      "actual": 4,
+      "outcome": "win",
+      "profitAtLimit": 0.29325513196480935
+    },
+    {
+      "pickId": "2026-12-25-s-nba-401909099-m-thybulle-stocks-1.5",
+      "actual": 3,
+      "outcome": "win",
+      "profitAtLimit": 0.40816326530612246
+    },
+    {
+      "pickId": "2026-12-25-s-nba-401909099-k-caldwellpope-assists-0.5",
+      "actual": 0,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-25-s-nba-401909099-k-caldwellpope-steals-0.5",
+      "actual": 1,
+      "outcome": "win",
+      "profitAtLimit": 0.8403361344537816
+    },
+    {
+      "pickId": "2026-12-25-s-nba-401909099-k-caldwellpope-ra-2.5",
+      "actual": 3,
+      "outcome": "win",
+      "profitAtLimit": 0.625
+    },
+    {
+      "pickId": "2026-12-25-s-nba-401909099-k-caldwellpope-stocks-0.5",
+      "actual": 1,
+      "outcome": "win",
+      "profitAtLimit": 0.3999999999999999
+    },
+    {
+      "pickId": "2026-12-25-s-nba-401909099-z-williams-threes-0.5",
+      "actual": 0,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-25-s-nfl-401873142-j-allen-ints-0.5",
+      "actual": 0,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-25-s-nfl-401873142-r-harvey-rushRecYds-55.5",
+      "actual": 82,
+      "outcome": "win",
+      "profitAtLimit": 0.9090909090909092
+    },
+    {
+      "pickId": "2026-12-25-s-nfl-401873142-r-harvey-rushRecYds-54.5",
+      "actual": 82,
+      "outcome": "win",
+      "profitAtLimit": 0.8
+    },
+    {
+      "pickId": "2026-12-25-s-nfl-401873142-r-harvey-recYds-29.5",
+      "actual": 49,
+      "outcome": "win",
+      "profitAtLimit": 0.7462686567164178
+    },
+    {
+      "pickId": "2026-12-25-s-nfl-401873142-r-harvey-recYds-30.5",
+      "actual": 49,
+      "outcome": "win",
+      "profitAtLimit": 0.7407407407407407
+    },
+    {
+      "pickId": "2026-12-25-s-nfl-401873142-r-harvey-rushRecYds-49.5",
+      "actual": 82,
+      "outcome": "win",
+      "profitAtLimit": 0.6211180124223601
+    },
+    {
+      "pickId": "2026-12-25-s-nfl-401873142-r-harvey-rushRecYds-53.5",
+      "actual": 82,
+      "outcome": "win",
+      "profitAtLimit": 0.5747126436781609
+    },
+    {
+      "pickId": "2026-12-25-s-nfl-401873142-r-harvey-rushRecYds-51.5",
+      "actual": 82,
+      "outcome": "win",
+      "profitAtLimit": 0.5464480874316942
+    },
+    {
+      "pickId": "2026-12-25-s-nfl-401873142-r-harvey-recYds-28.5",
+      "actual": 49,
+      "outcome": "win",
+      "profitAtLimit": 0.5405405405405406
+    },
+    {
+      "pickId": "2026-12-25-s-nfl-401873142-r-harvey-rushRecYds-52.5",
+      "actual": 82,
+      "outcome": "win",
+      "profitAtLimit": 0.53475935828877
+    },
+    {
+      "pickId": "2026-12-25-s-nfl-401873142-r-harvey-rushRecYds-50.5",
+      "actual": 82,
+      "outcome": "win",
+      "profitAtLimit": 0.5128205128205128
+    },
+    {
+      "pickId": "2026-12-25-s-nfl-401873142-r-harvey-recYds-27.5",
+      "actual": 49,
+      "outcome": "win",
+      "profitAtLimit": 0.5076142131979695
+    },
+    {
+      "pickId": "2026-12-25-s-nfl-401873142-r-harvey-recYds-26.5",
+      "actual": 49,
+      "outcome": "win",
+      "profitAtLimit": 0.47846889952153115
+    },
+    {
+      "pickId": "2026-12-25-s-nfl-401873142-r-harvey-recYds-25.5",
+      "actual": 49,
+      "outcome": "win",
+      "profitAtLimit": 0.45871559633027514
+    },
+    {
+      "pickId": "2026-12-25-s-nfl-401873142-r-harvey-recYds-24.5",
+      "actual": 49,
+      "outcome": "win",
+      "profitAtLimit": 0.4444444444444444
+    },
+    {
+      "pickId": "2026-12-25-s-nfl-401873142-r-harvey-rushRecYds-44.5",
+      "actual": 82,
+      "outcome": "win",
+      "profitAtLimit": 0.41666666666666674
+    },
+    {
+      "pickId": "2026-12-25-s-nfl-401873142-r-harvey-recYds-23.5",
+      "actual": 49,
+      "outcome": "win",
+      "profitAtLimit": 0.3831417624521074
+    },
+    {
+      "pickId": "2026-12-25-s-nfl-401873142-j-waddle-receptions-2.5",
+      "actual": 5,
+      "outcome": "win",
+      "profitAtLimit": 0.3802281368821292
+    },
+    {
+      "pickId": "2026-12-25-s-nfl-401873142-r-harvey-recYds-19.5",
+      "actual": 49,
+      "outcome": "win",
+      "profitAtLimit": 0.3508771929824561
+    },
+    {
+      "pickId": "2026-12-25-s-nfl-401873142-r-harvey-recYds-22.5",
+      "actual": 49,
+      "outcome": "win",
+      "profitAtLimit": 0.34843205574912894
+    },
+    {
+      "pickId": "2026-12-25-s-nfl-401873142-r-harvey-rushRecYds-39.5",
+      "actual": 82,
+      "outcome": "win",
+      "profitAtLimit": 0.33003300330033003
+    },
+    {
+      "pickId": "2026-12-25-s-nfl-401873142-k-shakir-recYds-29.5",
+      "actual": 103,
+      "outcome": "win",
+      "profitAtLimit": 0.2732240437158471
+    },
+    {
+      "pickId": "2026-12-25-s-nfl-401873142-r-harvey-rushRecYds-46.5",
+      "actual": 82,
+      "outcome": "win",
+      "profitAtLimit": 0.25
     }
   ]
 }
