@@ -4463,7 +4463,15 @@
       "teamName": "Hawks",
       "note": "Over 12.5 in 6 straight games.",
       "seasonAvg": 11.9,
-      "watch": "hot"
+      "watch": "hot",
+      "h2h": {
+        "games": 1,
+        "hits": 0
+      },
+      "split": {
+        "games": 13,
+        "hits": 6
+      }
     },
     {
       "id": "2026-12-26-s-nba-401910190-j-green-pra-19.5",
@@ -5294,7 +5302,8 @@
       "teamName": "Raptors",
       "note": "Over 19.5 in 5 straight games.",
       "seasonAvg": 16.9,
-      "watch": "hot"
+      "watch": "hot",
+      "underPrice": -105
     },
     {
       "id": "2026-12-26-s-nba-401910191-c-murrayboyles-points-12.5",
@@ -9816,7 +9825,11 @@
       "teamName": "Hawks",
       "note": "Over 11.5 in 6 straight games.",
       "seasonAvg": 11.9,
-      "watch": "hot"
+      "watch": "hot",
+      "h2h": {
+        "games": 1,
+        "hits": 0
+      }
     },
     {
       "id": "2026-12-26-s-nba-401910189-a-nembhard-assists-5.5",
@@ -10492,6 +10505,215 @@
       "sid": "5895004934585319834",
       "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/5895004934585319834",
       "note": "Over 3.5 in 6 straight games.",
+      "watch": "nhl"
+    },
+    {
+      "id": "2026-12-26-s-nba-401910191-j-shead-stocks-0.5",
+      "createdAt": "2026-12-26T18:28:42.896Z",
+      "gameStart": "2026-12-27T00:00Z",
+      "gameId": 401910191,
+      "sport": "nba",
+      "kind": "streak",
+      "player": "Jamal Shead",
+      "team": "TOR",
+      "opponent": "ORL",
+      "market": "stocks",
+      "line": 0.5,
+      "side": "over",
+      "modelProb": 0.8,
+      "limitOdds": -400,
+      "mean": 0.5,
+      "price": -400,
+      "book": "Fanatics",
+      "streak": 7,
+      "home": false,
+      "alt": true,
+      "h2h": {
+        "games": 9,
+        "hits": 8
+      },
+      "split": {
+        "games": 4,
+        "hits": 4
+      },
+      "avg": 1.14,
+      "teamName": "Raptors",
+      "note": "Over 0.5 in 7 straight games.",
+      "seasonAvg": 1.2
+    },
+    {
+      "id": "2026-12-26-s-nba-401910192-j-giddey-assists-5.5",
+      "createdAt": "2026-12-26T18:28:42.896Z",
+      "gameStart": "2026-12-27T01:00Z",
+      "gameId": 401910192,
+      "sport": "nba",
+      "kind": "streak",
+      "player": "Josh Giddey",
+      "team": "CHI",
+      "opponent": "DET",
+      "market": "assists",
+      "line": 5.5,
+      "side": "over",
+      "modelProb": 0.8257839721254355,
+      "limitOdds": -474,
+      "mean": 5.5,
+      "price": -474,
+      "book": "Hard Rock",
+      "streak": 7,
+      "home": true,
+      "alt": true,
+      "h2h": {
+        "games": 5,
+        "hits": 1
+      },
+      "split": {
+        "games": 15,
+        "hits": 14
+      },
+      "avg": 8.71,
+      "teamName": "Bulls",
+      "sid": "5815860634040009105",
+      "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/5815860634040009105",
+      "note": "Over 5.5 in 7 straight games.",
+      "seasonAvg": 8.9
+    },
+    {
+      "id": "2026-12-26-s-nba-401910190-e-demin-points-6.5",
+      "createdAt": "2026-12-26T18:28:42.896Z",
+      "gameStart": "2026-12-26T23:00Z",
+      "gameId": 401910190,
+      "sport": "nba",
+      "kind": "streak",
+      "player": "Egor Demin",
+      "team": "BKN",
+      "opponent": "NOP",
+      "market": "points",
+      "line": 6.5,
+      "side": "over",
+      "modelProb": 0.7894736842105263,
+      "limitOdds": -375,
+      "mean": 6.5,
+      "price": -375,
+      "book": "Fanatics",
+      "streak": 6,
+      "home": true,
+      "alt": true,
+      "h2h": {
+        "games": 4,
+        "hits": 3
+      },
+      "split": {
+        "games": 5,
+        "hits": 5
+      },
+      "avg": 15.33,
+      "teamName": "Nets",
+      "note": "Over 6.5 in 6 straight games.",
+      "seasonAvg": 11.5,
+      "watch": "hot"
+    },
+    {
+      "id": "2026-12-26-s-nba-401910190-e-demin-pr-8.5",
+      "createdAt": "2026-12-26T18:28:42.896Z",
+      "gameStart": "2026-12-26T23:00Z",
+      "gameId": 401910190,
+      "sport": "nba",
+      "kind": "streak",
+      "player": "Egor Demin",
+      "team": "BKN",
+      "opponent": "NOP",
+      "market": "pr",
+      "line": 8.5,
+      "side": "over",
+      "modelProb": 0.7894736842105263,
+      "limitOdds": -375,
+      "mean": 8.5,
+      "price": -375,
+      "book": "Fanatics",
+      "streak": 6,
+      "home": true,
+      "alt": true,
+      "h2h": {
+        "games": 4,
+        "hits": 3
+      },
+      "split": {
+        "games": 5,
+        "hits": 5
+      },
+      "avg": 17.67,
+      "teamName": "Nets",
+      "note": "Over 8.5 in 6 straight games.",
+      "seasonAvg": 13.7,
+      "watch": "hot"
+    },
+    {
+      "id": "2026-12-26-s-nba-401910191-c-murrayboyles-pa-15.5",
+      "createdAt": "2026-12-26T18:28:42.896Z",
+      "gameStart": "2026-12-27T00:00Z",
+      "gameId": 401910191,
+      "sport": "nba",
+      "kind": "streak",
+      "player": "Collin Murray-Boyles",
+      "team": "TOR",
+      "opponent": "ORL",
+      "market": "pa",
+      "line": 15.5,
+      "side": "over",
+      "modelProb": 0.5555555555555556,
+      "limitOdds": -125,
+      "mean": 15.5,
+      "price": -125,
+      "book": "Sleeper",
+      "streak": 5,
+      "home": false,
+      "alt": false,
+      "h2h": {
+        "games": 4,
+        "hits": 2
+      },
+      "split": {
+        "games": 6,
+        "hits": 5
+      },
+      "avg": 21.8,
+      "teamName": "Raptors",
+      "note": "Over 15.5 in 5 straight games.",
+      "seasonAvg": 13.5,
+      "watch": "hot"
+    },
+    {
+      "id": "2026-12-26-s-nhl-2026020608-n-pionk-sog-0.5",
+      "createdAt": "2026-12-26T18:28:42.896Z",
+      "gameStart": "2026-12-27T00:00:00Z",
+      "gameId": 2026020608,
+      "sport": "nhl",
+      "kind": "streak",
+      "player": "Neal Pionk",
+      "team": "WPG",
+      "opponent": "MIN",
+      "market": "sog",
+      "line": 0.5,
+      "side": "over",
+      "modelProb": 0.8,
+      "limitOdds": -400,
+      "mean": 0.5,
+      "price": -400,
+      "book": "Fanatics",
+      "streak": 6,
+      "home": false,
+      "alt": true,
+      "h2h": {
+        "games": 8,
+        "hits": 6
+      },
+      "split": {
+        "games": 7,
+        "hits": 7
+      },
+      "avg": 2,
+      "teamName": "Jets",
+      "note": "Over 0.5 in 6 straight games.",
       "watch": "nhl"
     }
   ],
