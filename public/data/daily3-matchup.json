@@ -3347,7 +3347,7 @@
     },
     {
       "date": "2026-12-26",
-      "lockedAt": "2026-12-26T14:03:40.133Z",
+      "lockedAt": "2026-12-26T16:36:21.951Z",
       "rule": 4,
       "legs": [
         {
@@ -3366,7 +3366,7 @@
           "modelProb": 0.8,
           "limitOdds": -400,
           "mean": 2.5,
-          "price": -400,
+          "price": -375,
           "book": "Hard Rock",
           "streak": 10,
           "home": true,
@@ -3464,7 +3464,7 @@
     {
       "date": "2026-12-26",
       "sport": "multi",
-      "lockedAt": "2026-12-26T14:03:40.133Z",
+      "lockedAt": "2026-12-26T16:36:21.951Z",
       "rule": 4,
       "legs": [
         {
@@ -3518,7 +3518,7 @@
           "modelProb": 0.8,
           "limitOdds": -400,
           "mean": 2.5,
-          "price": -400,
+          "price": -375,
           "book": "Hard Rock",
           "streak": 10,
           "home": true,
@@ -3579,12 +3579,12 @@
     {
       "date": "2026-12-26",
       "sport": "nhl",
-      "lockedAt": "2026-12-26T15:04:06.434Z",
+      "lockedAt": "2026-12-26T16:36:21.951Z",
       "rule": 3,
       "legs": [
         {
           "id": "2026-12-26-w-nhl-2026020606-b-kindel-sog-0.5",
-          "createdAt": "2026-12-26T15:04:06.434Z",
+          "createdAt": "2026-12-26T16:36:21.951Z",
           "gameStart": "2026-12-27T00:00:00Z",
           "gameId": 2026020606,
           "sport": "nhl",
@@ -3608,7 +3608,7 @@
         },
         {
           "id": "2026-12-26-w-nhl-2026020607-m-brandseggnygard-sog-0.5",
-          "createdAt": "2026-12-26T15:04:06.434Z",
+          "createdAt": "2026-12-26T16:36:21.951Z",
           "gameStart": "2026-12-27T00:00:00Z",
           "gameId": 2026020607,
           "sport": "nhl",
@@ -3631,29 +3631,32 @@
           "note": "Hard Rock line from the wider NHL pool (not on a streak list)."
         },
         {
-          "id": "2026-12-26-w-nhl-2026020609-d-oconnor-sog-0.5",
-          "createdAt": "2026-12-26T15:04:06.434Z",
-          "gameStart": "2026-12-27T03:00:00Z",
-          "gameId": 2026020609,
+          "id": "2026-12-26-w-nhl-2026020601-g-forsling-sog-0.5",
+          "createdAt": "2026-12-26T16:36:21.951Z",
+          "gameStart": "2026-12-26T23:00:00Z",
+          "gameId": 2026020601,
           "sport": "nhl",
           "kind": "streak",
-          "player": "Drew O'Connor",
-          "team": "VAN",
-          "opponent": "CGY",
+          "player": "Gustav Forsling",
+          "team": "FLA",
+          "opponent": "TBL",
           "market": "sog",
           "line": 0.5,
           "side": "over",
-          "modelProb": 0.8459167950693375,
-          "limitOdds": -549,
+          "modelProb": 0.8098859315589354,
+          "limitOdds": -426,
           "mean": 0.5,
-          "price": -549,
+          "price": -426,
           "book": "Hard Rock",
-          "sid": "7771184328144454048",
-          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/7771184328144454048",
-          "teamName": "Canucks",
-          "home": false,
+          "sid": "6225127091376095653",
+          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/6225127091376095653",
+          "teamName": "Panthers",
+          "home": true,
           "note": "Hard Rock line from the wider NHL pool (not on a streak list)."
         }
+      ],
+      "swapped": [
+        "Drew O'Connor 1+ sog"
       ]
     }
   ]

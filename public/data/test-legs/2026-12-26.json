@@ -72,6 +72,30 @@
       "teamName": "Canucks",
       "home": false,
       "note": "Hard Rock line from the wider NHL pool (not on a streak list)."
+    },
+    {
+      "id": "2026-12-26-w-nhl-2026020601-g-forsling-sog-0.5",
+      "createdAt": "2026-12-26T16:36:21.951Z",
+      "gameStart": "2026-12-26T23:00:00Z",
+      "gameId": 2026020601,
+      "sport": "nhl",
+      "kind": "streak",
+      "player": "Gustav Forsling",
+      "team": "FLA",
+      "opponent": "TBL",
+      "market": "sog",
+      "line": 0.5,
+      "side": "over",
+      "modelProb": 0.8098859315589354,
+      "limitOdds": -426,
+      "mean": 0.5,
+      "price": -426,
+      "book": "Hard Rock",
+      "sid": "6225127091376095653",
+      "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/6225127091376095653",
+      "teamName": "Panthers",
+      "home": true,
+      "note": "Hard Rock line from the wider NHL pool (not on a streak list)."
     }
   ]
 }
