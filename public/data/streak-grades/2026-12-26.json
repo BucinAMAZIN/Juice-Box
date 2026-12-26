@@ -1,0 +1,252 @@
+{
+  "date": "2026-12-26",
+  "gradedAt": "2026-12-26T21:12:53.801Z",
+  "grades": [
+    {
+      "pickId": "2026-12-26-s-nba-401910187-a-dybantsa-ra-7.5",
+      "actual": 8,
+      "outcome": "win",
+      "profitAtLimit": 0.2702702702702702
+    },
+    {
+      "pickId": "2026-12-26-s-nba-401910187-j-holiday-pr-12.5",
+      "actual": 17,
+      "outcome": "win",
+      "profitAtLimit": 0.2666666666666666
+    },
+    {
+      "pickId": "2026-12-26-s-nba-401910187-j-holiday-pra-16.5",
+      "actual": 21,
+      "outcome": "win",
+      "profitAtLimit": 0.2666666666666666
+    },
+    {
+      "pickId": "2026-12-26-s-nba-401910187-j-holiday-points-8.5",
+      "actual": 13,
+      "outcome": "win",
+      "profitAtLimit": 0.25
+    },
+    {
+      "pickId": "2026-12-26-s-nba-401910187-j-holiday-pra-19.5",
+      "actual": 21,
+      "outcome": "win",
+      "profitAtLimit": 0.606060606060606
+    },
+    {
+      "pickId": "2026-12-26-s-nba-401910187-j-holiday-pra-18.5",
+      "actual": 21,
+      "outcome": "win",
+      "profitAtLimit": 0.4545454545454546
+    },
+    {
+      "pickId": "2026-12-26-s-nba-401910187-j-holiday-pra-17.5",
+      "actual": 21,
+      "outcome": "win",
+      "profitAtLimit": 0.3571428571428572
+    },
+    {
+      "pickId": "2026-12-26-s-nba-401910187-t-camara-ra-4.5",
+      "actual": 9,
+      "outcome": "win",
+      "profitAtLimit": 0.28985507246376807
+    },
+    {
+      "pickId": "2026-12-26-s-nba-401910187-t-young-pr-14.5",
+      "actual": 18,
+      "outcome": "win",
+      "profitAtLimit": 0.25380710659898487
+    },
+    {
+      "pickId": "2026-12-26-s-nba-401910187-t-camara-points-12.5",
+      "actual": 16,
+      "outcome": "win",
+      "profitAtLimit": 0.7575757575757576
+    },
+    {
+      "pickId": "2026-12-26-s-nba-401910187-t-camara-threes-2.5",
+      "actual": 2,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-26-s-nba-401910187-t-camara-pr-16.5",
+      "actual": 23,
+      "outcome": "win",
+      "profitAtLimit": 0.6451612903225805
+    },
+    {
+      "pickId": "2026-12-26-s-nba-401910187-t-camara-pra-18.5",
+      "actual": 25,
+      "outcome": "win",
+      "profitAtLimit": 0.6451612903225805
+    },
+    {
+      "pickId": "2026-12-26-s-nba-401910187-t-camara-points-11.5",
+      "actual": 16,
+      "outcome": "win",
+      "profitAtLimit": 0.5649717514124295
+    },
+    {
+      "pickId": "2026-12-26-s-nba-401910187-t-camara-pra-17.5",
+      "actual": 25,
+      "outcome": "win",
+      "profitAtLimit": 0.5
+    },
+    {
+      "pickId": "2026-12-26-s-nba-401910187-t-camara-pr-15.5",
+      "actual": 23,
+      "outcome": "win",
+      "profitAtLimit": 0.4761904761904763
+    },
+    {
+      "pickId": "2026-12-26-s-nba-401910187-t-camara-points-10.5",
+      "actual": 16,
+      "outcome": "win",
+      "profitAtLimit": 0.42553191489361697
+    },
+    {
+      "pickId": "2026-12-26-s-nba-401910187-t-camara-pr-14.5",
+      "actual": 23,
+      "outcome": "win",
+      "profitAtLimit": 0.3999999999999999
+    },
+    {
+      "pickId": "2026-12-26-s-nba-401910187-t-camara-pra-16.5",
+      "actual": 25,
+      "outcome": "win",
+      "profitAtLimit": 0.37735849056603765
+    },
+    {
+      "pickId": "2026-12-26-s-nba-401910187-t-camara-points-9.5",
+      "actual": 16,
+      "outcome": "win",
+      "profitAtLimit": 0.33333333333333326
+    },
+    {
+      "pickId": "2026-12-26-s-nba-401910187-t-camara-pra-15.5",
+      "actual": 25,
+      "outcome": "win",
+      "profitAtLimit": 0.2857142857142856
+    },
+    {
+      "pickId": "2026-12-26-s-nba-401910187-t-camara-pr-13.5",
+      "actual": 23,
+      "outcome": "win",
+      "profitAtLimit": 0.2666666666666666
+    },
+    {
+      "pickId": "2026-12-26-s-nba-401910187-t-camara-pra-14.5",
+      "actual": 25,
+      "outcome": "win",
+      "profitAtLimit": 0.26178010471204183
+    },
+    {
+      "pickId": "2026-12-26-s-nba-401910187-t-camara-threes-1.5",
+      "actual": 2,
+      "outcome": "win",
+      "profitAtLimit": 0.22222222222222232
+    },
+    {
+      "pickId": "2026-12-26-s-nba-401910187-j-kent-ra-2.5",
+      "actual": 1,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-26-s-nba-401910187-d-avdija-assists-5.5",
+      "actual": 4,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-26-s-nba-401910187-t-young-pra-24.5",
+      "actual": 28,
+      "outcome": "win",
+      "profitAtLimit": 0.4878048780487805
+    },
+    {
+      "pickId": "2026-12-26-s-nba-401910187-t-young-rebounds-1.5",
+      "actual": 5,
+      "outcome": "win",
+      "profitAtLimit": 0.36363636363636376
+    },
+    {
+      "pickId": "2026-12-26-s-nba-401910187-t-young-ra-8.5",
+      "actual": 15,
+      "outcome": "win",
+      "profitAtLimit": 0.36363636363636376
+    },
+    {
+      "pickId": "2026-12-26-s-nba-401910187-t-young-pra-23.5",
+      "actual": 28,
+      "outcome": "win",
+      "profitAtLimit": 0.36363636363636376
+    },
+    {
+      "pickId": "2026-12-26-s-nba-401910187-j-kent-rebounds-1.5",
+      "actual": 1,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-26-s-nba-401910187-t-young-pra-22.5",
+      "actual": 28,
+      "outcome": "win",
+      "profitAtLimit": 0.2941176470588236
+    },
+    {
+      "pickId": "2026-12-26-s-nba-401910187-d-avdija-assists-4.5",
+      "actual": 4,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-26-s-nba-401910187-t-young-ra-7.5",
+      "actual": 15,
+      "outcome": "win",
+      "profitAtLimit": 0.25575447570332477
+    },
+    {
+      "pickId": "2026-12-26-s-nba-401910187-t-young-assists-5.5",
+      "actual": 10,
+      "outcome": "win",
+      "profitAtLimit": 0.25
+    },
+    {
+      "pickId": "2026-12-26-s-nba-401910187-a-dybantsa-pra-24.5",
+      "actual": 33,
+      "outcome": "win",
+      "profitAtLimit": 0.4608294930875576
+    },
+    {
+      "pickId": "2026-12-26-s-nba-401910187-j-holiday-ra-6.5",
+      "actual": 8,
+      "outcome": "win",
+      "profitAtLimit": 0.3571428571428572
+    },
+    {
+      "pickId": "2026-12-26-s-nba-401910187-a-dybantsa-pra-23.5",
+      "actual": 33,
+      "outcome": "win",
+      "profitAtLimit": 0.303030303030303
+    },
+    {
+      "pickId": "2026-12-26-s-nba-401910187-j-morant-threes-0.5",
+      "actual": 3,
+      "outcome": "win",
+      "profitAtLimit": 0.2666666666666666
+    },
+    {
+      "pickId": "2026-12-26-s-nba-401910187-a-dybantsa-rebounds-4.5",
+      "actual": 3,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-26-s-nba-401910187-a-dybantsa-pra-22.5",
+      "actual": 33,
+      "outcome": "win",
+      "profitAtLimit": 0.25
+    }
+  ]
+}
