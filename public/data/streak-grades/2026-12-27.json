@@ -1,6 +1,6 @@
 {
   "date": "2026-12-27",
-  "gradedAt": "2026-12-27T22:00:54.615Z",
+  "gradedAt": "2026-12-27T23:01:03.216Z",
   "grades": [
     {
       "pickId": "2026-12-27-s-nfl-401873151-b-hall-rushAtt-10.5",
@@ -763,6 +763,72 @@
       "actual": 40,
       "outcome": "win",
       "profitAtLimit": 0.25
+    },
+    {
+      "pickId": "2026-12-27-s-nhl-2026020612-j-drysdale-sog-0.5",
+      "actual": 1,
+      "outcome": "win",
+      "profitAtLimit": 0.25
+    },
+    {
+      "pickId": "2026-12-27-s-nhl-2026020612-p-kane-assists-0.5",
+      "actual": 0,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-27-s-nhl-2026020612-p-kane-points-0.5",
+      "actual": 0,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-27-s-nhl-2026020612-j-woll-saves-24.5",
+      "actual": 25,
+      "outcome": "win",
+      "profitAtLimit": 3.05
+    },
+    {
+      "pickId": "2026-12-27-s-nhl-2026020612-j-woll-saves-23.5",
+      "actual": 25,
+      "outcome": "win",
+      "profitAtLimit": 2.15
+    },
+    {
+      "pickId": "2026-12-27-s-nhl-2026020612-j-woll-saves-22.5",
+      "actual": 25,
+      "outcome": "win",
+      "profitAtLimit": 1.5700000000000003
+    },
+    {
+      "pickId": "2026-12-27-s-nhl-2026020612-j-woll-saves-20.5",
+      "actual": 25,
+      "outcome": "win",
+      "profitAtLimit": 0.9433962264150944
+    },
+    {
+      "pickId": "2026-12-27-s-nhl-2026020612-j-woll-saves-21.5",
+      "actual": 25,
+      "outcome": "win",
+      "profitAtLimit": 0.8
+    },
+    {
+      "pickId": "2026-12-27-s-nhl-2026020612-j-woll-saves-19.5",
+      "actual": 25,
+      "outcome": "win",
+      "profitAtLimit": 0.7407407407407407
+    },
+    {
+      "pickId": "2026-12-27-s-nhl-2026020612-j-woll-saves-18.5",
+      "actual": 25,
+      "outcome": "win",
+      "profitAtLimit": 0.4098360655737705
+    },
+    {
+      "pickId": "2026-12-27-s-nhl-2026020612-j-woll-saves-17.5",
+      "actual": 25,
+      "outcome": "win",
+      "profitAtLimit": 0.308641975308642
     }
   ]
 }

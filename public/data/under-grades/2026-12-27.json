@@ -1,6 +1,6 @@
 {
   "date": "2026-12-27",
-  "gradedAt": "2026-12-27T21:37:14.044Z",
+  "gradedAt": "2026-12-27T23:04:39.020Z",
   "grades": [
     {
       "pickId": "2026-12-27-u-nfl-401873151-r-stevenson-receptions-3.5",
@@ -373,6 +373,30 @@
       "actual": 14,
       "outcome": "win",
       "profitAtLimit": 0.8695652173913042
+    },
+    {
+      "pickId": "2026-12-27-u-nhl-2026020612-t-konecny-sog-2.5",
+      "actual": 0,
+      "outcome": "win",
+      "profitAtLimit": 0.625
+    },
+    {
+      "pickId": "2026-12-27-u-nhl-2026020612-a-frondell-sog-2.5",
+      "actual": 1,
+      "outcome": "win",
+      "profitAtLimit": 0.5263157894736841
+    },
+    {
+      "pickId": "2026-12-27-u-nhl-2026020612-f-nazar-sog-2.5",
+      "actual": 4,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-27-u-nhl-2026020612-p-kane-sog-2.5",
+      "actual": 3,
+      "outcome": "loss",
+      "profitAtLimit": -1
     }
   ]
 }

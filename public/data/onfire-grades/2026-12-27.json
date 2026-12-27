@@ -1,6 +1,6 @@
 {
   "date": "2026-12-27",
-  "gradedAt": "2026-12-27T21:39:03.366Z",
+  "gradedAt": "2026-12-27T23:04:45.310Z",
   "grades": [
     {
       "pickId": "2026-12-27-f-nfl-401873151-m-taylor-recYds-19.5",
@@ -1759,6 +1759,36 @@
       "actual": 24,
       "outcome": "loss",
       "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-27-f-nhl-2026020612-p-kane-assists-0.5",
+      "actual": 0,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-27-f-nhl-2026020612-p-kane-points-0.5",
+      "actual": 0,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-27-f-nhl-2026020612-j-drysdale-sog-0.5",
+      "actual": 1,
+      "outcome": "win",
+      "profitAtLimit": 0.25
+    },
+    {
+      "pickId": "2026-12-27-f-nhl-2026020612-t-sanheim-sog-0.5",
+      "actual": 1,
+      "outcome": "win",
+      "profitAtLimit": 0.25
+    },
+    {
+      "pickId": "2026-12-27-f-nhl-2026020612-n-cates-sog-0.5",
+      "actual": 2,
+      "outcome": "win",
+      "profitAtLimit": 0.25
     }
   ]
 }
