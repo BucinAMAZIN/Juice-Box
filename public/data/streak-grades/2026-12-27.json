@@ -1,6 +1,6 @@
 {
   "date": "2026-12-27",
-  "gradedAt": "2026-12-27T21:01:07.781Z",
+  "gradedAt": "2026-12-27T21:25:45.279Z",
   "grades": [
     {
       "pickId": "2026-12-27-s-nfl-401873151-b-hall-rushAtt-10.5",
@@ -145,6 +145,468 @@
       "actual": 15,
       "outcome": "win",
       "profitAtLimit": 0.26315789473684204
+    },
+    {
+      "pickId": "2026-12-27-s-nfl-401873144-m-pittman-receptions-0.5",
+      "actual": 1,
+      "outcome": "win",
+      "profitAtLimit": 0.3236245954692556
+    },
+    {
+      "pickId": "2026-12-27-s-nfl-401873150-c-douglas-recYds-24.5",
+      "actual": 180,
+      "outcome": "win",
+      "profitAtLimit": 0.2666666666666666
+    },
+    {
+      "pickId": "2026-12-27-s-nfl-401873144-c-hubbard-rushRecYds-89.5",
+      "actual": 137,
+      "outcome": "win",
+      "profitAtLimit": 0.4608294930875576
+    },
+    {
+      "pickId": "2026-12-27-s-nfl-401873144-b-young-passYds-199.5",
+      "actual": 172,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-27-s-nfl-401873144-c-hubbard-rushRecYds-84.5",
+      "actual": 137,
+      "outcome": "win",
+      "profitAtLimit": 0.3389830508474576
+    },
+    {
+      "pickId": "2026-12-27-s-nfl-401873144-c-hubbard-rushRecYds-79.5",
+      "actual": 137,
+      "outcome": "win",
+      "profitAtLimit": 0.2906976744186047
+    },
+    {
+      "pickId": "2026-12-27-s-nfl-401873144-b-young-passAtt-27.5",
+      "actual": 34,
+      "outcome": "win",
+      "profitAtLimit": 0.2777777777777777
+    },
+    {
+      "pickId": "2026-12-27-s-nfl-401873144-b-young-passYds-189.5",
+      "actual": 172,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-27-s-nfl-401873148-j-love-rushAtt-8.5",
+      "actual": 13,
+      "outcome": "win",
+      "profitAtLimit": 1.0499999999999998
+    },
+    {
+      "pickId": "2026-12-27-s-nfl-401873150-k-vidal-recYds-5.5",
+      "actual": 0,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-27-s-nfl-401873148-j-love-rushAtt-7.5",
+      "actual": 13,
+      "outcome": "win",
+      "profitAtLimit": 0.8
+    },
+    {
+      "pickId": "2026-12-27-s-nfl-401873148-j-love-rushAtt-8",
+      "actual": 13,
+      "outcome": "win",
+      "profitAtLimit": 0.7299270072992701
+    },
+    {
+      "pickId": "2026-12-27-s-nfl-401873148-j-love-rushAtt-6.5",
+      "actual": 13,
+      "outcome": "win",
+      "profitAtLimit": 0.7194244604316546
+    },
+    {
+      "pickId": "2026-12-27-s-nfl-401873146-d-jones-ints-0.5",
+      "actual": 1,
+      "outcome": "win",
+      "profitAtLimit": 0.5882352941176472
+    },
+    {
+      "pickId": "2026-12-27-s-nfl-401873148-j-love-rushYds-19.5",
+      "actual": 66,
+      "outcome": "win",
+      "profitAtLimit": 0.4366812227074237
+    },
+    {
+      "pickId": "2026-12-27-s-nfl-401873148-j-love-rushAtt-5.5",
+      "actual": 13,
+      "outcome": "win",
+      "profitAtLimit": 0.3846153846153846
+    },
+    {
+      "pickId": "2026-12-27-s-nfl-401873148-j-love-rushYds-14.5",
+      "actual": 66,
+      "outcome": "win",
+      "profitAtLimit": 0.2777777777777777
+    },
+    {
+      "pickId": "2026-12-27-s-nfl-401873146-b-mayfield-passAtt-25.5",
+      "actual": 30,
+      "outcome": "win",
+      "profitAtLimit": 0.26178010471204183
+    },
+    {
+      "pickId": "2026-12-27-s-nfl-401873144-b-young-passYds-249.5",
+      "actual": 172,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-27-s-nfl-401873144-b-young-passYds-248.5",
+      "actual": 172,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-27-s-nfl-401873144-t-mcmillan-recYds-70.5",
+      "actual": 117,
+      "outcome": "win",
+      "profitAtLimit": 1.0499999999999998
+    },
+    {
+      "pickId": "2026-12-27-s-nfl-401873144-b-young-passYds-239.5",
+      "actual": 172,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-27-s-nfl-401873144-b-young-passYds-238.5",
+      "actual": 172,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-27-s-nfl-401873144-t-mcmillan-recYds-69.5",
+      "actual": 117,
+      "outcome": "win",
+      "profitAtLimit": 0.970873786407767
+    },
+    {
+      "pickId": "2026-12-27-s-nfl-401873144-b-young-passCmp-21.5",
+      "actual": 18,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-27-s-nfl-401873144-b-young-passYds-230.5",
+      "actual": 172,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-27-s-nfl-401873144-b-young-passYds-234.5",
+      "actual": 172,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-27-s-nfl-401873144-b-young-passTds-1.5",
+      "actual": 1,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-27-s-nfl-401873144-t-mcmillan-recYds-67.5",
+      "actual": 117,
+      "outcome": "win",
+      "profitAtLimit": 0.900900900900901
+    },
+    {
+      "pickId": "2026-12-27-s-nfl-401873144-b-young-passYds-236.5",
+      "actual": 172,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-27-s-nfl-401873144-b-young-passYds-228.5",
+      "actual": 172,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-27-s-nfl-401873144-b-young-passYds-233.5",
+      "actual": 172,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-27-s-nfl-401873144-t-mcmillan-recYds-68.5",
+      "actual": 117,
+      "outcome": "win",
+      "profitAtLimit": 0.8695652173913042
+    },
+    {
+      "pickId": "2026-12-27-s-nfl-401873144-b-young-passYds-229.5",
+      "actual": 172,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-27-s-nfl-401873144-b-young-passYds-231.5",
+      "actual": 172,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-27-s-nfl-401873144-b-young-passYds-235.5",
+      "actual": 172,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-27-s-nfl-401873144-t-mcmillan-recYds-66.5",
+      "actual": 117,
+      "outcome": "win",
+      "profitAtLimit": 0.8333333333333335
+    },
+    {
+      "pickId": "2026-12-27-s-nfl-401873144-b-young-passCmp-20.5",
+      "actual": 18,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-27-s-nfl-401873144-t-mcmillan-recYds-65.5",
+      "actual": 117,
+      "outcome": "win",
+      "profitAtLimit": 0.7407407407407407
+    },
+    {
+      "pickId": "2026-12-27-s-nfl-401873144-b-young-passYds-224.5",
+      "actual": 172,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-27-s-nfl-401873144-b-young-passYds-226.5",
+      "actual": 172,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-27-s-nfl-401873144-b-young-passYds-227.5",
+      "actual": 172,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-27-s-nfl-401873144-t-mcmillan-recYds-64.5",
+      "actual": 117,
+      "outcome": "win",
+      "profitAtLimit": 0.7142857142857144
+    },
+    {
+      "pickId": "2026-12-27-s-nfl-401873144-b-young-passYds-219.5",
+      "actual": 172,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-27-s-nfl-401873144-b-young-passYds-218.5",
+      "actual": 172,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-27-s-nfl-401873144-b-young-passYds-232.5",
+      "actual": 172,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-27-s-nfl-401873144-b-young-passYds-225.5",
+      "actual": 172,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-27-s-nfl-401873144-t-mcmillan-receptions-4.5",
+      "actual": 10,
+      "outcome": "win",
+      "profitAtLimit": 0.5714285714285714
+    },
+    {
+      "pickId": "2026-12-27-s-nfl-401873144-b-young-passCmp-19.5",
+      "actual": 18,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-27-s-nfl-401873144-t-mcmillan-recYds-62.5",
+      "actual": 117,
+      "outcome": "win",
+      "profitAtLimit": 0.5025125628140703
+    },
+    {
+      "pickId": "2026-12-27-s-nfl-401873144-b-young-passYds-209.5",
+      "actual": 172,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-27-s-nfl-401873146-c-mclaughlin-xpm-1.5",
+      "actual": 2,
+      "outcome": "win",
+      "profitAtLimit": 0.4545454545454546
+    },
+    {
+      "pickId": "2026-12-27-s-nfl-401873144-b-young-passYds-208.5",
+      "actual": 172,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-27-s-nfl-401873146-t-hurst-recYds-24.5",
+      "actual": 51,
+      "outcome": "win",
+      "profitAtLimit": 0.4347826086956521
+    },
+    {
+      "pickId": "2026-12-27-s-nfl-401873146-t-hurst-recYds-19.5",
+      "actual": 51,
+      "outcome": "win",
+      "profitAtLimit": 0.36363636363636376
+    },
+    {
+      "pickId": "2026-12-27-s-nfl-401873144-t-mcmillan-recYds-49.5",
+      "actual": 117,
+      "outcome": "win",
+      "profitAtLimit": 0.36363636363636376
+    },
+    {
+      "pickId": "2026-12-27-s-nfl-401873148-t-etienne-rushRecYds-49.5",
+      "actual": 57,
+      "outcome": "win",
+      "profitAtLimit": 0.3496503496503496
+    },
+    {
+      "pickId": "2026-12-27-s-nfl-401873146-t-hurst-recYds-26.5",
+      "actual": 51,
+      "outcome": "win",
+      "profitAtLimit": 0.3448275862068966
+    },
+    {
+      "pickId": "2026-12-27-s-nfl-401873144-t-mcmillan-receptions-3.5",
+      "actual": 10,
+      "outcome": "win",
+      "profitAtLimit": 0.2777777777777777
+    },
+    {
+      "pickId": "2026-12-27-s-nfl-401873144-m-evans-recYds-4.5",
+      "actual": 0,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-27-s-nfl-401873146-t-hurst-recYds-14.5",
+      "actual": 51,
+      "outcome": "win",
+      "profitAtLimit": 0.25575447570332477
+    },
+    {
+      "pickId": "2026-12-27-s-nfl-401873144-b-young-passCmp-17.5",
+      "actual": 18,
+      "outcome": "win",
+      "profitAtLimit": 0.25188916876574297
+    },
+    {
+      "pickId": "2026-12-27-s-nfl-401873150-g-dulcich-receptions-1.5",
+      "actual": 1,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-27-s-nfl-401873144-t-mcmillan-recYds-39.5",
+      "actual": 117,
+      "outcome": "win",
+      "profitAtLimit": 0.21097046413502119
+    },
+    {
+      "pickId": "2026-12-27-s-nfl-401873150-c-douglas-recYds-19.5",
+      "actual": 180,
+      "outcome": "win",
+      "profitAtLimit": 0.25316455696202533
+    },
+    {
+      "pickId": "2026-12-27-s-nfl-401873144-b-young-passYds-252.5",
+      "actual": 172,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-27-s-nfl-401873144-b-young-passYds-242.5",
+      "actual": 172,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-27-s-nfl-401873144-b-young-passYds-222.5",
+      "actual": 172,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-27-s-nfl-401873144-t-mcmillan-recYds-57.5",
+      "actual": 117,
+      "outcome": "win",
+      "profitAtLimit": 0.49504950495049505
+    },
+    {
+      "pickId": "2026-12-27-s-nfl-401873144-b-young-passYds-212.5",
+      "actual": 172,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-27-s-nfl-401873144-b-young-passAtt-28.5",
+      "actual": 34,
+      "outcome": "win",
+      "profitAtLimit": 0.29585798816568043
+    },
+    {
+      "pickId": "2026-12-27-s-nfl-401873150-k-vidal-recYds-4.5",
+      "actual": 0,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-27-s-nfl-401873146-b-mayfield-passCmp-16.5",
+      "actual": 23,
+      "outcome": "win",
+      "profitAtLimit": 0.3597122302158273
+    },
+    {
+      "pickId": "2026-12-27-s-nfl-401873144-b-young-passYds-237.5",
+      "actual": 172,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-27-s-nfl-401873144-t-mcmillan-recYds-59.5",
+      "actual": 117,
+      "outcome": "win",
+      "profitAtLimit": 0.6896551724137931
+    },
+    {
+      "pickId": "2026-12-27-s-nfl-401873146-t-hurst-recYds-27.5",
+      "actual": 51,
+      "outcome": "win",
+      "profitAtLimit": 0.3389830508474576
+    },
+    {
+      "pickId": "2026-12-27-s-nfl-401873144-b-young-passCmp-18.5",
+      "actual": 18,
+      "outcome": "loss",
+      "profitAtLimit": -1
     }
   ]
 }

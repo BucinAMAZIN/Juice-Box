@@ -1,6 +1,6 @@
 {
   "date": "2026-12-27",
-  "gradedAt": "2026-12-27T21:04:35.500Z",
+  "gradedAt": "2026-12-27T21:29:01.605Z",
   "grades": [
     {
       "pickId": "2026-12-27-u-nfl-401873151-r-stevenson-receptions-3.5",
@@ -49,6 +49,294 @@
       "actual": 0,
       "outcome": "win",
       "profitAtLimit": 0.9090909090909092
+    },
+    {
+      "pickId": "2026-12-27-u-nfl-401873146-b-robinson-rushYds-63.5",
+      "actual": 29,
+      "outcome": "win",
+      "profitAtLimit": 0.8695652173913042
+    },
+    {
+      "pickId": "2026-12-27-u-nfl-401873146-d-jones-passYds-200.5",
+      "actual": 196,
+      "outcome": "win",
+      "profitAtLimit": 0.8695652173913042
+    },
+    {
+      "pickId": "2026-12-27-u-nfl-401873146-d-jones-passYds-201.5",
+      "actual": 196,
+      "outcome": "win",
+      "profitAtLimit": 0.8695652173913042
+    },
+    {
+      "pickId": "2026-12-27-u-nfl-401873148-j-tyson-recYds-38.5",
+      "actual": 86,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-27-u-nfl-401873150-o-gordon-receptions-2.5",
+      "actual": 3,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-27-u-nfl-401873146-t-hurst-receptions-3.5",
+      "actual": 5,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-27-u-nfl-401873148-j-johnson-receptions-3.5",
+      "actual": 1,
+      "outcome": "win",
+      "profitAtLimit": 0.6666666666666665
+    },
+    {
+      "pickId": "2026-12-27-u-nfl-401873150-c-douglas-receptions-3.5",
+      "actual": 8,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-27-u-nfl-401873146-k-pitts-recYds-44.5",
+      "actual": 36,
+      "outcome": "win",
+      "profitAtLimit": 0.8333333333333335
+    },
+    {
+      "pickId": "2026-12-27-u-nfl-401873150-o-gordon-recYds-10.5",
+      "actual": 6,
+      "outcome": "win",
+      "profitAtLimit": 0.8333333333333335
+    },
+    {
+      "pickId": "2026-12-27-u-nfl-401873144-r-dowdle-rushRecYds-49.5",
+      "actual": 31,
+      "outcome": "win",
+      "profitAtLimit": 0.8695652173913042
+    },
+    {
+      "pickId": "2026-12-27-u-nfl-401873144-r-dowdle-rushYds-37.5",
+      "actual": 20,
+      "outcome": "win",
+      "profitAtLimit": 0.8695652173913042
+    },
+    {
+      "pickId": "2026-12-27-u-nfl-401873144-t-tremble-recYds-36.5",
+      "actual": 0,
+      "outcome": "win",
+      "profitAtLimit": 0.8695652173913042
+    },
+    {
+      "pickId": "2026-12-27-u-nfl-401873144-t-tremble-recYds-38.5",
+      "actual": 0,
+      "outcome": "win",
+      "profitAtLimit": 0.8695652173913042
+    },
+    {
+      "pickId": "2026-12-27-u-nfl-401873146-b-mayfield-passYds-211.5",
+      "actual": 212,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-27-u-nfl-401873146-b-mayfield-passYds-213.5",
+      "actual": 212,
+      "outcome": "win",
+      "profitAtLimit": 0.8695652173913042
+    },
+    {
+      "pickId": "2026-12-27-u-nfl-401873146-k-pitts-receptions-4.5",
+      "actual": 3,
+      "outcome": "win",
+      "profitAtLimit": 0.8695652173913042
+    },
+    {
+      "pickId": "2026-12-27-u-nfl-401873146-k-pitts-recYds-43.5",
+      "actual": 36,
+      "outcome": "win",
+      "profitAtLimit": 0.8695652173913042
+    },
+    {
+      "pickId": "2026-12-27-u-nfl-401873146-t-hurst-recYds-36.5",
+      "actual": 51,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-27-u-nfl-401873148-c-beck-passYds-212.5",
+      "actual": 146,
+      "outcome": "win",
+      "profitAtLimit": 0.8695652173913042
+    },
+    {
+      "pickId": "2026-12-27-u-nfl-401873148-h-wallace-recYds-51.5",
+      "actual": 42,
+      "outcome": "win",
+      "profitAtLimit": 0.8695652173913042
+    },
+    {
+      "pickId": "2026-12-27-u-nfl-401873148-j-johnson-recYds-34.5",
+      "actual": 42,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-27-u-nfl-401873148-j-tyson-recYds-37.5",
+      "actual": 86,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-27-u-nfl-401873148-s-rattler-passYds-236.5",
+      "actual": 293,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-27-u-nfl-401873148-s-rattler-passYds-239.5",
+      "actual": 293,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-27-u-nfl-401873148-s-rattler-rushYds-18.5",
+      "actual": 8,
+      "outcome": "win",
+      "profitAtLimit": 0.8695652173913042
+    },
+    {
+      "pickId": "2026-12-27-u-nfl-401873148-t-etienne-rushRecYds-66.5",
+      "actual": 57,
+      "outcome": "win",
+      "profitAtLimit": 0.8695652173913042
+    },
+    {
+      "pickId": "2026-12-27-u-nfl-401873148-t-etienne-rushRecYds-67.5",
+      "actual": 57,
+      "outcome": "win",
+      "profitAtLimit": 0.8695652173913042
+    },
+    {
+      "pickId": "2026-12-27-u-nfl-401873148-t-etienne-rushYds-50.5",
+      "actual": 55,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-27-u-nfl-401873150-g-dulcich-recYds-29.5",
+      "actual": 6,
+      "outcome": "win",
+      "profitAtLimit": 0.8695652173913042
+    },
+    {
+      "pickId": "2026-12-27-u-nfl-401873150-j-herbert-passYds-222.5",
+      "actual": 213,
+      "outcome": "win",
+      "profitAtLimit": 0.8695652173913042
+    },
+    {
+      "pickId": "2026-12-27-u-nfl-401873150-j-herbert-passYds-225.5",
+      "actual": 213,
+      "outcome": "win",
+      "profitAtLimit": 0.8695652173913042
+    },
+    {
+      "pickId": "2026-12-27-u-nfl-401873150-l-mcconkey-recYds-61.5",
+      "actual": 52,
+      "outcome": "win",
+      "profitAtLimit": 0.8695652173913042
+    },
+    {
+      "pickId": "2026-12-27-u-nfl-401873150-m-willis-passYds-190.5",
+      "actual": 233,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-27-u-nfl-401873150-m-willis-passYds-191.5",
+      "actual": 233,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-27-u-nfl-401873150-o-gordon-rushRecYds-71.5",
+      "actual": 68,
+      "outcome": "win",
+      "profitAtLimit": 0.8695652173913042
+    },
+    {
+      "pickId": "2026-12-27-u-nfl-401873150-o-gordon-rushRecYds-72.5",
+      "actual": 68,
+      "outcome": "win",
+      "profitAtLimit": 0.8695652173913042
+    },
+    {
+      "pickId": "2026-12-27-u-nfl-401873150-o-hampton-rushRecYds-85.5",
+      "actual": 88,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-27-u-nfl-401873150-o-hampton-rushRecYds-88.5",
+      "actual": 88,
+      "outcome": "win",
+      "profitAtLimit": 0.8695652173913042
+    },
+    {
+      "pickId": "2026-12-27-u-nfl-401873150-o-hampton-rushYds-73.5",
+      "actual": 73,
+      "outcome": "win",
+      "profitAtLimit": 0.8695652173913042
+    },
+    {
+      "pickId": "2026-12-27-u-nfl-401873150-o-hampton-rushYds-75.5",
+      "actual": 73,
+      "outcome": "win",
+      "profitAtLimit": 0.8695652173913042
+    },
+    {
+      "pickId": "2026-12-27-u-nfl-401873150-q-johnston-recYds-41.5",
+      "actual": 34,
+      "outcome": "win",
+      "profitAtLimit": 0.8695652173913042
+    },
+    {
+      "pickId": "2026-12-27-u-nfl-401873150-q-johnston-recYds-45.5",
+      "actual": 34,
+      "outcome": "win",
+      "profitAtLimit": 0.8695652173913042
+    },
+    {
+      "pickId": "2026-12-27-u-nfl-401873148-c-beck-rushYds-4.5",
+      "actual": 22,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-27-u-nfl-401873150-o-hampton-recYds-8.5",
+      "actual": 15,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-27-u-nfl-401873148-h-wallace-receptions-4.5",
+      "actual": 4,
+      "outcome": "win",
+      "profitAtLimit": 0.9523809523809523
+    },
+    {
+      "pickId": "2026-12-27-u-nfl-401873144-t-tremble-receptions-3.5",
+      "actual": 0,
+      "outcome": "win",
+      "profitAtLimit": 1.1
+    },
+    {
+      "pickId": "2026-12-27-u-nfl-401873150-l-mcconkey-receptions-4.5",
+      "actual": 5,
+      "outcome": "loss",
+      "profitAtLimit": -1
     }
   ]
 }
