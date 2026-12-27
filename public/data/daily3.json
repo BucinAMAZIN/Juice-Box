@@ -5574,239 +5574,6 @@
     },
     {
       "date": "2026-12-27",
-      "lockedAt": "2026-12-27T22:02:35.770Z",
-      "rule": 4,
-      "legs": [
-        {
-          "id": "2026-12-27-s-nba-401910200-d-acuff-assists-5.5",
-          "createdAt": "2026-12-27T14:00:55.457Z",
-          "gameStart": "2026-12-27T23:00Z",
-          "gameId": 401910200,
-          "sport": "nba",
-          "kind": "streak",
-          "player": "Darius Acuff",
-          "team": "SAC",
-          "opponent": "UTA",
-          "market": "assists",
-          "line": 5.5,
-          "side": "over",
-          "modelProb": 0.7647058823529411,
-          "limitOdds": -325,
-          "mean": 5.5,
-          "price": -325,
-          "book": "Hard Rock",
-          "streak": 5,
-          "home": true,
-          "alt": true,
-          "split": {
-            "games": 15,
-            "hits": 12
-          },
-          "avg": 9.6,
-          "teamName": "Kings",
-          "sid": "3484514972847964575",
-          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/3484514972847964575",
-          "note": "Over 5.5 in 5 straight games.",
-          "seasonAvg": 7.3,
-          "watch": "hot"
-        },
-        {
-          "id": "2026-12-27-s-nba-401910203-j-murray-assists-4.5",
-          "createdAt": "2026-12-27T14:00:55.457Z",
-          "gameStart": "2026-12-28T01:00Z",
-          "gameId": 401910203,
-          "sport": "nba",
-          "kind": "streak",
-          "player": "Jamal Murray",
-          "team": "DEN",
-          "opponent": "IND",
-          "market": "assists",
-          "line": 4.5,
-          "side": "over",
-          "modelProb": 0.75,
-          "limitOdds": -300,
-          "mean": 4.5,
-          "price": -300,
-          "book": "Hard Rock",
-          "streak": 5,
-          "home": true,
-          "alt": true,
-          "h2h": {
-            "games": 3,
-            "hits": 2
-          },
-          "split": {
-            "games": 19,
-            "hits": 16
-          },
-          "avg": 7.8,
-          "teamName": "Nuggets",
-          "sid": "61956883008848264",
-          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/61956883008848264",
-          "note": "Over 4.5 in 5 straight games.",
-          "seasonAvg": 5.6,
-          "watch": "hot"
-        },
-        {
-          "id": "2026-12-27-s-nba-401910198-j-randle-rebounds-4.5",
-          "createdAt": "2026-12-27T18:37:17.140Z",
-          "gameStart": "2026-12-27T23:00Z",
-          "gameId": 401910198,
-          "sport": "nba",
-          "kind": "streak",
-          "player": "Julius Randle",
-          "team": "BKN",
-          "opponent": "NYK",
-          "market": "rebounds",
-          "line": 4.5,
-          "side": "over",
-          "modelProb": 0.7894736842105263,
-          "limitOdds": -375,
-          "mean": 4.5,
-          "price": -375,
-          "book": "Hard Rock",
-          "streak": 15,
-          "home": false,
-          "alt": true,
-          "h2h": {
-            "games": 5,
-            "hits": 5
-          },
-          "split": {
-            "games": 6,
-            "hits": 6
-          },
-          "avg": 7.53,
-          "teamName": "Nets",
-          "sid": "944186265604063624",
-          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/944186265604063624",
-          "note": "Over 4.5 in 15 straight games.",
-          "seasonAvg": 6.7
-        }
-      ],
-      "swapped": [
-        "VJ Edgecombe 3+ assists"
-      ]
-    },
-    {
-      "date": "2026-12-27",
-      "sport": "multi",
-      "lockedAt": "2026-12-27T22:02:35.770Z",
-      "rule": 4,
-      "legs": [
-        {
-          "id": "2026-12-27-s-nba-401910200-d-acuff-assists-5.5",
-          "createdAt": "2026-12-27T14:00:55.457Z",
-          "gameStart": "2026-12-27T23:00Z",
-          "gameId": 401910200,
-          "sport": "nba",
-          "kind": "streak",
-          "player": "Darius Acuff",
-          "team": "SAC",
-          "opponent": "UTA",
-          "market": "assists",
-          "line": 5.5,
-          "side": "over",
-          "modelProb": 0.7647058823529411,
-          "limitOdds": -325,
-          "mean": 5.5,
-          "price": -325,
-          "book": "Hard Rock",
-          "streak": 5,
-          "home": true,
-          "alt": true,
-          "split": {
-            "games": 15,
-            "hits": 12
-          },
-          "avg": 9.6,
-          "teamName": "Kings",
-          "sid": "3484514972847964575",
-          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/3484514972847964575",
-          "note": "Over 5.5 in 5 straight games.",
-          "seasonAvg": 7.3,
-          "watch": "hot"
-        },
-        {
-          "id": "2026-12-27-s-nba-401910203-j-murray-assists-4.5",
-          "createdAt": "2026-12-27T14:00:55.457Z",
-          "gameStart": "2026-12-28T01:00Z",
-          "gameId": 401910203,
-          "sport": "nba",
-          "kind": "streak",
-          "player": "Jamal Murray",
-          "team": "DEN",
-          "opponent": "IND",
-          "market": "assists",
-          "line": 4.5,
-          "side": "over",
-          "modelProb": 0.75,
-          "limitOdds": -300,
-          "mean": 4.5,
-          "price": -300,
-          "book": "Hard Rock",
-          "streak": 5,
-          "home": true,
-          "alt": true,
-          "h2h": {
-            "games": 3,
-            "hits": 2
-          },
-          "split": {
-            "games": 19,
-            "hits": 16
-          },
-          "avg": 7.8,
-          "teamName": "Nuggets",
-          "sid": "61956883008848264",
-          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/61956883008848264",
-          "note": "Over 4.5 in 5 straight games.",
-          "seasonAvg": 5.6,
-          "watch": "hot"
-        },
-        {
-          "id": "2026-12-27-s-nba-401910198-j-randle-rebounds-4.5",
-          "createdAt": "2026-12-27T18:37:17.140Z",
-          "gameStart": "2026-12-27T23:00Z",
-          "gameId": 401910198,
-          "sport": "nba",
-          "kind": "streak",
-          "player": "Julius Randle",
-          "team": "BKN",
-          "opponent": "NYK",
-          "market": "rebounds",
-          "line": 4.5,
-          "side": "over",
-          "modelProb": 0.7894736842105263,
-          "limitOdds": -375,
-          "mean": 4.5,
-          "price": -375,
-          "book": "Hard Rock",
-          "streak": 15,
-          "home": false,
-          "alt": true,
-          "h2h": {
-            "games": 5,
-            "hits": 5
-          },
-          "split": {
-            "games": 6,
-            "hits": 6
-          },
-          "avg": 7.53,
-          "teamName": "Nets",
-          "sid": "944186265604063624",
-          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/944186265604063624",
-          "note": "Over 4.5 in 15 straight games.",
-          "seasonAvg": 6.7
-        }
-      ],
-      "swapped": [
-        "VJ Edgecombe 3+ assists"
-      ]
-    },
-    {
-      "date": "2026-12-27",
       "sport": "nhl",
       "lockedAt": "2026-12-27T22:02:35.770Z",
       "rule": 2,
@@ -5922,6 +5689,239 @@
       ],
       "swapped": [
         "Mika Zibanejad 2+ sog"
+      ]
+    },
+    {
+      "date": "2026-12-27",
+      "lockedAt": "2026-12-27T22:32:34.045Z",
+      "rule": 4,
+      "legs": [
+        {
+          "id": "2026-12-27-s-nba-401910200-d-acuff-assists-5.5",
+          "createdAt": "2026-12-27T14:00:55.457Z",
+          "gameStart": "2026-12-27T23:00Z",
+          "gameId": 401910200,
+          "sport": "nba",
+          "kind": "streak",
+          "player": "Darius Acuff",
+          "team": "SAC",
+          "opponent": "UTA",
+          "market": "assists",
+          "line": 5.5,
+          "side": "over",
+          "modelProb": 0.7647058823529411,
+          "limitOdds": -325,
+          "mean": 5.5,
+          "price": -325,
+          "book": "Hard Rock",
+          "streak": 5,
+          "home": true,
+          "alt": true,
+          "split": {
+            "games": 15,
+            "hits": 12
+          },
+          "avg": 9.6,
+          "teamName": "Kings",
+          "sid": "3484514972847964575",
+          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/3484514972847964575",
+          "note": "Over 5.5 in 5 straight games.",
+          "seasonAvg": 7.3,
+          "watch": "hot"
+        },
+        {
+          "id": "2026-12-27-s-nba-401910203-j-murray-assists-4.5",
+          "createdAt": "2026-12-27T14:00:55.457Z",
+          "gameStart": "2026-12-28T01:00Z",
+          "gameId": 401910203,
+          "sport": "nba",
+          "kind": "streak",
+          "player": "Jamal Murray",
+          "team": "DEN",
+          "opponent": "IND",
+          "market": "assists",
+          "line": 4.5,
+          "side": "over",
+          "modelProb": 0.75,
+          "limitOdds": -300,
+          "mean": 4.5,
+          "price": -300,
+          "book": "Hard Rock",
+          "streak": 5,
+          "home": true,
+          "alt": true,
+          "h2h": {
+            "games": 3,
+            "hits": 2
+          },
+          "split": {
+            "games": 19,
+            "hits": 16
+          },
+          "avg": 7.8,
+          "teamName": "Nuggets",
+          "sid": "61956883008848264",
+          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/61956883008848264",
+          "note": "Over 4.5 in 5 straight games.",
+          "seasonAvg": 5.6,
+          "watch": "hot"
+        },
+        {
+          "id": "2026-12-27-s-nba-401910198-j-randle-rebounds-4.5",
+          "createdAt": "2026-12-27T18:37:17.140Z",
+          "gameStart": "2026-12-27T23:00Z",
+          "gameId": 401910198,
+          "sport": "nba",
+          "kind": "streak",
+          "player": "Julius Randle",
+          "team": "BKN",
+          "opponent": "NYK",
+          "market": "rebounds",
+          "line": 4.5,
+          "side": "over",
+          "modelProb": 0.7894736842105263,
+          "limitOdds": -375,
+          "mean": 4.5,
+          "price": -400,
+          "book": "Hard Rock",
+          "streak": 15,
+          "home": false,
+          "alt": true,
+          "h2h": {
+            "games": 5,
+            "hits": 5
+          },
+          "split": {
+            "games": 6,
+            "hits": 6
+          },
+          "avg": 7.53,
+          "teamName": "Nets",
+          "sid": "944186265604063624",
+          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/944186265604063624",
+          "note": "Over 4.5 in 15 straight games.",
+          "seasonAvg": 6.7
+        }
+      ],
+      "swapped": [
+        "VJ Edgecombe 3+ assists"
+      ]
+    },
+    {
+      "date": "2026-12-27",
+      "sport": "multi",
+      "lockedAt": "2026-12-27T22:32:34.045Z",
+      "rule": 4,
+      "legs": [
+        {
+          "id": "2026-12-27-s-nba-401910200-d-acuff-assists-5.5",
+          "createdAt": "2026-12-27T14:00:55.457Z",
+          "gameStart": "2026-12-27T23:00Z",
+          "gameId": 401910200,
+          "sport": "nba",
+          "kind": "streak",
+          "player": "Darius Acuff",
+          "team": "SAC",
+          "opponent": "UTA",
+          "market": "assists",
+          "line": 5.5,
+          "side": "over",
+          "modelProb": 0.7647058823529411,
+          "limitOdds": -325,
+          "mean": 5.5,
+          "price": -325,
+          "book": "Hard Rock",
+          "streak": 5,
+          "home": true,
+          "alt": true,
+          "split": {
+            "games": 15,
+            "hits": 12
+          },
+          "avg": 9.6,
+          "teamName": "Kings",
+          "sid": "3484514972847964575",
+          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/3484514972847964575",
+          "note": "Over 5.5 in 5 straight games.",
+          "seasonAvg": 7.3,
+          "watch": "hot"
+        },
+        {
+          "id": "2026-12-27-s-nba-401910203-j-murray-assists-4.5",
+          "createdAt": "2026-12-27T14:00:55.457Z",
+          "gameStart": "2026-12-28T01:00Z",
+          "gameId": 401910203,
+          "sport": "nba",
+          "kind": "streak",
+          "player": "Jamal Murray",
+          "team": "DEN",
+          "opponent": "IND",
+          "market": "assists",
+          "line": 4.5,
+          "side": "over",
+          "modelProb": 0.75,
+          "limitOdds": -300,
+          "mean": 4.5,
+          "price": -300,
+          "book": "Hard Rock",
+          "streak": 5,
+          "home": true,
+          "alt": true,
+          "h2h": {
+            "games": 3,
+            "hits": 2
+          },
+          "split": {
+            "games": 19,
+            "hits": 16
+          },
+          "avg": 7.8,
+          "teamName": "Nuggets",
+          "sid": "61956883008848264",
+          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/61956883008848264",
+          "note": "Over 4.5 in 5 straight games.",
+          "seasonAvg": 5.6,
+          "watch": "hot"
+        },
+        {
+          "id": "2026-12-27-s-nba-401910198-j-randle-rebounds-4.5",
+          "createdAt": "2026-12-27T18:37:17.140Z",
+          "gameStart": "2026-12-27T23:00Z",
+          "gameId": 401910198,
+          "sport": "nba",
+          "kind": "streak",
+          "player": "Julius Randle",
+          "team": "BKN",
+          "opponent": "NYK",
+          "market": "rebounds",
+          "line": 4.5,
+          "side": "over",
+          "modelProb": 0.7894736842105263,
+          "limitOdds": -375,
+          "mean": 4.5,
+          "price": -400,
+          "book": "Hard Rock",
+          "streak": 15,
+          "home": false,
+          "alt": true,
+          "h2h": {
+            "games": 5,
+            "hits": 5
+          },
+          "split": {
+            "games": 6,
+            "hits": 6
+          },
+          "avg": 7.53,
+          "teamName": "Nets",
+          "sid": "944186265604063624",
+          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/944186265604063624",
+          "note": "Over 4.5 in 15 straight games.",
+          "seasonAvg": 6.7
+        }
+      ],
+      "swapped": [
+        "VJ Edgecombe 3+ assists"
       ]
     }
   ]
