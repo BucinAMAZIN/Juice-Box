@@ -1,0 +1,12 @@
+{
+  "date": "2026-12-26",
+  "gradedAt": "2026-12-27T02:03:07.713Z",
+  "grades": [
+    {
+      "pickId": "2026-12-26-w-nhl-2026020601-g-forsling-sog-0.5",
+      "actual": 3,
+      "outcome": "win",
+      "profitAtLimit": 0.23474178403755874
+    }
+  ]
+}
