@@ -3664,12 +3664,12 @@
     {
       "date": "2026-12-27",
       "sport": "nhl",
-      "lockedAt": "2026-12-27T08:02:20.249Z",
+      "lockedAt": "2026-12-27T09:02:24.228Z",
       "rule": 3,
       "legs": [
         {
           "id": "2026-12-27-w-nhl-2026020616-f-minten-sog-0.5",
-          "createdAt": "2026-12-27T08:02:20.249Z",
+          "createdAt": "2026-12-27T09:02:24.228Z",
           "gameStart": "2026-12-28T00:00:00Z",
           "gameId": 2026020616,
           "sport": "nhl",
@@ -3680,10 +3680,10 @@
           "market": "sog",
           "line": 0.5,
           "side": "over",
-          "modelProb": 0.7777777777777778,
-          "limitOdds": -350,
+          "modelProb": 0.7894736842105263,
+          "limitOdds": -375,
           "mean": 0.5,
-          "price": -350,
+          "price": -375,
           "book": "Hard Rock",
           "sid": "4624228952655921579",
           "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/4624228952655921579",
@@ -3693,7 +3693,7 @@
         },
         {
           "id": "2026-12-27-w-nhl-2026020617-b-schenn-sog-0.5",
-          "createdAt": "2026-12-27T08:02:20.249Z",
+          "createdAt": "2026-12-27T09:02:24.228Z",
           "gameStart": "2026-12-28T00:00:00Z",
           "gameId": 2026020617,
           "sport": "nhl",
@@ -3717,7 +3717,7 @@
         },
         {
           "id": "2026-12-27-w-nhl-2026020618-b-burns-sog-0.5",
-          "createdAt": "2026-12-27T08:02:20.249Z",
+          "createdAt": "2026-12-27T09:02:24.228Z",
           "gameStart": "2026-12-28T01:00:00Z",
           "gameId": 2026020618,
           "sport": "nhl",
