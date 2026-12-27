@@ -11519,7 +11519,11 @@
       "sid": "49582484154876314",
       "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/49582484154876314",
       "note": "Over 0.5 in 9 straight games.",
-      "watch": "nhl"
+      "watch": "nhl",
+      "h2h": {
+        "games": 4,
+        "hits": 1
+      }
     },
     {
       "id": "2026-12-26-s-nhl-2026020609-a-klapka-sog-0.5",
@@ -11623,6 +11627,42 @@
       "avg": 2.14,
       "teamName": "Lightning",
       "note": "Over 0.5 in 7 straight games.",
+      "watch": "nhl"
+    },
+    {
+      "id": "2026-12-26-s-nhl-2026020611-d-nurse-sog-0.5",
+      "createdAt": "2026-12-27T01:00:31.799Z",
+      "gameStart": "2026-12-27T03:00:00Z",
+      "gameId": 2026020611,
+      "sport": "nhl",
+      "kind": "streak",
+      "player": "Darnell Nurse",
+      "team": "SJS",
+      "opponent": "VGK",
+      "market": "sog",
+      "line": 0.5,
+      "side": "over",
+      "modelProb": 0.8098859315589353,
+      "limitOdds": -426,
+      "mean": 0.5,
+      "price": -426,
+      "book": "Hard Rock",
+      "streak": 10,
+      "home": true,
+      "alt": true,
+      "h2h": {
+        "games": 15,
+        "hits": 14
+      },
+      "split": {
+        "games": 10,
+        "hits": 8
+      },
+      "avg": 1.8,
+      "teamName": "Sharks",
+      "sid": "728346140518515081",
+      "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/728346140518515081",
+      "note": "Over 0.5 in 10 straight games.",
       "watch": "nhl"
     }
   ],
