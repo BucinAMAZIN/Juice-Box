@@ -1,6 +1,6 @@
 {
   "date": "2026-12-26",
-  "gradedAt": "2026-12-27T04:02:48.183Z",
+  "gradedAt": "2026-12-27T08:02:21.745Z",
   "grades": [
     {
       "pickId": "2026-12-26-w-nhl-2026020601-g-forsling-sog-0.5",
@@ -25,6 +25,18 @@
       "actual": 4,
       "outcome": "win",
       "profitAtLimit": 0.1901140684410647
+    },
+    {
+      "pickId": "2026-12-26-w-nhl-2026020609-d-oconnor-sog-0.5",
+      "actual": 3,
+      "outcome": "win",
+      "profitAtLimit": 0.19999999999999996
+    },
+    {
+      "pickId": "2026-12-26-w-nhl-2026020610-t-moore-sog-0.5",
+      "actual": 0,
+      "outcome": "loss",
+      "profitAtLimit": -1
     }
   ]
 }
