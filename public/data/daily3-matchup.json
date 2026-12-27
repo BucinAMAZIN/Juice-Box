@@ -3981,12 +3981,12 @@
     {
       "date": "2026-12-27",
       "sport": "nhl",
-      "lockedAt": "2026-12-27T14:05:28.095Z",
+      "lockedAt": "2026-12-27T18:02:40.870Z",
       "rule": 3,
       "legs": [
         {
           "id": "2026-12-27-w-nhl-2026020616-f-minten-sog-0.5",
-          "createdAt": "2026-12-27T14:05:28.095Z",
+          "createdAt": "2026-12-27T18:02:40.870Z",
           "gameStart": "2026-12-28T00:00:00Z",
           "gameId": 2026020616,
           "sport": "nhl",
@@ -3997,10 +3997,10 @@
           "market": "sog",
           "line": 0.5,
           "side": "over",
-          "modelProb": 0.8,
-          "limitOdds": -400,
+          "modelProb": 0.7894736842105263,
+          "limitOdds": -375,
           "mean": 0.5,
-          "price": -400,
+          "price": -375,
           "book": "Hard Rock",
           "sid": "4624228952655921579",
           "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/4624228952655921579",
@@ -4009,8 +4009,44 @@
           "note": "Hard Rock line from the wider NHL pool (not on a streak list)."
         },
         {
+          "id": "2026-12-27-s-nhl-2026020617-b-schenn-sog-0.5",
+          "createdAt": "2026-12-27T14:00:55.457Z",
+          "gameStart": "2026-12-28T00:00:00Z",
+          "gameId": 2026020617,
+          "sport": "nhl",
+          "kind": "streak",
+          "player": "Brayden Schenn",
+          "team": "NYI",
+          "opponent": "OTT",
+          "market": "sog",
+          "line": 0.5,
+          "side": "over",
+          "modelProb": 0.8459167950693375,
+          "limitOdds": -549,
+          "mean": 0.5,
+          "price": -526,
+          "book": "Hard Rock",
+          "streak": 6,
+          "home": true,
+          "alt": true,
+          "h2h": {
+            "games": 7,
+            "hits": 6
+          },
+          "split": {
+            "games": 5,
+            "hits": 5
+          },
+          "avg": 2.33,
+          "teamName": "Islanders",
+          "sid": "3586226777739100586",
+          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/3586226777739100586",
+          "note": "Over 0.5 in 6 straight games.",
+          "watch": "nhl"
+        },
+        {
           "id": "2026-12-27-w-nhl-2026020618-b-burns-sog-0.5",
-          "createdAt": "2026-12-27T14:05:28.095Z",
+          "createdAt": "2026-12-27T18:02:40.870Z",
           "gameStart": "2026-12-28T01:00:00Z",
           "gameId": 2026020618,
           "sport": "nhl",
@@ -4031,42 +4067,6 @@
           "teamName": "Avalanche",
           "home": false,
           "note": "Hard Rock line from the wider NHL pool (not on a streak list)."
-        },
-        {
-          "id": "2026-12-27-s-nhl-2026020617-b-schenn-sog-0.5",
-          "createdAt": "2026-12-27T14:00:55.457Z",
-          "gameStart": "2026-12-28T00:00:00Z",
-          "gameId": 2026020617,
-          "sport": "nhl",
-          "kind": "streak",
-          "player": "Brayden Schenn",
-          "team": "NYI",
-          "opponent": "OTT",
-          "market": "sog",
-          "line": 0.5,
-          "side": "over",
-          "modelProb": 0.8459167950693375,
-          "limitOdds": -549,
-          "mean": 0.5,
-          "price": -549,
-          "book": "Hard Rock",
-          "streak": 6,
-          "home": true,
-          "alt": true,
-          "h2h": {
-            "games": 7,
-            "hits": 6
-          },
-          "split": {
-            "games": 5,
-            "hits": 5
-          },
-          "avg": 2.33,
-          "teamName": "Islanders",
-          "sid": "3586226777739100586",
-          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/3586226777739100586",
-          "note": "Over 0.5 in 6 straight games.",
-          "watch": "nhl"
         }
       ],
       "swapped": [
