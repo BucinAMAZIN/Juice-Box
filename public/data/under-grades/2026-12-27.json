@@ -1,6 +1,6 @@
 {
   "date": "2026-12-27",
-  "gradedAt": "2026-12-27T21:29:01.605Z",
+  "gradedAt": "2026-12-27T21:37:14.044Z",
   "grades": [
     {
       "pickId": "2026-12-27-u-nfl-401873151-r-stevenson-receptions-3.5",
@@ -337,6 +337,42 @@
       "actual": 5,
       "outcome": "loss",
       "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-27-u-nfl-401873149-h-fannin-receptions-5.5",
+      "actual": 5,
+      "outcome": "win",
+      "profitAtLimit": 0.625
+    },
+    {
+      "pickId": "2026-12-27-u-nfl-401873149-d-henry-recYds-8.5",
+      "actual": 0,
+      "outcome": "win",
+      "profitAtLimit": 0.8695652173913042
+    },
+    {
+      "pickId": "2026-12-27-u-nfl-401873149-j-lane-recYds-39.5",
+      "actual": 78,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-27-u-nfl-401873149-j-lane-recYds-40.5",
+      "actual": 78,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-27-u-nfl-401873149-s-sanders-passYds-211.5",
+      "actual": 232,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-27-u-nfl-401873149-s-sanders-rushYds-26.5",
+      "actual": 14,
+      "outcome": "win",
+      "profitAtLimit": 0.8695652173913042
     }
   ]
 }
