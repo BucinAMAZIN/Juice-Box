@@ -5574,122 +5574,6 @@
     },
     {
       "date": "2026-12-27",
-      "sport": "nhl",
-      "lockedAt": "2026-12-27T19:04:07.250Z",
-      "rule": 2,
-      "legs": [
-        {
-          "id": "2026-12-27-s-nhl-2026020618-b-sennecke-sog-1.5",
-          "createdAt": "2026-12-27T14:00:55.457Z",
-          "gameStart": "2026-12-28T01:00:00Z",
-          "gameId": 2026020618,
-          "sport": "nhl",
-          "kind": "streak",
-          "player": "Beckett Sennecke",
-          "team": "ANA",
-          "opponent": "COL",
-          "market": "sog",
-          "line": 1.5,
-          "side": "over",
-          "modelProb": 0.8098859315589353,
-          "limitOdds": -426,
-          "mean": 1.5,
-          "price": -426,
-          "book": "Hard Rock",
-          "streak": 7,
-          "home": true,
-          "alt": true,
-          "h2h": {
-            "games": 4,
-            "hits": 1
-          },
-          "split": {
-            "games": 5,
-            "hits": 5
-          },
-          "avg": 4.14,
-          "teamName": "Ducks",
-          "sid": "8241998745674318235",
-          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/8241998745674318235",
-          "note": "Over 1.5 in 7 straight games.",
-          "watch": "nhl"
-        },
-        {
-          "id": "2026-12-27-s-nhl-2026020614-m-zibanejad-sog-1.5",
-          "createdAt": "2026-12-27T14:00:55.457Z",
-          "gameStart": "2026-12-27T22:00:00Z",
-          "gameId": 2026020614,
-          "sport": "nhl",
-          "kind": "streak",
-          "player": "Mika Zibanejad",
-          "team": "NYR",
-          "opponent": "STL",
-          "market": "sog",
-          "line": 1.5,
-          "side": "over",
-          "modelProb": 0.7647058823529411,
-          "limitOdds": -325,
-          "mean": 1.5,
-          "price": -300,
-          "book": "Hard Rock",
-          "streak": 6,
-          "home": false,
-          "alt": true,
-          "h2h": {
-            "games": 5,
-            "hits": 3
-          },
-          "split": {
-            "games": 5,
-            "hits": 4
-          },
-          "avg": 3.5,
-          "teamName": "Rangers",
-          "sid": "2917493989577982353",
-          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/2917493989577982353",
-          "note": "Over 1.5 in 6 straight games.",
-          "watch": "nhl"
-        },
-        {
-          "id": "2026-12-27-s-nhl-2026020617-t-stutzle-sog-1.5",
-          "createdAt": "2026-12-27T14:00:55.457Z",
-          "gameStart": "2026-12-28T00:00:00Z",
-          "gameId": 2026020617,
-          "sport": "nhl",
-          "kind": "streak",
-          "player": "Tim Stutzle",
-          "team": "OTT",
-          "opponent": "NYI",
-          "market": "sog",
-          "line": 1.5,
-          "side": "over",
-          "modelProb": 0.7222222222222222,
-          "limitOdds": -260,
-          "mean": 1.5,
-          "price": -275,
-          "book": "Hard Rock",
-          "streak": 6,
-          "home": false,
-          "alt": true,
-          "h2h": {
-            "games": 7,
-            "hits": 3
-          },
-          "split": {
-            "games": 20,
-            "hits": 12
-          },
-          "avg": 2.67,
-          "teamName": "Senators",
-          "sid": "3629292449175830947",
-          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/3629292449175830947",
-          "note": "Over 1.5 in 6 straight games.",
-          "watch": "nhl"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-27",
       "lockedAt": "2026-12-27T21:27:19.699Z",
       "rule": 4,
       "legs": [
@@ -5913,6 +5797,125 @@
           "seasonAvg": 5.6,
           "watch": "hot"
         }
+      ]
+    },
+    {
+      "date": "2026-12-27",
+      "sport": "nhl",
+      "lockedAt": "2026-12-27T21:52:20.885Z",
+      "rule": 2,
+      "legs": [
+        {
+          "id": "2026-12-27-s-nhl-2026020618-b-sennecke-sog-1.5",
+          "createdAt": "2026-12-27T14:00:55.457Z",
+          "gameStart": "2026-12-28T01:00:00Z",
+          "gameId": 2026020618,
+          "sport": "nhl",
+          "kind": "streak",
+          "player": "Beckett Sennecke",
+          "team": "ANA",
+          "opponent": "COL",
+          "market": "sog",
+          "line": 1.5,
+          "side": "over",
+          "modelProb": 0.8098859315589353,
+          "limitOdds": -426,
+          "mean": 1.5,
+          "price": -426,
+          "book": "Hard Rock",
+          "streak": 7,
+          "home": true,
+          "alt": true,
+          "h2h": {
+            "games": 4,
+            "hits": 1
+          },
+          "split": {
+            "games": 5,
+            "hits": 5
+          },
+          "avg": 4.14,
+          "teamName": "Ducks",
+          "sid": "8241998745674318235",
+          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/8241998745674318235",
+          "note": "Over 1.5 in 7 straight games.",
+          "watch": "nhl"
+        },
+        {
+          "id": "2026-12-27-s-nhl-2026020617-t-stutzle-sog-1.5",
+          "createdAt": "2026-12-27T14:00:55.457Z",
+          "gameStart": "2026-12-28T00:00:00Z",
+          "gameId": 2026020617,
+          "sport": "nhl",
+          "kind": "streak",
+          "player": "Tim Stutzle",
+          "team": "OTT",
+          "opponent": "NYI",
+          "market": "sog",
+          "line": 1.5,
+          "side": "over",
+          "modelProb": 0.7222222222222222,
+          "limitOdds": -260,
+          "mean": 1.5,
+          "price": -275,
+          "book": "Hard Rock",
+          "streak": 6,
+          "home": false,
+          "alt": true,
+          "h2h": {
+            "games": 7,
+            "hits": 3
+          },
+          "split": {
+            "games": 20,
+            "hits": 12
+          },
+          "avg": 2.67,
+          "teamName": "Senators",
+          "sid": "3629292449175830947",
+          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/3629292449175830947",
+          "note": "Over 1.5 in 6 straight games.",
+          "watch": "nhl"
+        },
+        {
+          "id": "2026-12-27-s-nhl-2026020616-d-hamilton-sog-1.5",
+          "createdAt": "2026-12-27T14:00:55.457Z",
+          "gameStart": "2026-12-28T00:00:00Z",
+          "gameId": 2026020616,
+          "sport": "nhl",
+          "kind": "streak",
+          "player": "Dougie Hamilton",
+          "team": "NJD",
+          "opponent": "BOS",
+          "market": "sog",
+          "line": 1.5,
+          "side": "over",
+          "modelProb": 0.7333333333333333,
+          "limitOdds": -275,
+          "mean": 1.5,
+          "price": -275,
+          "book": "Hard Rock",
+          "streak": 5,
+          "home": true,
+          "alt": true,
+          "h2h": {
+            "games": 6,
+            "hits": 5
+          },
+          "split": {
+            "games": 9,
+            "hits": 7
+          },
+          "avg": 3,
+          "teamName": "Devils",
+          "sid": "208590255507505580",
+          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/208590255507505580",
+          "note": "Over 1.5 in 5 straight games.",
+          "watch": "nhl"
+        }
+      ],
+      "swapped": [
+        "Mika Zibanejad 2+ sog"
       ]
     }
   ]
