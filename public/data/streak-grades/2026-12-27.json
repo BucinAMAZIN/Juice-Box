@@ -1,6 +1,6 @@
 {
   "date": "2026-12-27",
-  "gradedAt": "2026-12-27T21:25:45.279Z",
+  "gradedAt": "2026-12-27T22:00:54.615Z",
   "grades": [
     {
       "pickId": "2026-12-27-s-nfl-401873151-b-hall-rushAtt-10.5",
@@ -607,6 +607,162 @@
       "actual": 18,
       "outcome": "loss",
       "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-27-s-nfl-401873149-q-judkins-receptions-0.5",
+      "actual": 1,
+      "outcome": "win",
+      "profitAtLimit": 0.27472527472527464
+    },
+    {
+      "pickId": "2026-12-27-s-nfl-401873149-a-szmyt-fgm-1.5",
+      "actual": 2,
+      "outcome": "win",
+      "profitAtLimit": 0.6451612903225805
+    },
+    {
+      "pickId": "2026-12-27-s-nfl-401873149-a-szmyt-kickPts-5.5",
+      "actual": 8,
+      "outcome": "win",
+      "profitAtLimit": 0.48076923076923084
+    },
+    {
+      "pickId": "2026-12-27-s-nfl-401873149-q-judkins-rushRecYds-44.5",
+      "actual": 40,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-27-s-nfl-401873149-q-judkins-rushRecYds-39.5",
+      "actual": 40,
+      "outcome": "win",
+      "profitAtLimit": 0.4201680672268908
+    },
+    {
+      "pickId": "2026-12-27-s-nfl-401873149-q-judkins-rushRecYds-34.5",
+      "actual": 40,
+      "outcome": "win",
+      "profitAtLimit": 0.26315789473684204
+    },
+    {
+      "pickId": "2026-12-27-s-nfl-401873149-q-judkins-rushAtt-9.5",
+      "actual": 9,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-27-s-nfl-401873149-j-hill-receptions-1.5",
+      "actual": 1,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-27-s-nfl-401873149-q-judkins-rushYds-24.5",
+      "actual": 36,
+      "outcome": "win",
+      "profitAtLimit": 0.3058103975535169
+    },
+    {
+      "pickId": "2026-12-27-s-nfl-401873149-d-sampson-rushRecYds-29.5",
+      "actual": 46,
+      "outcome": "win",
+      "profitAtLimit": 0.5
+    },
+    {
+      "pickId": "2026-12-27-s-nfl-401873149-h-fannin-recYds-39.5",
+      "actual": 59,
+      "outcome": "win",
+      "profitAtLimit": 0.3846153846153846
+    },
+    {
+      "pickId": "2026-12-27-s-nfl-401873149-d-sampson-rushRecYds-24.5",
+      "actual": 46,
+      "outcome": "win",
+      "profitAtLimit": 0.33003300330033003
+    },
+    {
+      "pickId": "2026-12-27-s-nfl-401873149-j-hill-rushRecYds-29.5",
+      "actual": 103,
+      "outcome": "win",
+      "profitAtLimit": 0.3134796238244515
+    },
+    {
+      "pickId": "2026-12-27-s-nfl-401873149-m-andrews-recYds-9.5",
+      "actual": 39,
+      "outcome": "win",
+      "profitAtLimit": 0.2816901408450705
+    },
+    {
+      "pickId": "2026-12-27-s-nfl-401873149-h-fannin-recYds-29.5",
+      "actual": 59,
+      "outcome": "win",
+      "profitAtLimit": 0.2666666666666666
+    },
+    {
+      "pickId": "2026-12-27-s-nfl-401873149-m-andrews-receptions-1.5",
+      "actual": 5,
+      "outcome": "win",
+      "profitAtLimit": 0.2666666666666666
+    },
+    {
+      "pickId": "2026-12-27-s-nfl-401873149-j-hill-rushRecYds-34.5",
+      "actual": 103,
+      "outcome": "win",
+      "profitAtLimit": 0.40816326530612246
+    },
+    {
+      "pickId": "2026-12-27-s-nfl-401873149-a-szmyt-kickPts-6.5",
+      "actual": 8,
+      "outcome": "win",
+      "profitAtLimit": 0.7352941176470589
+    },
+    {
+      "pickId": "2026-12-27-s-nfl-401873149-j-jeudy-recYds-9.5",
+      "actual": 12,
+      "outcome": "win",
+      "profitAtLimit": 0.42553191489361697
+    },
+    {
+      "pickId": "2026-12-27-s-nfl-401873149-j-hill-recYds-14.5",
+      "actual": 1,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-27-s-nfl-401873149-h-fannin-receptions-4.5",
+      "actual": 5,
+      "outcome": "win",
+      "profitAtLimit": 0.606060606060606
+    },
+    {
+      "pickId": "2026-12-27-s-nfl-401873149-h-fannin-recYds-44.5",
+      "actual": 59,
+      "outcome": "win",
+      "profitAtLimit": 0.510204081632653
+    },
+    {
+      "pickId": "2026-12-27-s-nfl-401873149-j-hill-recYds-9.5",
+      "actual": 1,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-27-s-nfl-401873149-h-fannin-receptions-3.5",
+      "actual": 5,
+      "outcome": "win",
+      "profitAtLimit": 0.2857142857142856
+    },
+    {
+      "pickId": "2026-12-27-s-nfl-401873149-z-flowers-recYds-39.5",
+      "actual": 59,
+      "outcome": "win",
+      "profitAtLimit": 0.22222222222222232
+    },
+    {
+      "pickId": "2026-12-27-s-nfl-401873149-q-judkins-rushRecYds-29.5",
+      "actual": 40,
+      "outcome": "win",
+      "profitAtLimit": 0.25
     }
   ]
 }

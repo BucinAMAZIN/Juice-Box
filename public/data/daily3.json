@@ -5574,7 +5574,7 @@
     },
     {
       "date": "2026-12-27",
-      "lockedAt": "2026-12-27T21:27:19.699Z",
+      "lockedAt": "2026-12-27T22:02:35.770Z",
       "rule": 4,
       "legs": [
         {
@@ -5609,42 +5609,6 @@
           "note": "Over 5.5 in 5 straight games.",
           "seasonAvg": 7.3,
           "watch": "hot"
-        },
-        {
-          "id": "2026-12-27-s-nba-401910205-v-edgecombe-assists-2.5",
-          "createdAt": "2026-12-27T14:00:55.457Z",
-          "gameStart": "2026-12-28T02:00Z",
-          "gameId": 401910205,
-          "sport": "nba",
-          "kind": "streak",
-          "player": "VJ Edgecombe",
-          "team": "PHI",
-          "opponent": "LAC",
-          "market": "assists",
-          "line": 2.5,
-          "side": "over",
-          "modelProb": 0.8,
-          "limitOdds": -400,
-          "mean": 2.5,
-          "price": -400,
-          "book": "Hard Rock",
-          "streak": 20,
-          "home": false,
-          "alt": true,
-          "h2h": {
-            "games": 2,
-            "hits": 2
-          },
-          "split": {
-            "games": 9,
-            "hits": 9
-          },
-          "avg": 5.3,
-          "teamName": "76ers",
-          "sid": "4569230429699309956",
-          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/4569230429699309956",
-          "note": "Over 2.5 in 20 straight games.",
-          "seasonAvg": 4.5
         },
         {
           "id": "2026-12-27-s-nba-401910203-j-murray-assists-4.5",
@@ -5682,13 +5646,52 @@
           "note": "Over 4.5 in 5 straight games.",
           "seasonAvg": 5.6,
           "watch": "hot"
+        },
+        {
+          "id": "2026-12-27-s-nba-401910198-j-randle-rebounds-4.5",
+          "createdAt": "2026-12-27T18:37:17.140Z",
+          "gameStart": "2026-12-27T23:00Z",
+          "gameId": 401910198,
+          "sport": "nba",
+          "kind": "streak",
+          "player": "Julius Randle",
+          "team": "BKN",
+          "opponent": "NYK",
+          "market": "rebounds",
+          "line": 4.5,
+          "side": "over",
+          "modelProb": 0.7894736842105263,
+          "limitOdds": -375,
+          "mean": 4.5,
+          "price": -375,
+          "book": "Hard Rock",
+          "streak": 15,
+          "home": false,
+          "alt": true,
+          "h2h": {
+            "games": 5,
+            "hits": 5
+          },
+          "split": {
+            "games": 6,
+            "hits": 6
+          },
+          "avg": 7.53,
+          "teamName": "Nets",
+          "sid": "944186265604063624",
+          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/944186265604063624",
+          "note": "Over 4.5 in 15 straight games.",
+          "seasonAvg": 6.7
         }
+      ],
+      "swapped": [
+        "VJ Edgecombe 3+ assists"
       ]
     },
     {
       "date": "2026-12-27",
       "sport": "multi",
-      "lockedAt": "2026-12-27T21:27:19.699Z",
+      "lockedAt": "2026-12-27T22:02:35.770Z",
       "rule": 4,
       "legs": [
         {
@@ -5723,42 +5726,6 @@
           "note": "Over 5.5 in 5 straight games.",
           "seasonAvg": 7.3,
           "watch": "hot"
-        },
-        {
-          "id": "2026-12-27-s-nba-401910205-v-edgecombe-assists-2.5",
-          "createdAt": "2026-12-27T14:00:55.457Z",
-          "gameStart": "2026-12-28T02:00Z",
-          "gameId": 401910205,
-          "sport": "nba",
-          "kind": "streak",
-          "player": "VJ Edgecombe",
-          "team": "PHI",
-          "opponent": "LAC",
-          "market": "assists",
-          "line": 2.5,
-          "side": "over",
-          "modelProb": 0.8,
-          "limitOdds": -400,
-          "mean": 2.5,
-          "price": -400,
-          "book": "Hard Rock",
-          "streak": 20,
-          "home": false,
-          "alt": true,
-          "h2h": {
-            "games": 2,
-            "hits": 2
-          },
-          "split": {
-            "games": 9,
-            "hits": 9
-          },
-          "avg": 5.3,
-          "teamName": "76ers",
-          "sid": "4569230429699309956",
-          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/4569230429699309956",
-          "note": "Over 2.5 in 20 straight games.",
-          "seasonAvg": 4.5
         },
         {
           "id": "2026-12-27-s-nba-401910203-j-murray-assists-4.5",
@@ -5796,13 +5763,52 @@
           "note": "Over 4.5 in 5 straight games.",
           "seasonAvg": 5.6,
           "watch": "hot"
+        },
+        {
+          "id": "2026-12-27-s-nba-401910198-j-randle-rebounds-4.5",
+          "createdAt": "2026-12-27T18:37:17.140Z",
+          "gameStart": "2026-12-27T23:00Z",
+          "gameId": 401910198,
+          "sport": "nba",
+          "kind": "streak",
+          "player": "Julius Randle",
+          "team": "BKN",
+          "opponent": "NYK",
+          "market": "rebounds",
+          "line": 4.5,
+          "side": "over",
+          "modelProb": 0.7894736842105263,
+          "limitOdds": -375,
+          "mean": 4.5,
+          "price": -375,
+          "book": "Hard Rock",
+          "streak": 15,
+          "home": false,
+          "alt": true,
+          "h2h": {
+            "games": 5,
+            "hits": 5
+          },
+          "split": {
+            "games": 6,
+            "hits": 6
+          },
+          "avg": 7.53,
+          "teamName": "Nets",
+          "sid": "944186265604063624",
+          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/944186265604063624",
+          "note": "Over 4.5 in 15 straight games.",
+          "seasonAvg": 6.7
         }
+      ],
+      "swapped": [
+        "VJ Edgecombe 3+ assists"
       ]
     },
     {
       "date": "2026-12-27",
       "sport": "nhl",
-      "lockedAt": "2026-12-27T21:52:20.885Z",
+      "lockedAt": "2026-12-27T22:02:35.770Z",
       "rule": 2,
       "legs": [
         {
@@ -5857,7 +5863,7 @@
           "modelProb": 0.7222222222222222,
           "limitOdds": -260,
           "mean": 1.5,
-          "price": -275,
+          "price": -260,
           "book": "Hard Rock",
           "streak": 6,
           "home": false,
