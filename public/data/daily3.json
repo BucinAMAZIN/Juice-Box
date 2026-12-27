@@ -5574,119 +5574,6 @@
     },
     {
       "date": "2026-12-27",
-      "sport": "nfl",
-      "lockedAt": "2026-12-27T14:05:28.095Z",
-      "rule": 4,
-      "legs": [
-        {
-          "id": "2026-12-27-s-nfl-401873151-b-hall-rushAtt-8.5",
-          "createdAt": "2026-12-27T14:00:55.457Z",
-          "gameStart": "2026-12-27T18:00Z",
-          "gameId": 401873151,
-          "sport": "nfl",
-          "kind": "streak",
-          "player": "Breece Hall",
-          "team": "NYJ",
-          "opponent": "NE",
-          "market": "rushAtt",
-          "line": 8.5,
-          "side": "over",
-          "modelProb": 0.7333333333333333,
-          "limitOdds": -275,
-          "mean": 8.5,
-          "price": -275,
-          "book": "Hard Rock",
-          "streak": 20,
-          "home": true,
-          "alt": true,
-          "h2h": {
-            "games": 4,
-            "hits": 4
-          },
-          "split": {
-            "games": 20,
-            "hits": 20
-          },
-          "avg": 15.45,
-          "teamName": "Jets",
-          "sid": "3010848867389407639",
-          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/3010848867389407639",
-          "note": "Over 8.5 in 20 straight games."
-        },
-        {
-          "id": "2026-12-27-s-nfl-401873152-a-jeanty-receptions-2.5",
-          "createdAt": "2026-12-27T14:00:55.457Z",
-          "gameStart": "2026-12-27T21:05Z",
-          "gameId": 401873152,
-          "sport": "nfl",
-          "kind": "streak",
-          "player": "Ashton Jeanty",
-          "team": "LV",
-          "opponent": "TEN",
-          "market": "receptions",
-          "line": 2.5,
-          "side": "over",
-          "modelProb": 0.8098859315589353,
-          "limitOdds": -426,
-          "mean": 2.5,
-          "price": -426,
-          "book": "Hard Rock",
-          "streak": 15,
-          "home": true,
-          "alt": true,
-          "h2h": {
-            "games": 1,
-            "hits": 0
-          },
-          "split": {
-            "games": 8,
-            "hits": 8
-          },
-          "avg": 4.33,
-          "teamName": "Raiders",
-          "sid": "7658439473555964294",
-          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/7658439473555964294",
-          "note": "Over 2.5 in 15 straight games."
-        },
-        {
-          "id": "2026-12-27-s-nfl-401873149-j-hill-receptions-1.5",
-          "createdAt": "2026-12-27T14:00:55.457Z",
-          "gameStart": "2026-12-27T18:00Z",
-          "gameId": 401873149,
-          "sport": "nfl",
-          "kind": "streak",
-          "player": "Justice Hill",
-          "team": "BAL",
-          "opponent": "CLE",
-          "market": "receptions",
-          "line": 1.5,
-          "side": "over",
-          "modelProb": 0.7647058823529411,
-          "limitOdds": -325,
-          "mean": 1.5,
-          "price": -325,
-          "book": "Hard Rock",
-          "streak": 11,
-          "home": true,
-          "alt": true,
-          "h2h": {
-            "games": 2,
-            "hits": 2
-          },
-          "split": {
-            "games": 6,
-            "hits": 6
-          },
-          "avg": 3.36,
-          "teamName": "Ravens",
-          "sid": "3020233305533579693",
-          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/3020233305533579693",
-          "note": "Over 1.5 in 11 straight games."
-        }
-      ]
-    },
-    {
-      "date": "2026-12-27",
       "sport": "multi",
       "lockedAt": "2026-12-27T14:05:28.095Z",
       "rule": 4,
@@ -5912,6 +5799,119 @@
           "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/3629292449175830947",
           "note": "Over 1.5 in 6 straight games.",
           "watch": "nhl"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-27",
+      "sport": "nfl",
+      "lockedAt": "2026-12-27T16:04:18.990Z",
+      "rule": 4,
+      "legs": [
+        {
+          "id": "2026-12-27-s-nfl-401873151-b-hall-rushAtt-8.5",
+          "createdAt": "2026-12-27T14:00:55.457Z",
+          "gameStart": "2026-12-27T18:00Z",
+          "gameId": 401873151,
+          "sport": "nfl",
+          "kind": "streak",
+          "player": "Breece Hall",
+          "team": "NYJ",
+          "opponent": "NE",
+          "market": "rushAtt",
+          "line": 8.5,
+          "side": "over",
+          "modelProb": 0.7333333333333333,
+          "limitOdds": -275,
+          "mean": 8.5,
+          "price": -260,
+          "book": "Hard Rock",
+          "streak": 20,
+          "home": true,
+          "alt": true,
+          "h2h": {
+            "games": 4,
+            "hits": 4
+          },
+          "split": {
+            "games": 20,
+            "hits": 20
+          },
+          "avg": 15.45,
+          "teamName": "Jets",
+          "sid": "3010848867389407639",
+          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/3010848867389407639",
+          "note": "Over 8.5 in 20 straight games."
+        },
+        {
+          "id": "2026-12-27-s-nfl-401873152-a-jeanty-receptions-2.5",
+          "createdAt": "2026-12-27T14:00:55.457Z",
+          "gameStart": "2026-12-27T21:05Z",
+          "gameId": 401873152,
+          "sport": "nfl",
+          "kind": "streak",
+          "player": "Ashton Jeanty",
+          "team": "LV",
+          "opponent": "TEN",
+          "market": "receptions",
+          "line": 2.5,
+          "side": "over",
+          "modelProb": 0.8098859315589353,
+          "limitOdds": -426,
+          "mean": 2.5,
+          "price": -426,
+          "book": "Hard Rock",
+          "streak": 15,
+          "home": true,
+          "alt": true,
+          "h2h": {
+            "games": 1,
+            "hits": 0
+          },
+          "split": {
+            "games": 8,
+            "hits": 8
+          },
+          "avg": 4.33,
+          "teamName": "Raiders",
+          "sid": "7658439473555964294",
+          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/7658439473555964294",
+          "note": "Over 2.5 in 15 straight games."
+        },
+        {
+          "id": "2026-12-27-s-nfl-401873149-j-hill-receptions-1.5",
+          "createdAt": "2026-12-27T14:00:55.457Z",
+          "gameStart": "2026-12-27T18:00Z",
+          "gameId": 401873149,
+          "sport": "nfl",
+          "kind": "streak",
+          "player": "Justice Hill",
+          "team": "BAL",
+          "opponent": "CLE",
+          "market": "receptions",
+          "line": 1.5,
+          "side": "over",
+          "modelProb": 0.7647058823529411,
+          "limitOdds": -325,
+          "mean": 1.5,
+          "price": -325,
+          "book": "Hard Rock",
+          "streak": 11,
+          "home": true,
+          "alt": true,
+          "h2h": {
+            "games": 2,
+            "hits": 2
+          },
+          "split": {
+            "games": 6,
+            "hits": 6
+          },
+          "avg": 3.36,
+          "teamName": "Ravens",
+          "sid": "3020233305533579693",
+          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/3020233305533579693",
+          "note": "Over 1.5 in 11 straight games."
         }
       ]
     }
