@@ -1,0 +1,150 @@
+{
+  "date": "2026-12-27",
+  "gradedAt": "2026-12-27T21:01:07.781Z",
+  "grades": [
+    {
+      "pickId": "2026-12-27-s-nfl-401873151-b-hall-rushAtt-10.5",
+      "actual": 21,
+      "outcome": "win",
+      "profitAtLimit": 0.7352941176470589
+    },
+    {
+      "pickId": "2026-12-27-s-nfl-401873151-b-hall-rushAtt-9.5",
+      "actual": 21,
+      "outcome": "win",
+      "profitAtLimit": 0.4761904761904763
+    },
+    {
+      "pickId": "2026-12-27-s-nfl-401873151-b-hall-rushAtt-8.5",
+      "actual": 21,
+      "outcome": "win",
+      "profitAtLimit": 0.36363636363636376
+    },
+    {
+      "pickId": "2026-12-27-s-nfl-401873151-h-henry-recYds-19.5",
+      "actual": 17,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-27-s-nfl-401873151-h-henry-recYds-21.5",
+      "actual": 17,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-27-s-nfl-401873151-h-henry-recYds-14.5",
+      "actual": 17,
+      "outcome": "win",
+      "profitAtLimit": 0.26178010471204183
+    },
+    {
+      "pickId": "2026-12-27-s-nfl-401873151-m-taylor-recYds-9.5",
+      "actual": 15,
+      "outcome": "win",
+      "profitAtLimit": 0.29940119760479034
+    },
+    {
+      "pickId": "2026-12-27-s-nfl-401873151-b-allen-recYds-4.5",
+      "actual": 25,
+      "outcome": "win",
+      "profitAtLimit": 0.5291005291005291
+    },
+    {
+      "pickId": "2026-12-27-s-nfl-401873151-r-doubs-recYds-14.5",
+      "actual": 7,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-27-s-nfl-401873151-r-doubs-recYds-13.5",
+      "actual": 7,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-27-s-nfl-401873151-r-doubs-recYds-9.5",
+      "actual": 7,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-27-s-nfl-401873151-j-sanders-kickPts-7.5",
+      "actual": 10,
+      "outcome": "win",
+      "profitAtLimit": 0.8695652173913042
+    },
+    {
+      "pickId": "2026-12-27-s-nfl-401873151-j-sanders-fgm-1.5",
+      "actual": 2,
+      "outcome": "win",
+      "profitAtLimit": 0.625
+    },
+    {
+      "pickId": "2026-12-27-s-nfl-401873151-j-sanders-kickPts-8.5",
+      "actual": 10,
+      "outcome": "win",
+      "profitAtLimit": 0.617283950617284
+    },
+    {
+      "pickId": "2026-12-27-s-nfl-401873151-j-sanders-kickPts-6.5",
+      "actual": 10,
+      "outcome": "win",
+      "profitAtLimit": 0.5263157894736841
+    },
+    {
+      "pickId": "2026-12-27-s-nfl-401873151-j-sanders-kickPts-5.5",
+      "actual": 10,
+      "outcome": "win",
+      "profitAtLimit": 0.39682539682539675
+    },
+    {
+      "pickId": "2026-12-27-s-nfl-401873151-g-wilson-recYds-29.5",
+      "actual": 126,
+      "outcome": "win",
+      "profitAtLimit": 0.28985507246376807
+    },
+    {
+      "pickId": "2026-12-27-s-nfl-401873151-m-taylor-recYds-19.5",
+      "actual": 15,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-27-s-nfl-401873151-m-taylor-recYds-14.5",
+      "actual": 15,
+      "outcome": "win",
+      "profitAtLimit": 0.5128205128205128
+    },
+    {
+      "pickId": "2026-12-27-s-nfl-401873151-m-taylor-receptions-1.5",
+      "actual": 2,
+      "outcome": "win",
+      "profitAtLimit": 0.37735849056603765
+    },
+    {
+      "pickId": "2026-12-27-s-nfl-401873151-b-allen-rushYds-39.5",
+      "actual": 105,
+      "outcome": "win",
+      "profitAtLimit": 0.3076923076923077
+    },
+    {
+      "pickId": "2026-12-27-s-nfl-401873151-m-taylor-recYds-11.5",
+      "actual": 15,
+      "outcome": "win",
+      "profitAtLimit": 0.2702702702702702
+    },
+    {
+      "pickId": "2026-12-27-s-nfl-401873151-c-kiner-rushYds-9.5",
+      "actual": 24,
+      "outcome": "win",
+      "profitAtLimit": 0.28985507246376807
+    },
+    {
+      "pickId": "2026-12-27-s-nfl-401873151-m-taylor-recYds-10.5",
+      "actual": 15,
+      "outcome": "win",
+      "profitAtLimit": 0.26315789473684204
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "date": "2026-12-27",
+  "gradedAt": "2026-12-27T21:04:35.500Z",
+  "grades": [
+    {
+      "pickId": "2026-12-27-u-nfl-401873151-r-stevenson-receptions-3.5",
+      "actual": 4,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-27-u-nfl-401873151-e-raridon-receptions-2.5",
+      "actual": 0,
+      "outcome": "win",
+      "profitAtLimit": 0.7142857142857144
+    },
+    {
+      "pickId": "2026-12-27-u-nfl-401873151-k-sadiq-receptions-2.5",
+      "actual": 4,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-27-u-nfl-401873151-r-stevenson-rushRecYds-90.5",
+      "actual": 44,
+      "outcome": "win",
+      "profitAtLimit": 0.8333333333333335
+    },
+    {
+      "pickId": "2026-12-27-u-nfl-401873151-r-stevenson-rushRecYds-89.5",
+      "actual": 44,
+      "outcome": "win",
+      "profitAtLimit": 0.8695652173913042
+    },
+    {
+      "pickId": "2026-12-27-u-nfl-401873151-r-stevenson-rushYds-64.5",
+      "actual": 25,
+      "outcome": "win",
+      "profitAtLimit": 0.8695652173913042
+    },
+    {
+      "pickId": "2026-12-27-u-nfl-401873151-t-devito-passYds-190.5",
+      "actual": 49,
+      "outcome": "win",
+      "profitAtLimit": 0.8695652173913042
+    },
+    {
+      "pickId": "2026-12-27-u-nfl-401873151-t-devito-rushYds-11.5",
+      "actual": 0,
+      "outcome": "win",
+      "profitAtLimit": 0.9090909090909092
+    }
+  ]
+}
