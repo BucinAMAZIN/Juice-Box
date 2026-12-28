@@ -82,6 +82,17 @@ jobs:
             echo "task=dry" >> "$GITHUB_OUTPUT"
           fi
 
+      # Keep the sync database awake: Supabase pauses a free project after about 7 days with too little activity.
+      # One tiny read on every run, idle runs included. It reads one timestamp and never writes, and a failure never stops the run.
+      - name: Keep sync database awake
+        continue-on-error: true
+        run: |
+          code=$(curl -sS -m 20 -o /tmp/keepalive.json -w "%{http_code}" \
+            "https://cuvxeqcbtstgcpzvjoum.supabase.co/rest/v1/sync?select=updated_at&limit=1" \
+            -H "apikey: sb_publishable_TxENqxXXJBu3hIZ1andouQ_JhFLV_9Z") || code=000
+          echo "Supabase keep-alive: HTTP $code at $(date -u +%FT%TZ)"
+          [ "$code" = 200 ]
+
       - run: npm test
         if: steps.task.outputs.task != 'idle'
 
