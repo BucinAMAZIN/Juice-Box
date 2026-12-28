@@ -5926,247 +5926,6 @@
     },
     {
       "date": "2026-12-28",
-      "lockedAt": "2026-12-28T17:01:51.840Z",
-      "rule": 4,
-      "legs": [
-        {
-          "id": "2026-12-28-s-nba-401910208-j-harden-assists-4.5",
-          "createdAt": "2026-12-28T14:01:03.326Z",
-          "gameStart": "2026-12-29T01:00Z",
-          "gameId": 401910208,
-          "sport": "nba",
-          "kind": "streak",
-          "player": "James Harden",
-          "team": "CLE",
-          "opponent": "BOS",
-          "market": "assists",
-          "line": 4.5,
-          "side": "over",
-          "modelProb": 0.8098859315589353,
-          "limitOdds": -426,
-          "mean": 4.5,
-          "price": -426,
-          "book": "Hard Rock",
-          "streak": 8,
-          "home": false,
-          "alt": true,
-          "h2h": {
-            "games": 4,
-            "hits": 4
-          },
-          "split": {
-            "games": 8,
-            "hits": 7
-          },
-          "avg": 8.13,
-          "teamName": "Cavaliers",
-          "sid": "1527342111041651080",
-          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/1527342111041651080",
-          "note": "Over 4.5 in 8 straight games.",
-          "seasonAvg": 6.7
-        },
-        {
-          "id": "2026-12-28-s-nba-401910210-j-murray-rebounds-2.5",
-          "createdAt": "2026-12-28T14:01:03.326Z",
-          "gameStart": "2026-12-29T03:30Z",
-          "gameId": 401910210,
-          "sport": "nba",
-          "kind": "streak",
-          "player": "Jamal Murray",
-          "team": "DEN",
-          "opponent": "MIN",
-          "market": "rebounds",
-          "line": 2.5,
-          "side": "over",
-          "modelProb": 0.8,
-          "limitOdds": -400,
-          "mean": 2.5,
-          "price": -400,
-          "book": "Hard Rock",
-          "streak": 6,
-          "home": true,
-          "alt": true,
-          "h2h": {
-            "games": 7,
-            "hits": 7
-          },
-          "split": {
-            "games": 4,
-            "hits": 4
-          },
-          "avg": 4.83,
-          "teamName": "Nuggets",
-          "sid": "8629239129623888298",
-          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/8629239129623888298",
-          "note": "Over 2.5 in 6 straight games.",
-          "seasonAvg": 4.5
-        },
-        {
-          "id": "2026-12-28-s-nba-401910209-d-booker-points-24.5",
-          "createdAt": "2026-12-28T14:01:03.326Z",
-          "gameStart": "2026-12-29T02:00Z",
-          "gameId": 401910209,
-          "sport": "nba",
-          "kind": "streak",
-          "player": "Devin Booker",
-          "team": "PHX",
-          "opponent": "GSW",
-          "market": "points",
-          "line": 24.5,
-          "side": "over",
-          "modelProb": 0.7777777777777779,
-          "limitOdds": -350,
-          "mean": 24.5,
-          "price": -325,
-          "book": "Hard Rock",
-          "streak": 7,
-          "home": true,
-          "alt": true,
-          "h2h": {
-            "games": 6,
-            "hits": 5
-          },
-          "split": {
-            "games": 20,
-            "hits": 9
-          },
-          "avg": 34.14,
-          "teamName": "Suns",
-          "sid": "5111806135634100652",
-          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/5111806135634100652",
-          "note": "Over 24.5 in 7 straight games.",
-          "seasonAvg": 26.6,
-          "watch": "hot"
-        }
-      ],
-      "swapped": [
-        "Nikola Jokic 7+ assists",
-        "Donovan Mitchell 2+ threes"
-      ]
-    },
-    {
-      "date": "2026-12-28",
-      "sport": "multi",
-      "lockedAt": "2026-12-28T17:01:51.840Z",
-      "rule": 4,
-      "legs": [
-        {
-          "id": "2026-12-28-s-nba-401910208-j-harden-assists-4.5",
-          "createdAt": "2026-12-28T14:01:03.326Z",
-          "gameStart": "2026-12-29T01:00Z",
-          "gameId": 401910208,
-          "sport": "nba",
-          "kind": "streak",
-          "player": "James Harden",
-          "team": "CLE",
-          "opponent": "BOS",
-          "market": "assists",
-          "line": 4.5,
-          "side": "over",
-          "modelProb": 0.8098859315589353,
-          "limitOdds": -426,
-          "mean": 4.5,
-          "price": -426,
-          "book": "Hard Rock",
-          "streak": 8,
-          "home": false,
-          "alt": true,
-          "h2h": {
-            "games": 4,
-            "hits": 4
-          },
-          "split": {
-            "games": 8,
-            "hits": 7
-          },
-          "avg": 8.13,
-          "teamName": "Cavaliers",
-          "sid": "1527342111041651080",
-          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/1527342111041651080",
-          "note": "Over 4.5 in 8 straight games.",
-          "seasonAvg": 6.7
-        },
-        {
-          "id": "2026-12-28-s-nba-401910210-j-murray-rebounds-2.5",
-          "createdAt": "2026-12-28T14:01:03.326Z",
-          "gameStart": "2026-12-29T03:30Z",
-          "gameId": 401910210,
-          "sport": "nba",
-          "kind": "streak",
-          "player": "Jamal Murray",
-          "team": "DEN",
-          "opponent": "MIN",
-          "market": "rebounds",
-          "line": 2.5,
-          "side": "over",
-          "modelProb": 0.8,
-          "limitOdds": -400,
-          "mean": 2.5,
-          "price": -400,
-          "book": "Hard Rock",
-          "streak": 6,
-          "home": true,
-          "alt": true,
-          "h2h": {
-            "games": 7,
-            "hits": 7
-          },
-          "split": {
-            "games": 4,
-            "hits": 4
-          },
-          "avg": 4.83,
-          "teamName": "Nuggets",
-          "sid": "8629239129623888298",
-          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/8629239129623888298",
-          "note": "Over 2.5 in 6 straight games.",
-          "seasonAvg": 4.5
-        },
-        {
-          "id": "2026-12-28-s-nba-401910209-d-booker-points-24.5",
-          "createdAt": "2026-12-28T14:01:03.326Z",
-          "gameStart": "2026-12-29T02:00Z",
-          "gameId": 401910209,
-          "sport": "nba",
-          "kind": "streak",
-          "player": "Devin Booker",
-          "team": "PHX",
-          "opponent": "GSW",
-          "market": "points",
-          "line": 24.5,
-          "side": "over",
-          "modelProb": 0.7777777777777779,
-          "limitOdds": -350,
-          "mean": 24.5,
-          "price": -325,
-          "book": "Hard Rock",
-          "streak": 7,
-          "home": true,
-          "alt": true,
-          "h2h": {
-            "games": 6,
-            "hits": 5
-          },
-          "split": {
-            "games": 20,
-            "hits": 9
-          },
-          "avg": 34.14,
-          "teamName": "Suns",
-          "sid": "5111806135634100652",
-          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/5111806135634100652",
-          "note": "Over 24.5 in 7 straight games.",
-          "seasonAvg": 26.6,
-          "watch": "hot"
-        }
-      ],
-      "swapped": [
-        "Nikola Jokic 7+ assists",
-        "Donovan Mitchell 2+ threes"
-      ]
-    },
-    {
-      "date": "2026-12-28",
       "sport": "nhl",
       "lockedAt": "2026-12-28T18:01:46.283Z",
       "rule": 2,
@@ -6282,6 +6041,247 @@
       ],
       "swapped": [
         "Jack Eichel 2+ sog"
+      ]
+    },
+    {
+      "date": "2026-12-28",
+      "lockedAt": "2026-12-28T19:02:01.719Z",
+      "rule": 4,
+      "legs": [
+        {
+          "id": "2026-12-28-s-nba-401910208-j-harden-assists-4.5",
+          "createdAt": "2026-12-28T14:01:03.326Z",
+          "gameStart": "2026-12-29T01:00Z",
+          "gameId": 401910208,
+          "sport": "nba",
+          "kind": "streak",
+          "player": "James Harden",
+          "team": "CLE",
+          "opponent": "BOS",
+          "market": "assists",
+          "line": 4.5,
+          "side": "over",
+          "modelProb": 0.8098859315589353,
+          "limitOdds": -426,
+          "mean": 4.5,
+          "price": -400,
+          "book": "Hard Rock",
+          "streak": 8,
+          "home": false,
+          "alt": true,
+          "h2h": {
+            "games": 4,
+            "hits": 4
+          },
+          "split": {
+            "games": 8,
+            "hits": 7
+          },
+          "avg": 8.13,
+          "teamName": "Cavaliers",
+          "sid": "1527342111041651080",
+          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/1527342111041651080",
+          "note": "Over 4.5 in 8 straight games.",
+          "seasonAvg": 6.7
+        },
+        {
+          "id": "2026-12-28-s-nba-401910210-j-murray-rebounds-2.5",
+          "createdAt": "2026-12-28T14:01:03.326Z",
+          "gameStart": "2026-12-29T03:30Z",
+          "gameId": 401910210,
+          "sport": "nba",
+          "kind": "streak",
+          "player": "Jamal Murray",
+          "team": "DEN",
+          "opponent": "MIN",
+          "market": "rebounds",
+          "line": 2.5,
+          "side": "over",
+          "modelProb": 0.8,
+          "limitOdds": -400,
+          "mean": 2.5,
+          "price": -400,
+          "book": "Hard Rock",
+          "streak": 6,
+          "home": true,
+          "alt": true,
+          "h2h": {
+            "games": 7,
+            "hits": 7
+          },
+          "split": {
+            "games": 4,
+            "hits": 4
+          },
+          "avg": 4.83,
+          "teamName": "Nuggets",
+          "sid": "8629239129623888298",
+          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/8629239129623888298",
+          "note": "Over 2.5 in 6 straight games.",
+          "seasonAvg": 4.5
+        },
+        {
+          "id": "2026-12-28-s-nba-401910209-d-booker-points-24.5",
+          "createdAt": "2026-12-28T14:01:03.326Z",
+          "gameStart": "2026-12-29T02:00Z",
+          "gameId": 401910209,
+          "sport": "nba",
+          "kind": "streak",
+          "player": "Devin Booker",
+          "team": "PHX",
+          "opponent": "GSW",
+          "market": "points",
+          "line": 24.5,
+          "side": "over",
+          "modelProb": 0.7777777777777779,
+          "limitOdds": -350,
+          "mean": 24.5,
+          "price": -325,
+          "book": "Hard Rock",
+          "streak": 7,
+          "home": true,
+          "alt": true,
+          "h2h": {
+            "games": 6,
+            "hits": 5
+          },
+          "split": {
+            "games": 20,
+            "hits": 9
+          },
+          "avg": 34.14,
+          "teamName": "Suns",
+          "sid": "5111806135634100652",
+          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/5111806135634100652",
+          "note": "Over 24.5 in 7 straight games.",
+          "seasonAvg": 26.6,
+          "watch": "hot"
+        }
+      ],
+      "swapped": [
+        "Nikola Jokic 7+ assists",
+        "Donovan Mitchell 2+ threes"
+      ]
+    },
+    {
+      "date": "2026-12-28",
+      "sport": "multi",
+      "lockedAt": "2026-12-28T19:02:01.719Z",
+      "rule": 4,
+      "legs": [
+        {
+          "id": "2026-12-28-s-nba-401910208-j-harden-assists-4.5",
+          "createdAt": "2026-12-28T14:01:03.326Z",
+          "gameStart": "2026-12-29T01:00Z",
+          "gameId": 401910208,
+          "sport": "nba",
+          "kind": "streak",
+          "player": "James Harden",
+          "team": "CLE",
+          "opponent": "BOS",
+          "market": "assists",
+          "line": 4.5,
+          "side": "over",
+          "modelProb": 0.8098859315589353,
+          "limitOdds": -426,
+          "mean": 4.5,
+          "price": -400,
+          "book": "Hard Rock",
+          "streak": 8,
+          "home": false,
+          "alt": true,
+          "h2h": {
+            "games": 4,
+            "hits": 4
+          },
+          "split": {
+            "games": 8,
+            "hits": 7
+          },
+          "avg": 8.13,
+          "teamName": "Cavaliers",
+          "sid": "1527342111041651080",
+          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/1527342111041651080",
+          "note": "Over 4.5 in 8 straight games.",
+          "seasonAvg": 6.7
+        },
+        {
+          "id": "2026-12-28-s-nba-401910210-j-murray-rebounds-2.5",
+          "createdAt": "2026-12-28T14:01:03.326Z",
+          "gameStart": "2026-12-29T03:30Z",
+          "gameId": 401910210,
+          "sport": "nba",
+          "kind": "streak",
+          "player": "Jamal Murray",
+          "team": "DEN",
+          "opponent": "MIN",
+          "market": "rebounds",
+          "line": 2.5,
+          "side": "over",
+          "modelProb": 0.8,
+          "limitOdds": -400,
+          "mean": 2.5,
+          "price": -400,
+          "book": "Hard Rock",
+          "streak": 6,
+          "home": true,
+          "alt": true,
+          "h2h": {
+            "games": 7,
+            "hits": 7
+          },
+          "split": {
+            "games": 4,
+            "hits": 4
+          },
+          "avg": 4.83,
+          "teamName": "Nuggets",
+          "sid": "8629239129623888298",
+          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/8629239129623888298",
+          "note": "Over 2.5 in 6 straight games.",
+          "seasonAvg": 4.5
+        },
+        {
+          "id": "2026-12-28-s-nba-401910209-d-booker-points-24.5",
+          "createdAt": "2026-12-28T14:01:03.326Z",
+          "gameStart": "2026-12-29T02:00Z",
+          "gameId": 401910209,
+          "sport": "nba",
+          "kind": "streak",
+          "player": "Devin Booker",
+          "team": "PHX",
+          "opponent": "GSW",
+          "market": "points",
+          "line": 24.5,
+          "side": "over",
+          "modelProb": 0.7777777777777779,
+          "limitOdds": -350,
+          "mean": 24.5,
+          "price": -325,
+          "book": "Hard Rock",
+          "streak": 7,
+          "home": true,
+          "alt": true,
+          "h2h": {
+            "games": 6,
+            "hits": 5
+          },
+          "split": {
+            "games": 20,
+            "hits": 9
+          },
+          "avg": 34.14,
+          "teamName": "Suns",
+          "sid": "5111806135634100652",
+          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/5111806135634100652",
+          "note": "Over 24.5 in 7 straight games.",
+          "seasonAvg": 26.6,
+          "watch": "hot"
+        }
+      ],
+      "swapped": [
+        "Nikola Jokic 7+ assists",
+        "Donovan Mitchell 2+ threes"
       ]
     }
   ]
