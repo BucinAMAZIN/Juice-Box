@@ -1,6 +1,6 @@
 {
   "date": "2026-12-27",
-  "gradedAt": "2026-12-28T00:06:34.758Z",
+  "gradedAt": "2026-12-28T00:37:13.271Z",
   "grades": [
     {
       "pickId": "2026-12-27-u-nfl-401873151-r-stevenson-receptions-3.5",
@@ -787,6 +787,48 @@
       "actual": 51,
       "outcome": "win",
       "profitAtLimit": 0.9090909090909092
+    },
+    {
+      "pickId": "2026-12-27-u-nfl-401873153-g-kittle-recYds-67.5",
+      "actual": 27,
+      "outcome": "win",
+      "profitAtLimit": 0.8695652173913042
+    },
+    {
+      "pickId": "2026-12-27-u-nfl-401873153-g-kittle-recYds-69.5",
+      "actual": 27,
+      "outcome": "win",
+      "profitAtLimit": 0.8695652173913042
+    },
+    {
+      "pickId": "2026-12-27-u-nfl-401873153-k-allen-recYds-46.5",
+      "actual": 79,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-27-u-nfl-401873153-p-mahomes-rushYds-12.5",
+      "actual": 0,
+      "outcome": "win",
+      "profitAtLimit": 0.8333333333333335
+    },
+    {
+      "pickId": "2026-12-27-u-nfl-401873153-c-mccaffrey-rushRecYds-106.5",
+      "actual": 47,
+      "outcome": "win",
+      "profitAtLimit": 0.8695652173913042
+    },
+    {
+      "pickId": "2026-12-27-u-nfl-401873153-k-allen-recYds-45.5",
+      "actual": 79,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-27-u-nfl-401873153-t-kelce-receptions-4.5",
+      "actual": 6,
+      "outcome": "loss",
+      "profitAtLimit": -1
     }
   ]
 }
