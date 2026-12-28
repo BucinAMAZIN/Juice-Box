@@ -4079,12 +4079,12 @@
     {
       "date": "2026-12-28",
       "sport": "nhl",
-      "lockedAt": "2026-12-28T06:08:08.500Z",
+      "lockedAt": "2026-12-28T08:01:31.465Z",
       "rule": 3,
       "legs": [
         {
           "id": "2026-12-28-w-nhl-2026020623-s-walker-sog-0.5",
-          "createdAt": "2026-12-28T06:08:08.500Z",
+          "createdAt": "2026-12-28T08:01:31.465Z",
           "gameStart": "2026-12-29T00:00:00Z",
           "gameId": 2026020623,
           "sport": "nhl",
@@ -4107,32 +4107,8 @@
           "note": "Hard Rock line from the wider NHL pool (not on a streak list)."
         },
         {
-          "id": "2026-12-28-w-nhl-2026020625-t-moore-sog-0.5",
-          "createdAt": "2026-12-28T06:08:08.500Z",
-          "gameStart": "2026-12-29T02:30:00Z",
-          "gameId": 2026020625,
-          "sport": "nhl",
-          "kind": "streak",
-          "player": "Trevor Moore",
-          "team": "LAK",
-          "opponent": "VAN",
-          "market": "sog",
-          "line": 0.5,
-          "side": "over",
-          "modelProb": 0.8402555910543131,
-          "limitOdds": -526,
-          "mean": 0.5,
-          "price": -526,
-          "book": "Hard Rock",
-          "sid": "34558652448899471",
-          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/34558652448899471",
-          "teamName": "Kings",
-          "home": false,
-          "note": "Hard Rock line from the wider NHL pool (not on a streak list)."
-        },
-        {
           "id": "2026-12-28-w-nhl-2026020620-j-faulk-sog-0.5",
-          "createdAt": "2026-12-28T06:08:08.500Z",
+          "createdAt": "2026-12-28T08:01:31.465Z",
           "gameStart": "2026-12-29T00:00:00Z",
           "gameId": 2026020620,
           "sport": "nhl",
@@ -4153,7 +4129,34 @@
           "teamName": "Red Wings",
           "home": false,
           "note": "Hard Rock line from the wider NHL pool (not on a streak list)."
+        },
+        {
+          "id": "2026-12-28-w-nhl-2026020619-s-theodore-sog-0.5",
+          "createdAt": "2026-12-28T08:01:31.465Z",
+          "gameStart": "2026-12-28T19:00:00Z",
+          "gameId": 2026020619,
+          "sport": "nhl",
+          "kind": "streak",
+          "player": "Shea Theodore",
+          "team": "VGK",
+          "opponent": "MIN",
+          "market": "sog",
+          "line": 0.5,
+          "side": "over",
+          "modelProb": 0.8181818181818182,
+          "limitOdds": -450,
+          "mean": 0.5,
+          "price": -450,
+          "book": "Hard Rock",
+          "sid": "1013487973878071726",
+          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/1013487973878071726",
+          "teamName": "Golden Knights",
+          "home": false,
+          "note": "Hard Rock line from the wider NHL pool (not on a streak list)."
         }
+      ],
+      "swapped": [
+        "Trevor Moore 1+ sog"
       ]
     }
   ]
