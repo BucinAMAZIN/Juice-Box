@@ -6168,7 +6168,7 @@
     {
       "date": "2026-12-28",
       "sport": "nhl",
-      "lockedAt": "2026-12-28T17:01:51.840Z",
+      "lockedAt": "2026-12-28T18:01:46.283Z",
       "rule": 2,
       "legs": [
         {
@@ -6244,41 +6244,44 @@
           "watch": "nhl"
         },
         {
-          "id": "2026-12-28-s-nhl-2026020619-j-eichel-sog-1.5",
+          "id": "2026-12-28-s-nhl-2026020619-m-marner-sog-1.5",
           "createdAt": "2026-12-28T14:01:03.326Z",
           "gameStart": "2026-12-28T19:00:00Z",
           "gameId": 2026020619,
           "sport": "nhl",
           "kind": "streak",
-          "player": "Jack Eichel",
+          "player": "Mitch Marner",
           "team": "VGK",
           "opponent": "MIN",
           "market": "sog",
           "line": 1.5,
           "side": "over",
-          "modelProb": 0.8181818181818181,
-          "limitOdds": -450,
+          "modelProb": 0.75,
+          "limitOdds": -300,
           "mean": 1.5,
-          "price": -450,
+          "price": -300,
           "book": "Hard Rock",
-          "streak": 8,
+          "streak": 6,
           "home": false,
           "alt": true,
           "h2h": {
-            "games": 7,
-            "hits": 7
+            "games": 5,
+            "hits": 4
           },
           "split": {
-            "games": 11,
-            "hits": 11
+            "games": 5,
+            "hits": 4
           },
-          "avg": 3.25,
+          "avg": 4,
           "teamName": "Golden Knights",
-          "sid": "5448407706931167656",
-          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/5448407706931167656",
-          "note": "Over 1.5 in 8 straight games.",
+          "sid": "5921848617758491050",
+          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/5921848617758491050",
+          "note": "Over 1.5 in 6 straight games.",
           "watch": "nhl"
         }
+      ],
+      "swapped": [
+        "Jack Eichel 2+ sog"
       ]
     }
   ]
