@@ -1,0 +1,78 @@
+{
+  "date": "2026-12-28",
+  "gradedAt": "2026-12-28T22:03:02.747Z",
+  "grades": [
+    {
+      "pickId": "2026-12-28-u-nhl-2026020619-m-marner-sog-2.5",
+      "actual": 1,
+      "outcome": "win",
+      "profitAtLimit": 0.6896551724137931
+    },
+    {
+      "pickId": "2026-12-28-u-nhl-2026020619-q-hughes-points-1.5",
+      "actual": 1,
+      "outcome": "win",
+      "profitAtLimit": 0.3999999999999999
+    },
+    {
+      "pickId": "2026-12-28-u-nhl-2026020619-m-boldy-points-1.5",
+      "actual": 2,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-28-u-nhl-2026020619-j-erikssonek-sog-3.5",
+      "actual": 1,
+      "outcome": "win",
+      "profitAtLimit": 0.5
+    },
+    {
+      "pickId": "2026-12-28-u-nhl-2026020619-r-hartman-sog-2.5",
+      "actual": 1,
+      "outcome": "win",
+      "profitAtLimit": 0.5128205128205128
+    },
+    {
+      "pickId": "2026-12-28-u-nhl-2026020619-t-connelly-sog-2.5",
+      "actual": 2,
+      "outcome": "win",
+      "profitAtLimit": 0.5714285714285714
+    },
+    {
+      "pickId": "2026-12-28-u-nhl-2026020619-k-kaprizov-points-1.5",
+      "actual": 2,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-28-u-nhl-2026020619-m-boldy-sog-3.5",
+      "actual": 4,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-28-u-nhl-2026020619-q-hughes-sog-2.5",
+      "actual": 3,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-28-u-nhl-2026020619-j-erikssonek-sog-2.5",
+      "actual": 1,
+      "outcome": "win",
+      "profitAtLimit": 0.9523809523809523
+    },
+    {
+      "pickId": "2026-12-28-u-nhl-2026020619-k-kaprizov-sog-2.5",
+      "actual": 2,
+      "outcome": "win",
+      "profitAtLimit": 1.1
+    },
+    {
+      "pickId": "2026-12-28-u-nhl-2026020619-j-eichel-sog-2.5",
+      "actual": 1,
+      "outcome": "win",
+      "profitAtLimit": 1.15
+    }
+  ]
+}
