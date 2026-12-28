@@ -6927,7 +6927,11 @@
       "teamName": "Grizzlies",
       "note": "Over 21.5 in 6 straight games.",
       "seasonAvg": 23.4,
-      "watch": "hot"
+      "watch": "hot",
+      "h2h": {
+        "games": 4,
+        "hits": 0
+      }
     },
     {
       "id": "2026-12-27-s-nba-401910196-j-allen-points-8.5",
@@ -20663,6 +20667,74 @@
       "note": "Over 3.5 in 5 straight games.",
       "seasonAvg": 2.9,
       "watch": "hot"
+    },
+    {
+      "id": "2026-12-27-s-nba-401910206-z-edey-pra-11.5",
+      "createdAt": "2026-12-28T01:46:14.997Z",
+      "gameStart": "2026-12-28T02:00Z",
+      "gameId": 401910206,
+      "sport": "nba",
+      "kind": "streak",
+      "player": "Zach Edey",
+      "team": "MEM",
+      "opponent": "LAL",
+      "market": "pra",
+      "line": 11.5,
+      "side": "over",
+      "modelProb": 0.8,
+      "limitOdds": -400,
+      "mean": 11.5,
+      "price": -400,
+      "book": "Fanatics",
+      "streak": 11,
+      "home": false,
+      "alt": true,
+      "h2h": {
+        "games": 4,
+        "hits": 4
+      },
+      "split": {
+        "games": 4,
+        "hits": 4
+      },
+      "avg": 17,
+      "teamName": "Grizzlies",
+      "note": "Over 11.5 in 11 straight games.",
+      "seasonAvg": 16.8
+    },
+    {
+      "id": "2026-12-27-s-nba-401910206-z-edey-pra-12.5",
+      "createdAt": "2026-12-28T01:46:14.997Z",
+      "gameStart": "2026-12-28T02:00Z",
+      "gameId": 401910206,
+      "sport": "nba",
+      "kind": "streak",
+      "player": "Zach Edey",
+      "team": "MEM",
+      "opponent": "LAL",
+      "market": "pra",
+      "line": 12.5,
+      "side": "over",
+      "modelProb": 0.75,
+      "limitOdds": -300,
+      "mean": 12.5,
+      "price": -300,
+      "book": "Fanatics",
+      "streak": 5,
+      "home": false,
+      "alt": true,
+      "h2h": {
+        "games": 4,
+        "hits": 4
+      },
+      "split": {
+        "games": 4,
+        "hits": 4
+      },
+      "avg": 16.2,
+      "teamName": "Grizzlies",
+      "note": "Over 12.5 in 5 straight games.",
+      "seasonAvg": 16.8
     }
   ],
   "tickets": [],
