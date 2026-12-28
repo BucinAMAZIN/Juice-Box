@@ -1,6 +1,6 @@
 {
   "date": "2026-12-27",
-  "gradedAt": "2026-12-28T00:37:13.271Z",
+  "gradedAt": "2026-12-28T01:04:32.445Z",
   "grades": [
     {
       "pickId": "2026-12-27-u-nfl-401873151-r-stevenson-receptions-3.5",
@@ -827,6 +827,48 @@
     {
       "pickId": "2026-12-27-u-nfl-401873153-t-kelce-receptions-4.5",
       "actual": 6,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-27-u-nhl-2026020614-d-holloway-sog-2.5",
+      "actual": 3,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-27-u-nhl-2026020614-m-mctavish-sog-2.5",
+      "actual": 1,
+      "outcome": "win",
+      "profitAtLimit": 0.5263157894736841
+    },
+    {
+      "pickId": "2026-12-27-u-nhl-2026020614-j-miller-sog-2.5",
+      "actual": 1,
+      "outcome": "win",
+      "profitAtLimit": 0.5405405405405406
+    },
+    {
+      "pickId": "2026-12-27-u-nhl-2026020614-a-lafreniere-sog-2.5",
+      "actual": 3,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-27-u-nhl-2026020614-m-zibanejad-sog-2.5",
+      "actual": 3,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-27-u-nhl-2026020614-j-snuggerud-sog-2.5",
+      "actual": 2,
+      "outcome": "win",
+      "profitAtLimit": 1.1
+    },
+    {
+      "pickId": "2026-12-27-u-nhl-2026020614-p-dorofeyev-sog-2.5",
+      "actual": 3,
       "outcome": "loss",
       "profitAtLimit": -1
     }
