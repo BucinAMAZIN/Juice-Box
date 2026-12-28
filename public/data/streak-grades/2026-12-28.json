@@ -1,0 +1,48 @@
+{
+  "date": "2026-12-28",
+  "gradedAt": "2026-12-28T22:30:50.413Z",
+  "grades": [
+    {
+      "pickId": "2026-12-28-s-nhl-2026020619-j-eichel-sog-1.5",
+      "actual": 1,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-28-s-nhl-2026020619-n-hanifin-sog-0.5",
+      "actual": 1,
+      "outcome": "win",
+      "profitAtLimit": 0.3134796238244515
+    },
+    {
+      "pickId": "2026-12-28-s-nhl-2026020619-j-erikssonek-sog-1.5",
+      "actual": 1,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-28-s-nhl-2026020619-m-marner-sog-2.5",
+      "actual": 1,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-28-s-nhl-2026020619-q-hughes-points-0.5",
+      "actual": 1,
+      "outcome": "win",
+      "profitAtLimit": 0.45871559633027514
+    },
+    {
+      "pickId": "2026-12-28-s-nhl-2026020619-m-marner-sog-1.5",
+      "actual": 1,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-28-s-nhl-2026020619-m-marner-points-0.5",
+      "actual": 1,
+      "outcome": "win",
+      "profitAtLimit": 0.4545454545454546
+    }
+  ]
+}
