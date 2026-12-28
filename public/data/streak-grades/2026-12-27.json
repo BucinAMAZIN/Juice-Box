@@ -1,6 +1,6 @@
 {
   "date": "2026-12-27",
-  "gradedAt": "2026-12-28T04:01:04.328Z",
+  "gradedAt": "2026-12-28T04:31:10.919Z",
   "grades": [
     {
       "pickId": "2026-12-27-s-nfl-401873151-b-hall-rushAtt-10.5",
@@ -2885,6 +2885,144 @@
     {
       "pickId": "2026-12-27-s-nba-401910203-j-murray-rebounds-2.5",
       "actual": 4,
+      "outcome": "win",
+      "profitAtLimit": 0.25
+    },
+    {
+      "pickId": "2026-12-27-s-nba-401910204-b-podziemski-rebounds-3.5",
+      "actual": 3,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-27-s-nba-401910204-g-santos-assists-1.5",
+      "actual": 2,
+      "outcome": "win",
+      "profitAtLimit": 0.3999999999999999
+    },
+    {
+      "pickId": "2026-12-27-s-nba-401910204-b-williams-stocks-0.5",
+      "actual": 2,
+      "outcome": "win",
+      "profitAtLimit": 0.4761904761904763
+    },
+    {
+      "pickId": "2026-12-27-s-nba-401910204-l-ball-ra-9.5",
+      "actual": 11,
+      "outcome": "win",
+      "profitAtLimit": 0.2666666666666666
+    },
+    {
+      "pickId": "2026-12-27-s-nba-401910204-b-podziemski-pr-19.5",
+      "actual": 15,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-27-s-nba-401910204-b-podziemski-pra-22.5",
+      "actual": 19,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-27-s-nba-401910204-b-podziemski-points-13.5",
+      "actual": 12,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-27-s-nba-401910204-b-podziemski-pr-18.5",
+      "actual": 15,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-27-s-nba-401910204-y-lendeborg-assists-3.5",
+      "actual": 4,
+      "outcome": "win",
+      "profitAtLimit": 0.5
+    },
+    {
+      "pickId": "2026-12-27-s-nba-401910204-b-podziemski-pra-21.5",
+      "actual": 19,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-27-s-nba-401910204-b-podziemski-points-12.5",
+      "actual": 12,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-27-s-nba-401910204-b-podziemski-pr-17.5",
+      "actual": 15,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-27-s-nba-401910204-b-podziemski-threes-1.5",
+      "actual": 2,
+      "outcome": "win",
+      "profitAtLimit": 0.3999999999999999
+    },
+    {
+      "pickId": "2026-12-27-s-nba-401910204-b-podziemski-pra-20.5",
+      "actual": 19,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-27-s-nba-401910204-s-curry-pr-25.5",
+      "actual": 31,
+      "outcome": "win",
+      "profitAtLimit": 0.37735849056603765
+    },
+    {
+      "pickId": "2026-12-27-s-nba-401910204-s-curry-pr-24.5",
+      "actual": 31,
+      "outcome": "win",
+      "profitAtLimit": 0.36363636363636376
+    },
+    {
+      "pickId": "2026-12-27-s-nba-401910204-b-podziemski-points-11.5",
+      "actual": 12,
+      "outcome": "win",
+      "profitAtLimit": 0.3597122302158273
+    },
+    {
+      "pickId": "2026-12-27-s-nba-401910204-b-podziemski-pr-16.5",
+      "actual": 15,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-27-s-nba-401910204-b-podziemski-pra-19.5",
+      "actual": 19,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-27-s-nba-401910204-b-podziemski-pr-15.5",
+      "actual": 15,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-27-s-nba-401910204-b-williams-assists-1.5",
+      "actual": 3,
+      "outcome": "win",
+      "profitAtLimit": 0.33003300330033003
+    },
+    {
+      "pickId": "2026-12-27-s-nba-401910204-b-podziemski-points-10.5",
+      "actual": 12,
+      "outcome": "win",
+      "profitAtLimit": 0.25
+    },
+    {
+      "pickId": "2026-12-27-s-nba-401910204-b-podziemski-pra-18.5",
+      "actual": 19,
       "outcome": "win",
       "profitAtLimit": 0.25
     }
