@@ -1689,7 +1689,8 @@
       "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/1105333055626805648",
       "note": "Over 3.5 in 7 straight games.",
       "seasonAvg": 4.3,
-      "watch": "hot"
+      "watch": "hot",
+      "underPrice": 105
     },
     {
       "id": "2026-12-28-s-nba-401910208-j-allen-points-9.5",
@@ -6276,7 +6277,11 @@
       "sid": "4727309464168956302",
       "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/4727309464168956302",
       "note": "Over 3.5 in 7 straight games.",
-      "watch": "nhl"
+      "watch": "nhl",
+      "h2h": {
+        "games": 8,
+        "hits": 3
+      }
     },
     {
       "id": "2026-12-28-s-nhl-2026020625-a-kempe-sog-2.5",
@@ -8146,7 +8151,11 @@
       "avg": 2.83,
       "teamName": "Kings",
       "note": "Over 0.5 in 6 straight games.",
-      "watch": "nhl"
+      "watch": "nhl",
+      "h2h": {
+        "games": 4,
+        "hits": 1
+      }
     },
     {
       "id": "2026-12-28-s-nba-401910208-j-harden-points-12.5",
@@ -8509,7 +8518,11 @@
       "teamName": "Suns",
       "note": "Over 27.5 in 7 straight games.",
       "seasonAvg": 29.7,
-      "watch": "hot"
+      "watch": "hot",
+      "split": {
+        "games": 20,
+        "hits": 9
+      }
     },
     {
       "id": "2026-12-28-s-nba-401910210-d-jones-threes-0.5",
@@ -8746,6 +8759,388 @@
       "teamName": "Kings",
       "note": "Over 0.5 in 6 straight games.",
       "watch": "nhl"
+    },
+    {
+      "id": "2026-12-28-s-nba-401910207-d-queen-ra-4.5",
+      "createdAt": "2026-12-28T23:33:38.475Z",
+      "gameStart": "2026-12-29T00:30Z",
+      "gameId": 401910207,
+      "sport": "nba",
+      "kind": "streak",
+      "player": "Derik Queen",
+      "team": "NOP",
+      "opponent": "TOR",
+      "market": "ra",
+      "line": 4.5,
+      "side": "over",
+      "modelProb": 0.8,
+      "limitOdds": -400,
+      "mean": 4.5,
+      "price": -400,
+      "book": "Fanatics",
+      "streak": 20,
+      "home": false,
+      "alt": true,
+      "h2h": {
+        "games": 2,
+        "hits": 2
+      },
+      "split": {
+        "games": 9,
+        "hits": 9
+      },
+      "avg": 9.25,
+      "teamName": "Pelicans",
+      "note": "Over 4.5 in 20 straight games.",
+      "seasonAvg": 9
+    },
+    {
+      "id": "2026-12-28-s-nba-401910208-j-harden-pra-21.5",
+      "createdAt": "2026-12-28T23:33:38.475Z",
+      "gameStart": "2026-12-29T01:00Z",
+      "gameId": 401910208,
+      "sport": "nba",
+      "kind": "streak",
+      "player": "James Harden",
+      "team": "CLE",
+      "opponent": "BOS",
+      "market": "pra",
+      "line": 21.5,
+      "side": "over",
+      "modelProb": 0.8,
+      "limitOdds": -400,
+      "mean": 21.5,
+      "price": -400,
+      "book": "Fanatics",
+      "streak": 19,
+      "home": false,
+      "alt": true,
+      "h2h": {
+        "games": 4,
+        "hits": 4
+      },
+      "split": {
+        "games": 9,
+        "hits": 9
+      },
+      "avg": 33.68,
+      "teamName": "Cavaliers",
+      "note": "Over 21.5 in 19 straight games.",
+      "seasonAvg": 30.8
+    },
+    {
+      "id": "2026-12-28-s-nba-401910208-d-white-pr-13.5",
+      "createdAt": "2026-12-28T23:33:38.475Z",
+      "gameStart": "2026-12-29T01:00Z",
+      "gameId": 401910208,
+      "sport": "nba",
+      "kind": "streak",
+      "player": "Derrick White",
+      "team": "BOS",
+      "opponent": "CLE",
+      "market": "pr",
+      "line": 13.5,
+      "side": "over",
+      "modelProb": 0.8,
+      "limitOdds": -400,
+      "mean": 13.5,
+      "price": -400,
+      "book": "Fanatics",
+      "streak": 10,
+      "home": true,
+      "alt": true,
+      "h2h": {
+        "games": 5,
+        "hits": 4
+      },
+      "split": {
+        "games": 8,
+        "hits": 8
+      },
+      "avg": 21.5,
+      "teamName": "Celtics",
+      "note": "Over 13.5 in 10 straight games.",
+      "seasonAvg": 17.5
+    },
+    {
+      "id": "2026-12-28-s-nba-401910208-j-harden-pra-22.5",
+      "createdAt": "2026-12-28T23:33:38.475Z",
+      "gameStart": "2026-12-29T01:00Z",
+      "gameId": 401910208,
+      "sport": "nba",
+      "kind": "streak",
+      "player": "James Harden",
+      "team": "CLE",
+      "opponent": "BOS",
+      "market": "pra",
+      "line": 22.5,
+      "side": "over",
+      "modelProb": 0.7674418604651163,
+      "limitOdds": -330,
+      "mean": 22.5,
+      "price": -330,
+      "book": "Fanatics",
+      "streak": 9,
+      "home": false,
+      "alt": true,
+      "h2h": {
+        "games": 4,
+        "hits": 4
+      },
+      "split": {
+        "games": 9,
+        "hits": 9
+      },
+      "avg": 33.22,
+      "teamName": "Cavaliers",
+      "note": "Over 22.5 in 9 straight games.",
+      "seasonAvg": 30.8
+    },
+    {
+      "id": "2026-12-28-s-nba-401910209-g-payton-rebounds-2.5",
+      "createdAt": "2026-12-28T23:33:38.475Z",
+      "gameStart": "2026-12-29T02:00Z",
+      "gameId": 401910209,
+      "sport": "nba",
+      "kind": "streak",
+      "player": "Gary Payton",
+      "team": "GSW",
+      "opponent": "PHX",
+      "market": "rebounds",
+      "line": 2.5,
+      "side": "over",
+      "modelProb": 0.7245179063360881,
+      "limitOdds": -263,
+      "mean": 2.5,
+      "price": -263,
+      "book": "Betano",
+      "streak": 7,
+      "home": false,
+      "alt": true,
+      "h2h": {
+        "games": 8,
+        "hits": 5
+      },
+      "split": {
+        "games": 4,
+        "hits": 4
+      },
+      "avg": 4.57,
+      "teamName": "Warriors",
+      "note": "Over 2.5 in 7 straight games.",
+      "seasonAvg": 2.7,
+      "watch": "hot"
+    },
+    {
+      "id": "2026-12-28-s-nba-401910208-p-george-steals-0.5",
+      "createdAt": "2026-12-28T23:33:38.475Z",
+      "gameStart": "2026-12-29T01:00Z",
+      "gameId": 401910208,
+      "sport": "nba",
+      "kind": "streak",
+      "player": "Paul George",
+      "team": "BOS",
+      "opponent": "CLE",
+      "market": "steals",
+      "line": 0.5,
+      "side": "over",
+      "modelProb": 0.7925311203319503,
+      "limitOdds": -382,
+      "mean": 0.5,
+      "price": -382,
+      "book": "Kalshi",
+      "streak": 7,
+      "home": true,
+      "alt": true,
+      "h2h": {
+        "games": 4,
+        "hits": 4
+      },
+      "split": {
+        "games": 13,
+        "hits": 13
+      },
+      "avg": 1.71,
+      "teamName": "Celtics",
+      "note": "Over 0.5 in 7 straight games.",
+      "seasonAvg": 1.9
+    },
+    {
+      "id": "2026-12-28-s-nba-401910207-j-green-points-9.5",
+      "createdAt": "2026-12-28T23:33:38.475Z",
+      "gameStart": "2026-12-29T00:30Z",
+      "gameId": 401910207,
+      "sport": "nba",
+      "kind": "streak",
+      "player": "Jalen Green",
+      "team": "NOP",
+      "opponent": "TOR",
+      "market": "points",
+      "line": 9.5,
+      "side": "over",
+      "modelProb": 0.8257839721254355,
+      "limitOdds": -474,
+      "mean": 9.5,
+      "price": -474,
+      "book": "Hard Rock",
+      "streak": 7,
+      "home": false,
+      "alt": true,
+      "h2h": {
+        "games": 4,
+        "hits": 4
+      },
+      "split": {
+        "games": 17,
+        "hits": 16
+      },
+      "avg": 17.57,
+      "teamName": "Pelicans",
+      "sid": "2267102676047233455",
+      "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/2267102676047233455",
+      "note": "Over 9.5 in 7 straight games.",
+      "seasonAvg": 14,
+      "watch": "hot"
+    },
+    {
+      "id": "2026-12-28-s-nba-401910208-c-porter-ra-3.5",
+      "createdAt": "2026-12-28T23:33:38.475Z",
+      "gameStart": "2026-12-29T01:00Z",
+      "gameId": 401910208,
+      "sport": "nba",
+      "kind": "streak",
+      "player": "Craig Porter",
+      "team": "CLE",
+      "opponent": "BOS",
+      "market": "ra",
+      "line": 3.5,
+      "side": "over",
+      "modelProb": 0.8,
+      "limitOdds": -400,
+      "mean": 3.5,
+      "price": -400,
+      "book": "Fanatics",
+      "streak": 6,
+      "home": false,
+      "alt": true,
+      "h2h": {
+        "games": 4,
+        "hits": 3
+      },
+      "split": {
+        "games": 6,
+        "hits": 5
+      },
+      "avg": 7.67,
+      "teamName": "Cavaliers",
+      "note": "Over 3.5 in 6 straight games.",
+      "seasonAvg": 4.7,
+      "watch": "hot"
+    },
+    {
+      "id": "2026-12-28-s-nba-401910207-m-porter-pra-20.5",
+      "createdAt": "2026-12-28T23:33:38.475Z",
+      "gameStart": "2026-12-29T00:30Z",
+      "gameId": 401910207,
+      "sport": "nba",
+      "kind": "streak",
+      "player": "Michael Porter",
+      "team": "NOP",
+      "opponent": "TOR",
+      "market": "pra",
+      "line": 20.5,
+      "side": "over",
+      "modelProb": 0.8,
+      "limitOdds": -400,
+      "mean": 20.5,
+      "price": -400,
+      "book": "Fanatics",
+      "streak": 6,
+      "home": false,
+      "alt": true,
+      "h2h": {
+        "games": 6,
+        "hits": 5
+      },
+      "split": {
+        "games": 18,
+        "hits": 15
+      },
+      "avg": 26.17,
+      "teamName": "Pelicans",
+      "note": "Over 20.5 in 6 straight games.",
+      "seasonAvg": 28.3
+    },
+    {
+      "id": "2026-12-28-s-nba-401910207-j-green-threes-0.5",
+      "createdAt": "2026-12-28T23:33:38.475Z",
+      "gameStart": "2026-12-29T00:30Z",
+      "gameId": 401910207,
+      "sport": "nba",
+      "kind": "streak",
+      "player": "Jalen Green",
+      "team": "NOP",
+      "opponent": "TOR",
+      "market": "threes",
+      "line": 0.5,
+      "side": "over",
+      "modelProb": 0.8333333333333334,
+      "limitOdds": -500,
+      "mean": 0.5,
+      "price": -500,
+      "book": "Hard Rock",
+      "streak": 6,
+      "home": false,
+      "alt": true,
+      "h2h": {
+        "games": 4,
+        "hits": 4
+      },
+      "split": {
+        "games": 17,
+        "hits": 13
+      },
+      "avg": 2.17,
+      "teamName": "Pelicans",
+      "sid": "2630768345957400999",
+      "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/2630768345957400999",
+      "note": "Over 0.5 in 6 straight games.",
+      "seasonAvg": 1.4,
+      "watch": "hot"
+    },
+    {
+      "id": "2026-12-28-s-nba-401910207-y-missi-pra-9.5",
+      "createdAt": "2026-12-28T23:33:38.475Z",
+      "gameStart": "2026-12-29T00:30Z",
+      "gameId": 401910207,
+      "sport": "nba",
+      "kind": "streak",
+      "player": "Yves Missi",
+      "team": "NOP",
+      "opponent": "TOR",
+      "market": "pra",
+      "line": 9.5,
+      "side": "over",
+      "modelProb": 0.7409326424870467,
+      "limitOdds": -286,
+      "mean": 9.5,
+      "price": -286,
+      "book": "Betano",
+      "streak": 5,
+      "home": false,
+      "alt": true,
+      "h2h": {
+        "games": 4,
+        "hits": 3
+      },
+      "split": {
+        "games": 4,
+        "hits": 4
+      },
+      "avg": 14.4,
+      "teamName": "Pelicans",
+      "note": "Over 9.5 in 5 straight games.",
+      "seasonAvg": 14.2
     }
   ],
   "tickets": [],
