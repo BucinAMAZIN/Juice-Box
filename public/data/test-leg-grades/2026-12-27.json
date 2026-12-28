@@ -1,0 +1,18 @@
+{
+  "date": "2026-12-27",
+  "gradedAt": "2026-12-28T03:03:03.234Z",
+  "grades": [
+    {
+      "pickId": "2026-12-27-w-nhl-2026020616-f-minten-sog-0.5",
+      "actual": 1,
+      "outcome": "win",
+      "profitAtLimit": 0.2857142857142856
+    },
+    {
+      "pickId": "2026-12-27-w-nhl-2026020617-b-schenn-sog-0.5",
+      "actual": 0,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    }
+  ]
+}
