@@ -6286,245 +6286,6 @@
     },
     {
       "date": "2026-12-29",
-      "lockedAt": "2026-12-29T19:03:59.614Z",
-      "rule": 4,
-      "legs": [
-        {
-          "id": "2026-12-29-s-nba-401910214-c-flagg-rebounds-5.5",
-          "createdAt": "2026-12-29T14:01:02.283Z",
-          "gameStart": "2026-12-30T01:00Z",
-          "gameId": 401910214,
-          "sport": "nba",
-          "kind": "streak",
-          "player": "Cooper Flagg",
-          "team": "DAL",
-          "opponent": "MIA",
-          "market": "rebounds",
-          "line": 5.5,
-          "side": "over",
-          "modelProb": 0.7222222222222222,
-          "limitOdds": -260,
-          "mean": 5.5,
-          "price": -260,
-          "book": "Hard Rock",
-          "streak": 13,
-          "home": true,
-          "alt": true,
-          "h2h": {
-            "games": 3,
-            "hits": 3
-          },
-          "split": {
-            "games": 8,
-            "hits": 8
-          },
-          "avg": 7.62,
-          "teamName": "Mavericks",
-          "sid": "8873922280995029410",
-          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/8873922280995029410",
-          "note": "Over 5.5 in 13 straight games.",
-          "seasonAvg": 6.9
-        },
-        {
-          "id": "2026-12-29-s-nba-401910212-d-bane-points-14.5",
-          "createdAt": "2026-12-29T14:01:02.283Z",
-          "gameStart": "2026-12-30T00:00Z",
-          "gameId": 401910212,
-          "sport": "nba",
-          "kind": "streak",
-          "player": "Desmond Bane",
-          "team": "ORL",
-          "opponent": "CHA",
-          "market": "points",
-          "line": 14.5,
-          "side": "over",
-          "modelProb": 0.7777777777777779,
-          "limitOdds": -350,
-          "mean": 14.5,
-          "price": -350,
-          "book": "Hard Rock",
-          "streak": 5,
-          "home": false,
-          "alt": true,
-          "h2h": {
-            "games": 5,
-            "hits": 4
-          },
-          "split": {
-            "games": 14,
-            "hits": 12
-          },
-          "avg": 25.6,
-          "teamName": "Magic",
-          "sid": "5612255551554716057",
-          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/5612255551554716057",
-          "note": "Over 14.5 in 5 straight games.",
-          "seasonAvg": 19.8,
-          "watch": "hot"
-        },
-        {
-          "id": "2026-12-29-s-nba-401910215-j-champagnie-rebounds-3.5",
-          "createdAt": "2026-12-29T14:01:02.283Z",
-          "gameStart": "2026-12-30T01:00Z",
-          "gameId": 401910215,
-          "sport": "nba",
-          "kind": "streak",
-          "player": "Julian Champagnie",
-          "team": "SAS",
-          "opponent": "MEM",
-          "market": "rebounds",
-          "line": 3.5,
-          "side": "over",
-          "modelProb": 0.7894736842105263,
-          "limitOdds": -375,
-          "mean": 3.5,
-          "price": -350,
-          "book": "Hard Rock",
-          "streak": 11,
-          "home": false,
-          "alt": true,
-          "h2h": {
-            "games": 4,
-            "hits": 4
-          },
-          "split": {
-            "games": 7,
-            "hits": 7
-          },
-          "avg": 6.09,
-          "teamName": "Spurs",
-          "sid": "7928586329739362715",
-          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/7928586329739362715",
-          "note": "Over 3.5 in 11 straight games.",
-          "seasonAvg": 5
-        }
-      ],
-      "swapped": [
-        "Shai Gilgeous-Alexander 4+ assists"
-      ]
-    },
-    {
-      "date": "2026-12-29",
-      "sport": "multi",
-      "lockedAt": "2026-12-29T19:03:59.614Z",
-      "rule": 4,
-      "legs": [
-        {
-          "id": "2026-12-29-s-nba-401910214-c-flagg-rebounds-5.5",
-          "createdAt": "2026-12-29T14:01:02.283Z",
-          "gameStart": "2026-12-30T01:00Z",
-          "gameId": 401910214,
-          "sport": "nba",
-          "kind": "streak",
-          "player": "Cooper Flagg",
-          "team": "DAL",
-          "opponent": "MIA",
-          "market": "rebounds",
-          "line": 5.5,
-          "side": "over",
-          "modelProb": 0.7222222222222222,
-          "limitOdds": -260,
-          "mean": 5.5,
-          "price": -260,
-          "book": "Hard Rock",
-          "streak": 13,
-          "home": true,
-          "alt": true,
-          "h2h": {
-            "games": 3,
-            "hits": 3
-          },
-          "split": {
-            "games": 8,
-            "hits": 8
-          },
-          "avg": 7.62,
-          "teamName": "Mavericks",
-          "sid": "8873922280995029410",
-          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/8873922280995029410",
-          "note": "Over 5.5 in 13 straight games.",
-          "seasonAvg": 6.9
-        },
-        {
-          "id": "2026-12-29-s-nba-401910212-d-bane-points-14.5",
-          "createdAt": "2026-12-29T14:01:02.283Z",
-          "gameStart": "2026-12-30T00:00Z",
-          "gameId": 401910212,
-          "sport": "nba",
-          "kind": "streak",
-          "player": "Desmond Bane",
-          "team": "ORL",
-          "opponent": "CHA",
-          "market": "points",
-          "line": 14.5,
-          "side": "over",
-          "modelProb": 0.7777777777777779,
-          "limitOdds": -350,
-          "mean": 14.5,
-          "price": -350,
-          "book": "Hard Rock",
-          "streak": 5,
-          "home": false,
-          "alt": true,
-          "h2h": {
-            "games": 5,
-            "hits": 4
-          },
-          "split": {
-            "games": 14,
-            "hits": 12
-          },
-          "avg": 25.6,
-          "teamName": "Magic",
-          "sid": "5612255551554716057",
-          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/5612255551554716057",
-          "note": "Over 14.5 in 5 straight games.",
-          "seasonAvg": 19.8,
-          "watch": "hot"
-        },
-        {
-          "id": "2026-12-29-s-nba-401910215-j-champagnie-rebounds-3.5",
-          "createdAt": "2026-12-29T14:01:02.283Z",
-          "gameStart": "2026-12-30T01:00Z",
-          "gameId": 401910215,
-          "sport": "nba",
-          "kind": "streak",
-          "player": "Julian Champagnie",
-          "team": "SAS",
-          "opponent": "MEM",
-          "market": "rebounds",
-          "line": 3.5,
-          "side": "over",
-          "modelProb": 0.7894736842105263,
-          "limitOdds": -375,
-          "mean": 3.5,
-          "price": -350,
-          "book": "Hard Rock",
-          "streak": 11,
-          "home": false,
-          "alt": true,
-          "h2h": {
-            "games": 4,
-            "hits": 4
-          },
-          "split": {
-            "games": 7,
-            "hits": 7
-          },
-          "avg": 6.09,
-          "teamName": "Spurs",
-          "sid": "7928586329739362715",
-          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/7928586329739362715",
-          "note": "Over 3.5 in 11 straight games.",
-          "seasonAvg": 5
-        }
-      ],
-      "swapped": [
-        "Shai Gilgeous-Alexander 4+ assists"
-      ]
-    },
-    {
-      "date": "2026-12-29",
       "sport": "nhl",
       "lockedAt": "2026-12-29T19:03:59.614Z",
       "rule": 2,
@@ -6641,6 +6402,245 @@
       "swapped": [
         "Jamie Drysdale 1+ sog",
         "Noah Hanifin 1+ sog"
+      ]
+    },
+    {
+      "date": "2026-12-29",
+      "lockedAt": "2026-12-29T20:02:56.431Z",
+      "rule": 4,
+      "legs": [
+        {
+          "id": "2026-12-29-s-nba-401910214-c-flagg-rebounds-5.5",
+          "createdAt": "2026-12-29T14:01:02.283Z",
+          "gameStart": "2026-12-30T01:00Z",
+          "gameId": 401910214,
+          "sport": "nba",
+          "kind": "streak",
+          "player": "Cooper Flagg",
+          "team": "DAL",
+          "opponent": "MIA",
+          "market": "rebounds",
+          "line": 5.5,
+          "side": "over",
+          "modelProb": 0.7222222222222222,
+          "limitOdds": -260,
+          "mean": 5.5,
+          "price": -275,
+          "book": "Hard Rock",
+          "streak": 13,
+          "home": true,
+          "alt": true,
+          "h2h": {
+            "games": 3,
+            "hits": 3
+          },
+          "split": {
+            "games": 8,
+            "hits": 8
+          },
+          "avg": 7.62,
+          "teamName": "Mavericks",
+          "sid": "8873922280995029410",
+          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/8873922280995029410",
+          "note": "Over 5.5 in 13 straight games.",
+          "seasonAvg": 6.9
+        },
+        {
+          "id": "2026-12-29-s-nba-401910212-d-bane-points-14.5",
+          "createdAt": "2026-12-29T14:01:02.283Z",
+          "gameStart": "2026-12-30T00:00Z",
+          "gameId": 401910212,
+          "sport": "nba",
+          "kind": "streak",
+          "player": "Desmond Bane",
+          "team": "ORL",
+          "opponent": "CHA",
+          "market": "points",
+          "line": 14.5,
+          "side": "over",
+          "modelProb": 0.7777777777777779,
+          "limitOdds": -350,
+          "mean": 14.5,
+          "price": -350,
+          "book": "Hard Rock",
+          "streak": 5,
+          "home": false,
+          "alt": true,
+          "h2h": {
+            "games": 5,
+            "hits": 4
+          },
+          "split": {
+            "games": 14,
+            "hits": 12
+          },
+          "avg": 25.6,
+          "teamName": "Magic",
+          "sid": "5612255551554716057",
+          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/5612255551554716057",
+          "note": "Over 14.5 in 5 straight games.",
+          "seasonAvg": 19.8,
+          "watch": "hot"
+        },
+        {
+          "id": "2026-12-29-s-nba-401910215-j-champagnie-rebounds-3.5",
+          "createdAt": "2026-12-29T14:01:02.283Z",
+          "gameStart": "2026-12-30T01:00Z",
+          "gameId": 401910215,
+          "sport": "nba",
+          "kind": "streak",
+          "player": "Julian Champagnie",
+          "team": "SAS",
+          "opponent": "MEM",
+          "market": "rebounds",
+          "line": 3.5,
+          "side": "over",
+          "modelProb": 0.7894736842105263,
+          "limitOdds": -375,
+          "mean": 3.5,
+          "price": -375,
+          "book": "Hard Rock",
+          "streak": 11,
+          "home": false,
+          "alt": true,
+          "h2h": {
+            "games": 4,
+            "hits": 4
+          },
+          "split": {
+            "games": 7,
+            "hits": 7
+          },
+          "avg": 6.09,
+          "teamName": "Spurs",
+          "sid": "7928586329739362715",
+          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/7928586329739362715",
+          "note": "Over 3.5 in 11 straight games.",
+          "seasonAvg": 5
+        }
+      ],
+      "swapped": [
+        "Shai Gilgeous-Alexander 4+ assists"
+      ]
+    },
+    {
+      "date": "2026-12-29",
+      "sport": "multi",
+      "lockedAt": "2026-12-29T20:02:56.431Z",
+      "rule": 4,
+      "legs": [
+        {
+          "id": "2026-12-29-s-nba-401910214-c-flagg-rebounds-5.5",
+          "createdAt": "2026-12-29T14:01:02.283Z",
+          "gameStart": "2026-12-30T01:00Z",
+          "gameId": 401910214,
+          "sport": "nba",
+          "kind": "streak",
+          "player": "Cooper Flagg",
+          "team": "DAL",
+          "opponent": "MIA",
+          "market": "rebounds",
+          "line": 5.5,
+          "side": "over",
+          "modelProb": 0.7222222222222222,
+          "limitOdds": -260,
+          "mean": 5.5,
+          "price": -275,
+          "book": "Hard Rock",
+          "streak": 13,
+          "home": true,
+          "alt": true,
+          "h2h": {
+            "games": 3,
+            "hits": 3
+          },
+          "split": {
+            "games": 8,
+            "hits": 8
+          },
+          "avg": 7.62,
+          "teamName": "Mavericks",
+          "sid": "8873922280995029410",
+          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/8873922280995029410",
+          "note": "Over 5.5 in 13 straight games.",
+          "seasonAvg": 6.9
+        },
+        {
+          "id": "2026-12-29-s-nba-401910212-d-bane-points-14.5",
+          "createdAt": "2026-12-29T14:01:02.283Z",
+          "gameStart": "2026-12-30T00:00Z",
+          "gameId": 401910212,
+          "sport": "nba",
+          "kind": "streak",
+          "player": "Desmond Bane",
+          "team": "ORL",
+          "opponent": "CHA",
+          "market": "points",
+          "line": 14.5,
+          "side": "over",
+          "modelProb": 0.7777777777777779,
+          "limitOdds": -350,
+          "mean": 14.5,
+          "price": -350,
+          "book": "Hard Rock",
+          "streak": 5,
+          "home": false,
+          "alt": true,
+          "h2h": {
+            "games": 5,
+            "hits": 4
+          },
+          "split": {
+            "games": 14,
+            "hits": 12
+          },
+          "avg": 25.6,
+          "teamName": "Magic",
+          "sid": "5612255551554716057",
+          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/5612255551554716057",
+          "note": "Over 14.5 in 5 straight games.",
+          "seasonAvg": 19.8,
+          "watch": "hot"
+        },
+        {
+          "id": "2026-12-29-s-nba-401910215-j-champagnie-rebounds-3.5",
+          "createdAt": "2026-12-29T14:01:02.283Z",
+          "gameStart": "2026-12-30T01:00Z",
+          "gameId": 401910215,
+          "sport": "nba",
+          "kind": "streak",
+          "player": "Julian Champagnie",
+          "team": "SAS",
+          "opponent": "MEM",
+          "market": "rebounds",
+          "line": 3.5,
+          "side": "over",
+          "modelProb": 0.7894736842105263,
+          "limitOdds": -375,
+          "mean": 3.5,
+          "price": -375,
+          "book": "Hard Rock",
+          "streak": 11,
+          "home": false,
+          "alt": true,
+          "h2h": {
+            "games": 4,
+            "hits": 4
+          },
+          "split": {
+            "games": 7,
+            "hits": 7
+          },
+          "avg": 6.09,
+          "teamName": "Spurs",
+          "sid": "7928586329739362715",
+          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/7928586329739362715",
+          "note": "Over 3.5 in 11 straight games.",
+          "seasonAvg": 5
+        }
+      ],
+      "swapped": [
+        "Shai Gilgeous-Alexander 4+ assists"
       ]
     }
   ]
