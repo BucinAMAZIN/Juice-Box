@@ -97,6 +97,30 @@
       "teamName": "Penguins",
       "home": true,
       "note": "Hard Rock line from the wider NHL pool (not on a streak list)."
+    },
+    {
+      "id": "2026-12-29-w-nhl-2026020626-c-coyle-sog-0.5",
+      "createdAt": "2026-12-29T19:03:59.614Z",
+      "gameStart": "2026-12-30T00:00:00Z",
+      "gameId": 2026020626,
+      "sport": "nhl",
+      "kind": "streak",
+      "player": "Charlie Coyle",
+      "team": "CBJ",
+      "opponent": "MTL",
+      "market": "sog",
+      "line": 0.5,
+      "side": "over",
+      "modelProb": 0.8181818181818182,
+      "limitOdds": -450,
+      "mean": 0.5,
+      "price": -450,
+      "book": "Hard Rock",
+      "sid": "2569177644396577195",
+      "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/2569177644396577195",
+      "teamName": "Blue Jackets",
+      "home": false,
+      "note": "Hard Rock line from the wider NHL pool (not on a streak list)."
     }
   ]
 }
