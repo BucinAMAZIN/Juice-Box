@@ -73,6 +73,30 @@
       "teamName": "Sharks",
       "home": false,
       "note": "Hard Rock line from the wider NHL pool (not on a streak list)."
+    },
+    {
+      "id": "2026-12-29-w-nhl-2026020630-k-letang-sog-0.5",
+      "createdAt": "2026-12-29T15:03:56.531Z",
+      "gameStart": "2026-12-30T00:00:00Z",
+      "gameId": 2026020630,
+      "sport": "nhl",
+      "kind": "streak",
+      "player": "Kris Letang",
+      "team": "PIT",
+      "opponent": "CAR",
+      "market": "sog",
+      "line": 0.5,
+      "side": "over",
+      "modelProb": 0.8,
+      "limitOdds": -400,
+      "mean": 0.5,
+      "price": -400,
+      "book": "Hard Rock",
+      "sid": "1491553328069476743",
+      "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/1491553328069476743",
+      "teamName": "Penguins",
+      "home": true,
+      "note": "Hard Rock line from the wider NHL pool (not on a streak list)."
     }
   ]
 }

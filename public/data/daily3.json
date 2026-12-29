@@ -6286,7 +6286,7 @@
     },
     {
       "date": "2026-12-29",
-      "lockedAt": "2026-12-29T14:03:30.934Z",
+      "lockedAt": "2026-12-29T15:03:56.531Z",
       "rule": 4,
       "legs": [
         {
@@ -6341,7 +6341,7 @@
           "modelProb": 0.8098859315589353,
           "limitOdds": -426,
           "mean": 3.5,
-          "price": -426,
+          "price": -450,
           "book": "Hard Rock",
           "streak": 7,
           "home": true,
@@ -6403,7 +6403,7 @@
     {
       "date": "2026-12-29",
       "sport": "multi",
-      "lockedAt": "2026-12-29T14:03:30.934Z",
+      "lockedAt": "2026-12-29T15:03:56.531Z",
       "rule": 4,
       "legs": [
         {
@@ -6458,7 +6458,7 @@
           "modelProb": 0.8098859315589353,
           "limitOdds": -426,
           "mean": 3.5,
-          "price": -426,
+          "price": -450,
           "book": "Hard Rock",
           "streak": 7,
           "home": true,
@@ -6520,45 +6520,9 @@
     {
       "date": "2026-12-29",
       "sport": "nhl",
-      "lockedAt": "2026-12-29T14:03:30.934Z",
+      "lockedAt": "2026-12-29T15:03:56.531Z",
       "rule": 2,
       "legs": [
-        {
-          "id": "2026-12-29-s-nhl-2026020635-j-drysdale-sog-0.5",
-          "createdAt": "2026-12-29T14:01:02.283Z",
-          "gameStart": "2026-12-30T02:40:00Z",
-          "gameId": 2026020635,
-          "sport": "nhl",
-          "kind": "streak",
-          "player": "Jamie Drysdale",
-          "team": "PHI",
-          "opponent": "SEA",
-          "market": "sog",
-          "line": 0.5,
-          "side": "over",
-          "modelProb": 0.8181818181818181,
-          "limitOdds": -450,
-          "mean": 0.5,
-          "price": -450,
-          "book": "Hard Rock",
-          "streak": 13,
-          "home": false,
-          "alt": true,
-          "h2h": {
-            "games": 5,
-            "hits": 4
-          },
-          "split": {
-            "games": 5,
-            "hits": 5
-          },
-          "avg": 1.54,
-          "teamName": "Flyers",
-          "sid": "1681689674837524912",
-          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/1681689674837524912",
-          "note": "Over 0.5 in 13 straight games.",
-          "watch": "nhl"
-        },
         {
           "id": "2026-12-29-s-nhl-2026020632-m-pospisil-sog-0.5",
           "createdAt": "2026-12-29T14:01:02.283Z",
@@ -6611,7 +6575,7 @@
           "modelProb": 0.8098859315589353,
           "limitOdds": -426,
           "mean": 0.5,
-          "price": -426,
+          "price": -450,
           "book": "Hard Rock",
           "streak": 8,
           "home": false,
@@ -6630,7 +6594,46 @@
           "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/5663575432874819976",
           "note": "Over 0.5 in 8 straight games.",
           "watch": "nhl"
+        },
+        {
+          "id": "2026-12-29-s-nhl-2026020636-b-sennecke-sog-1.5",
+          "createdAt": "2026-12-29T14:01:02.283Z",
+          "gameStart": "2026-12-30T03:00:00Z",
+          "gameId": 2026020636,
+          "sport": "nhl",
+          "kind": "streak",
+          "player": "Beckett Sennecke",
+          "team": "ANA",
+          "opponent": "TOR",
+          "market": "sog",
+          "line": 1.5,
+          "side": "over",
+          "modelProb": 0.8,
+          "limitOdds": -400,
+          "mean": 1.5,
+          "price": -400,
+          "book": "Hard Rock",
+          "streak": 8,
+          "home": true,
+          "alt": true,
+          "h2h": {
+            "games": 3,
+            "hits": 3
+          },
+          "split": {
+            "games": 6,
+            "hits": 6
+          },
+          "avg": 3.88,
+          "teamName": "Ducks",
+          "sid": "5042876242544689585",
+          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/5042876242544689585",
+          "note": "Over 1.5 in 8 straight games.",
+          "watch": "nhl"
         }
+      ],
+      "swapped": [
+        "Jamie Drysdale 1+ sog"
       ]
     }
   ]
