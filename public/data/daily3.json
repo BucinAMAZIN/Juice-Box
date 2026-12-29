@@ -6286,7 +6286,7 @@
     },
     {
       "date": "2026-12-29",
-      "lockedAt": "2026-12-29T15:03:56.531Z",
+      "lockedAt": "2026-12-29T16:34:22.245Z",
       "rule": 4,
       "legs": [
         {
@@ -6341,7 +6341,7 @@
           "modelProb": 0.8098859315589353,
           "limitOdds": -426,
           "mean": 3.5,
-          "price": -450,
+          "price": -474,
           "book": "Hard Rock",
           "streak": 7,
           "home": true,
@@ -6403,7 +6403,7 @@
     {
       "date": "2026-12-29",
       "sport": "multi",
-      "lockedAt": "2026-12-29T15:03:56.531Z",
+      "lockedAt": "2026-12-29T16:34:22.245Z",
       "rule": 4,
       "legs": [
         {
@@ -6458,7 +6458,7 @@
           "modelProb": 0.8098859315589353,
           "limitOdds": -426,
           "mean": 3.5,
-          "price": -450,
+          "price": -474,
           "book": "Hard Rock",
           "streak": 7,
           "home": true,
@@ -6520,7 +6520,7 @@
     {
       "date": "2026-12-29",
       "sport": "nhl",
-      "lockedAt": "2026-12-29T15:03:56.531Z",
+      "lockedAt": "2026-12-29T16:34:22.245Z",
       "rule": 2,
       "legs": [
         {
@@ -6539,7 +6539,7 @@
           "modelProb": 0.8098859315589353,
           "limitOdds": -426,
           "mean": 0.5,
-          "price": -426,
+          "price": -450,
           "book": "Hard Rock",
           "streak": 10,
           "home": true,
@@ -6560,42 +6560,6 @@
           "watch": "nhl"
         },
         {
-          "id": "2026-12-29-s-nhl-2026020631-n-hanifin-sog-0.5",
-          "createdAt": "2026-12-29T14:01:02.283Z",
-          "gameStart": "2026-12-30T01:00:00Z",
-          "gameId": 2026020631,
-          "sport": "nhl",
-          "kind": "streak",
-          "player": "Noah Hanifin",
-          "team": "VGK",
-          "opponent": "CHI",
-          "market": "sog",
-          "line": 0.5,
-          "side": "over",
-          "modelProb": 0.8098859315589353,
-          "limitOdds": -426,
-          "mean": 0.5,
-          "price": -450,
-          "book": "Hard Rock",
-          "streak": 8,
-          "home": false,
-          "alt": true,
-          "h2h": {
-            "games": 7,
-            "hits": 6
-          },
-          "split": {
-            "games": 5,
-            "hits": 5
-          },
-          "avg": 1.63,
-          "teamName": "Golden Knights",
-          "sid": "5663575432874819976",
-          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/5663575432874819976",
-          "note": "Over 0.5 in 8 straight games.",
-          "watch": "nhl"
-        },
-        {
           "id": "2026-12-29-s-nhl-2026020636-b-sennecke-sog-1.5",
           "createdAt": "2026-12-29T14:01:02.283Z",
           "gameStart": "2026-12-30T03:00:00Z",
@@ -6611,7 +6575,7 @@
           "modelProb": 0.8,
           "limitOdds": -400,
           "mean": 1.5,
-          "price": -400,
+          "price": -375,
           "book": "Hard Rock",
           "streak": 8,
           "home": true,
@@ -6630,10 +6594,47 @@
           "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/5042876242544689585",
           "note": "Over 1.5 in 8 straight games.",
           "watch": "nhl"
+        },
+        {
+          "id": "2026-12-29-s-nhl-2026020629-m-zibanejad-sog-1.5",
+          "createdAt": "2026-12-29T14:01:02.283Z",
+          "gameStart": "2026-12-30T00:00:00Z",
+          "gameId": 2026020629,
+          "sport": "nhl",
+          "kind": "streak",
+          "player": "Mika Zibanejad",
+          "team": "NYR",
+          "opponent": "DET",
+          "market": "sog",
+          "line": 1.5,
+          "side": "over",
+          "modelProb": 0.7777777777777779,
+          "limitOdds": -350,
+          "mean": 1.5,
+          "price": -350,
+          "book": "Hard Rock",
+          "streak": 7,
+          "home": true,
+          "alt": true,
+          "h2h": {
+            "games": 8,
+            "hits": 3
+          },
+          "split": {
+            "games": 20,
+            "hits": 12
+          },
+          "avg": 3.43,
+          "teamName": "Rangers",
+          "sid": "6342507370352083353",
+          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/6342507370352083353",
+          "note": "Over 1.5 in 7 straight games.",
+          "watch": "nhl"
         }
       ],
       "swapped": [
-        "Jamie Drysdale 1+ sog"
+        "Jamie Drysdale 1+ sog",
+        "Noah Hanifin 1+ sog"
       ]
     }
   ]
