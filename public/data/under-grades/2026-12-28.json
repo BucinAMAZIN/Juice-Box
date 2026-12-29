@@ -1,6 +1,6 @@
 {
   "date": "2026-12-28",
-  "gradedAt": "2026-12-29T04:01:20.473Z",
+  "gradedAt": "2026-12-29T04:32:30.267Z",
   "grades": [
     {
       "pickId": "2026-12-28-u-nhl-2026020619-m-marner-sog-2.5",
@@ -907,6 +907,96 @@
       "actual": 24,
       "outcome": "loss",
       "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-28-u-nfl-401873155-j-williams-receptions-4.5",
+      "actual": 6,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-28-u-nfl-401873155-s-laporta-receptions-4.5",
+      "actual": 3,
+      "outcome": "win",
+      "profitAtLimit": 0.8
+    },
+    {
+      "pickId": "2026-12-28-u-nfl-401873155-j-mccarthy-passYds-223.5",
+      "actual": 182,
+      "outcome": "win",
+      "profitAtLimit": 0.8695652173913042
+    },
+    {
+      "pickId": "2026-12-28-u-nfl-401873155-j-mccarthy-passYds-225.5",
+      "actual": 182,
+      "outcome": "win",
+      "profitAtLimit": 0.8695652173913042
+    },
+    {
+      "pickId": "2026-12-28-u-nfl-401873155-j-mccarthy-passYds-226.5",
+      "actual": 182,
+      "outcome": "win",
+      "profitAtLimit": 0.8695652173913042
+    },
+    {
+      "pickId": "2026-12-28-u-nfl-401873155-j-williams-recYds-66.5",
+      "actual": 94,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-28-u-nfl-401873155-j-williams-recYds-69.5",
+      "actual": 94,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-28-u-nfl-401873155-m-nabers-recYds-72.5",
+      "actual": 34,
+      "outcome": "win",
+      "profitAtLimit": 0.8695652173913042
+    },
+    {
+      "pickId": "2026-12-28-u-nfl-401873155-m-nabers-recYds-74.5",
+      "actual": 34,
+      "outcome": "win",
+      "profitAtLimit": 0.8695652173913042
+    },
+    {
+      "pickId": "2026-12-28-u-nfl-401873155-m-nabers-recYds-75.5",
+      "actual": 34,
+      "outcome": "win",
+      "profitAtLimit": 0.8695652173913042
+    },
+    {
+      "pickId": "2026-12-28-u-nfl-401873155-m-nabers-recYds-76.5",
+      "actual": 34,
+      "outcome": "win",
+      "profitAtLimit": 0.8695652173913042
+    },
+    {
+      "pickId": "2026-12-28-u-nfl-401873155-s-laporta-recYds-42.5",
+      "actual": 25,
+      "outcome": "win",
+      "profitAtLimit": 0.8695652173913042
+    },
+    {
+      "pickId": "2026-12-28-u-nfl-401873155-s-laporta-recYds-43.5",
+      "actual": 25,
+      "outcome": "win",
+      "profitAtLimit": 0.8695652173913042
+    },
+    {
+      "pickId": "2026-12-28-u-nfl-401873155-s-laporta-recYds-44.5",
+      "actual": 25,
+      "outcome": "win",
+      "profitAtLimit": 0.8695652173913042
+    },
+    {
+      "pickId": "2026-12-28-u-nfl-401873155-m-fields-receptions-2.5",
+      "actual": 1,
+      "outcome": "win",
+      "profitAtLimit": 1.0499999999999998
     }
   ]
 }

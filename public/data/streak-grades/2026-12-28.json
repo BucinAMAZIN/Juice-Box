@@ -1,6 +1,6 @@
 {
   "date": "2026-12-28",
-  "gradedAt": "2026-12-29T04:06:15.935Z",
+  "gradedAt": "2026-12-29T04:30:50.448Z",
   "grades": [
     {
       "pickId": "2026-12-28-s-nhl-2026020619-j-eichel-sog-1.5",
@@ -1105,6 +1105,102 @@
       "actual": 3,
       "outcome": "loss",
       "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-28-s-nfl-401873155-j-mccarthy-rushAtt-1.5",
+      "actual": 2,
+      "outcome": "win",
+      "profitAtLimit": 0.36363636363636376
+    },
+    {
+      "pickId": "2026-12-28-s-nfl-401873155-j-gibbs-tds-0.5",
+      "actual": 2,
+      "outcome": "win",
+      "profitAtLimit": 0.2857142857142856
+    },
+    {
+      "pickId": "2026-12-28-s-nfl-401873155-c-skattebo-rushAtt-10.5",
+      "actual": 5,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-28-s-nfl-401873155-c-skattebo-rushYds-29.5",
+      "actual": 16,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-28-s-nfl-401873155-c-skattebo-rushAtt-9.5",
+      "actual": 5,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-28-s-nfl-401873155-c-skattebo-rushRecYds-44.5",
+      "actual": 23,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-28-s-nfl-401873155-j-mccarthy-passTds-0.5",
+      "actual": 1,
+      "outcome": "win",
+      "profitAtLimit": 0.29761904761904767
+    },
+    {
+      "pickId": "2026-12-28-s-nfl-401873155-j-bates-kickPts-6.5",
+      "actual": 5,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-28-s-nfl-401873155-c-skattebo-recYds-4.5",
+      "actual": 7,
+      "outcome": "win",
+      "profitAtLimit": 0.4291845493562232
+    },
+    {
+      "pickId": "2026-12-28-s-nfl-401873155-j-bates-kickPts-5.5",
+      "actual": 5,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-28-s-nfl-401873155-t-tracy-receptions-0.5",
+      "actual": 2,
+      "outcome": "win",
+      "profitAtLimit": 0.2610966057441253
+    },
+    {
+      "pickId": "2026-12-28-s-nfl-401873155-j-gibbs-rushRecYds-114.5",
+      "actual": 104,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-28-s-nfl-401873155-j-gibbs-receptions-2.5",
+      "actual": 4,
+      "outcome": "win",
+      "profitAtLimit": 0.26178010471204183
+    },
+    {
+      "pickId": "2026-12-28-s-nfl-401873155-c-skattebo-rushRecYds-39.5",
+      "actual": 23,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-28-s-nfl-401873155-c-skattebo-receptions-0.5",
+      "actual": 2,
+      "outcome": "win",
+      "profitAtLimit": 0.25
+    },
+    {
+      "pickId": "2026-12-28-s-nfl-401873155-s-laporta-receptions-2.5",
+      "actual": 3,
+      "outcome": "win",
+      "profitAtLimit": 0.18214936247723124
     }
   ]
 }
