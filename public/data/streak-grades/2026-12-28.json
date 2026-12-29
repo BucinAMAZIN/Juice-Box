@@ -1,6 +1,6 @@
 {
   "date": "2026-12-28",
-  "gradedAt": "2026-12-28T22:30:50.413Z",
+  "gradedAt": "2026-12-29T03:01:01.657Z",
   "grades": [
     {
       "pickId": "2026-12-28-s-nhl-2026020619-j-eichel-sog-1.5",
@@ -43,6 +43,192 @@
       "actual": 1,
       "outcome": "win",
       "profitAtLimit": 0.4545454545454546
+    },
+    {
+      "pickId": "2026-12-28-s-nhl-2026020622-c-mcdavid-points-0.5",
+      "actual": 2,
+      "outcome": "win",
+      "profitAtLimit": 0.28985507246376807
+    },
+    {
+      "pickId": "2026-12-28-s-nhl-2026020624-m-celebrini-points-0.5",
+      "actual": 2,
+      "outcome": "win",
+      "profitAtLimit": 0.33333333333333326
+    },
+    {
+      "pickId": "2026-12-28-s-nhl-2026020624-i-stenberg-points-0.5",
+      "actual": 0,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-28-s-nhl-2026020623-j-carlson-sog-1.5",
+      "actual": 0,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-28-s-nhl-2026020624-d-nurse-sog-0.5",
+      "actual": 1,
+      "outcome": "win",
+      "profitAtLimit": 0.23474178403755874
+    },
+    {
+      "pickId": "2026-12-28-s-nhl-2026020624-m-celebrini-assists-0.5",
+      "actual": 1,
+      "outcome": "win",
+      "profitAtLimit": 0.7407407407407407
+    },
+    {
+      "pickId": "2026-12-28-s-nhl-2026020624-w-smith-points-0.5",
+      "actual": 1,
+      "outcome": "win",
+      "profitAtLimit": 0.6896551724137931
+    },
+    {
+      "pickId": "2026-12-28-s-nhl-2026020621-a-barkov-points-0.5",
+      "actual": 1,
+      "outcome": "win",
+      "profitAtLimit": 0.5
+    },
+    {
+      "pickId": "2026-12-28-s-nhl-2026020621-s-jones-sog-1.5",
+      "actual": 1,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-28-s-nhl-2026020620-j-doan-sog-1.5",
+      "actual": 1,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-28-s-nhl-2026020620-r-dahlin-points-0.5",
+      "actual": 0,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-28-s-nhl-2026020624-j-trouba-sog-0.5",
+      "actual": 2,
+      "outcome": "win",
+      "profitAtLimit": 0.23474178403755874
+    },
+    {
+      "pickId": "2026-12-28-s-nhl-2026020621-a-lundell-sog-1.5",
+      "actual": 3,
+      "outcome": "win",
+      "profitAtLimit": 0.606060606060606
+    },
+    {
+      "pickId": "2026-12-28-s-nhl-2026020622-e-bouchard-points-0.5",
+      "actual": 2,
+      "outcome": "win",
+      "profitAtLimit": 0.5882352941176472
+    },
+    {
+      "pickId": "2026-12-28-s-nhl-2026020622-a-protas-sog-1.5",
+      "actual": 4,
+      "outcome": "win",
+      "profitAtLimit": 0.5555555555555556
+    },
+    {
+      "pickId": "2026-12-28-s-nhl-2026020622-c-mcdavid-goals-0.5",
+      "actual": 1,
+      "outcome": "win",
+      "profitAtLimit": 1.25
+    },
+    {
+      "pickId": "2026-12-28-s-nhl-2026020620-j-doan-sog-2.5",
+      "actual": 1,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-28-s-nhl-2026020621-r-josi-sog-2.5",
+      "actual": 6,
+      "outcome": "win",
+      "profitAtLimit": 0.7692307692307692
+    },
+    {
+      "pickId": "2026-12-28-s-nhl-2026020622-l-draisaitl-assists-0.5",
+      "actual": 2,
+      "outcome": "win",
+      "profitAtLimit": 0.7142857142857144
+    },
+    {
+      "pickId": "2026-12-28-s-nhl-2026020622-v-podkolzin-sog-1.5",
+      "actual": 2,
+      "outcome": "win",
+      "profitAtLimit": 0.6666666666666665
+    },
+    {
+      "pickId": "2026-12-28-s-nhl-2026020621-b-tkachuk-points-0.5",
+      "actual": 0,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-28-s-nhl-2026020623-n-kucherov-points-0.5",
+      "actual": 1,
+      "outcome": "win",
+      "profitAtLimit": 0.4347826086956521
+    },
+    {
+      "pickId": "2026-12-28-s-nhl-2026020621-c-verhaeghe-sog-1.5",
+      "actual": 1,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-28-s-nhl-2026020622-l-draisaitl-points-0.5",
+      "actual": 2,
+      "outcome": "win",
+      "profitAtLimit": 0.33333333333333326
+    },
+    {
+      "pickId": "2026-12-28-s-nhl-2026020621-r-josi-sog-1.5",
+      "actual": 6,
+      "outcome": "win",
+      "profitAtLimit": 0.2666666666666666
+    },
+    {
+      "pickId": "2026-12-28-s-nhl-2026020623-w-carrier-sog-0.5",
+      "actual": 1,
+      "outcome": "win",
+      "profitAtLimit": 0.2666666666666666
+    },
+    {
+      "pickId": "2026-12-28-s-nhl-2026020622-l-thompson-saves-18.5",
+      "actual": 22,
+      "outcome": "win",
+      "profitAtLimit": 0.31948881789137373
+    },
+    {
+      "pickId": "2026-12-28-s-nhl-2026020624-n-pionk-sog-0.5",
+      "actual": 2,
+      "outcome": "win",
+      "profitAtLimit": 0.25
+    },
+    {
+      "pickId": "2026-12-28-s-nhl-2026020620-m-postava-saves-20.5",
+      "actual": 27,
+      "outcome": "win",
+      "profitAtLimit": 0.44843049327354256
+    },
+    {
+      "pickId": "2026-12-28-s-nhl-2026020620-m-postava-saves-19.5",
+      "actual": 27,
+      "outcome": "win",
+      "profitAtLimit": 0.33333333333333326
+    },
+    {
+      "pickId": "2026-12-28-s-nhl-2026020622-j-sourdif-sog-0.5",
+      "actual": 1,
+      "outcome": "win",
+      "profitAtLimit": 0.2702702702702702
     }
   ]
 }
