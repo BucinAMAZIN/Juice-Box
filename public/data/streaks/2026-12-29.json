@@ -6953,7 +6953,15 @@
       "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/7733603097345393032",
       "note": "Over 11.5 in 5 straight games.",
       "seasonAvg": 13.5,
-      "watch": "hot"
+      "watch": "hot",
+      "h2h": {
+        "games": 12,
+        "hits": 5
+      },
+      "split": {
+        "games": 5,
+        "hits": 0
+      }
     },
     {
       "id": "2026-12-29-s-nba-401910211-t-jones-pr-14.5",
@@ -14293,7 +14301,11 @@
       "avg": 32.8,
       "teamName": "Hornets",
       "note": "Over 20.5 in 5 straight games.",
-      "seasonAvg": 26.4
+      "seasonAvg": 26.4,
+      "h2h": {
+        "games": 5,
+        "hits": 2
+      }
     },
     {
       "id": "2026-12-29-s-nba-401910212-d-bane-pra-21.5",
@@ -15706,6 +15718,77 @@
       "teamName": "Flyers",
       "note": "Over 0.5 in 5 straight games.",
       "watch": "nhl"
+    },
+    {
+      "id": "2026-12-29-s-nba-401910213-i-zubac-rebounds-7.5",
+      "createdAt": "2026-12-29T21:42:01.571Z",
+      "gameStart": "2026-12-30T00:00Z",
+      "gameId": 401910213,
+      "sport": "nba",
+      "kind": "streak",
+      "player": "Ivica Zubac",
+      "team": "IND",
+      "opponent": "LAC",
+      "market": "rebounds",
+      "line": 7.5,
+      "side": "over",
+      "modelProb": 0.851851851851852,
+      "limitOdds": -575,
+      "mean": 7.5,
+      "price": -575,
+      "book": "Hard Rock",
+      "streak": 10,
+      "home": true,
+      "alt": true,
+      "h2h": {
+        "games": 1,
+        "hits": 1
+      },
+      "split": {
+        "games": 6,
+        "hits": 6
+      },
+      "avg": 11.3,
+      "teamName": "Pacers",
+      "sid": "4453934834970132874",
+      "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/4453934834970132874",
+      "note": "Over 7.5 in 10 straight games.",
+      "seasonAvg": 10.3
+    },
+    {
+      "id": "2026-12-29-s-nba-401910211-p-williams-ra-2.5",
+      "createdAt": "2026-12-29T21:42:01.571Z",
+      "gameStart": "2026-12-30T00:00Z",
+      "gameId": 401910211,
+      "sport": "nba",
+      "kind": "streak",
+      "player": "Patrick Williams",
+      "team": "CHI",
+      "opponent": "ATL",
+      "market": "ra",
+      "line": 2.5,
+      "side": "over",
+      "modelProb": 0.7938144329896907,
+      "limitOdds": -385,
+      "mean": 2.5,
+      "price": -385,
+      "book": "Betano",
+      "streak": 5,
+      "home": false,
+      "alt": true,
+      "h2h": {
+        "games": 4,
+        "hits": 3
+      },
+      "split": {
+        "games": 4,
+        "hits": 4
+      },
+      "avg": 5.8,
+      "teamName": "Bulls",
+      "note": "Over 2.5 in 5 straight games.",
+      "seasonAvg": 4.5,
+      "watch": "hot"
     }
   ],
   "tickets": [],
