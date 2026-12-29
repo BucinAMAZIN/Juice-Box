@@ -3676,7 +3676,11 @@
       "teamName": "Magic",
       "note": "Over 6.5 in 8 straight games.",
       "seasonAvg": 6.4,
-      "watch": "hot"
+      "watch": "hot",
+      "split": {
+        "games": 17,
+        "hits": 4
+      }
     },
     {
       "id": "2026-12-29-s-nba-401910211-k-flemings-pr-11.5",
@@ -5460,7 +5464,8 @@
       "avg": 19.67,
       "teamName": "Rockets",
       "note": "Over 14.5 in 6 straight games.",
-      "seasonAvg": 16.6
+      "seasonAvg": 16.6,
+      "underPrice": -110
     },
     {
       "id": "2026-12-29-s-nba-401910211-p-williams-threes-0.5",
@@ -10130,7 +10135,11 @@
       "teamName": "Magic",
       "note": "Over 0.5 in 5 straight games.",
       "seasonAvg": 0.7,
-      "watch": "hot"
+      "watch": "hot",
+      "split": {
+        "games": 20,
+        "hits": 8
+      }
     },
     {
       "id": "2026-12-29-s-nba-401910218-l-james-points-13.5",
@@ -15075,7 +15084,8 @@
       "avg": 17.17,
       "teamName": "Trail Blazers",
       "note": "Over 16.5 in 6 straight games.",
-      "seasonAvg": 17.6
+      "seasonAvg": 17.6,
+      "underPrice": -115
     },
     {
       "id": "2026-12-29-s-nba-401910217-j-holiday-pr-15.5",
@@ -15788,6 +15798,249 @@
       "teamName": "Bulls",
       "note": "Over 2.5 in 5 straight games.",
       "seasonAvg": 4.5,
+      "watch": "hot"
+    },
+    {
+      "id": "2026-12-29-s-nba-401910219-t-eason-rebounds-1.5",
+      "createdAt": "2026-12-29T22:45:57.498Z",
+      "gameStart": "2026-12-30T03:30Z",
+      "gameId": 401910219,
+      "sport": "nba",
+      "kind": "streak",
+      "player": "Tari Eason",
+      "team": "HOU",
+      "opponent": "LAL",
+      "market": "rebounds",
+      "line": 1.5,
+      "side": "over",
+      "modelProb": 0.4739336492890995,
+      "limitOdds": 111,
+      "mean": 1.5,
+      "price": 111,
+      "book": "Polymarket",
+      "streak": 20,
+      "home": false,
+      "alt": false,
+      "h2h": {
+        "games": 11,
+        "hits": 11
+      },
+      "split": {
+        "games": 20,
+        "hits": 20
+      },
+      "avg": 5.75,
+      "teamName": "Rockets",
+      "note": "Over 1.5 in 20 straight games.",
+      "seasonAvg": 5.8
+    },
+    {
+      "id": "2026-12-29-s-nba-401910217-d-avdija-assists-3.5",
+      "createdAt": "2026-12-29T22:45:57.498Z",
+      "gameStart": "2026-12-30T03:00Z",
+      "gameId": 401910217,
+      "sport": "nba",
+      "kind": "streak",
+      "player": "Deni Avdija",
+      "team": "POR",
+      "opponent": "BKN",
+      "market": "assists",
+      "line": 3.5,
+      "side": "over",
+      "modelProb": 0.8257839721254355,
+      "limitOdds": -474,
+      "mean": 3.5,
+      "price": -474,
+      "book": "Hard Rock",
+      "streak": 12,
+      "home": true,
+      "alt": true,
+      "h2h": {
+        "games": 3,
+        "hits": 2
+      },
+      "split": {
+        "games": 5,
+        "hits": 5
+      },
+      "avg": 6.92,
+      "teamName": "Trail Blazers",
+      "sid": "3249566644428734889",
+      "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/3249566644428734889",
+      "note": "Over 3.5 in 12 straight games.",
+      "seasonAvg": 6.3
+    },
+    {
+      "id": "2026-12-29-s-nba-401910219-t-eason-points-4.5",
+      "createdAt": "2026-12-29T22:45:57.498Z",
+      "gameStart": "2026-12-30T03:30Z",
+      "gameId": 401910219,
+      "sport": "nba",
+      "kind": "streak",
+      "player": "Tari Eason",
+      "team": "HOU",
+      "opponent": "LAL",
+      "market": "points",
+      "line": 4.5,
+      "side": "over",
+      "modelProb": 0.8569384835479256,
+      "limitOdds": -599,
+      "mean": 4.5,
+      "price": -599,
+      "book": "Hard Rock",
+      "streak": 10,
+      "home": false,
+      "alt": true,
+      "h2h": {
+        "games": 11,
+        "hits": 10
+      },
+      "split": {
+        "games": 9,
+        "hits": 9
+      },
+      "avg": 12.4,
+      "teamName": "Rockets",
+      "sid": "7402221141821096323",
+      "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/7402221141821096323",
+      "note": "Over 4.5 in 10 straight games.",
+      "seasonAvg": 10.8
+    },
+    {
+      "id": "2026-12-29-s-nba-401910211-l-dort-stocks-0.5",
+      "createdAt": "2026-12-29T22:45:57.498Z",
+      "gameStart": "2026-12-30T00:00Z",
+      "gameId": 401910211,
+      "sport": "nba",
+      "kind": "streak",
+      "player": "Luguentz Dort",
+      "team": "ATL",
+      "opponent": "CHI",
+      "market": "stocks",
+      "line": 0.5,
+      "side": "over",
+      "modelProb": 0.8,
+      "limitOdds": -400,
+      "mean": 0.5,
+      "price": -400,
+      "book": "Unibet",
+      "streak": 7,
+      "home": true,
+      "alt": true,
+      "h2h": {
+        "games": 4,
+        "hits": 3
+      },
+      "split": {
+        "games": 4,
+        "hits": 4
+      },
+      "avg": 1.43,
+      "teamName": "Hawks",
+      "note": "Over 0.5 in 7 straight games.",
+      "seasonAvg": 1.4
+    },
+    {
+      "id": "2026-12-29-s-nba-401910218-d-wade-threes-0.5",
+      "createdAt": "2026-12-29T22:45:57.498Z",
+      "gameStart": "2026-12-30T03:00Z",
+      "gameId": 401910218,
+      "sport": "nba",
+      "kind": "streak",
+      "player": "Dean Wade",
+      "team": "PHI",
+      "opponent": "SAC",
+      "market": "threes",
+      "line": 0.5,
+      "side": "over",
+      "modelProb": 0.7101449275362319,
+      "limitOdds": -245,
+      "mean": 0.5,
+      "price": -245,
+      "book": "Fanatics",
+      "streak": 6,
+      "home": false,
+      "alt": false,
+      "h2h": {
+        "games": 3,
+        "hits": 3
+      },
+      "split": {
+        "games": 4,
+        "hits": 4
+      },
+      "avg": 1.33,
+      "teamName": "76ers",
+      "note": "Over 0.5 in 6 straight games.",
+      "seasonAvg": 1.1
+    },
+    {
+      "id": "2026-12-29-s-nba-401910218-d-wade-pr-6.5",
+      "createdAt": "2026-12-29T22:45:57.498Z",
+      "gameStart": "2026-12-30T03:00Z",
+      "gameId": 401910218,
+      "sport": "nba",
+      "kind": "streak",
+      "player": "Dean Wade",
+      "team": "PHI",
+      "opponent": "SAC",
+      "market": "pr",
+      "line": 6.5,
+      "side": "over",
+      "modelProb": 0.7894736842105263,
+      "limitOdds": -375,
+      "mean": 6.5,
+      "price": -375,
+      "book": "Fanatics",
+      "streak": 6,
+      "home": false,
+      "alt": true,
+      "h2h": {
+        "games": 3,
+        "hits": 2
+      },
+      "split": {
+        "games": 4,
+        "hits": 4
+      },
+      "avg": 8.67,
+      "teamName": "76ers",
+      "note": "Over 6.5 in 6 straight games.",
+      "seasonAvg": 9
+    },
+    {
+      "id": "2026-12-29-s-nba-401910211-p-williams-pr-7.5",
+      "createdAt": "2026-12-29T22:45:57.498Z",
+      "gameStart": "2026-12-30T00:00Z",
+      "gameId": 401910211,
+      "sport": "nba",
+      "kind": "streak",
+      "player": "Patrick Williams",
+      "team": "CHI",
+      "opponent": "ATL",
+      "market": "pr",
+      "line": 7.5,
+      "side": "over",
+      "modelProb": 0.5833333333333333,
+      "limitOdds": -140,
+      "mean": 7.5,
+      "price": -140,
+      "book": "Bet99",
+      "streak": 5,
+      "home": false,
+      "alt": false,
+      "h2h": {
+        "games": 7,
+        "hits": 6
+      },
+      "split": {
+        "games": 5,
+        "hits": 4
+      },
+      "avg": 12.8,
+      "teamName": "Bulls",
+      "note": "Over 7.5 in 5 straight games.",
+      "seasonAvg": 9.6,
       "watch": "hot"
     }
   ],
