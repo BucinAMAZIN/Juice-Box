@@ -8436,7 +8436,8 @@
       "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/6791539754402972075",
       "note": "Over 1.5 in 5 straight games.",
       "seasonAvg": 1.4,
-      "watch": "hot"
+      "watch": "hot",
+      "underPrice": 140
     },
     {
       "id": "2026-12-29-s-nba-401910211-p-williams-points-4.5",
@@ -13275,7 +13276,11 @@
       "avg": 50.06,
       "teamName": "Spurs",
       "note": "Over 38.5 in 18 straight games.",
-      "seasonAvg": 47.5
+      "seasonAvg": 47.5,
+      "h2h": {
+        "games": 6,
+        "hits": 2
+      }
     },
     {
       "id": "2026-12-29-s-nba-401910215-v-wembanyama-pra-37.5",
@@ -15389,7 +15394,8 @@
       "avg": 22.2,
       "teamName": "Trail Blazers",
       "note": "Over 20.5 in 5 straight games.",
-      "seasonAvg": 22.2
+      "seasonAvg": 22.2,
+      "underPrice": -110
     },
     {
       "id": "2026-12-29-s-nba-401910217-j-holiday-assists-3.5",
@@ -15972,7 +15978,8 @@
       "avg": 1.33,
       "teamName": "76ers",
       "note": "Over 0.5 in 6 straight games.",
-      "seasonAvg": 1.1
+      "seasonAvg": 1.1,
+      "underPrice": 155
     },
     {
       "id": "2026-12-29-s-nba-401910218-d-wade-pr-6.5",
@@ -16042,6 +16049,274 @@
       "note": "Over 7.5 in 5 straight games.",
       "seasonAvg": 9.6,
       "watch": "hot"
+    },
+    {
+      "id": "2026-12-29-s-nba-401910215-v-wembanyama-pr-35.5",
+      "createdAt": "2026-12-29T23:56:09.074Z",
+      "gameStart": "2026-12-30T01:00Z",
+      "gameId": 401910215,
+      "sport": "nba",
+      "kind": "streak",
+      "player": "Victor Wembanyama",
+      "team": "SAS",
+      "opponent": "MEM",
+      "market": "pr",
+      "line": 35.5,
+      "side": "over",
+      "modelProb": 0.7347480106100795,
+      "limitOdds": -277,
+      "mean": 35.5,
+      "price": -277,
+      "book": "Fanduel",
+      "streak": 18,
+      "home": false,
+      "alt": true,
+      "split": {
+        "games": 15,
+        "hits": 15
+      },
+      "avg": 47.44,
+      "teamName": "Spurs",
+      "note": "Over 35.5 in 18 straight games.",
+      "seasonAvg": 44.6
+    },
+    {
+      "id": "2026-12-29-s-nba-401910215-v-wembanyama-pra-36.5",
+      "createdAt": "2026-12-29T23:56:09.074Z",
+      "gameStart": "2026-12-30T01:00Z",
+      "gameId": 401910215,
+      "sport": "nba",
+      "kind": "streak",
+      "player": "Victor Wembanyama",
+      "team": "SAS",
+      "opponent": "MEM",
+      "market": "pra",
+      "line": 36.5,
+      "side": "over",
+      "modelProb": 0.7844827586206897,
+      "limitOdds": -364,
+      "mean": 36.5,
+      "price": -364,
+      "book": "Fanduel",
+      "streak": 18,
+      "home": false,
+      "alt": true,
+      "h2h": {
+        "games": 4,
+        "hits": 4
+      },
+      "split": {
+        "games": 15,
+        "hits": 15
+      },
+      "avg": 50.06,
+      "teamName": "Spurs",
+      "note": "Over 36.5 in 18 straight games.",
+      "seasonAvg": 47.5
+    },
+    {
+      "id": "2026-12-29-s-nba-401910217-j-holiday-pra-15.5",
+      "createdAt": "2026-12-29T23:56:09.074Z",
+      "gameStart": "2026-12-30T03:00Z",
+      "gameId": 401910217,
+      "sport": "nba",
+      "kind": "streak",
+      "player": "Jrue Holiday",
+      "team": "POR",
+      "opponent": "BKN",
+      "market": "pra",
+      "line": 15.5,
+      "side": "over",
+      "modelProb": 0.7727272727272727,
+      "limitOdds": -340,
+      "mean": 15.5,
+      "price": -340,
+      "book": "Fanatics",
+      "streak": 17,
+      "home": true,
+      "alt": true,
+      "h2h": {
+        "games": 7,
+        "hits": 7
+      },
+      "split": {
+        "games": 6,
+        "hits": 6
+      },
+      "avg": 23.53,
+      "teamName": "Trail Blazers",
+      "note": "Over 15.5 in 17 straight games.",
+      "seasonAvg": 22.2
+    },
+    {
+      "id": "2026-12-29-s-nba-401910217-j-holiday-pr-11.5",
+      "createdAt": "2026-12-29T23:56:09.074Z",
+      "gameStart": "2026-12-30T03:00Z",
+      "gameId": 401910217,
+      "sport": "nba",
+      "kind": "streak",
+      "player": "Jrue Holiday",
+      "team": "POR",
+      "opponent": "BKN",
+      "market": "pr",
+      "line": 11.5,
+      "side": "over",
+      "modelProb": 0.7894736842105263,
+      "limitOdds": -375,
+      "mean": 11.5,
+      "price": -375,
+      "book": "Fanatics",
+      "streak": 15,
+      "home": true,
+      "alt": true,
+      "h2h": {
+        "games": 7,
+        "hits": 7
+      },
+      "split": {
+        "games": 7,
+        "hits": 7
+      },
+      "avg": 18.67,
+      "teamName": "Trail Blazers",
+      "note": "Over 11.5 in 15 straight games.",
+      "seasonAvg": 17.6
+    },
+    {
+      "id": "2026-12-29-s-nba-401910219-w-kessler-stocks-1.5",
+      "createdAt": "2026-12-29T23:56:09.074Z",
+      "gameStart": "2026-12-30T03:30Z",
+      "gameId": 401910219,
+      "sport": "nba",
+      "kind": "streak",
+      "player": "Walker Kessler",
+      "team": "LAL",
+      "opponent": "HOU",
+      "market": "stocks",
+      "line": 1.5,
+      "side": "over",
+      "modelProb": 0.8,
+      "limitOdds": -400,
+      "mean": 1.5,
+      "price": -400,
+      "book": "Fanatics",
+      "streak": 12,
+      "home": true,
+      "alt": true,
+      "h2h": {
+        "games": 4,
+        "hits": 4
+      },
+      "split": {
+        "games": 8,
+        "hits": 8
+      },
+      "avg": 3.58,
+      "teamName": "Lakers",
+      "note": "Over 1.5 in 12 straight games.",
+      "seasonAvg": 3.3
+    },
+    {
+      "id": "2026-12-29-s-nba-401910218-d-wade-stocks-0.5",
+      "createdAt": "2026-12-29T23:56:09.074Z",
+      "gameStart": "2026-12-30T03:00Z",
+      "gameId": 401910218,
+      "sport": "nba",
+      "kind": "streak",
+      "player": "Dean Wade",
+      "team": "PHI",
+      "opponent": "SAC",
+      "market": "stocks",
+      "line": 0.5,
+      "side": "over",
+      "modelProb": 0.7101449275362319,
+      "limitOdds": -245,
+      "mean": 0.5,
+      "price": -245,
+      "book": "Fanatics",
+      "streak": 6,
+      "home": false,
+      "alt": true,
+      "split": {
+        "games": 4,
+        "hits": 4
+      },
+      "avg": 1.5,
+      "teamName": "76ers",
+      "note": "Over 0.5 in 6 straight games.",
+      "seasonAvg": 1.6
+    },
+    {
+      "id": "2026-12-29-s-nba-401910219-l-doncic-threes-2.5",
+      "createdAt": "2026-12-29T23:56:09.074Z",
+      "gameStart": "2026-12-30T03:30Z",
+      "gameId": 401910219,
+      "sport": "nba",
+      "kind": "streak",
+      "player": "Luka Doncic",
+      "team": "LAL",
+      "opponent": "HOU",
+      "market": "threes",
+      "line": 2.5,
+      "side": "over",
+      "modelProb": 0.8181818181818181,
+      "limitOdds": -450,
+      "mean": 2.5,
+      "price": -450,
+      "book": "Hard Rock",
+      "streak": 6,
+      "home": true,
+      "alt": true,
+      "h2h": {
+        "games": 5,
+        "hits": 4
+      },
+      "split": {
+        "games": 20,
+        "hits": 17
+      },
+      "avg": 5.5,
+      "teamName": "Lakers",
+      "sid": "887890690307129778",
+      "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/887890690307129778",
+      "note": "Over 2.5 in 6 straight games.",
+      "seasonAvg": 4.8
+    },
+    {
+      "id": "2026-12-29-s-nba-401910214-a-wiggins-threes-0.5",
+      "createdAt": "2026-12-29T23:56:09.074Z",
+      "gameStart": "2026-12-30T01:00Z",
+      "gameId": 401910214,
+      "sport": "nba",
+      "kind": "streak",
+      "player": "Andrew Wiggins",
+      "team": "MIA",
+      "opponent": "DAL",
+      "market": "threes",
+      "line": 0.5,
+      "side": "over",
+      "modelProb": 0.7058823529411764,
+      "limitOdds": -240,
+      "mean": 0.5,
+      "price": -240,
+      "book": "Hard Rock",
+      "streak": 5,
+      "home": false,
+      "alt": true,
+      "h2h": {
+        "games": 4,
+        "hits": 2
+      },
+      "split": {
+        "games": 6,
+        "hits": 5
+      },
+      "avg": 1.2,
+      "teamName": "Heat",
+      "sid": "6547213578433331619",
+      "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/6547213578433331619",
+      "note": "Over 0.5 in 5 straight games.",
+      "seasonAvg": 1.2
     }
   ],
   "tickets": [],
