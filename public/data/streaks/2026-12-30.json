@@ -1500,7 +1500,12 @@
       "avg": 14.88,
       "teamName": "Bulls",
       "note": "Over 11.5 in 8 straight games.",
-      "seasonAvg": 12.6
+      "seasonAvg": 12.6,
+      "h2h": {
+        "games": 3,
+        "hits": 1
+      },
+      "underPrice": -115
     },
     {
       "id": "2026-12-30-s-nba-401910222-b-scheierman-rebounds-3.5",
@@ -1812,7 +1817,11 @@
       "teamName": "Celtics",
       "note": "Over 8.5 in 8 straight games.",
       "seasonAvg": 11.4,
-      "watch": "hot"
+      "watch": "hot",
+      "h2h": {
+        "games": 5,
+        "hits": 1
+      }
     },
     {
       "id": "2026-12-30-s-nba-401910222-b-scheierman-pra-9.5",
@@ -9543,6 +9552,182 @@
       "avg": 2,
       "teamName": "Sabres",
       "note": "Over 0.5 in 5 straight games.",
+      "watch": "nhl"
+    },
+    {
+      "id": "2026-12-30-s-nba-401910225-a-sengun-points-21",
+      "createdAt": "2026-12-30T19:01:02.082Z",
+      "gameStart": "2026-12-31T03:00Z",
+      "gameId": 401910225,
+      "sport": "nba",
+      "kind": "streak",
+      "player": "Alperen Sengun",
+      "team": "HOU",
+      "opponent": "GSW",
+      "market": "points",
+      "line": 21,
+      "side": "over",
+      "modelProb": 0.5780590717299579,
+      "limitOdds": -137,
+      "mean": 21,
+      "price": -137,
+      "book": "Prizepicks",
+      "streak": 5,
+      "home": false,
+      "alt": false,
+      "h2h": {
+        "games": 4,
+        "hits": 1
+      },
+      "split": {
+        "games": 4,
+        "hits": 4
+      },
+      "avg": 28.4,
+      "teamName": "Rockets",
+      "note": "Over 21 in 5 straight games.",
+      "seasonAvg": 23.2
+    },
+    {
+      "id": "2026-12-30-s-nba-401910221-t-johnson-rebounds-1.5",
+      "createdAt": "2026-12-30T19:01:02.082Z",
+      "gameStart": "2026-12-31T00:30Z",
+      "gameId": 401910221,
+      "sport": "nba",
+      "kind": "streak",
+      "player": "Tre Johnson",
+      "team": "WAS",
+      "opponent": "TOR",
+      "market": "rebounds",
+      "line": 1.5,
+      "side": "over",
+      "modelProb": 0.7461928934010152,
+      "limitOdds": -294,
+      "mean": 1.5,
+      "price": -294,
+      "book": "Betano",
+      "streak": 5,
+      "home": false,
+      "alt": true,
+      "h2h": {
+        "games": 4,
+        "hits": 4
+      },
+      "split": {
+        "games": 20,
+        "hits": 11
+      },
+      "avg": 2.4,
+      "teamName": "Wizards",
+      "note": "Over 1.5 in 5 straight games.",
+      "seasonAvg": 1.8,
+      "watch": "hot"
+    },
+    {
+      "id": "2026-12-30-s-nba-401910221-j-battle-rebounds-2.5",
+      "createdAt": "2026-12-30T19:01:02.082Z",
+      "gameStart": "2026-12-31T00:30Z",
+      "gameId": 401910221,
+      "sport": "nba",
+      "kind": "streak",
+      "player": "Jamison Battle",
+      "team": "TOR",
+      "opponent": "WAS",
+      "market": "rebounds",
+      "line": 2.5,
+      "side": "over",
+      "modelProb": 0.7872340425531915,
+      "limitOdds": -370,
+      "mean": 2.5,
+      "price": -370,
+      "book": "Betano",
+      "streak": 5,
+      "home": true,
+      "alt": true,
+      "h2h": {
+        "games": 4,
+        "hits": 3
+      },
+      "split": {
+        "games": 5,
+        "hits": 5
+      },
+      "avg": 5.8,
+      "teamName": "Raptors",
+      "note": "Over 2.5 in 5 straight games.",
+      "seasonAvg": 3.1,
+      "watch": "hot"
+    },
+    {
+      "id": "2026-12-30-s-nba-401910224-j-hayes-rebounds-3.5",
+      "createdAt": "2026-12-30T19:01:02.082Z",
+      "gameStart": "2026-12-31T02:00Z",
+      "gameId": 401910224,
+      "sport": "nba",
+      "kind": "streak",
+      "player": "Jaxson Hayes",
+      "team": "UTA",
+      "opponent": "NYK",
+      "market": "rebounds",
+      "line": 3.5,
+      "side": "over",
+      "modelProb": 0.8333333333333334,
+      "limitOdds": -500,
+      "mean": 3.5,
+      "price": -500,
+      "book": "Hard Rock",
+      "streak": 5,
+      "home": true,
+      "alt": true,
+      "h2h": {
+        "games": 4,
+        "hits": 3
+      },
+      "split": {
+        "games": 6,
+        "hits": 5
+      },
+      "avg": 5.6,
+      "teamName": "Jazz",
+      "sid": "6973078643675365806",
+      "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/6973078643675365806",
+      "note": "Over 3.5 in 5 straight games.",
+      "seasonAvg": 6.2
+    },
+    {
+      "id": "2026-12-30-s-nhl-2026020638-j-zucker-sog-0.5",
+      "createdAt": "2026-12-30T19:01:02.082Z",
+      "gameStart": "2026-12-31T00:00:00Z",
+      "gameId": 2026020638,
+      "sport": "nhl",
+      "kind": "streak",
+      "player": "Jason Zucker",
+      "team": "BUF",
+      "opponent": "FLA",
+      "market": "sog",
+      "line": 0.5,
+      "side": "over",
+      "modelProb": 0.7777777777777779,
+      "limitOdds": -350,
+      "mean": 0.5,
+      "price": -350,
+      "book": "Hard Rock",
+      "streak": 6,
+      "home": false,
+      "alt": true,
+      "h2h": {
+        "games": 7,
+        "hits": 7
+      },
+      "split": {
+        "games": 7,
+        "hits": 6
+      },
+      "avg": 1.67,
+      "teamName": "Sabres",
+      "sid": "868273203039044004",
+      "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/868273203039044004",
+      "note": "Over 0.5 in 6 straight games.",
       "watch": "nhl"
     }
   ],

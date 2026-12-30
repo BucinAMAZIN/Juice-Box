@@ -4816,7 +4816,7 @@
     },
     {
       "date": "2026-12-30",
-      "lockedAt": "2026-12-30T18:32:38.068Z",
+      "lockedAt": "2026-12-30T19:04:08.476Z",
       "rule": 4,
       "legs": [
         {
@@ -4856,43 +4856,6 @@
           "seasonAvg": 15.6
         },
         {
-          "id": "2026-12-30-s-nba-401910224-j-hart-threes-0.5",
-          "createdAt": "2026-12-30T14:00:58.632Z",
-          "gameStart": "2026-12-31T02:00Z",
-          "gameId": 401910224,
-          "sport": "nba",
-          "kind": "streak",
-          "player": "Josh Hart",
-          "team": "NYK",
-          "opponent": "UTA",
-          "market": "threes",
-          "line": 0.5,
-          "side": "over",
-          "modelProb": 0.7894736842105263,
-          "limitOdds": -375,
-          "mean": 0.5,
-          "price": -375,
-          "book": "Hard Rock",
-          "streak": 6,
-          "home": false,
-          "alt": true,
-          "h2h": {
-            "games": 4,
-            "hits": 3
-          },
-          "split": {
-            "games": 9,
-            "hits": 7
-          },
-          "avg": 2.17,
-          "teamName": "Knicks",
-          "sid": "7355622432165724581",
-          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/7355622432165724581",
-          "note": "Over 0.5 in 6 straight games.",
-          "seasonAvg": 1.5,
-          "watch": "hot"
-        },
-        {
           "id": "2026-12-30-s-nba-401910220-j-fears-rebounds-2.5",
           "createdAt": "2026-12-30T14:00:58.632Z",
           "gameStart": "2026-12-31T00:00Z",
@@ -4927,6 +4890,43 @@
           "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/3960996181099807136",
           "note": "Over 2.5 in 7 straight games.",
           "seasonAvg": 4.5
+        },
+        {
+          "id": "2026-12-30-s-nba-401910224-j-hart-threes-0.5",
+          "createdAt": "2026-12-30T14:00:58.632Z",
+          "gameStart": "2026-12-31T02:00Z",
+          "gameId": 401910224,
+          "sport": "nba",
+          "kind": "streak",
+          "player": "Josh Hart",
+          "team": "NYK",
+          "opponent": "UTA",
+          "market": "threes",
+          "line": 0.5,
+          "side": "over",
+          "modelProb": 0.7894736842105263,
+          "limitOdds": -375,
+          "mean": 0.5,
+          "price": -350,
+          "book": "Hard Rock",
+          "streak": 6,
+          "home": false,
+          "alt": true,
+          "h2h": {
+            "games": 4,
+            "hits": 3
+          },
+          "split": {
+            "games": 9,
+            "hits": 7
+          },
+          "avg": 2.17,
+          "teamName": "Knicks",
+          "sid": "7355622432165724581",
+          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/7355622432165724581",
+          "note": "Over 0.5 in 6 straight games.",
+          "seasonAvg": 1.5,
+          "watch": "hot"
         }
       ],
       "swapped": [
@@ -4936,7 +4936,7 @@
     {
       "date": "2026-12-30",
       "sport": "multi",
-      "lockedAt": "2026-12-30T18:32:38.068Z",
+      "lockedAt": "2026-12-30T19:04:08.476Z",
       "rule": 4,
       "legs": [
         {
@@ -4976,43 +4976,6 @@
           "seasonAvg": 15.6
         },
         {
-          "id": "2026-12-30-s-nba-401910224-j-hart-threes-0.5",
-          "createdAt": "2026-12-30T14:00:58.632Z",
-          "gameStart": "2026-12-31T02:00Z",
-          "gameId": 401910224,
-          "sport": "nba",
-          "kind": "streak",
-          "player": "Josh Hart",
-          "team": "NYK",
-          "opponent": "UTA",
-          "market": "threes",
-          "line": 0.5,
-          "side": "over",
-          "modelProb": 0.7894736842105263,
-          "limitOdds": -375,
-          "mean": 0.5,
-          "price": -375,
-          "book": "Hard Rock",
-          "streak": 6,
-          "home": false,
-          "alt": true,
-          "h2h": {
-            "games": 4,
-            "hits": 3
-          },
-          "split": {
-            "games": 9,
-            "hits": 7
-          },
-          "avg": 2.17,
-          "teamName": "Knicks",
-          "sid": "7355622432165724581",
-          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/7355622432165724581",
-          "note": "Over 0.5 in 6 straight games.",
-          "seasonAvg": 1.5,
-          "watch": "hot"
-        },
-        {
           "id": "2026-12-30-s-nba-401910220-j-fears-rebounds-2.5",
           "createdAt": "2026-12-30T14:00:58.632Z",
           "gameStart": "2026-12-31T00:00Z",
@@ -5047,6 +5010,43 @@
           "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/3960996181099807136",
           "note": "Over 2.5 in 7 straight games.",
           "seasonAvg": 4.5
+        },
+        {
+          "id": "2026-12-30-s-nba-401910224-j-hart-threes-0.5",
+          "createdAt": "2026-12-30T14:00:58.632Z",
+          "gameStart": "2026-12-31T02:00Z",
+          "gameId": 401910224,
+          "sport": "nba",
+          "kind": "streak",
+          "player": "Josh Hart",
+          "team": "NYK",
+          "opponent": "UTA",
+          "market": "threes",
+          "line": 0.5,
+          "side": "over",
+          "modelProb": 0.7894736842105263,
+          "limitOdds": -375,
+          "mean": 0.5,
+          "price": -350,
+          "book": "Hard Rock",
+          "streak": 6,
+          "home": false,
+          "alt": true,
+          "h2h": {
+            "games": 4,
+            "hits": 3
+          },
+          "split": {
+            "games": 9,
+            "hits": 7
+          },
+          "avg": 2.17,
+          "teamName": "Knicks",
+          "sid": "7355622432165724581",
+          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/7355622432165724581",
+          "note": "Over 0.5 in 6 straight games.",
+          "seasonAvg": 1.5,
+          "watch": "hot"
         }
       ],
       "swapped": [
