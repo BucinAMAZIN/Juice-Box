@@ -6884,7 +6884,7 @@
     {
       "date": "2026-12-30",
       "sport": "nhl",
-      "lockedAt": "2026-12-30T20:56:26.742Z",
+      "lockedAt": "2026-12-30T21:03:15.982Z",
       "rule": 2,
       "legs": [
         {
@@ -6960,39 +6960,40 @@
           "watch": "nhl"
         },
         {
-          "id": "2026-12-30-s-nhl-2026020639-v-podkolzin-sog-1.5",
+          "id": "2026-12-30-s-nhl-2026020639-c-mcdavid-assists-0.5",
           "createdAt": "2026-12-30T14:00:58.632Z",
           "gameStart": "2026-12-31T00:30:00Z",
           "gameId": 2026020639,
           "sport": "nhl",
           "kind": "streak",
-          "player": "Vasily Podkolzin",
+          "player": "Connor McDavid",
           "team": "EDM",
           "opponent": "BOS",
-          "market": "sog",
-          "line": 1.5,
+          "market": "assists",
+          "line": 0.5,
           "side": "over",
-          "modelProb": 0.7142857142857143,
-          "limitOdds": -250,
-          "mean": 1.5,
-          "price": -250,
+          "modelProb": 0.696969696969697,
+          "limitOdds": -230,
+          "mean": 0.5,
+          "price": -260,
           "book": "Hard Rock",
-          "streak": 6,
+          "streak": 5,
           "home": false,
-          "alt": true,
+          "alt": false,
           "h2h": {
             "games": 4,
-            "hits": 1
+            "hits": 2
           },
           "split": {
-            "games": 8,
-            "hits": 6
+            "games": 20,
+            "hits": 17
           },
-          "avg": 2.67,
+          "avg": 1.2,
           "teamName": "Oilers",
-          "sid": "3788085281708704131",
-          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/3788085281708704131",
-          "note": "Over 1.5 in 6 straight games.",
+          "underPrice": 170,
+          "sid": "5185091770612056498",
+          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/5185091770612056498",
+          "note": "Over 0.5 in 5 straight games.",
           "watch": "nhl"
         }
       ],
