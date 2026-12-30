@@ -4972,12 +4972,12 @@
     {
       "date": "2026-12-30",
       "sport": "nhl",
-      "lockedAt": "2026-12-30T20:02:42.148Z",
+      "lockedAt": "2026-12-30T20:56:26.742Z",
       "rule": 3,
       "legs": [
         {
           "id": "2026-12-30-w-nhl-2026020639-j-hagens-sog-0.5",
-          "createdAt": "2026-12-30T20:02:42.148Z",
+          "createdAt": "2026-12-30T20:56:26.742Z",
           "gameStart": "2026-12-31T00:30:00Z",
           "gameId": 2026020639,
           "sport": "nhl",
@@ -5000,32 +5000,8 @@
           "note": "Hard Rock line from the wider NHL pool (not on a streak list)."
         },
         {
-          "id": "2026-12-30-w-nhl-2026020637-d-strome-sog-0.5",
-          "createdAt": "2026-12-30T20:02:42.148Z",
-          "gameStart": "2026-12-30T21:00:00Z",
-          "gameId": 2026020637,
-          "sport": "nhl",
-          "kind": "streak",
-          "player": "Dylan Strome",
-          "team": "WAS",
-          "opponent": "NYI",
-          "market": "sog",
-          "line": 0.5,
-          "side": "over",
-          "modelProb": 0.8333333333333334,
-          "limitOdds": -500,
-          "mean": 0.5,
-          "price": -500,
-          "book": "Hard Rock",
-          "sid": "7316534161901224333",
-          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/7316534161901224333",
-          "teamName": "Capitals",
-          "home": false,
-          "note": "Hard Rock line from the wider NHL pool (not on a streak list)."
-        },
-        {
           "id": "2026-12-30-w-nhl-2026020641-g-mckenna-sog-0.5",
-          "createdAt": "2026-12-30T20:02:42.148Z",
+          "createdAt": "2026-12-30T20:56:26.742Z",
           "gameStart": "2026-12-31T03:00:00Z",
           "gameId": 2026020641,
           "sport": "nhl",
@@ -5046,11 +5022,36 @@
           "teamName": "Maple Leafs",
           "home": false,
           "note": "Hard Rock line from the wider NHL pool (not on a streak list)."
+        },
+        {
+          "id": "2026-12-30-w-nhl-2026020638-g-forsling-sog-0.5",
+          "createdAt": "2026-12-30T20:56:26.742Z",
+          "gameStart": "2026-12-31T00:00:00Z",
+          "gameId": 2026020638,
+          "sport": "nhl",
+          "kind": "streak",
+          "player": "Gustav Forsling",
+          "team": "FLA",
+          "opponent": "BUF",
+          "market": "sog",
+          "line": 0.5,
+          "side": "over",
+          "modelProb": 0.8333333333333334,
+          "limitOdds": -500,
+          "mean": 0.5,
+          "price": -500,
+          "book": "Hard Rock",
+          "sid": "7855989132921799084",
+          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/7855989132921799084",
+          "teamName": "Panthers",
+          "home": true,
+          "note": "Hard Rock line from the wider NHL pool (not on a streak list)."
         }
       ],
       "swapped": [
         "Gustav Forsling 1+ sog",
-        "Jiri Kulich 1+ sog"
+        "Jiri Kulich 1+ sog",
+        "Dylan Strome 1+ sog"
       ]
     }
   ]
