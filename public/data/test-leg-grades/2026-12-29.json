@@ -1,6 +1,6 @@
 {
   "date": "2026-12-29",
-  "gradedAt": "2026-12-30T03:03:57.325Z",
+  "gradedAt": "2026-12-30T04:03:03.904Z",
   "grades": [
     {
       "pickId": "2026-12-29-w-nhl-2026020630-k-letang-sog-0.5",
@@ -11,6 +11,12 @@
     {
       "pickId": "2026-12-29-w-nhl-2026020626-c-coyle-sog-0.5",
       "actual": 3,
+      "outcome": "win",
+      "profitAtLimit": 0.22222222222222232
+    },
+    {
+      "pickId": "2026-12-29-w-nhl-2026020632-j-trouba-sog-0.5",
+      "actual": 1,
       "outcome": "win",
       "profitAtLimit": 0.22222222222222232
     }
