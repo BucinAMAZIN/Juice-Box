@@ -72,6 +72,30 @@
       "teamName": "Panthers",
       "home": true,
       "note": "Hard Rock line from the wider NHL pool (not on a streak list)."
+    },
+    {
+      "id": "2026-12-30-w-nhl-2026020641-g-mckenna-sog-0.5",
+      "createdAt": "2026-12-30T08:02:21.932Z",
+      "gameStart": "2026-12-31T03:00:00Z",
+      "gameId": 2026020641,
+      "sport": "nhl",
+      "kind": "streak",
+      "player": "Gavin McKenna",
+      "team": "TOR",
+      "opponent": "LAK",
+      "market": "sog",
+      "line": 0.5,
+      "side": "over",
+      "modelProb": 0.7777777777777778,
+      "limitOdds": -350,
+      "mean": 0.5,
+      "price": -350,
+      "book": "Hard Rock",
+      "sid": "7166935797921350053",
+      "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/7166935797921350053",
+      "teamName": "Maple Leafs",
+      "home": false,
+      "note": "Hard Rock line from the wider NHL pool (not on a streak list)."
     }
   ]
 }

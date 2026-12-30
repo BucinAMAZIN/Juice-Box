@@ -1,6 +1,6 @@
 {
   "date": "2026-12-29",
-  "gradedAt": "2026-12-30T06:07:06.434Z",
+  "gradedAt": "2026-12-30T08:02:29.459Z",
   "grades": [
     {
       "pickId": "2026-12-29-f-nba-401910211-t-jones-pr-16.5",
@@ -4915,6 +4915,804 @@
       "actual": 6,
       "outcome": "win",
       "profitAtLimit": 0.19999999999999996
+    },
+    {
+      "pickId": "2026-12-29-f-nba-401910219-j-laravia-threes-0.5",
+      "actual": 2,
+      "outcome": "win",
+      "profitAtLimit": 0.606060606060606
+    },
+    {
+      "pickId": "2026-12-29-f-nba-401910219-m-smart-assists-1.5",
+      "actual": 2,
+      "outcome": "win",
+      "profitAtLimit": 0.36363636363636376
+    },
+    {
+      "pickId": "2026-12-29-f-nba-401910219-k-durant-points-15.5",
+      "actual": 16,
+      "outcome": "win",
+      "profitAtLimit": 0.29940119760479034
+    },
+    {
+      "pickId": "2026-12-29-f-nba-401910219-r-sheppard-rebounds-0.5",
+      "actual": 1,
+      "outcome": "win",
+      "profitAtLimit": 0.2702702702702702
+    },
+    {
+      "pickId": "2026-12-29-f-nba-401910219-l-doncic-threes-2.5",
+      "actual": 6,
+      "outcome": "win",
+      "profitAtLimit": 0.22222222222222232
+    },
+    {
+      "pickId": "2026-12-29-f-nba-401910219-j-smith-assists-0.5",
+      "actual": 0,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-29-f-nba-401910219-k-durant-points-14.5",
+      "actual": 16,
+      "outcome": "win",
+      "profitAtLimit": 0.21097046413502119
+    },
+    {
+      "pickId": "2026-12-29-f-nba-401910219-a-reaves-assists-3.5",
+      "actual": 7,
+      "outcome": "win",
+      "profitAtLimit": 0.19999999999999996
+    },
+    {
+      "pickId": "2026-12-29-f-nba-401910219-w-kessler-pra-18.5",
+      "actual": 30,
+      "outcome": "win",
+      "profitAtLimit": 0.25
+    },
+    {
+      "pickId": "2026-12-29-f-nba-401910219-a-sengun-pra-36.5",
+      "actual": 42,
+      "outcome": "win",
+      "profitAtLimit": 0.7518796992481203
+    },
+    {
+      "pickId": "2026-12-29-f-nba-401910219-a-sengun-pra-35.5",
+      "actual": 42,
+      "outcome": "win",
+      "profitAtLimit": 0.6211180124223601
+    },
+    {
+      "pickId": "2026-12-29-f-nba-401910219-a-sengun-pra-34.5",
+      "actual": 42,
+      "outcome": "win",
+      "profitAtLimit": 0.510204081632653
+    },
+    {
+      "pickId": "2026-12-29-f-nba-401910219-k-durant-assists-2.5",
+      "actual": 5,
+      "outcome": "win",
+      "profitAtLimit": 0.41666666666666674
+    },
+    {
+      "pickId": "2026-12-29-f-nba-401910219-j-smith-pr-15.5",
+      "actual": 18,
+      "outcome": "win",
+      "profitAtLimit": 0.40816326530612246
+    },
+    {
+      "pickId": "2026-12-29-f-nba-401910219-w-kessler-pra-20.5",
+      "actual": 30,
+      "outcome": "win",
+      "profitAtLimit": 0.40816326530612246
+    },
+    {
+      "pickId": "2026-12-29-f-nba-401910219-w-kessler-ra-10.5",
+      "actual": 17,
+      "outcome": "win",
+      "profitAtLimit": 0.392156862745098
+    },
+    {
+      "pickId": "2026-12-29-f-nba-401910219-a-sengun-pra-33.5",
+      "actual": 42,
+      "outcome": "win",
+      "profitAtLimit": 0.392156862745098
+    },
+    {
+      "pickId": "2026-12-29-f-nba-401910219-l-doncic-assists-5.5",
+      "actual": 10,
+      "outcome": "win",
+      "profitAtLimit": 0.3846153846153846
+    },
+    {
+      "pickId": "2026-12-29-f-nba-401910219-w-kessler-pra-19.5",
+      "actual": 30,
+      "outcome": "win",
+      "profitAtLimit": 0.3623188405797102
+    },
+    {
+      "pickId": "2026-12-29-f-nba-401910219-a-sengun-points-17.5",
+      "actual": 28,
+      "outcome": "win",
+      "profitAtLimit": 0.3389830508474576
+    },
+    {
+      "pickId": "2026-12-29-f-nba-401910219-a-sengun-pra-32.5",
+      "actual": 42,
+      "outcome": "win",
+      "profitAtLimit": 0.33333333333333326
+    },
+    {
+      "pickId": "2026-12-29-f-nba-401910219-a-thompson-pra-19.5",
+      "actual": 31,
+      "outcome": "win",
+      "profitAtLimit": 0.3246753246753247
+    },
+    {
+      "pickId": "2026-12-29-f-nba-401910219-j-smith-pr-14.5",
+      "actual": 18,
+      "outcome": "win",
+      "profitAtLimit": 0.3134796238244515
+    },
+    {
+      "pickId": "2026-12-29-f-nba-401910219-a-reaves-ra-7.5",
+      "actual": 9,
+      "outcome": "win",
+      "profitAtLimit": 0.3134796238244515
+    },
+    {
+      "pickId": "2026-12-29-f-nba-401910219-m-smart-pr-5.5",
+      "actual": 6,
+      "outcome": "win",
+      "profitAtLimit": 0.303030303030303
+    },
+    {
+      "pickId": "2026-12-29-f-nba-401910219-a-reaves-rebounds-2.5",
+      "actual": 2,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-29-f-nba-401910219-a-sengun-pr-25.5",
+      "actual": 36,
+      "outcome": "win",
+      "profitAtLimit": 0.2857142857142856
+    },
+    {
+      "pickId": "2026-12-29-f-nba-401910219-a-thompson-pr-16.5",
+      "actual": 23,
+      "outcome": "win",
+      "profitAtLimit": 0.2857142857142856
+    },
+    {
+      "pickId": "2026-12-29-f-nba-401910219-m-smart-pra-7.5",
+      "actual": 8,
+      "outcome": "win",
+      "profitAtLimit": 0.2857142857142856
+    },
+    {
+      "pickId": "2026-12-29-f-nba-401910219-a-sengun-pra-31.5",
+      "actual": 42,
+      "outcome": "win",
+      "profitAtLimit": 0.2666666666666666
+    },
+    {
+      "pickId": "2026-12-29-f-nba-401910219-a-sengun-pr-24.5",
+      "actual": 36,
+      "outcome": "win",
+      "profitAtLimit": 0.2597402597402598
+    },
+    {
+      "pickId": "2026-12-29-f-nba-401910219-w-kessler-ra-9.5",
+      "actual": 17,
+      "outcome": "win",
+      "profitAtLimit": 0.25575447570332477
+    },
+    {
+      "pickId": "2026-12-29-f-nba-401910219-l-doncic-points-25.5",
+      "actual": 40,
+      "outcome": "win",
+      "profitAtLimit": 0.25
+    },
+    {
+      "pickId": "2026-12-29-f-nba-401910219-j-smith-rebounds-3.5",
+      "actual": 5,
+      "outcome": "win",
+      "profitAtLimit": 0.21097046413502119
+    },
+    {
+      "pickId": "2026-12-29-f-nba-401910219-a-sengun-assists-4.5",
+      "actual": 6,
+      "outcome": "win",
+      "profitAtLimit": 0.21097046413502119
+    },
+    {
+      "pickId": "2026-12-29-f-nba-401910219-a-thompson-points-9.5",
+      "actual": 15,
+      "outcome": "win",
+      "profitAtLimit": 0.19999999999999996
+    },
+    {
+      "pickId": "2026-12-29-f-nba-401910219-j-smith-pra-14.5",
+      "actual": 18,
+      "outcome": "win",
+      "profitAtLimit": 0.19999999999999996
+    },
+    {
+      "pickId": "2026-12-29-f-nba-401910219-w-kessler-pra-21.5",
+      "actual": 30,
+      "outcome": "win",
+      "profitAtLimit": 0.5405405405405406
+    },
+    {
+      "pickId": "2026-12-29-f-nba-401910219-w-kessler-rebounds-9.5",
+      "actual": 14,
+      "outcome": "win",
+      "profitAtLimit": 0.4761904761904763
+    },
+    {
+      "pickId": "2026-12-29-f-nba-401910219-a-sengun-points-18.5",
+      "actual": 28,
+      "outcome": "win",
+      "profitAtLimit": 0.40816326530612246
+    },
+    {
+      "pickId": "2026-12-29-f-nba-401910219-j-laravia-pr-8.5",
+      "actual": 19,
+      "outcome": "win",
+      "profitAtLimit": 0.392156862745098
+    },
+    {
+      "pickId": "2026-12-29-f-nba-401910219-l-doncic-assists-4.5",
+      "actual": 10,
+      "outcome": "win",
+      "profitAtLimit": 0.19999999999999996
+    },
+    {
+      "pickId": "2026-12-29-f-nba-401910219-a-sengun-points-16.5",
+      "actual": 28,
+      "outcome": "win",
+      "profitAtLimit": 0.25
+    },
+    {
+      "pickId": "2026-12-29-f-nba-401910219-a-sengun-pra-30.5",
+      "actual": 42,
+      "outcome": "win",
+      "profitAtLimit": 0.25
+    },
+    {
+      "pickId": "2026-12-29-f-nba-401910219-a-sengun-points-15.5",
+      "actual": 28,
+      "outcome": "win",
+      "profitAtLimit": 0.25
+    },
+    {
+      "pickId": "2026-12-29-f-nba-401910219-l-doncic-points-24.5",
+      "actual": 40,
+      "outcome": "win",
+      "profitAtLimit": 0.21097046413502119
+    },
+    {
+      "pickId": "2026-12-29-f-nba-401910219-j-smith-pra-16.5",
+      "actual": 18,
+      "outcome": "win",
+      "profitAtLimit": 0.3571428571428572
+    },
+    {
+      "pickId": "2026-12-29-f-nba-401910219-j-smith-pra-15.5",
+      "actual": 18,
+      "outcome": "win",
+      "profitAtLimit": 0.2666666666666666
+    },
+    {
+      "pickId": "2026-12-29-f-nba-401910219-a-sengun-pra-29.5",
+      "actual": 42,
+      "outcome": "win",
+      "profitAtLimit": 0.25
+    },
+    {
+      "pickId": "2026-12-29-f-nba-401910219-j-smith-pra-17.5",
+      "actual": 18,
+      "outcome": "win",
+      "profitAtLimit": 0.4347826086956521
+    },
+    {
+      "pickId": "2026-12-29-f-nba-401910219-a-sengun-pr-26.5",
+      "actual": 36,
+      "outcome": "win",
+      "profitAtLimit": 0.403225806451613
+    },
+    {
+      "pickId": "2026-12-29-f-nba-401910219-w-kessler-pr-18.5",
+      "actual": 27,
+      "outcome": "win",
+      "profitAtLimit": 0.392156862745098
+    },
+    {
+      "pickId": "2026-12-29-f-nba-401910219-l-doncic-pra-39.5",
+      "actual": 53,
+      "outcome": "win",
+      "profitAtLimit": 0.3846153846153846
+    },
+    {
+      "pickId": "2026-12-29-f-nba-401910219-l-doncic-pra-38.5",
+      "actual": 53,
+      "outcome": "win",
+      "profitAtLimit": 0.33333333333333326
+    },
+    {
+      "pickId": "2026-12-29-f-nba-401910219-f-vanvleet-points-7.5",
+      "actual": 8,
+      "outcome": "win",
+      "profitAtLimit": 0.33003300330033003
+    },
+    {
+      "pickId": "2026-12-29-f-nba-401910219-l-doncic-points-26.5",
+      "actual": 40,
+      "outcome": "win",
+      "profitAtLimit": 0.3134796238244515
+    },
+    {
+      "pickId": "2026-12-29-f-nba-401910219-a-thompson-ra-7.5",
+      "actual": 16,
+      "outcome": "win",
+      "profitAtLimit": 0.3134796238244515
+    },
+    {
+      "pickId": "2026-12-29-f-nba-401910219-a-thompson-pra-20.5",
+      "actual": 31,
+      "outcome": "win",
+      "profitAtLimit": 0.3134796238244515
+    },
+    {
+      "pickId": "2026-12-29-f-nba-401910219-w-kessler-rebounds-8.5",
+      "actual": 14,
+      "outcome": "win",
+      "profitAtLimit": 0.3076923076923077
+    },
+    {
+      "pickId": "2026-12-29-f-nba-401910219-a-thompson-pr-17.5",
+      "actual": 23,
+      "outcome": "win",
+      "profitAtLimit": 0.303030303030303
+    },
+    {
+      "pickId": "2026-12-29-f-nba-401910219-w-kessler-pr-17.5",
+      "actual": 27,
+      "outcome": "win",
+      "profitAtLimit": 0.303030303030303
+    },
+    {
+      "pickId": "2026-12-29-f-nba-401910219-l-doncic-pr-31.5",
+      "actual": 43,
+      "outcome": "win",
+      "profitAtLimit": 0.2857142857142856
+    },
+    {
+      "pickId": "2026-12-29-f-nba-401910219-j-laravia-rebounds-2.5",
+      "actual": 4,
+      "outcome": "win",
+      "profitAtLimit": 0.2666666666666666
+    },
+    {
+      "pickId": "2026-12-29-f-nba-401910219-a-sengun-rebounds-6.5",
+      "actual": 8,
+      "outcome": "win",
+      "profitAtLimit": 0.2666666666666666
+    },
+    {
+      "pickId": "2026-12-29-f-nba-401910219-l-doncic-pra-37.5",
+      "actual": 53,
+      "outcome": "win",
+      "profitAtLimit": 0.2666666666666666
+    },
+    {
+      "pickId": "2026-12-29-f-nba-401910219-j-laravia-pr-7.5",
+      "actual": 19,
+      "outcome": "win",
+      "profitAtLimit": 0.25316455696202533
+    },
+    {
+      "pickId": "2026-12-29-f-nba-401910219-a-reaves-pra-36.5",
+      "actual": 28,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-29-f-nba-401910219-a-reaves-pr-30.5",
+      "actual": 21,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-29-f-nba-401910219-a-reaves-assists-5.5",
+      "actual": 7,
+      "outcome": "win",
+      "profitAtLimit": 1.15
+    },
+    {
+      "pickId": "2026-12-29-f-nba-401910219-m-smart-ra-5.5",
+      "actual": 2,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-29-f-nba-401910219-a-reaves-pra-35.5",
+      "actual": 28,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-29-f-nba-401910219-a-reaves-pr-29.5",
+      "actual": 21,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-29-f-nba-401910219-a-reaves-ra-9.5",
+      "actual": 9,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-29-f-nba-401910219-a-reaves-pra-34.5",
+      "actual": 28,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-29-f-nba-401910219-a-reaves-points-24.5",
+      "actual": 19,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-29-f-nba-401910219-a-sengun-assists-6.5",
+      "actual": 6,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-29-f-nba-401910219-a-reaves-pr-28.5",
+      "actual": 21,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-29-f-nba-401910219-a-reaves-pra-33.5",
+      "actual": 28,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-29-f-nba-401910219-a-reaves-pa-30.5",
+      "actual": 26,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-29-f-nba-401910219-a-sengun-pa-28.5",
+      "actual": 34,
+      "outcome": "win",
+      "profitAtLimit": 0.8130081300813008
+    },
+    {
+      "pickId": "2026-12-29-f-nba-401910219-j-smith-points-12.5",
+      "actual": 13,
+      "outcome": "win",
+      "profitAtLimit": 0.7407407407407407
+    },
+    {
+      "pickId": "2026-12-29-f-nba-401910219-l-doncic-assists-6.5",
+      "actual": 10,
+      "outcome": "win",
+      "profitAtLimit": 0.7407407407407407
+    },
+    {
+      "pickId": "2026-12-29-f-nba-401910219-a-reaves-points-23.5",
+      "actual": 19,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-29-f-nba-401910219-a-reaves-pr-27.5",
+      "actual": 21,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-29-f-nba-401910219-m-smart-ra-4.5",
+      "actual": 2,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-29-f-nba-401910219-a-reaves-pra-32.5",
+      "actual": 28,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-29-f-nba-401910219-a-reaves-ra-8.5",
+      "actual": 9,
+      "outcome": "win",
+      "profitAtLimit": 0.6578947368421053
+    },
+    {
+      "pickId": "2026-12-29-f-nba-401910219-j-smith-pr-17.5",
+      "actual": 18,
+      "outcome": "win",
+      "profitAtLimit": 0.6451612903225805
+    },
+    {
+      "pickId": "2026-12-29-f-nba-401910219-a-sengun-pr-28.5",
+      "actual": 36,
+      "outcome": "win",
+      "profitAtLimit": 0.641025641025641
+    },
+    {
+      "pickId": "2026-12-29-f-nba-401910219-w-kessler-ra-11.5",
+      "actual": 17,
+      "outcome": "win",
+      "profitAtLimit": 0.625
+    },
+    {
+      "pickId": "2026-12-29-f-nba-401910219-a-reaves-points-22.5",
+      "actual": 19,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-29-f-nba-401910219-a-reaves-assists-4.5",
+      "actual": 7,
+      "outcome": "win",
+      "profitAtLimit": 0.5882352941176472
+    },
+    {
+      "pickId": "2026-12-29-f-nba-401910219-a-reaves-pr-26.5",
+      "actual": 21,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-29-f-nba-401910219-j-laravia-pr-9.5",
+      "actual": 19,
+      "outcome": "win",
+      "profitAtLimit": 0.5714285714285714
+    },
+    {
+      "pickId": "2026-12-29-f-nba-401910219-a-reaves-pra-31.5",
+      "actual": 28,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-29-f-nba-401910219-j-smith-points-11.5",
+      "actual": 13,
+      "outcome": "win",
+      "profitAtLimit": 0.5649717514124295
+    },
+    {
+      "pickId": "2026-12-29-f-nba-401910219-w-kessler-pr-19.5",
+      "actual": 27,
+      "outcome": "win",
+      "profitAtLimit": 0.5524861878453038
+    },
+    {
+      "pickId": "2026-12-29-f-nba-401910219-a-thompson-pr-19.5",
+      "actual": 23,
+      "outcome": "win",
+      "profitAtLimit": 0.5128205128205128
+    },
+    {
+      "pickId": "2026-12-29-f-nba-401910219-j-smith-pr-16.5",
+      "actual": 18,
+      "outcome": "win",
+      "profitAtLimit": 0.5128205128205128
+    },
+    {
+      "pickId": "2026-12-29-f-nba-401910219-a-sengun-pr-27.5",
+      "actual": 36,
+      "outcome": "win",
+      "profitAtLimit": 0.5
+    },
+    {
+      "pickId": "2026-12-29-f-nba-401910219-a-reaves-pr-25.5",
+      "actual": 21,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-29-f-nba-401910219-k-durant-points-17.5",
+      "actual": 16,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-29-f-nba-401910219-j-laravia-pra-10.5",
+      "actual": 20,
+      "outcome": "win",
+      "profitAtLimit": 0.4694835680751175
+    },
+    {
+      "pickId": "2026-12-29-f-nba-401910219-a-reaves-points-21.5",
+      "actual": 19,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-29-f-nba-401910219-a-sengun-assists-5.5",
+      "actual": 6,
+      "outcome": "win",
+      "profitAtLimit": 0.4545454545454546
+    },
+    {
+      "pickId": "2026-12-29-f-nba-401910219-a-reaves-pra-30.5",
+      "actual": 28,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-29-f-nba-401910219-l-doncic-pra-40.5",
+      "actual": 53,
+      "outcome": "win",
+      "profitAtLimit": 0.4347826086956521
+    },
+    {
+      "pickId": "2026-12-29-f-nba-401910219-l-doncic-points-27.5",
+      "actual": 40,
+      "outcome": "win",
+      "profitAtLimit": 0.42553191489361697
+    },
+    {
+      "pickId": "2026-12-29-f-nba-401910219-a-reaves-pr-24.5",
+      "actual": 21,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-29-f-nba-401910219-a-reaves-pra-29.5",
+      "actual": 28,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-29-f-nba-401910219-j-smith-points-10.5",
+      "actual": 13,
+      "outcome": "win",
+      "profitAtLimit": 0.40816326530612246
+    },
+    {
+      "pickId": "2026-12-29-f-nba-401910219-l-doncic-pr-33.5",
+      "actual": 43,
+      "outcome": "win",
+      "profitAtLimit": 0.40160642570281135
+    },
+    {
+      "pickId": "2026-12-29-f-nba-401910219-f-vanvleet-threes-1.5",
+      "actual": 2,
+      "outcome": "win",
+      "profitAtLimit": 0.3999999999999999
+    },
+    {
+      "pickId": "2026-12-29-f-nba-401910219-a-thompson-pr-18.5",
+      "actual": 23,
+      "outcome": "win",
+      "profitAtLimit": 0.392156862745098
+    },
+    {
+      "pickId": "2026-12-29-f-nba-401910219-k-durant-pr-21.5",
+      "actual": 19,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-29-f-nba-401910219-m-smart-ra-3.5",
+      "actual": 2,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-29-f-nba-401910219-j-laravia-points-4.5",
+      "actual": 15,
+      "outcome": "win",
+      "profitAtLimit": 0.36363636363636376
+    },
+    {
+      "pickId": "2026-12-29-f-nba-401910219-j-laravia-pra-9.5",
+      "actual": 20,
+      "outcome": "win",
+      "profitAtLimit": 0.3623188405797102
+    },
+    {
+      "pickId": "2026-12-29-f-nba-401910219-a-reaves-points-20.5",
+      "actual": 19,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-29-f-nba-401910219-l-doncic-pr-32.5",
+      "actual": 43,
+      "outcome": "win",
+      "profitAtLimit": 0.34013605442176864
+    },
+    {
+      "pickId": "2026-12-29-f-nba-401910219-f-vanvleet-pra-14.5",
+      "actual": 13,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-29-f-nba-401910219-k-durant-pr-20.5",
+      "actual": 19,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-29-f-nba-401910219-a-reaves-pra-28.5",
+      "actual": 28,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-29-f-nba-401910219-j-smith-points-9.5",
+      "actual": 13,
+      "outcome": "win",
+      "profitAtLimit": 0.3076923076923077
+    },
+    {
+      "pickId": "2026-12-29-f-nba-401910219-a-reaves-points-19.5",
+      "actual": 19,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-29-f-nba-401910219-k-durant-points-16.5",
+      "actual": 16,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-29-f-nba-401910219-a-reaves-pr-23.5",
+      "actual": 21,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-29-f-nba-401910219-k-durant-pra-23.5",
+      "actual": 24,
+      "outcome": "win",
+      "profitAtLimit": 0.2941176470588236
+    },
+    {
+      "pickId": "2026-12-29-f-nba-401910219-m-smart-pra-8.5",
+      "actual": 8,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-29-f-nba-401910219-f-vanvleet-pr-9.5",
+      "actual": 10,
+      "outcome": "win",
+      "profitAtLimit": 0.28985507246376807
+    },
+    {
+      "pickId": "2026-12-29-f-nba-401910219-a-thompson-rebounds-4.5",
+      "actual": 8,
+      "outcome": "win",
+      "profitAtLimit": 0.2857142857142856
+    },
+    {
+      "pickId": "2026-12-29-f-nba-401910219-k-durant-pr-19.5",
+      "actual": 19,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-29-f-nba-401910219-f-vanvleet-ra-5.5",
+      "actual": 5,
+      "outcome": "loss",
+      "profitAtLimit": -1
     }
   ]
 }

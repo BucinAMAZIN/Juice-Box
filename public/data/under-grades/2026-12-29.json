@@ -1,6 +1,6 @@
 {
   "date": "2026-12-29",
-  "gradedAt": "2026-12-30T06:06:58.503Z",
+  "gradedAt": "2026-12-30T08:02:23.518Z",
   "grades": [
     {
       "pickId": "2026-12-29-u-nhl-2026020626-c-caufield-sog-3.5",
@@ -2869,6 +2869,54 @@
       "actual": 1,
       "outcome": "win",
       "profitAtLimit": 1.2999999999999998
+    },
+    {
+      "pickId": "2026-12-29-u-nba-401910219-m-smart-threes-1.5",
+      "actual": 2,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-29-u-nba-401910219-m-thybulle-threes-1.5",
+      "actual": 0,
+      "outcome": "win",
+      "profitAtLimit": 0.5
+    },
+    {
+      "pickId": "2026-12-29-u-nba-401910219-a-thompson-assists-3.5",
+      "actual": 8,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-29-u-nba-401910219-j-laravia-pr-11.5",
+      "actual": 19,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-29-u-nba-401910219-m-thybulle-rebounds-2.5",
+      "actual": 2,
+      "outcome": "win",
+      "profitAtLimit": 0.7692307692307692
+    },
+    {
+      "pickId": "2026-12-29-u-nba-401910219-a-reaves-assists-5.5",
+      "actual": 7,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-29-u-nba-401910219-a-reaves-pra-35.5",
+      "actual": 28,
+      "outcome": "win",
+      "profitAtLimit": 0.8695652173913042
+    },
+    {
+      "pickId": "2026-12-29-u-nba-401910219-a-reaves-ra-9.5",
+      "actual": 9,
+      "outcome": "win",
+      "profitAtLimit": 0.9090909090909092
     }
   ]
 }
