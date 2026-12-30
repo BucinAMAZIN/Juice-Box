@@ -8400,7 +8400,11 @@
       "teamName": "Raptors",
       "note": "Over 17.5 in 7 straight games.",
       "seasonAvg": 17.5,
-      "watch": "hot"
+      "watch": "hot",
+      "h2h": {
+        "games": 3,
+        "hits": 1
+      }
     },
     {
       "id": "2026-12-30-s-nba-401910220-s-bey-pr-8.5",
@@ -10734,6 +10738,40 @@
       "teamName": "Kings",
       "note": "Over 0.5 in 5 straight games.",
       "watch": "nhl"
+    },
+    {
+      "id": "2026-12-30-s-nba-401910220-a-thompson-pr-14.5",
+      "createdAt": "2026-12-30T22:50:43.845Z",
+      "gameStart": "2026-12-31T00:00Z",
+      "gameId": 401910220,
+      "sport": "nba",
+      "kind": "streak",
+      "player": "Ausar Thompson",
+      "team": "DET",
+      "opponent": "NOP",
+      "market": "pr",
+      "line": 14.5,
+      "side": "over",
+      "modelProb": 0.76905311778291,
+      "limitOdds": -333,
+      "mean": 14.5,
+      "price": -333,
+      "book": "Betway",
+      "streak": 12,
+      "home": true,
+      "alt": true,
+      "h2h": {
+        "games": 5,
+        "hits": 3
+      },
+      "split": {
+        "games": 6,
+        "hits": 6
+      },
+      "avg": 21.08,
+      "teamName": "Pistons",
+      "note": "Over 14.5 in 12 straight games.",
+      "seasonAvg": 19.8
     }
   ],
   "tickets": [],
