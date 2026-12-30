@@ -1,6 +1,6 @@
 {
   "date": "2026-12-29",
-  "gradedAt": "2026-12-30T04:03:03.904Z",
+  "gradedAt": "2026-12-30T06:06:57.558Z",
   "grades": [
     {
       "pickId": "2026-12-29-w-nhl-2026020630-k-letang-sog-0.5",
@@ -16,6 +16,24 @@
     },
     {
       "pickId": "2026-12-29-w-nhl-2026020632-j-trouba-sog-0.5",
+      "actual": 1,
+      "outcome": "win",
+      "profitAtLimit": 0.22222222222222232
+    },
+    {
+      "pickId": "2026-12-29-w-nhl-2026020634-c-brown-sog-0.5",
+      "actual": 2,
+      "outcome": "win",
+      "profitAtLimit": 0.19999999999999996
+    },
+    {
+      "pickId": "2026-12-29-w-nhl-2026020633-j-schwartz-sog-0.5",
+      "actual": 3,
+      "outcome": "win",
+      "profitAtLimit": 0.25
+    },
+    {
+      "pickId": "2026-12-29-w-nhl-2026020634-v-trocheck-sog-0.5",
       "actual": 1,
       "outcome": "win",
       "profitAtLimit": 0.22222222222222232
