@@ -6650,122 +6650,6 @@
     },
     {
       "date": "2026-12-30",
-      "sport": "nhl",
-      "lockedAt": "2026-12-30T19:04:08.476Z",
-      "rule": 2,
-      "legs": [
-        {
-          "id": "2026-12-30-s-nhl-2026020641-d-raddysh-sog-1.5",
-          "createdAt": "2026-12-30T14:00:58.632Z",
-          "gameStart": "2026-12-31T03:00:00Z",
-          "gameId": 2026020641,
-          "sport": "nhl",
-          "kind": "streak",
-          "player": "Darren Raddysh",
-          "team": "TOR",
-          "opponent": "LAK",
-          "market": "sog",
-          "line": 1.5,
-          "side": "over",
-          "modelProb": 0.7058823529411764,
-          "limitOdds": -240,
-          "mean": 1.5,
-          "price": -260,
-          "book": "Hard Rock",
-          "streak": 8,
-          "home": false,
-          "alt": true,
-          "h2h": {
-            "games": 5,
-            "hits": 3
-          },
-          "split": {
-            "games": 12,
-            "hits": 12
-          },
-          "avg": 2.75,
-          "teamName": "Maple Leafs",
-          "sid": "6056517014797812136",
-          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/6056517014797812136",
-          "note": "Over 1.5 in 8 straight games.",
-          "watch": "nhl"
-        },
-        {
-          "id": "2026-12-30-s-nhl-2026020637-i-protas-sog-0.5",
-          "createdAt": "2026-12-30T14:00:58.632Z",
-          "gameStart": "2026-12-30T21:00:00Z",
-          "gameId": 2026020637,
-          "sport": "nhl",
-          "kind": "streak",
-          "player": "Ilya Protas",
-          "team": "WAS",
-          "opponent": "NYI",
-          "market": "sog",
-          "line": 0.5,
-          "side": "over",
-          "modelProb": 0.8181818181818181,
-          "limitOdds": -450,
-          "mean": 0.5,
-          "price": -426,
-          "book": "Hard Rock",
-          "streak": 5,
-          "home": false,
-          "alt": true,
-          "split": {
-            "games": 11,
-            "hits": 10
-          },
-          "avg": 2.4,
-          "teamName": "Capitals",
-          "sid": "5892554110684758414",
-          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/5892554110684758414",
-          "note": "Over 0.5 in 5 straight games.",
-          "watch": "nhl"
-        },
-        {
-          "id": "2026-12-30-s-nhl-2026020638-j-zucker-sog-0.5",
-          "createdAt": "2026-12-30T19:01:02.082Z",
-          "gameStart": "2026-12-31T00:00:00Z",
-          "gameId": 2026020638,
-          "sport": "nhl",
-          "kind": "streak",
-          "player": "Jason Zucker",
-          "team": "BUF",
-          "opponent": "FLA",
-          "market": "sog",
-          "line": 0.5,
-          "side": "over",
-          "modelProb": 0.7777777777777779,
-          "limitOdds": -350,
-          "mean": 0.5,
-          "price": -350,
-          "book": "Hard Rock",
-          "streak": 6,
-          "home": false,
-          "alt": true,
-          "h2h": {
-            "games": 7,
-            "hits": 7
-          },
-          "split": {
-            "games": 7,
-            "hits": 6
-          },
-          "avg": 1.67,
-          "teamName": "Sabres",
-          "sid": "868273203039044004",
-          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/868273203039044004",
-          "note": "Over 0.5 in 6 straight games.",
-          "watch": "nhl"
-        }
-      ],
-      "swapped": [
-        "Ryan Leonard 2+ sog",
-        "Vasily Podkolzin 2+ sog"
-      ]
-    },
-    {
-      "date": "2026-12-30",
       "lockedAt": "2026-12-30T19:32:40.037Z",
       "rule": 4,
       "legs": [
@@ -6995,6 +6879,122 @@
           "note": "Over 1.5 in 11 straight games.",
           "seasonAvg": 2.4
         }
+      ]
+    },
+    {
+      "date": "2026-12-30",
+      "sport": "nhl",
+      "lockedAt": "2026-12-30T20:02:42.148Z",
+      "rule": 2,
+      "legs": [
+        {
+          "id": "2026-12-30-s-nhl-2026020641-d-raddysh-sog-1.5",
+          "createdAt": "2026-12-30T14:00:58.632Z",
+          "gameStart": "2026-12-31T03:00:00Z",
+          "gameId": 2026020641,
+          "sport": "nhl",
+          "kind": "streak",
+          "player": "Darren Raddysh",
+          "team": "TOR",
+          "opponent": "LAK",
+          "market": "sog",
+          "line": 1.5,
+          "side": "over",
+          "modelProb": 0.7058823529411764,
+          "limitOdds": -240,
+          "mean": 1.5,
+          "price": -260,
+          "book": "Hard Rock",
+          "streak": 8,
+          "home": false,
+          "alt": true,
+          "h2h": {
+            "games": 5,
+            "hits": 3
+          },
+          "split": {
+            "games": 12,
+            "hits": 12
+          },
+          "avg": 2.75,
+          "teamName": "Maple Leafs",
+          "sid": "6056517014797812136",
+          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/6056517014797812136",
+          "note": "Over 1.5 in 8 straight games.",
+          "watch": "nhl"
+        },
+        {
+          "id": "2026-12-30-s-nhl-2026020638-j-zucker-sog-0.5",
+          "createdAt": "2026-12-30T19:01:02.082Z",
+          "gameStart": "2026-12-31T00:00:00Z",
+          "gameId": 2026020638,
+          "sport": "nhl",
+          "kind": "streak",
+          "player": "Jason Zucker",
+          "team": "BUF",
+          "opponent": "FLA",
+          "market": "sog",
+          "line": 0.5,
+          "side": "over",
+          "modelProb": 0.7777777777777779,
+          "limitOdds": -350,
+          "mean": 0.5,
+          "price": -325,
+          "book": "Hard Rock",
+          "streak": 6,
+          "home": false,
+          "alt": true,
+          "h2h": {
+            "games": 7,
+            "hits": 7
+          },
+          "split": {
+            "games": 7,
+            "hits": 6
+          },
+          "avg": 1.67,
+          "teamName": "Sabres",
+          "sid": "868273203039044004",
+          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/868273203039044004",
+          "note": "Over 0.5 in 6 straight games.",
+          "watch": "nhl"
+        },
+        {
+          "id": "2026-12-30-s-nhl-2026020637-i-protas-sog-0.5",
+          "createdAt": "2026-12-30T14:00:58.632Z",
+          "gameStart": "2026-12-30T21:00:00Z",
+          "gameId": 2026020637,
+          "sport": "nhl",
+          "kind": "streak",
+          "player": "Ilya Protas",
+          "team": "WAS",
+          "opponent": "NYI",
+          "market": "sog",
+          "line": 0.5,
+          "side": "over",
+          "modelProb": 0.8181818181818181,
+          "limitOdds": -450,
+          "mean": 0.5,
+          "price": -426,
+          "book": "Hard Rock",
+          "streak": 5,
+          "home": false,
+          "alt": true,
+          "split": {
+            "games": 11,
+            "hits": 10
+          },
+          "avg": 2.4,
+          "teamName": "Capitals",
+          "sid": "5892554110684758414",
+          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/5892554110684758414",
+          "note": "Over 0.5 in 5 straight games.",
+          "watch": "nhl"
+        }
+      ],
+      "swapped": [
+        "Ryan Leonard 2+ sog",
+        "Vasily Podkolzin 2+ sog"
       ]
     }
   ]
