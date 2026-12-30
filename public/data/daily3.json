@@ -6884,9 +6884,45 @@
     {
       "date": "2026-12-30",
       "sport": "nhl",
-      "lockedAt": "2026-12-30T17:02:45.456Z",
+      "lockedAt": "2026-12-30T18:03:16.173Z",
       "rule": 2,
       "legs": [
+        {
+          "id": "2026-12-30-s-nhl-2026020641-d-raddysh-sog-1.5",
+          "createdAt": "2026-12-30T14:00:58.632Z",
+          "gameStart": "2026-12-31T03:00:00Z",
+          "gameId": 2026020641,
+          "sport": "nhl",
+          "kind": "streak",
+          "player": "Darren Raddysh",
+          "team": "TOR",
+          "opponent": "LAK",
+          "market": "sog",
+          "line": 1.5,
+          "side": "over",
+          "modelProb": 0.7058823529411764,
+          "limitOdds": -240,
+          "mean": 1.5,
+          "price": -260,
+          "book": "Hard Rock",
+          "streak": 8,
+          "home": false,
+          "alt": true,
+          "h2h": {
+            "games": 5,
+            "hits": 3
+          },
+          "split": {
+            "games": 12,
+            "hits": 12
+          },
+          "avg": 2.75,
+          "teamName": "Maple Leafs",
+          "sid": "6056517014797812136",
+          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/6056517014797812136",
+          "note": "Over 1.5 in 8 straight games.",
+          "watch": "nhl"
+        },
         {
           "id": "2026-12-30-s-nhl-2026020639-v-podkolzin-sog-1.5",
           "createdAt": "2026-12-30T14:00:58.632Z",
@@ -6903,7 +6939,7 @@
           "modelProb": 0.7142857142857143,
           "limitOdds": -250,
           "mean": 1.5,
-          "price": -260,
+          "price": -250,
           "book": "Hard Rock",
           "streak": 6,
           "home": false,
@@ -6953,42 +6989,6 @@
           "sid": "5892554110684758414",
           "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/5892554110684758414",
           "note": "Over 0.5 in 5 straight games.",
-          "watch": "nhl"
-        },
-        {
-          "id": "2026-12-30-s-nhl-2026020641-d-raddysh-sog-1.5",
-          "createdAt": "2026-12-30T14:00:58.632Z",
-          "gameStart": "2026-12-31T03:00:00Z",
-          "gameId": 2026020641,
-          "sport": "nhl",
-          "kind": "streak",
-          "player": "Darren Raddysh",
-          "team": "TOR",
-          "opponent": "LAK",
-          "market": "sog",
-          "line": 1.5,
-          "side": "over",
-          "modelProb": 0.7058823529411764,
-          "limitOdds": -240,
-          "mean": 1.5,
-          "price": -250,
-          "book": "Hard Rock",
-          "streak": 8,
-          "home": false,
-          "alt": true,
-          "h2h": {
-            "games": 5,
-            "hits": 3
-          },
-          "split": {
-            "games": 12,
-            "hits": 12
-          },
-          "avg": 2.75,
-          "teamName": "Maple Leafs",
-          "sid": "6056517014797812136",
-          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/6056517014797812136",
-          "note": "Over 1.5 in 8 straight games.",
           "watch": "nhl"
         }
       ],

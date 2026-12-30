@@ -96,6 +96,30 @@
       "teamName": "Maple Leafs",
       "home": false,
       "note": "Hard Rock line from the wider NHL pool (not on a streak list)."
+    },
+    {
+      "id": "2026-12-30-w-nhl-2026020637-d-strome-sog-0.5",
+      "createdAt": "2026-12-30T18:03:16.173Z",
+      "gameStart": "2026-12-30T21:00:00Z",
+      "gameId": 2026020637,
+      "sport": "nhl",
+      "kind": "streak",
+      "player": "Dylan Strome",
+      "team": "WAS",
+      "opponent": "NYI",
+      "market": "sog",
+      "line": 0.5,
+      "side": "over",
+      "modelProb": 0.8333333333333334,
+      "limitOdds": -500,
+      "mean": 0.5,
+      "price": -500,
+      "book": "Hard Rock",
+      "sid": "7316534161901224333",
+      "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/7316534161901224333",
+      "teamName": "Capitals",
+      "home": false,
+      "note": "Hard Rock line from the wider NHL pool (not on a streak list)."
     }
   ]
 }
