@@ -72,6 +72,30 @@
       "teamName": "Jets",
       "home": false,
       "note": "Hard Rock line from the wider NHL pool (not on a streak list)."
+    },
+    {
+      "id": "2026-12-31-w-nhl-2026020643-e-finnie-sog-0.5",
+      "createdAt": "2026-12-31T08:02:33.869Z",
+      "gameStart": "2026-12-31T19:00:00Z",
+      "gameId": 2026020643,
+      "sport": "nhl",
+      "kind": "streak",
+      "player": "Emmitt Finnie",
+      "team": "DET",
+      "opponent": "CAR",
+      "market": "sog",
+      "line": 0.5,
+      "side": "over",
+      "modelProb": 0.8333333333333334,
+      "limitOdds": -500,
+      "mean": 0.5,
+      "price": -500,
+      "book": "Hard Rock",
+      "sid": "2016064733209297317",
+      "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/2016064733209297317",
+      "teamName": "Red Wings",
+      "home": true,
+      "note": "Hard Rock line from the wider NHL pool (not on a streak list)."
     }
   ]
 }
