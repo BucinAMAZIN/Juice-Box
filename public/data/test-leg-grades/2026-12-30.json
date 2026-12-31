@@ -1,0 +1,12 @@
+{
+  "date": "2026-12-30",
+  "gradedAt": "2026-12-31T00:04:59.309Z",
+  "grades": [
+    {
+      "pickId": "2026-12-30-w-nhl-2026020637-d-strome-sog-0.5",
+      "actual": 1,
+      "outcome": "win",
+      "profitAtLimit": 0.19999999999999996
+    }
+  ]
+}

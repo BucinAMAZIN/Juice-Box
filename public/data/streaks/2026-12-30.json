@@ -1752,7 +1752,11 @@
       "avg": 12.88,
       "teamName": "Rockets",
       "note": "Over 8.5 in 8 straight games.",
-      "seasonAvg": 10.8
+      "seasonAvg": 10.8,
+      "h2h": {
+        "games": 5,
+        "hits": 1
+      }
     },
     {
       "id": "2026-12-30-s-nba-401910223-d-booker-points-25.5",
@@ -2240,7 +2244,11 @@
       "teamName": "Suns",
       "note": "Over 27.5 in 8 straight games.",
       "seasonAvg": 29.8,
-      "watch": "hot"
+      "watch": "hot",
+      "h2h": {
+        "games": 4,
+        "hits": 1
+      }
     },
     {
       "id": "2026-12-30-s-nba-401910224-l-shamet-ra-2.5",
@@ -4532,7 +4540,8 @@
       "avg": 28.4,
       "teamName": "Rockets",
       "note": "Over 22.5 in 5 straight games.",
-      "seasonAvg": 23.2
+      "seasonAvg": 23.2,
+      "underPrice": -115
     },
     {
       "id": "2026-12-30-s-nba-401910224-a-bailey-pr-19.5",
@@ -10772,6 +10781,70 @@
       "teamName": "Pistons",
       "note": "Over 14.5 in 12 straight games.",
       "seasonAvg": 19.8
+    },
+    {
+      "id": "2026-12-30-s-nba-401910223-d-wade-stocks-0.5",
+      "createdAt": "2026-12-31T00:00:58.972Z",
+      "gameStart": "2026-12-31T02:00Z",
+      "gameId": 401910223,
+      "sport": "nba",
+      "kind": "streak",
+      "player": "Dean Wade",
+      "team": "PHI",
+      "opponent": "PHX",
+      "market": "stocks",
+      "line": 0.5,
+      "side": "over",
+      "modelProb": 0.7402597402597403,
+      "limitOdds": -285,
+      "mean": 0.5,
+      "price": -285,
+      "book": "Fanatics",
+      "streak": 7,
+      "home": false,
+      "alt": true,
+      "split": {
+        "games": 5,
+        "hits": 5
+      },
+      "avg": 1.43,
+      "teamName": "76ers",
+      "note": "Over 0.5 in 7 straight games.",
+      "seasonAvg": 1.5
+    },
+    {
+      "id": "2026-12-30-s-nba-401910225-a-sengun-pa-30.5",
+      "createdAt": "2026-12-31T00:00:58.972Z",
+      "gameStart": "2026-12-31T03:00Z",
+      "gameId": 401910225,
+      "sport": "nba",
+      "kind": "streak",
+      "player": "Alperen Sengun",
+      "team": "HOU",
+      "opponent": "GSW",
+      "market": "pa",
+      "line": 30.5,
+      "side": "over",
+      "modelProb": 0.5515695067264574,
+      "limitOdds": -123,
+      "mean": 30.5,
+      "price": -123,
+      "book": "Sleeper",
+      "streak": 5,
+      "home": false,
+      "alt": false,
+      "h2h": {
+        "games": 7,
+        "hits": 1
+      },
+      "split": {
+        "games": 4,
+        "hits": 4
+      },
+      "avg": 34.6,
+      "teamName": "Rockets",
+      "note": "Over 30.5 in 5 straight games.",
+      "seasonAvg": 30.4
     }
   ],
   "tickets": [],

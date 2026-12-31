@@ -1,0 +1,78 @@
+{
+  "date": "2026-12-30",
+  "gradedAt": "2026-12-31T00:08:10.699Z",
+  "grades": [
+    {
+      "pickId": "2026-12-30-f-nhl-2026020637-a-protas-sog-2.5",
+      "actual": 3,
+      "outcome": "win",
+      "profitAtLimit": 1.35
+    },
+    {
+      "pickId": "2026-12-30-f-nhl-2026020637-s-holmstrom-sog-1.5",
+      "actual": 1,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-30-f-nhl-2026020637-a-protas-sog-1.5",
+      "actual": 3,
+      "outcome": "win",
+      "profitAtLimit": 0.4761904761904763
+    },
+    {
+      "pickId": "2026-12-30-f-nhl-2026020637-m-schaefer-sog-2.5",
+      "actual": 4,
+      "outcome": "win",
+      "profitAtLimit": 0.4444444444444444
+    },
+    {
+      "pickId": "2026-12-30-f-nhl-2026020637-r-leonard-sog-1.5",
+      "actual": 4,
+      "outcome": "win",
+      "profitAtLimit": 0.2666666666666666
+    },
+    {
+      "pickId": "2026-12-30-f-nhl-2026020637-i-protas-sog-0.5",
+      "actual": 2,
+      "outcome": "win",
+      "profitAtLimit": 0.22222222222222232
+    },
+    {
+      "pickId": "2026-12-30-f-nhl-2026020637-d-strome-sog-0.5",
+      "actual": 1,
+      "outcome": "win",
+      "profitAtLimit": 0.19999999999999996
+    },
+    {
+      "pickId": "2026-12-30-f-nhl-2026020637-c-hutson-sog-1.5",
+      "actual": 3,
+      "outcome": "win",
+      "profitAtLimit": 0.5405405405405406
+    },
+    {
+      "pickId": "2026-12-30-f-nhl-2026020637-j-chychrun-sog-1.5",
+      "actual": 3,
+      "outcome": "win",
+      "profitAtLimit": 0.3846153846153846
+    },
+    {
+      "pickId": "2026-12-30-f-nhl-2026020637-m-maccelli-sog-0.5",
+      "actual": 0,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-30-f-nhl-2026020637-a-beauvillier-sog-0.5",
+      "actual": 4,
+      "outcome": "win",
+      "profitAtLimit": 0.21097046413502119
+    },
+    {
+      "pickId": "2026-12-30-f-nhl-2026020637-j-pageau-sog-0.5",
+      "actual": 5,
+      "outcome": "win",
+      "profitAtLimit": 0.2941176470588236
+    }
+  ]
+}
