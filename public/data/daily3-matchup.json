@@ -5053,6 +5053,86 @@
       "swapped": [
         "Jeremiah Fears 10+ points"
       ]
+    },
+    {
+      "date": "2026-12-31",
+      "sport": "nhl",
+      "lockedAt": "2026-12-31T06:07:02.867Z",
+      "rule": 3,
+      "legs": [
+        {
+          "id": "2026-12-31-w-nhl-2026020643-s-walker-sog-0.5",
+          "createdAt": "2026-12-31T06:07:02.867Z",
+          "gameStart": "2026-12-31T19:00:00Z",
+          "gameId": 2026020643,
+          "sport": "nhl",
+          "kind": "streak",
+          "player": "Sean Walker",
+          "team": "CAR",
+          "opponent": "DET",
+          "market": "sog",
+          "line": 0.5,
+          "side": "over",
+          "modelProb": 0.8459167950693375,
+          "limitOdds": -549,
+          "mean": 0.5,
+          "price": -549,
+          "book": "Hard Rock",
+          "sid": "7771102107035369889",
+          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/7771102107035369889",
+          "teamName": "Hurricanes",
+          "home": false,
+          "note": "Hard Rock line from the wider NHL pool (not on a streak list)."
+        },
+        {
+          "id": "2026-12-31-w-nhl-2026020647-d-toews-sog-0.5",
+          "createdAt": "2026-12-31T06:07:02.867Z",
+          "gameStart": "2026-12-31T23:00:00Z",
+          "gameId": 2026020647,
+          "sport": "nhl",
+          "kind": "streak",
+          "player": "Devon Toews",
+          "team": "COL",
+          "opponent": "UTA",
+          "market": "sog",
+          "line": 0.5,
+          "side": "over",
+          "modelProb": 0.8459167950693375,
+          "limitOdds": -549,
+          "mean": 0.5,
+          "price": -549,
+          "book": "Hard Rock",
+          "sid": "3781635693065929101",
+          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/3781635693065929101",
+          "teamName": "Avalanche",
+          "home": false,
+          "note": "Hard Rock line from the wider NHL pool (not on a streak list)."
+        },
+        {
+          "id": "2026-12-31-w-nhl-2026020648-n-pionk-sog-0.5",
+          "createdAt": "2026-12-31T06:07:02.867Z",
+          "gameStart": "2027-01-01T01:00:00Z",
+          "gameId": 2026020648,
+          "sport": "nhl",
+          "kind": "streak",
+          "player": "Neal Pionk",
+          "team": "WPG",
+          "opponent": "CGY",
+          "market": "sog",
+          "line": 0.5,
+          "side": "over",
+          "modelProb": 0.8402555910543131,
+          "limitOdds": -526,
+          "mean": 0.5,
+          "price": -526,
+          "book": "Hard Rock",
+          "sid": "6781703828592001455",
+          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/6781703828592001455",
+          "teamName": "Jets",
+          "home": false,
+          "note": "Hard Rock line from the wider NHL pool (not on a streak list)."
+        }
+      ]
     }
   ]
 }
