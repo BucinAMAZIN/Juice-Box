@@ -5137,6 +5137,237 @@
         "Sean Walker 1+ sog",
         "Devon Toews 1+ sog"
       ]
+    },
+    {
+      "date": "2026-12-31",
+      "lockedAt": "2026-12-31T14:04:23.037Z",
+      "rule": 4,
+      "legs": [
+        {
+          "id": "2026-12-31-s-nba-401910229-a-black-rebounds-2.5",
+          "createdAt": "2026-12-31T14:00:56.820Z",
+          "gameStart": "2026-12-31T20:00Z",
+          "gameId": 401910229,
+          "sport": "nba",
+          "kind": "streak",
+          "player": "Anthony Black",
+          "team": "ORL",
+          "opponent": "IND",
+          "market": "rebounds",
+          "line": 2.5,
+          "side": "over",
+          "modelProb": 0.8,
+          "limitOdds": -400,
+          "mean": 2.5,
+          "price": -400,
+          "book": "Hard Rock",
+          "streak": 13,
+          "home": false,
+          "alt": true,
+          "h2h": {
+            "games": 4,
+            "hits": 4
+          },
+          "split": {
+            "games": 6,
+            "hits": 6
+          },
+          "avg": 5.46,
+          "teamName": "Magic",
+          "sid": "1825673233171612040",
+          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/1825673233171612040",
+          "note": "Over 2.5 in 13 straight games.",
+          "seasonAvg": 5.1
+        },
+        {
+          "id": "2026-12-31-s-nba-401910232-q-grimes-rebounds-1.5",
+          "createdAt": "2026-12-31T14:00:56.820Z",
+          "gameStart": "2027-01-01T01:00Z",
+          "gameId": 401910232,
+          "sport": "nba",
+          "kind": "streak",
+          "player": "Quentin Grimes",
+          "team": "LAL",
+          "opponent": "NOP",
+          "market": "rebounds",
+          "line": 1.5,
+          "side": "over",
+          "modelProb": 0.7894736842105263,
+          "limitOdds": -375,
+          "mean": 1.5,
+          "price": -375,
+          "book": "Hard Rock",
+          "streak": 10,
+          "home": false,
+          "alt": true,
+          "h2h": {
+            "games": 4,
+            "hits": 3
+          },
+          "split": {
+            "games": 5,
+            "hits": 4
+          },
+          "avg": 3.7,
+          "teamName": "Lakers",
+          "sid": "483687753526149525",
+          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/483687753526149525",
+          "note": "Over 1.5 in 10 straight games.",
+          "seasonAvg": 3.1
+        },
+        {
+          "id": "2026-12-31-s-nba-401910227-t-herro-threes-1.5",
+          "createdAt": "2026-12-31T14:00:56.820Z",
+          "gameStart": "2026-12-31T20:00Z",
+          "gameId": 401910227,
+          "sport": "nba",
+          "kind": "streak",
+          "player": "Tyler Herro",
+          "team": "MIL",
+          "opponent": "ATL",
+          "market": "threes",
+          "line": 1.5,
+          "side": "over",
+          "modelProb": 0.8098859315589353,
+          "limitOdds": -426,
+          "mean": 1.5,
+          "price": -426,
+          "book": "Hard Rock",
+          "streak": 14,
+          "home": false,
+          "alt": true,
+          "h2h": {
+            "games": 8,
+            "hits": 5
+          },
+          "split": {
+            "games": 9,
+            "hits": 9
+          },
+          "avg": 3.57,
+          "teamName": "Bucks",
+          "sid": "3418285093366661510",
+          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/3418285093366661510",
+          "note": "Over 1.5 in 14 straight games.",
+          "seasonAvg": 3
+        }
+      ]
+    },
+    {
+      "date": "2026-12-31",
+      "sport": "multi",
+      "lockedAt": "2026-12-31T14:04:23.037Z",
+      "rule": 4,
+      "legs": [
+        {
+          "id": "2026-12-31-s-nba-401910229-a-black-rebounds-2.5",
+          "createdAt": "2026-12-31T14:00:56.820Z",
+          "gameStart": "2026-12-31T20:00Z",
+          "gameId": 401910229,
+          "sport": "nba",
+          "kind": "streak",
+          "player": "Anthony Black",
+          "team": "ORL",
+          "opponent": "IND",
+          "market": "rebounds",
+          "line": 2.5,
+          "side": "over",
+          "modelProb": 0.8,
+          "limitOdds": -400,
+          "mean": 2.5,
+          "price": -400,
+          "book": "Hard Rock",
+          "streak": 13,
+          "home": false,
+          "alt": true,
+          "h2h": {
+            "games": 4,
+            "hits": 4
+          },
+          "split": {
+            "games": 6,
+            "hits": 6
+          },
+          "avg": 5.46,
+          "teamName": "Magic",
+          "sid": "1825673233171612040",
+          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/1825673233171612040",
+          "note": "Over 2.5 in 13 straight games.",
+          "seasonAvg": 5.1
+        },
+        {
+          "id": "2026-12-31-s-nba-401910232-q-grimes-rebounds-1.5",
+          "createdAt": "2026-12-31T14:00:56.820Z",
+          "gameStart": "2027-01-01T01:00Z",
+          "gameId": 401910232,
+          "sport": "nba",
+          "kind": "streak",
+          "player": "Quentin Grimes",
+          "team": "LAL",
+          "opponent": "NOP",
+          "market": "rebounds",
+          "line": 1.5,
+          "side": "over",
+          "modelProb": 0.7894736842105263,
+          "limitOdds": -375,
+          "mean": 1.5,
+          "price": -375,
+          "book": "Hard Rock",
+          "streak": 10,
+          "home": false,
+          "alt": true,
+          "h2h": {
+            "games": 4,
+            "hits": 3
+          },
+          "split": {
+            "games": 5,
+            "hits": 4
+          },
+          "avg": 3.7,
+          "teamName": "Lakers",
+          "sid": "483687753526149525",
+          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/483687753526149525",
+          "note": "Over 1.5 in 10 straight games.",
+          "seasonAvg": 3.1
+        },
+        {
+          "id": "2026-12-31-s-nba-401910227-t-herro-threes-1.5",
+          "createdAt": "2026-12-31T14:00:56.820Z",
+          "gameStart": "2026-12-31T20:00Z",
+          "gameId": 401910227,
+          "sport": "nba",
+          "kind": "streak",
+          "player": "Tyler Herro",
+          "team": "MIL",
+          "opponent": "ATL",
+          "market": "threes",
+          "line": 1.5,
+          "side": "over",
+          "modelProb": 0.8098859315589353,
+          "limitOdds": -426,
+          "mean": 1.5,
+          "price": -426,
+          "book": "Hard Rock",
+          "streak": 14,
+          "home": false,
+          "alt": true,
+          "h2h": {
+            "games": 8,
+            "hits": 5
+          },
+          "split": {
+            "games": 9,
+            "hits": 9
+          },
+          "avg": 3.57,
+          "teamName": "Bucks",
+          "sid": "3418285093366661510",
+          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/3418285093366661510",
+          "note": "Over 1.5 in 14 straight games.",
+          "seasonAvg": 3
+        }
+      ]
     }
   ]
 }

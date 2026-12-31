@@ -7002,6 +7002,355 @@
           "seasonAvg": 2.4
         }
       ]
+    },
+    {
+      "date": "2026-12-31",
+      "lockedAt": "2026-12-31T14:04:23.037Z",
+      "rule": 4,
+      "legs": [
+        {
+          "id": "2026-12-31-s-nba-401910233-d-mitchell-rebounds-1.5",
+          "createdAt": "2026-12-31T14:00:56.820Z",
+          "gameStart": "2027-01-01T01:00Z",
+          "gameId": 401910233,
+          "sport": "nba",
+          "kind": "streak",
+          "player": "Davion Mitchell",
+          "team": "MIA",
+          "opponent": "OKC",
+          "market": "rebounds",
+          "line": 1.5,
+          "side": "over",
+          "modelProb": 0.7647058823529411,
+          "limitOdds": -325,
+          "mean": 1.5,
+          "price": -325,
+          "book": "Hard Rock",
+          "streak": 8,
+          "home": false,
+          "alt": true,
+          "h2h": {
+            "games": 4,
+            "hits": 3
+          },
+          "split": {
+            "games": 5,
+            "hits": 5
+          },
+          "avg": 3.38,
+          "teamName": "Heat",
+          "sid": "7486580284819898783",
+          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/7486580284819898783",
+          "note": "Over 1.5 in 8 straight games.",
+          "seasonAvg": 2.6,
+          "watch": "hot"
+        },
+        {
+          "id": "2026-12-31-s-nba-401910228-d-mitchell-assists-3.5",
+          "createdAt": "2026-12-31T14:00:56.820Z",
+          "gameStart": "2026-12-31T20:00Z",
+          "gameId": 401910228,
+          "sport": "nba",
+          "kind": "streak",
+          "player": "Donovan Mitchell",
+          "team": "CLE",
+          "opponent": "LAC",
+          "market": "assists",
+          "line": 3.5,
+          "side": "over",
+          "modelProb": 0.7647058823529411,
+          "limitOdds": -325,
+          "mean": 3.5,
+          "price": -325,
+          "book": "Hard Rock",
+          "streak": 5,
+          "home": true,
+          "alt": true,
+          "h2h": {
+            "games": 4,
+            "hits": 4
+          },
+          "split": {
+            "games": 6,
+            "hits": 6
+          },
+          "avg": 5.4,
+          "teamName": "Cavaliers",
+          "sid": "8832188436235551109",
+          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/8832188436235551109",
+          "note": "Over 3.5 in 5 straight games.",
+          "seasonAvg": 5.2
+        },
+        {
+          "id": "2026-12-31-s-nba-401910234-j-brunson-points-19.5",
+          "createdAt": "2026-12-31T14:00:56.820Z",
+          "gameStart": "2027-01-01T02:00Z",
+          "gameId": 401910234,
+          "sport": "nba",
+          "kind": "streak",
+          "player": "Jalen Brunson",
+          "team": "NYK",
+          "opponent": "PHX",
+          "market": "points",
+          "line": 19.5,
+          "side": "over",
+          "modelProb": 0.8098859315589353,
+          "limitOdds": -426,
+          "mean": 19.5,
+          "price": -426,
+          "book": "Hard Rock",
+          "streak": 6,
+          "home": false,
+          "alt": true,
+          "h2h": {
+            "games": 3,
+            "hits": 2
+          },
+          "split": {
+            "games": 15,
+            "hits": 13
+          },
+          "avg": 27.33,
+          "teamName": "Knicks",
+          "sid": "2518210196818493832",
+          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/2518210196818493832",
+          "note": "Over 19.5 in 6 straight games.",
+          "seasonAvg": 25.7
+        }
+      ]
+    },
+    {
+      "date": "2026-12-31",
+      "sport": "multi",
+      "lockedAt": "2026-12-31T14:04:23.037Z",
+      "rule": 4,
+      "legs": [
+        {
+          "id": "2026-12-31-s-nba-401910233-d-mitchell-rebounds-1.5",
+          "createdAt": "2026-12-31T14:00:56.820Z",
+          "gameStart": "2027-01-01T01:00Z",
+          "gameId": 401910233,
+          "sport": "nba",
+          "kind": "streak",
+          "player": "Davion Mitchell",
+          "team": "MIA",
+          "opponent": "OKC",
+          "market": "rebounds",
+          "line": 1.5,
+          "side": "over",
+          "modelProb": 0.7647058823529411,
+          "limitOdds": -325,
+          "mean": 1.5,
+          "price": -325,
+          "book": "Hard Rock",
+          "streak": 8,
+          "home": false,
+          "alt": true,
+          "h2h": {
+            "games": 4,
+            "hits": 3
+          },
+          "split": {
+            "games": 5,
+            "hits": 5
+          },
+          "avg": 3.38,
+          "teamName": "Heat",
+          "sid": "7486580284819898783",
+          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/7486580284819898783",
+          "note": "Over 1.5 in 8 straight games.",
+          "seasonAvg": 2.6,
+          "watch": "hot"
+        },
+        {
+          "id": "2026-12-31-s-nba-401910228-d-mitchell-assists-3.5",
+          "createdAt": "2026-12-31T14:00:56.820Z",
+          "gameStart": "2026-12-31T20:00Z",
+          "gameId": 401910228,
+          "sport": "nba",
+          "kind": "streak",
+          "player": "Donovan Mitchell",
+          "team": "CLE",
+          "opponent": "LAC",
+          "market": "assists",
+          "line": 3.5,
+          "side": "over",
+          "modelProb": 0.7647058823529411,
+          "limitOdds": -325,
+          "mean": 3.5,
+          "price": -325,
+          "book": "Hard Rock",
+          "streak": 5,
+          "home": true,
+          "alt": true,
+          "h2h": {
+            "games": 4,
+            "hits": 4
+          },
+          "split": {
+            "games": 6,
+            "hits": 6
+          },
+          "avg": 5.4,
+          "teamName": "Cavaliers",
+          "sid": "8832188436235551109",
+          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/8832188436235551109",
+          "note": "Over 3.5 in 5 straight games.",
+          "seasonAvg": 5.2
+        },
+        {
+          "id": "2026-12-31-s-nba-401910234-j-brunson-points-19.5",
+          "createdAt": "2026-12-31T14:00:56.820Z",
+          "gameStart": "2027-01-01T02:00Z",
+          "gameId": 401910234,
+          "sport": "nba",
+          "kind": "streak",
+          "player": "Jalen Brunson",
+          "team": "NYK",
+          "opponent": "PHX",
+          "market": "points",
+          "line": 19.5,
+          "side": "over",
+          "modelProb": 0.8098859315589353,
+          "limitOdds": -426,
+          "mean": 19.5,
+          "price": -426,
+          "book": "Hard Rock",
+          "streak": 6,
+          "home": false,
+          "alt": true,
+          "h2h": {
+            "games": 3,
+            "hits": 2
+          },
+          "split": {
+            "games": 15,
+            "hits": 13
+          },
+          "avg": 27.33,
+          "teamName": "Knicks",
+          "sid": "2518210196818493832",
+          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/2518210196818493832",
+          "note": "Over 19.5 in 6 straight games.",
+          "seasonAvg": 25.7
+        }
+      ]
+    },
+    {
+      "date": "2026-12-31",
+      "sport": "nhl",
+      "lockedAt": "2026-12-31T14:04:23.037Z",
+      "rule": 2,
+      "legs": [
+        {
+          "id": "2026-12-31-s-nhl-2026020642-t-stutzle-sog-1.5",
+          "createdAt": "2026-12-31T14:00:56.820Z",
+          "gameStart": "2026-12-31T19:00:00Z",
+          "gameId": 2026020642,
+          "sport": "nhl",
+          "kind": "streak",
+          "player": "Tim Stutzle",
+          "team": "OTT",
+          "opponent": "PIT",
+          "market": "sog",
+          "line": 1.5,
+          "side": "over",
+          "modelProb": 0.7333333333333333,
+          "limitOdds": -275,
+          "mean": 1.5,
+          "price": -275,
+          "book": "Hard Rock",
+          "streak": 8,
+          "home": true,
+          "alt": true,
+          "h2h": {
+            "games": 4,
+            "hits": 4
+          },
+          "split": {
+            "games": 10,
+            "hits": 10
+          },
+          "avg": 2.63,
+          "teamName": "Senators",
+          "sid": "7638944760746607007",
+          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/7638944760746607007",
+          "note": "Over 1.5 in 8 straight games.",
+          "watch": "nhl"
+        },
+        {
+          "id": "2026-12-31-s-nhl-2026020646-j-snuggerud-sog-1.5",
+          "createdAt": "2026-12-31T14:00:56.820Z",
+          "gameStart": "2026-12-31T20:00:00Z",
+          "gameId": 2026020646,
+          "sport": "nhl",
+          "kind": "streak",
+          "player": "Jimmy Snuggerud",
+          "team": "STL",
+          "opponent": "VGK",
+          "market": "sog",
+          "line": 1.5,
+          "side": "over",
+          "modelProb": 0.7647058823529411,
+          "limitOdds": -325,
+          "mean": 1.5,
+          "price": -325,
+          "book": "Hard Rock",
+          "streak": 7,
+          "home": false,
+          "alt": true,
+          "h2h": {
+            "games": 4,
+            "hits": 3
+          },
+          "split": {
+            "games": 8,
+            "hits": 8
+          },
+          "avg": 3.43,
+          "teamName": "Blues",
+          "sid": "766169876445397408",
+          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/766169876445397408",
+          "note": "Over 1.5 in 7 straight games.",
+          "watch": "nhl"
+        },
+        {
+          "id": "2026-12-31-s-nhl-2026020645-r-leonard-sog-1.5",
+          "createdAt": "2026-12-31T14:00:56.820Z",
+          "gameStart": "2026-12-31T19:00:00Z",
+          "gameId": 2026020645,
+          "sport": "nhl",
+          "kind": "streak",
+          "player": "Ryan Leonard",
+          "team": "WAS",
+          "opponent": "CBJ",
+          "market": "sog",
+          "line": 1.5,
+          "side": "over",
+          "modelProb": 0.7894736842105263,
+          "limitOdds": -375,
+          "mean": 1.5,
+          "price": -375,
+          "book": "Hard Rock",
+          "streak": 6,
+          "home": false,
+          "alt": true,
+          "h2h": {
+            "games": 4,
+            "hits": 4
+          },
+          "split": {
+            "games": 20,
+            "hits": 18
+          },
+          "avg": 3.17,
+          "teamName": "Capitals",
+          "sid": "4693069204006502804",
+          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/4693069204006502804",
+          "note": "Over 1.5 in 6 straight games.",
+          "watch": "nhl"
+        }
+      ]
     }
   ]
 }
