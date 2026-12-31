@@ -1,6 +1,6 @@
 {
   "date": "2026-12-31",
-  "gradedAt": "2026-12-31T21:00:52.390Z",
+  "gradedAt": "2026-12-31T22:30:51.596Z",
   "grades": [
     {
       "pickId": "2026-12-31-s-nba-401910226-v-wembanyama-points-24.5",
@@ -571,6 +571,126 @@
       "actual": 5,
       "outcome": "loss",
       "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-31-s-nhl-2026020645-a-protas-sog-1.5",
+      "actual": 4,
+      "outcome": "win",
+      "profitAtLimit": 0.7751937984496124
+    },
+    {
+      "pickId": "2026-12-31-s-nhl-2026020642-t-stutzle-sog-1.5",
+      "actual": 2,
+      "outcome": "win",
+      "profitAtLimit": 0.36363636363636376
+    },
+    {
+      "pickId": "2026-12-31-s-nhl-2026020643-k-dach-assists-0.5",
+      "actual": 0,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-31-s-nhl-2026020643-k-dach-points-0.5",
+      "actual": 0,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-31-s-nhl-2026020644-l-hutson-points-0.5",
+      "actual": 2,
+      "outcome": "win",
+      "profitAtLimit": 0.625
+    },
+    {
+      "pickId": "2026-12-31-s-nhl-2026020642-s-pinto-sog-1.5",
+      "actual": 2,
+      "outcome": "win",
+      "profitAtLimit": 0.4545454545454546
+    },
+    {
+      "pickId": "2026-12-31-s-nhl-2026020645-r-leonard-sog-1.5",
+      "actual": 5,
+      "outcome": "win",
+      "profitAtLimit": 0.2666666666666666
+    },
+    {
+      "pickId": "2026-12-31-s-nhl-2026020645-i-protas-points-0.5",
+      "actual": 1,
+      "outcome": "win",
+      "profitAtLimit": 1.1
+    },
+    {
+      "pickId": "2026-12-31-s-nhl-2026020643-a-debrincat-points-0.5",
+      "actual": 0,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-31-s-nhl-2026020643-s-jarvis-points-0.5",
+      "actual": 0,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-31-s-nhl-2026020643-s-aho-points-0.5",
+      "actual": 1,
+      "outcome": "win",
+      "profitAtLimit": 0.3999999999999999
+    },
+    {
+      "pickId": "2026-12-31-s-nhl-2026020644-a-newhook-sog-0.5",
+      "actual": 2,
+      "outcome": "win",
+      "profitAtLimit": 0.26315789473684204
+    },
+    {
+      "pickId": "2026-12-31-s-nhl-2026020645-a-protas-sog-2.5",
+      "actual": 4,
+      "outcome": "win",
+      "profitAtLimit": 2.2
+    },
+    {
+      "pickId": "2026-12-31-s-nhl-2026020643-w-carrier-sog-0.5",
+      "actual": 2,
+      "outcome": "win",
+      "profitAtLimit": 0.2857142857142856
+    },
+    {
+      "pickId": "2026-12-31-s-nhl-2026020644-c-kreider-sog-0.5",
+      "actual": 0,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-31-s-nhl-2026020644-j-anderson-sog-0.5",
+      "actual": 1,
+      "outcome": "win",
+      "profitAtLimit": 0.25
+    },
+    {
+      "pickId": "2026-12-31-s-nhl-2026020645-s-monahan-sog-0.5",
+      "actual": 2,
+      "outcome": "win",
+      "profitAtLimit": 0.25
+    },
+    {
+      "pickId": "2026-12-31-s-nhl-2026020645-a-beauvillier-sog-0.5",
+      "actual": 0,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-31-s-nhl-2026020645-i-protas-sog-0.5",
+      "actual": 2,
+      "outcome": "win",
+      "profitAtLimit": 0.25
+    },
+    {
+      "pickId": "2026-12-31-s-nhl-2026020644-z-girgensons-sog-0.5",
+      "actual": 1,
+      "outcome": "win",
+      "profitAtLimit": 0.23474178403755874
     }
   ]
 }
