@@ -1,6 +1,6 @@
 {
   "date": "2026-12-30",
-  "gradedAt": "2026-12-31T03:00:53.176Z",
+  "gradedAt": "2026-12-31T03:31:25.958Z",
   "grades": [
     {
       "pickId": "2026-12-30-s-nhl-2026020637-m-schaefer-sog-2.5",
@@ -247,6 +247,234 @@
       "actual": 16,
       "outcome": "win",
       "profitAtLimit": 0.3003003003003002
+    },
+    {
+      "pickId": "2026-12-30-s-nba-401910221-j-shead-stocks-0.5",
+      "actual": 0,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-30-s-nba-401910221-t-young-pra-24.5",
+      "actual": 27,
+      "outcome": "win",
+      "profitAtLimit": 0.3448275862068966
+    },
+    {
+      "pickId": "2026-12-30-s-nba-401910221-t-young-ra-8.5",
+      "actual": 10,
+      "outcome": "win",
+      "profitAtLimit": 0.2597402597402598
+    },
+    {
+      "pickId": "2026-12-30-s-nba-401910221-t-young-rebounds-1.5",
+      "actual": 1,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-30-s-nba-401910221-c-murrayboyles-pr-19.5",
+      "actual": 23,
+      "outcome": "win",
+      "profitAtLimit": 0.4444444444444444
+    },
+    {
+      "pickId": "2026-12-30-s-nba-401910221-c-murrayboyles-points-11.5",
+      "actual": 16,
+      "outcome": "win",
+      "profitAtLimit": 0.33003300330033003
+    },
+    {
+      "pickId": "2026-12-30-s-nba-401910221-c-murrayboyles-pr-18.5",
+      "actual": 23,
+      "outcome": "win",
+      "profitAtLimit": 0.3134796238244515
+    },
+    {
+      "pickId": "2026-12-30-s-nba-401910221-c-murrayboyles-pra-20.5",
+      "actual": 28,
+      "outcome": "win",
+      "profitAtLimit": 0.25
+    },
+    {
+      "pickId": "2026-12-30-s-nba-401910221-a-sarr-threes-1.5",
+      "actual": 2,
+      "outcome": "win",
+      "profitAtLimit": 1.0099999999999998
+    },
+    {
+      "pickId": "2026-12-30-s-nba-401910221-c-murrayboyles-ra-9.5",
+      "actual": 12,
+      "outcome": "win",
+      "profitAtLimit": 0.7092198581560285
+    },
+    {
+      "pickId": "2026-12-30-s-nba-401910221-c-murrayboyles-steals-1.5",
+      "actual": 0,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-30-s-nba-401910221-c-murrayboyles-pra-22.5",
+      "actual": 28,
+      "outcome": "win",
+      "profitAtLimit": 0.40816326530612246
+    },
+    {
+      "pickId": "2026-12-30-s-nba-401910221-c-murrayboyles-ra-8.5",
+      "actual": 12,
+      "outcome": "win",
+      "profitAtLimit": 0.392156862745098
+    },
+    {
+      "pickId": "2026-12-30-s-nba-401910221-c-murrayboyles-rebounds-5.5",
+      "actual": 7,
+      "outcome": "win",
+      "profitAtLimit": 0.3846153846153846
+    },
+    {
+      "pickId": "2026-12-30-s-nba-401910221-c-murrayboyles-pra-21.5",
+      "actual": 28,
+      "outcome": "win",
+      "profitAtLimit": 0.3134796238244515
+    },
+    {
+      "pickId": "2026-12-30-s-nba-401910221-c-murrayboyles-ra-7.5",
+      "actual": 12,
+      "outcome": "win",
+      "profitAtLimit": 0.25
+    },
+    {
+      "pickId": "2026-12-30-s-nba-401910221-j-shead-steals-0.5",
+      "actual": 0,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-30-s-nba-401910221-t-young-rebounds-2.5",
+      "actual": 1,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-30-s-nba-401910221-a-dybantsa-assists-2.5",
+      "actual": 2,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-30-s-nba-401910221-t-young-pra-26.5",
+      "actual": 27,
+      "outcome": "win",
+      "profitAtLimit": 0.42553191489361697
+    },
+    {
+      "pickId": "2026-12-30-s-nba-401910221-t-young-pra-25.5",
+      "actual": 27,
+      "outcome": "win",
+      "profitAtLimit": 0.33333333333333326
+    },
+    {
+      "pickId": "2026-12-30-s-nhl-2026020639-j-peterka-sog-1.5",
+      "actual": 3,
+      "outcome": "win",
+      "profitAtLimit": 0.5555555555555556
+    },
+    {
+      "pickId": "2026-12-30-s-nhl-2026020639-e-bouchard-points-0.5",
+      "actual": 2,
+      "outcome": "win",
+      "profitAtLimit": 0.4545454545454546
+    },
+    {
+      "pickId": "2026-12-30-s-nhl-2026020639-c-mcdavid-goals-0.5",
+      "actual": 0,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-30-s-nhl-2026020639-l-draisaitl-assists-0.5",
+      "actual": 1,
+      "outcome": "win",
+      "profitAtLimit": 0.5714285714285714
+    },
+    {
+      "pickId": "2026-12-30-s-nhl-2026020639-v-podkolzin-sog-1.5",
+      "actual": 2,
+      "outcome": "win",
+      "profitAtLimit": 0.3999999999999999
+    },
+    {
+      "pickId": "2026-12-30-s-nhl-2026020639-l-draisaitl-points-1.5",
+      "actual": 1,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-30-s-nhl-2026020639-c-mcdavid-points-1.5",
+      "actual": 2,
+      "outcome": "win",
+      "profitAtLimit": 0.8333333333333335
+    },
+    {
+      "pickId": "2026-12-30-s-nhl-2026020639-c-mcdavid-assists-0.5",
+      "actual": 2,
+      "outcome": "win",
+      "profitAtLimit": 0.4347826086956521
+    },
+    {
+      "pickId": "2026-12-30-s-nba-401910221-t-young-pra-23.5",
+      "actual": 27,
+      "outcome": "win",
+      "profitAtLimit": 0.25
+    },
+    {
+      "pickId": "2026-12-30-s-nba-401910221-c-murrayboyles-pr-17.5",
+      "actual": 23,
+      "outcome": "win",
+      "profitAtLimit": 0.2666666666666666
+    },
+    {
+      "pickId": "2026-12-30-s-nba-401910221-a-graves-rebounds-3.5",
+      "actual": 2,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-30-s-nba-401910221-c-murrayboyles-pra-19.5",
+      "actual": 28,
+      "outcome": "win",
+      "profitAtLimit": 0.2597402597402598
+    },
+    {
+      "pickId": "2026-12-30-s-nba-401910221-t-johnson-rebounds-1.5",
+      "actual": 3,
+      "outcome": "win",
+      "profitAtLimit": 0.34013605442176864
+    },
+    {
+      "pickId": "2026-12-30-s-nba-401910221-j-battle-rebounds-2.5",
+      "actual": 5,
+      "outcome": "win",
+      "profitAtLimit": 0.2702702702702702
+    },
+    {
+      "pickId": "2026-12-30-s-nba-401910221-j-battle-pr-9.5",
+      "actual": 13,
+      "outcome": "win",
+      "profitAtLimit": 0.36496350364963503
+    },
+    {
+      "pickId": "2026-12-30-s-nba-401910221-j-battle-pra-9.5",
+      "actual": 14,
+      "outcome": "win",
+      "profitAtLimit": 0.2762430939226519
+    },
+    {
+      "pickId": "2026-12-30-s-nhl-2026020639-l-draisaitl-points-0.5",
+      "actual": 1,
+      "outcome": "win",
+      "profitAtLimit": 0.25
     }
   ]
 }
