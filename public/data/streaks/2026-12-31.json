@@ -4648,7 +4648,8 @@
       "avg": 14.33,
       "teamName": "Knicks",
       "note": "Over 11.5 in 6 straight games.",
-      "seasonAvg": 11.6
+      "seasonAvg": 11.6,
+      "underPrice": 120
     },
     {
       "id": "2026-12-31-s-nba-401910228-b-miller-ra-6.5",
@@ -6541,7 +6542,11 @@
       "teamName": "Timberwolves",
       "note": "Over 23.5 in 6 straight games.",
       "seasonAvg": 23.1,
-      "watch": "hot"
+      "watch": "hot",
+      "split": {
+        "games": 20,
+        "hits": 8
+      }
     },
     {
       "id": "2026-12-31-s-nba-401910234-j-brunson-points-21.5",
@@ -7231,7 +7236,11 @@
       "teamName": "Timberwolves",
       "note": "Over 22.5 in 6 straight games.",
       "seasonAvg": 23.1,
-      "watch": "hot"
+      "watch": "hot",
+      "split": {
+        "games": 20,
+        "hits": 8
+      }
     },
     {
       "id": "2026-12-31-s-nba-401910233-a-mara-points-9.5",
@@ -8908,7 +8917,11 @@
       "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/257321259524817290",
       "note": "Over 11.5 in 5 straight games.",
       "seasonAvg": 10.9,
-      "watch": "hot"
+      "watch": "hot",
+      "split": {
+        "games": 10,
+        "hits": 2
+      }
     },
     {
       "id": "2026-12-31-s-nba-401910231-t-bilodeau-threes-0.5",
@@ -9198,7 +9211,15 @@
       "teamName": "Timberwolves",
       "note": "Over 25.5 in 5 straight games.",
       "seasonAvg": 23.1,
-      "watch": "hot"
+      "watch": "hot",
+      "h2h": {
+        "games": 15,
+        "hits": 7
+      },
+      "split": {
+        "games": 10,
+        "hits": 2
+      }
     },
     {
       "id": "2026-12-31-s-nba-401910228-b-miller-pra-15.5",
@@ -14348,6 +14369,133 @@
       "avg": 86.6,
       "teamName": "Ravens",
       "note": "Over 39.5 in 5 straight games."
+    },
+    {
+      "id": "2026-12-31-s-nba-401910232-z-williamson-rebounds-1.5",
+      "createdAt": "2026-12-31T20:43:25.378Z",
+      "gameStart": "2027-01-01T01:00Z",
+      "gameId": 401910232,
+      "sport": "nba",
+      "kind": "streak",
+      "player": "Zion Williamson",
+      "team": "NOP",
+      "opponent": "LAL",
+      "market": "rebounds",
+      "line": 1.5,
+      "side": "over",
+      "modelProb": 0.6710526315789473,
+      "limitOdds": -204,
+      "mean": 1.5,
+      "price": -204,
+      "book": "Polymarket",
+      "streak": 20,
+      "home": true,
+      "alt": false,
+      "h2h": {
+        "games": 5,
+        "hits": 5
+      },
+      "split": {
+        "games": 20,
+        "hits": 20
+      },
+      "avg": 5.5,
+      "teamName": "Pelicans",
+      "note": "Over 1.5 in 20 straight games.",
+      "seasonAvg": 5.4
+    },
+    {
+      "id": "2026-12-31-s-nba-401910230-r-gobert-pra-21.5",
+      "createdAt": "2026-12-31T20:43:25.378Z",
+      "gameStart": "2026-12-31T21:00Z",
+      "gameId": 401910230,
+      "sport": "nba",
+      "kind": "streak",
+      "player": "Rudy Gobert",
+      "team": "MIN",
+      "opponent": "DEN",
+      "market": "pra",
+      "line": 21.5,
+      "side": "over",
+      "modelProb": 0.7967479674796748,
+      "limitOdds": -392,
+      "mean": 21.5,
+      "price": -392,
+      "book": "Fanduel",
+      "streak": 6,
+      "home": true,
+      "alt": true,
+      "h2h": {
+        "games": 15,
+        "hits": 9
+      },
+      "split": {
+        "games": 20,
+        "hits": 8
+      },
+      "avg": 33.83,
+      "teamName": "Timberwolves",
+      "note": "Over 21.5 in 6 straight games.",
+      "seasonAvg": 23.1,
+      "watch": "hot"
+    },
+    {
+      "id": "2026-12-31-s-nba-401910231-t-bilodeau-pra-8.5",
+      "createdAt": "2026-12-31T20:43:25.378Z",
+      "gameStart": "2026-12-31T23:00Z",
+      "gameId": 401910231,
+      "sport": "nba",
+      "kind": "streak",
+      "player": "Tyler Bilodeau",
+      "team": "BKN",
+      "opponent": "SAC",
+      "market": "pra",
+      "line": 8.5,
+      "side": "over",
+      "modelProb": 0.6453900709219857,
+      "limitOdds": -182,
+      "mean": 8.5,
+      "price": -182,
+      "book": "Betano",
+      "streak": 5,
+      "home": false,
+      "alt": true,
+      "split": {
+        "games": 3,
+        "hits": 2
+      },
+      "avg": 14.6,
+      "teamName": "Nets",
+      "note": "Over 8.5 in 5 straight games."
+    },
+    {
+      "id": "2026-12-31-s-nba-401910230-j-strawther-pra-12.5",
+      "createdAt": "2026-12-31T20:43:25.378Z",
+      "gameStart": "2026-12-31T21:00Z",
+      "gameId": 401910230,
+      "sport": "nba",
+      "kind": "streak",
+      "player": "Julian Strawther",
+      "team": "DEN",
+      "opponent": "MIN",
+      "market": "pra",
+      "line": 12.5,
+      "side": "over",
+      "modelProb": 0.8,
+      "limitOdds": -400,
+      "mean": 12.5,
+      "price": -400,
+      "book": "Fanatics",
+      "streak": 5,
+      "home": false,
+      "alt": true,
+      "split": {
+        "games": 6,
+        "hits": 6
+      },
+      "avg": 20.2,
+      "teamName": "Nuggets",
+      "note": "Over 12.5 in 5 straight games."
     }
   ],
   "tickets": [],
