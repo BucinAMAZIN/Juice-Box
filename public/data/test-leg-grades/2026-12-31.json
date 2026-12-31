@@ -1,0 +1,18 @@
+{
+  "date": "2026-12-31",
+  "gradedAt": "2026-12-31T22:06:33.094Z",
+  "grades": [
+    {
+      "pickId": "2026-12-31-w-nhl-2026020643-s-walker-sog-0.5",
+      "actual": 3,
+      "outcome": "win",
+      "profitAtLimit": 0.18214936247723124
+    },
+    {
+      "pickId": "2026-12-31-w-nhl-2026020643-e-finnie-sog-0.5",
+      "actual": 3,
+      "outcome": "win",
+      "profitAtLimit": 0.19999999999999996
+    }
+  ]
+}
