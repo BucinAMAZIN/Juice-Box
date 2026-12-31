@@ -13814,7 +13814,11 @@
       },
       "avg": 1,
       "teamName": "Bengals",
-      "note": "Over 0.5 in 5 straight games."
+      "note": "Over 0.5 in 5 straight games.",
+      "h2h": {
+        "games": 1,
+        "hits": 0
+      }
     },
     {
       "id": "2026-12-31-s-nhl-2026020643-w-carrier-sog-0.5",
