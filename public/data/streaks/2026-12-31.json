@@ -9225,7 +9225,11 @@
       "teamName": "Clippers",
       "note": "Over 15.5 in 5 straight games.",
       "seasonAvg": 9.9,
-      "watch": "hot"
+      "watch": "hot",
+      "split": {
+        "games": 9,
+        "hits": 1
+      }
     },
     {
       "id": "2026-12-31-s-nba-401910226-n-reid-steals-0.5",
@@ -11054,7 +11058,11 @@
       "sid": "7169441310580015506",
       "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/7169441310580015506",
       "note": "Over 2.5 in 5 straight games.",
-      "seasonAvg": 4.3
+      "seasonAvg": 4.3,
+      "split": {
+        "games": 4,
+        "hits": 1
+      }
     },
     {
       "id": "2026-12-31-s-nba-401910230-m-bagley-rebounds-2.5",
@@ -13579,7 +13587,11 @@
       "teamName": "Clippers",
       "note": "Over 5.5 in 6 straight games.",
       "seasonAvg": 5.7,
-      "watch": "hot"
+      "watch": "hot",
+      "split": {
+        "games": 13,
+        "hits": 4
+      }
     },
     {
       "id": "2026-12-31-s-nba-401910227-k-ware-points-11.5",
@@ -14211,6 +14223,131 @@
       "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/1324443244190368136",
       "note": "Over 0.5 in 5 straight games.",
       "watch": "nhl"
+    },
+    {
+      "id": "2026-12-31-s-nba-401910234-k-maluach-stocks-0.5",
+      "createdAt": "2026-12-31T19:01:01.369Z",
+      "gameStart": "2027-01-01T02:00Z",
+      "gameId": 401910234,
+      "sport": "nba",
+      "kind": "streak",
+      "player": "Khaman Maluach",
+      "team": "PHX",
+      "opponent": "NYK",
+      "market": "stocks",
+      "line": 0.5,
+      "side": "over",
+      "modelProb": 0.7894736842105263,
+      "limitOdds": -375,
+      "mean": 0.5,
+      "price": -375,
+      "book": "Fanatics",
+      "streak": 7,
+      "home": true,
+      "alt": true,
+      "split": {
+        "games": 7,
+        "hits": 6
+      },
+      "avg": 2.29,
+      "teamName": "Suns",
+      "note": "Over 0.5 in 7 straight games.",
+      "seasonAvg": 1.4,
+      "watch": "hot"
+    },
+    {
+      "id": "2026-12-31-s-nba-401910232-s-bey-points-7.5",
+      "createdAt": "2026-12-31T19:01:01.369Z",
+      "gameStart": "2027-01-01T01:00Z",
+      "gameId": 401910232,
+      "sport": "nba",
+      "kind": "streak",
+      "player": "Saddiq Bey",
+      "team": "NOP",
+      "opponent": "LAL",
+      "market": "points",
+      "line": 7.5,
+      "side": "over",
+      "modelProb": 0.7991967871485944,
+      "limitOdds": -398,
+      "mean": 7.5,
+      "price": -398,
+      "book": "Draftkings",
+      "streak": 7,
+      "home": true,
+      "alt": true,
+      "h2h": {
+        "games": 5,
+        "hits": 4
+      },
+      "split": {
+        "games": 5,
+        "hits": 5
+      },
+      "avg": 14.43,
+      "teamName": "Pelicans",
+      "note": "Over 7.5 in 7 straight games.",
+      "seasonAvg": 14.3
+    },
+    {
+      "id": "2026-12-31-s-nba-401910228-b-miller-pr-8.5",
+      "createdAt": "2026-12-31T19:01:01.369Z",
+      "gameStart": "2026-12-31T20:00Z",
+      "gameId": 401910228,
+      "sport": "nba",
+      "kind": "streak",
+      "player": "Baba Miller",
+      "team": "LAC",
+      "opponent": "CLE",
+      "market": "pr",
+      "line": 8.5,
+      "side": "over",
+      "modelProb": 0.7777777777777779,
+      "limitOdds": -350,
+      "mean": 8.5,
+      "price": -350,
+      "book": "Fanatics",
+      "streak": 6,
+      "home": false,
+      "alt": true,
+      "avg": 18.17,
+      "teamName": "Clippers",
+      "note": "Over 8.5 in 6 straight games.",
+      "seasonAvg": 8.7,
+      "watch": "hot"
+    },
+    {
+      "id": "2026-12-31-s-nfl-401873156-j-hill-rushRecYds-39.5",
+      "createdAt": "2026-12-31T19:01:01.369Z",
+      "gameStart": "2027-01-01T01:15Z",
+      "gameId": 401873156,
+      "sport": "nfl",
+      "kind": "streak",
+      "player": "Justice Hill",
+      "team": "BAL",
+      "opponent": "CIN",
+      "market": "rushRecYds",
+      "line": 39.5,
+      "side": "over",
+      "modelProb": 0.8,
+      "limitOdds": -400,
+      "mean": 39.5,
+      "price": -400,
+      "book": "Fanatics",
+      "streak": 5,
+      "home": false,
+      "alt": true,
+      "h2h": {
+        "games": 3,
+        "hits": 0
+      },
+      "split": {
+        "games": 3,
+        "hits": 3
+      },
+      "avg": 86.6,
+      "teamName": "Ravens",
+      "note": "Over 39.5 in 5 straight games."
     }
   ],
   "tickets": [],
