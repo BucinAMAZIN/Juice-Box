@@ -96,6 +96,30 @@
       "teamName": "Red Wings",
       "home": true,
       "note": "Hard Rock line from the wider NHL pool (not on a streak list)."
+    },
+    {
+      "id": "2026-12-31-w-nhl-2026020647-m-weegar-sog-0.5",
+      "createdAt": "2026-12-31T09:02:35.188Z",
+      "gameStart": "2026-12-31T23:00:00Z",
+      "gameId": 2026020647,
+      "sport": "nhl",
+      "kind": "streak",
+      "player": "MacKenzie Weegar",
+      "team": "UTA",
+      "opponent": "COL",
+      "market": "sog",
+      "line": 0.5,
+      "side": "over",
+      "modelProb": 0.8098859315589354,
+      "limitOdds": -426,
+      "mean": 0.5,
+      "price": -426,
+      "book": "Hard Rock",
+      "sid": "8167015830217949573",
+      "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/8167015830217949573",
+      "teamName": "Mammoth",
+      "home": true,
+      "note": "Hard Rock line from the wider NHL pool (not on a streak list)."
     }
   ]
 }
