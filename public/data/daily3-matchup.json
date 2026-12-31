@@ -5288,12 +5288,12 @@
     {
       "date": "2026-12-31",
       "sport": "nhl",
-      "lockedAt": "2026-12-31T16:27:29.526Z",
+      "lockedAt": "2026-12-31T17:02:52.149Z",
       "rule": 3,
       "legs": [
         {
           "id": "2026-12-31-w-nhl-2026020643-e-finnie-sog-0.5",
-          "createdAt": "2026-12-31T16:27:29.526Z",
+          "createdAt": "2026-12-31T17:02:52.149Z",
           "gameStart": "2026-12-31T19:00:00Z",
           "gameId": 2026020643,
           "sport": "nhl",
@@ -5304,10 +5304,10 @@
           "market": "sog",
           "line": 0.5,
           "side": "over",
-          "modelProb": 0.8333333333333334,
-          "limitOdds": -500,
+          "modelProb": 0.8402555910543131,
+          "limitOdds": -526,
           "mean": 0.5,
-          "price": -500,
+          "price": -526,
           "book": "Hard Rock",
           "sid": "2016064733209297317",
           "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/2016064733209297317",
@@ -5317,7 +5317,7 @@
         },
         {
           "id": "2026-12-31-w-nhl-2026020648-n-pionk-sog-0.5",
-          "createdAt": "2026-12-31T16:27:29.526Z",
+          "createdAt": "2026-12-31T17:02:52.149Z",
           "gameStart": "2027-01-01T01:00:00Z",
           "gameId": 2026020648,
           "sport": "nhl",
@@ -5341,7 +5341,7 @@
         },
         {
           "id": "2026-12-31-w-nhl-2026020647-m-weegar-sog-0.5",
-          "createdAt": "2026-12-31T16:27:29.526Z",
+          "createdAt": "2026-12-31T17:02:52.149Z",
           "gameStart": "2026-12-31T23:00:00Z",
           "gameId": 2026020647,
           "sport": "nhl",
