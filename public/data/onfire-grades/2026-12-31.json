@@ -1,6 +1,6 @@
 {
   "date": "2026-12-31",
-  "gradedAt": "2026-12-31T22:10:04.826Z",
+  "gradedAt": "2026-12-31T23:04:45.386Z",
   "grades": [
     {
       "pickId": "2026-12-31-f-nba-401910226-n-reid-pra-34.5",
@@ -1097,6 +1097,1152 @@
     {
       "pickId": "2026-12-31-f-nhl-2026020644-i-mikheyev-sog-0.5",
       "actual": 0,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-31-f-nba-401910229-a-nesmith-pra-21.5",
+      "actual": 24,
+      "outcome": "win",
+      "profitAtLimit": 1.0499999999999998
+    },
+    {
+      "pickId": "2026-12-31-f-nba-401910229-a-nesmith-pr-18.5",
+      "actual": 21,
+      "outcome": "win",
+      "profitAtLimit": 0.9090909090909092
+    },
+    {
+      "pickId": "2026-12-31-f-nba-401910228-y-niederhauser-pr-10.5",
+      "actual": 30,
+      "outcome": "win",
+      "profitAtLimit": 0.9090909090909092
+    },
+    {
+      "pickId": "2026-12-31-f-nba-401910229-t-mcconnell-ra-6.5",
+      "actual": 4,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-31-f-nba-401910229-a-nesmith-pra-20.5",
+      "actual": 24,
+      "outcome": "win",
+      "profitAtLimit": 0.8333333333333335
+    },
+    {
+      "pickId": "2026-12-31-f-nba-401910229-t-dasilva-pra-18.5",
+      "actual": 14,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-31-f-nba-401910229-p-siakam-pra-28.5",
+      "actual": 16,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-31-f-nba-401910229-a-nesmith-points-13.5",
+      "actual": 20,
+      "outcome": "win",
+      "profitAtLimit": 0.7751937984496124
+    },
+    {
+      "pickId": "2026-12-31-f-nba-401910227-k-ware-assists-1.5",
+      "actual": 4,
+      "outcome": "win",
+      "profitAtLimit": 0.7692307692307692
+    },
+    {
+      "pickId": "2026-12-31-f-nba-401910229-a-nesmith-pa-16.5",
+      "actual": 23,
+      "outcome": "win",
+      "profitAtLimit": 0.7299270072992701
+    },
+    {
+      "pickId": "2026-12-31-f-nba-401910229-a-nesmith-pra-21",
+      "actual": 24,
+      "outcome": "win",
+      "profitAtLimit": 0.7299270072992701
+    },
+    {
+      "pickId": "2026-12-31-f-nba-401910229-a-nesmith-pr-17.5",
+      "actual": 21,
+      "outcome": "win",
+      "profitAtLimit": 0.7142857142857144
+    },
+    {
+      "pickId": "2026-12-31-f-nba-401910229-a-nesmith-pra-19.5",
+      "actual": 24,
+      "outcome": "win",
+      "profitAtLimit": 0.6993006993006992
+    },
+    {
+      "pickId": "2026-12-31-f-nba-401910229-p-siakam-points-19.5",
+      "actual": 9,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-31-f-nba-401910229-p-siakam-pr-24.5",
+      "actual": 13,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-31-f-nba-401910229-p-siakam-pra-27.5",
+      "actual": 16,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-31-f-nba-401910229-t-dasilva-pra-17.5",
+      "actual": 14,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-31-f-nba-401910229-t-dasilva-pr-15.5",
+      "actual": 13,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-31-f-nba-401910229-a-nesmith-points-12.5",
+      "actual": 20,
+      "outcome": "win",
+      "profitAtLimit": 0.5494505494505495
+    },
+    {
+      "pickId": "2026-12-31-f-nba-401910229-t-mcconnell-rebounds-1.5",
+      "actual": 2,
+      "outcome": "win",
+      "profitAtLimit": 0.5405405405405406
+    },
+    {
+      "pickId": "2026-12-31-f-nba-401910229-a-nesmith-pr-16.5",
+      "actual": 21,
+      "outcome": "win",
+      "profitAtLimit": 0.5405405405405406
+    },
+    {
+      "pickId": "2026-12-31-f-nba-401910229-p-siakam-points-18.5",
+      "actual": 9,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-31-f-nba-401910229-p-siakam-pra-26.5",
+      "actual": 16,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-31-f-nba-401910229-a-nesmith-pra-18.5",
+      "actual": 24,
+      "outcome": "win",
+      "profitAtLimit": 0.5291005291005291
+    },
+    {
+      "pickId": "2026-12-31-f-nba-401910229-p-siakam-pr-23.5",
+      "actual": 13,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-31-f-nba-401910229-n-vucevic-rebounds-6.5",
+      "actual": 9,
+      "outcome": "win",
+      "profitAtLimit": 0.5128205128205128
+    },
+    {
+      "pickId": "2026-12-31-f-nba-401910227-k-flemings-points-10.5",
+      "actual": 12,
+      "outcome": "win",
+      "profitAtLimit": 0.5
+    },
+    {
+      "pickId": "2026-12-31-f-nba-401910229-t-mcconnell-assists-3.5",
+      "actual": 2,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-31-f-nba-401910227-o-okongwu-threes-1.5",
+      "actual": 1,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-31-f-nba-401910228-a-gordon-ra-7.5",
+      "actual": 8,
+      "outcome": "win",
+      "profitAtLimit": 0.5
+    },
+    {
+      "pickId": "2026-12-31-f-nba-401910229-t-mcconnell-ra-5.5",
+      "actual": 4,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-31-f-nba-401910229-a-nesmith-points-11.5",
+      "actual": 20,
+      "outcome": "win",
+      "profitAtLimit": 0.4545454545454546
+    },
+    {
+      "pickId": "2026-12-31-f-nba-401910229-a-nesmith-threes-1.5",
+      "actual": 1,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-31-f-nba-401910227-o-okongwu-pr-20.5",
+      "actual": 22,
+      "outcome": "win",
+      "profitAtLimit": 0.4545454545454546
+    },
+    {
+      "pickId": "2026-12-31-f-nba-401910229-t-dasilva-pra-16.5",
+      "actual": 14,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-31-f-nba-401910229-p-siakam-points-17.5",
+      "actual": 9,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-31-f-nba-401910228-y-niederhauser-points-4.5",
+      "actual": 21,
+      "outcome": "win",
+      "profitAtLimit": 0.44052863436123335
+    },
+    {
+      "pickId": "2026-12-31-f-nba-401910229-a-nesmith-assists-1.5",
+      "actual": 3,
+      "outcome": "win",
+      "profitAtLimit": 0.4347826086956521
+    },
+    {
+      "pickId": "2026-12-31-f-nba-401910228-s-merrill-assists-1.5",
+      "actual": 3,
+      "outcome": "win",
+      "profitAtLimit": 0.4347826086956521
+    },
+    {
+      "pickId": "2026-12-31-f-nba-401910229-t-dasilva-pr-14.5",
+      "actual": 13,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-31-f-nba-401910228-j-harden-points-16.5",
+      "actual": 19,
+      "outcome": "win",
+      "profitAtLimit": 0.40816326530612246
+    },
+    {
+      "pickId": "2026-12-31-f-nba-401910227-z-ejiofor-pra-11.5",
+      "actual": 17,
+      "outcome": "win",
+      "profitAtLimit": 0.40816326530612246
+    },
+    {
+      "pickId": "2026-12-31-f-nba-401910229-p-siakam-pr-22.5",
+      "actual": 13,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-31-f-nba-401910229-p-siakam-pra-25.5",
+      "actual": 16,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-31-f-nba-401910229-a-nesmith-pr-15.5",
+      "actual": 21,
+      "outcome": "win",
+      "profitAtLimit": 0.392156862745098
+    },
+    {
+      "pickId": "2026-12-31-f-nba-401910227-o-okongwu-pra-22.5",
+      "actual": 25,
+      "outcome": "win",
+      "profitAtLimit": 0.392156862745098
+    },
+    {
+      "pickId": "2026-12-31-f-nba-401910227-k-flemings-points-9.5",
+      "actual": 12,
+      "outcome": "win",
+      "profitAtLimit": 0.3846153846153846
+    },
+    {
+      "pickId": "2026-12-31-f-nba-401910227-o-okongwu-pr-19.5",
+      "actual": 22,
+      "outcome": "win",
+      "profitAtLimit": 0.3802281368821292
+    },
+    {
+      "pickId": "2026-12-31-f-nba-401910228-j-harden-points-15.5",
+      "actual": 19,
+      "outcome": "win",
+      "profitAtLimit": 0.37735849056603765
+    },
+    {
+      "pickId": "2026-12-31-f-nba-401910229-a-nesmith-pr-14.5",
+      "actual": 21,
+      "outcome": "win",
+      "profitAtLimit": 0.36363636363636376
+    },
+    {
+      "pickId": "2026-12-31-f-nba-401910229-p-siakam-pra-24.5",
+      "actual": 16,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-31-f-nba-401910229-a-nesmith-pra-17.5",
+      "actual": 24,
+      "outcome": "win",
+      "profitAtLimit": 0.36363636363636376
+    },
+    {
+      "pickId": "2026-12-31-f-nba-401910229-t-dasilva-pra-15.5",
+      "actual": 14,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-31-f-nba-401910228-a-gordon-pra-18.5",
+      "actual": 15,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-31-f-nba-401910229-a-nembhard-ra-8.5",
+      "actual": 9,
+      "outcome": "win",
+      "profitAtLimit": 0.34013605442176864
+    },
+    {
+      "pickId": "2026-12-31-f-nba-401910229-t-dasilva-points-9.5",
+      "actual": 11,
+      "outcome": "win",
+      "profitAtLimit": 0.33333333333333326
+    },
+    {
+      "pickId": "2026-12-31-f-nba-401910227-z-ejiofor-points-5.5",
+      "actual": 7,
+      "outcome": "win",
+      "profitAtLimit": 0.33333333333333326
+    },
+    {
+      "pickId": "2026-12-31-f-nba-401910228-a-gordon-pr-15.5",
+      "actual": 13,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-31-f-nba-401910228-e-mobley-pr-21.5",
+      "actual": 31,
+      "outcome": "win",
+      "profitAtLimit": 0.33333333333333326
+    },
+    {
+      "pickId": "2026-12-31-f-nba-401910227-z-ejiofor-pra-10.5",
+      "actual": 17,
+      "outcome": "win",
+      "profitAtLimit": 0.33333333333333326
+    },
+    {
+      "pickId": "2026-12-31-f-nba-401910229-p-siakam-pr-21.5",
+      "actual": 13,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-31-f-nba-401910228-a-gordon-pr-14.5",
+      "actual": 13,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-31-f-nba-401910229-t-dasilva-pr-13.5",
+      "actual": 13,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-31-f-nba-401910228-e-mobley-ra-9.5",
+      "actual": 14,
+      "outcome": "win",
+      "profitAtLimit": 0.31746031746031744
+    },
+    {
+      "pickId": "2026-12-31-f-nba-401910227-o-okongwu-points-11.5",
+      "actual": 13,
+      "outcome": "win",
+      "profitAtLimit": 0.3154574132492114
+    },
+    {
+      "pickId": "2026-12-31-f-nba-401910227-k-flemings-pr-12.5",
+      "actual": 17,
+      "outcome": "win",
+      "profitAtLimit": 0.3134796238244515
+    },
+    {
+      "pickId": "2026-12-31-f-nba-401910227-c-mccollum-ra-3.5",
+      "actual": 5,
+      "outcome": "win",
+      "profitAtLimit": 0.3134796238244515
+    },
+    {
+      "pickId": "2026-12-31-f-nba-401910229-t-mcconnell-ra-4.5",
+      "actual": 4,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-31-f-nba-401910227-o-okongwu-pra-21.5",
+      "actual": 25,
+      "outcome": "win",
+      "profitAtLimit": 0.3134796238244515
+    },
+    {
+      "pickId": "2026-12-31-f-nba-401910228-s-merrill-pra-11.5",
+      "actual": 17,
+      "outcome": "win",
+      "profitAtLimit": 0.30959752321981426
+    },
+    {
+      "pickId": "2026-12-31-f-nba-401910229-t-dasilva-pra-14.5",
+      "actual": 14,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-31-f-nba-401910228-j-allen-points-9.5",
+      "actual": 17,
+      "outcome": "win",
+      "profitAtLimit": 0.3076923076923077
+    },
+    {
+      "pickId": "2026-12-31-f-nba-401910228-p-watson-rebounds-2.5",
+      "actual": 4,
+      "outcome": "win",
+      "profitAtLimit": 0.3076923076923077
+    },
+    {
+      "pickId": "2026-12-31-f-nba-401910228-d-mitchell-assists-3.5",
+      "actual": 9,
+      "outcome": "win",
+      "profitAtLimit": 0.3076923076923077
+    },
+    {
+      "pickId": "2026-12-31-f-nba-401910227-k-flemings-assists-4.5",
+      "actual": 7,
+      "outcome": "win",
+      "profitAtLimit": 0.3076923076923077
+    },
+    {
+      "pickId": "2026-12-31-f-nba-401910228-j-harden-threes-1.5",
+      "actual": 3,
+      "outcome": "win",
+      "profitAtLimit": 0.3076923076923077
+    },
+    {
+      "pickId": "2026-12-31-f-nba-401910228-s-merrill-threes-1.5",
+      "actual": 2,
+      "outcome": "win",
+      "profitAtLimit": 0.3076923076923077
+    },
+    {
+      "pickId": "2026-12-31-f-nba-401910229-p-siakam-points-16.5",
+      "actual": 9,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-31-f-nba-401910227-o-okongwu-pr-18.5",
+      "actual": 22,
+      "outcome": "win",
+      "profitAtLimit": 0.2941176470588236
+    },
+    {
+      "pickId": "2026-12-31-f-nba-401910229-t-dasilva-rebounds-2.5",
+      "actual": 2,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-31-f-nba-401910228-d-mitchell-threes-1.5",
+      "actual": 3,
+      "outcome": "win",
+      "profitAtLimit": 0.2857142857142856
+    },
+    {
+      "pickId": "2026-12-31-f-nba-401910227-z-ejiofor-pr-8.5",
+      "actual": 16,
+      "outcome": "win",
+      "profitAtLimit": 0.2857142857142856
+    },
+    {
+      "pickId": "2026-12-31-f-nba-401910229-n-vucevic-ra-7.5",
+      "actual": 13,
+      "outcome": "win",
+      "profitAtLimit": 0.2857142857142856
+    },
+    {
+      "pickId": "2026-12-31-f-nba-401910227-k-ware-pra-23.5",
+      "actual": 46,
+      "outcome": "win",
+      "profitAtLimit": 0.2857142857142856
+    },
+    {
+      "pickId": "2026-12-31-f-nba-401910227-k-flemings-points-8.5",
+      "actual": 12,
+      "outcome": "win",
+      "profitAtLimit": 0.28011204481792706
+    },
+    {
+      "pickId": "2026-12-31-f-nba-401910229-p-siakam-points-15.5",
+      "actual": 9,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-31-f-nba-401910228-a-gordon-points-9.5",
+      "actual": 7,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-31-f-nba-401910229-n-vucevic-rebounds-5.5",
+      "actual": 9,
+      "outcome": "win",
+      "profitAtLimit": 0.2666666666666666
+    },
+    {
+      "pickId": "2026-12-31-f-nba-401910229-a-nembhard-assists-5.5",
+      "actual": 5,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-31-f-nba-401910227-k-ware-pr-21.5",
+      "actual": 42,
+      "outcome": "win",
+      "profitAtLimit": 0.2666666666666666
+    },
+    {
+      "pickId": "2026-12-31-f-nba-401910228-a-gordon-ra-6.5",
+      "actual": 8,
+      "outcome": "win",
+      "profitAtLimit": 0.2666666666666666
+    },
+    {
+      "pickId": "2026-12-31-f-nba-401910227-z-ejiofor-pra-9.5",
+      "actual": 17,
+      "outcome": "win",
+      "profitAtLimit": 0.2666666666666666
+    },
+    {
+      "pickId": "2026-12-31-f-nba-401910229-a-nesmith-pra-16.5",
+      "actual": 24,
+      "outcome": "win",
+      "profitAtLimit": 0.2666666666666666
+    },
+    {
+      "pickId": "2026-12-31-f-nba-401910228-a-gordon-pra-17.5",
+      "actual": 15,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-31-f-nba-401910229-p-siakam-pr-20.5",
+      "actual": 13,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-31-f-nba-401910229-p-siakam-pra-23.5",
+      "actual": 16,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-31-f-nba-401910229-a-nesmith-points-9.5",
+      "actual": 20,
+      "outcome": "win",
+      "profitAtLimit": 0.25
+    },
+    {
+      "pickId": "2026-12-31-f-nba-401910228-j-harden-points-14.5",
+      "actual": 19,
+      "outcome": "win",
+      "profitAtLimit": 0.25
+    },
+    {
+      "pickId": "2026-12-31-f-nba-401910229-a-nesmith-points-10.5",
+      "actual": 20,
+      "outcome": "win",
+      "profitAtLimit": 0.25
+    },
+    {
+      "pickId": "2026-12-31-f-nba-401910229-a-black-rebounds-2.5",
+      "actual": 7,
+      "outcome": "win",
+      "profitAtLimit": 0.25
+    },
+    {
+      "pickId": "2026-12-31-f-nba-401910228-e-mobley-pr-20.5",
+      "actual": 31,
+      "outcome": "win",
+      "profitAtLimit": 0.25
+    },
+    {
+      "pickId": "2026-12-31-f-nba-401910228-s-merrill-ra-3.5",
+      "actual": 9,
+      "outcome": "win",
+      "profitAtLimit": 0.25
+    },
+    {
+      "pickId": "2026-12-31-f-nba-401910227-k-flemings-pra-17.5",
+      "actual": 24,
+      "outcome": "win",
+      "profitAtLimit": 0.25
+    },
+    {
+      "pickId": "2026-12-31-f-nba-401910228-j-harden-pra-25.5",
+      "actual": 28,
+      "outcome": "win",
+      "profitAtLimit": 0.25
+    },
+    {
+      "pickId": "2026-12-31-f-nba-401910228-j-harden-pra-24.5",
+      "actual": 28,
+      "outcome": "win",
+      "profitAtLimit": 0.25
+    },
+    {
+      "pickId": "2026-12-31-f-nba-401910227-t-herro-threes-1.5",
+      "actual": 0,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-31-f-nba-401910229-t-dasilva-threes-1.5",
+      "actual": 3,
+      "outcome": "win",
+      "profitAtLimit": 0.23474178403755874
+    },
+    {
+      "pickId": "2026-12-31-f-nba-401910228-a-gordon-rebounds-3.5",
+      "actual": 6,
+      "outcome": "win",
+      "profitAtLimit": 0.22222222222222232
+    },
+    {
+      "pickId": "2026-12-31-f-nba-401910229-a-black-assists-2.5",
+      "actual": 1,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-31-f-nba-401910229-t-mcconnell-assists-2.5",
+      "actual": 2,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-31-f-nba-401910229-o-toppin-threes-0.5",
+      "actual": 0,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-31-f-nba-401910229-t-dasilva-pra-13.5",
+      "actual": 14,
+      "outcome": "win",
+      "profitAtLimit": 0.20283975659229214
+    },
+    {
+      "pickId": "2026-12-31-f-nba-401910228-m-thomas-rebounds-1.5",
+      "actual": 3,
+      "outcome": "win",
+      "profitAtLimit": 0.8695652173913042
+    },
+    {
+      "pickId": "2026-12-31-f-nba-401910229-o-toppin-points-8.5",
+      "actual": 4,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-31-f-nba-401910228-d-garland-assists-5.5",
+      "actual": 4,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-31-f-nba-401910227-c-mccollum-rebounds-1.5",
+      "actual": 0,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-31-f-nba-401910228-m-thomas-points-4.5",
+      "actual": 14,
+      "outcome": "win",
+      "profitAtLimit": 0.4201680672268908
+    },
+    {
+      "pickId": "2026-12-31-f-nba-401910229-o-toppin-points-7.5",
+      "actual": 4,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-31-f-nba-401910228-j-harden-pra-26.5",
+      "actual": 28,
+      "outcome": "win",
+      "profitAtLimit": 0.3134796238244515
+    },
+    {
+      "pickId": "2026-12-31-f-nba-401910229-w-carter-rebounds-5.5",
+      "actual": 5,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-31-f-nba-401910227-b-burries-points-12.5",
+      "actual": 26,
+      "outcome": "win",
+      "profitAtLimit": 0.2666666666666666
+    },
+    {
+      "pickId": "2026-12-31-f-nba-401910229-a-nembhard-rebounds-1.5",
+      "actual": 4,
+      "outcome": "win",
+      "profitAtLimit": 0.2666666666666666
+    },
+    {
+      "pickId": "2026-12-31-f-nba-401910228-d-garland-ra-6.5",
+      "actual": 5,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-31-f-nba-401910229-o-toppin-pra-11.5",
+      "actual": 11,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-31-f-nba-401910227-o-okongwu-assists-1.5",
+      "actual": 3,
+      "outcome": "win",
+      "profitAtLimit": 0.25
+    },
+    {
+      "pickId": "2026-12-31-f-nba-401910227-c-mccollum-pra-10.5",
+      "actual": 18,
+      "outcome": "win",
+      "profitAtLimit": 0.25
+    },
+    {
+      "pickId": "2026-12-31-f-nba-401910227-c-kispert-points-6.5",
+      "actual": 14,
+      "outcome": "win",
+      "profitAtLimit": 0.22222222222222232
+    },
+    {
+      "pickId": "2026-12-31-f-nba-401910228-d-mitchell-points-19.5",
+      "actual": 42,
+      "outcome": "win",
+      "profitAtLimit": 0.22222222222222232
+    },
+    {
+      "pickId": "2026-12-31-f-nba-401910227-c-mccollum-assists-1.5",
+      "actual": 5,
+      "outcome": "win",
+      "profitAtLimit": 0.22222222222222232
+    },
+    {
+      "pickId": "2026-12-31-f-nba-401910228-d-garland-assists-4.5",
+      "actual": 4,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-31-f-nba-401910227-k-ware-rebounds-7.5",
+      "actual": 13,
+      "outcome": "win",
+      "profitAtLimit": 0.19999999999999996
+    },
+    {
+      "pickId": "2026-12-31-f-nba-401910229-p-siakam-assists-1.5",
+      "actual": 3,
+      "outcome": "win",
+      "profitAtLimit": 0.19999999999999996
+    },
+    {
+      "pickId": "2026-12-31-f-nba-401910227-b-burries-threes-0.5",
+      "actual": 4,
+      "outcome": "win",
+      "profitAtLimit": 0.19999999999999996
+    },
+    {
+      "pickId": "2026-12-31-f-nba-401910229-o-toppin-pra-10.5",
+      "actual": 11,
+      "outcome": "win",
+      "profitAtLimit": 0.19999999999999996
+    },
+    {
+      "pickId": "2026-12-31-f-nba-401910228-m-thomas-threes-0.5",
+      "actual": 3,
+      "outcome": "win",
+      "profitAtLimit": 0.7407407407407407
+    },
+    {
+      "pickId": "2026-12-31-f-nba-401910229-d-bane-threes-2.5",
+      "actual": 3,
+      "outcome": "win",
+      "profitAtLimit": 0.41666666666666674
+    },
+    {
+      "pickId": "2026-12-31-f-nba-401910229-d-bane-points-14.5",
+      "actual": 22,
+      "outcome": "win",
+      "profitAtLimit": 0.2857142857142856
+    },
+    {
+      "pickId": "2026-12-31-f-nba-401910228-d-mitchell-rebounds-2.5",
+      "actual": 3,
+      "outcome": "win",
+      "profitAtLimit": 0.25
+    },
+    {
+      "pickId": "2026-12-31-f-nba-401910228-p-watson-pr-10.5",
+      "actual": 11,
+      "outcome": "win",
+      "profitAtLimit": 0.25
+    },
+    {
+      "pickId": "2026-12-31-f-nba-401910229-a-black-ra-6.5",
+      "actual": 8,
+      "outcome": "win",
+      "profitAtLimit": 0.25
+    },
+    {
+      "pickId": "2026-12-31-f-nba-401910228-j-allen-assists-0.5",
+      "actual": 0,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-31-f-nba-401910228-b-lopez-assists-0.5",
+      "actual": 0,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-31-f-nba-401910227-c-mccollum-rebounds-2.5",
+      "actual": 0,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-31-f-nba-401910228-d-garland-assists-6.5",
+      "actual": 4,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-31-f-nba-401910227-k-flemings-points-11.5",
+      "actual": 12,
+      "outcome": "win",
+      "profitAtLimit": 0.847457627118644
+    },
+    {
+      "pickId": "2026-12-31-f-nhl-2026020646-m-marner-points-0.5",
+      "actual": 1,
+      "outcome": "win",
+      "profitAtLimit": 0.37037037037037024
+    },
+    {
+      "pickId": "2026-12-31-f-nhl-2026020646-j-snuggerud-sog-1.5",
+      "actual": 4,
+      "outcome": "win",
+      "profitAtLimit": 0.3076923076923077
+    },
+    {
+      "pickId": "2026-12-31-f-nhl-2026020646-c-mcmichael-sog-0.5",
+      "actual": 2,
+      "outcome": "win",
+      "profitAtLimit": 0.23474178403755874
+    },
+    {
+      "pickId": "2026-12-31-f-nhl-2026020646-j-eichel-points-0.5",
+      "actual": 1,
+      "outcome": "win",
+      "profitAtLimit": 0.36363636363636376
+    },
+    {
+      "pickId": "2026-12-31-f-nba-401910228-e-mobley-points-12.5",
+      "actual": 21,
+      "outcome": "win",
+      "profitAtLimit": 0.25
+    },
+    {
+      "pickId": "2026-12-31-f-nba-401910229-t-dasilva-pr-12.5",
+      "actual": 13,
+      "outcome": "win",
+      "profitAtLimit": 0.25
+    },
+    {
+      "pickId": "2026-12-31-f-nba-401910227-z-ejiofor-pr-7.5",
+      "actual": 16,
+      "outcome": "win",
+      "profitAtLimit": 0.25
+    },
+    {
+      "pickId": "2026-12-31-f-nba-401910228-m-strus-rebounds-2.5",
+      "actual": 3,
+      "outcome": "win",
+      "profitAtLimit": 0.21097046413502119
+    },
+    {
+      "pickId": "2026-12-31-f-nba-401910229-p-siakam-points-14.5",
+      "actual": 9,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-31-f-nba-401910229-o-toppin-points-6.5",
+      "actual": 4,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-31-f-nba-401910227-k-ware-points-11.5",
+      "actual": 29,
+      "outcome": "win",
+      "profitAtLimit": 0.2732240437158471
+    },
+    {
+      "pickId": "2026-12-31-f-nba-401910228-m-thomas-pra-8.5",
+      "actual": 18,
+      "outcome": "win",
+      "profitAtLimit": 0.7692307692307692
+    },
+    {
+      "pickId": "2026-12-31-f-nba-401910229-d-bane-pr-17.5",
+      "actual": 24,
+      "outcome": "win",
+      "profitAtLimit": 0.25
+    },
+    {
+      "pickId": "2026-12-31-f-nhl-2026020646-p-suter-sog-1.5",
+      "actual": 2,
+      "outcome": "win",
+      "profitAtLimit": 1.1
+    },
+    {
+      "pickId": "2026-12-31-f-nhl-2026020646-p-buchnevich-sog-0.5",
+      "actual": 2,
+      "outcome": "win",
+      "profitAtLimit": 0.25
+    },
+    {
+      "pickId": "2026-12-31-f-nhl-2026020646-p-suter-sog-0.5",
+      "actual": 2,
+      "outcome": "win",
+      "profitAtLimit": 0.25
+    },
+    {
+      "pickId": "2026-12-31-f-nhl-2026020646-c-parayko-sog-0.5",
+      "actual": 3,
+      "outcome": "win",
+      "profitAtLimit": 0.23474178403755874
+    },
+    {
+      "pickId": "2026-12-31-f-nhl-2026020646-n-hanifin-sog-0.5",
+      "actual": 0,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-31-f-nba-401910228-m-thomas-pr-7.5",
+      "actual": 17,
+      "outcome": "win",
+      "profitAtLimit": 0.8
+    },
+    {
+      "pickId": "2026-12-31-f-nba-401910227-o-dieng-assists-3.5",
+      "actual": 8,
+      "outcome": "win",
+      "profitAtLimit": 0.7407407407407407
+    },
+    {
+      "pickId": "2026-12-31-f-nba-401910227-k-jakucionis-rebounds-2.5",
+      "actual": 4,
+      "outcome": "win",
+      "profitAtLimit": 0.7142857142857144
+    },
+    {
+      "pickId": "2026-12-31-f-nba-401910227-o-okongwu-pr-22.5",
+      "actual": 22,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-31-f-nba-401910228-m-thomas-ra-2.5",
+      "actual": 4,
+      "outcome": "win",
+      "profitAtLimit": 0.7142857142857144
+    },
+    {
+      "pickId": "2026-12-31-f-nba-401910227-o-okongwu-points-14.5",
+      "actual": 13,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-31-f-nba-401910227-c-mccollum-pra-15.5",
+      "actual": 18,
+      "outcome": "win",
+      "profitAtLimit": 0.6666666666666665
+    },
+    {
+      "pickId": "2026-12-31-f-nba-401910228-j-harden-assists-6.5",
+      "actual": 6,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-31-f-nba-401910229-a-black-ra-8.5",
+      "actual": 8,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-31-f-nba-401910229-d-bane-pra-24.5",
+      "actual": 27,
+      "outcome": "win",
+      "profitAtLimit": 0.5988023952095807
+    },
+    {
+      "pickId": "2026-12-31-f-nba-401910229-d-bane-points-17.5",
+      "actual": 22,
+      "outcome": "win",
+      "profitAtLimit": 0.5952380952380953
+    },
+    {
+      "pickId": "2026-12-31-f-nba-401910227-o-okongwu-pr-21.5",
+      "actual": 22,
+      "outcome": "win",
+      "profitAtLimit": 0.5882352941176472
+    },
+    {
+      "pickId": "2026-12-31-f-nba-401910227-c-mccollum-pra-14.5",
+      "actual": 18,
+      "outcome": "win",
+      "profitAtLimit": 0.5847953216374269
+    },
+    {
+      "pickId": "2026-12-31-f-nba-401910229-i-zubac-points-10.5",
+      "actual": 13,
+      "outcome": "win",
+      "profitAtLimit": 0.558659217877095
+    },
+    {
+      "pickId": "2026-12-31-f-nba-401910227-o-okongwu-points-13.5",
+      "actual": 13,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-31-f-nba-401910229-o-toppin-pr-12.5",
+      "actual": 8,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-31-f-nba-401910228-d-garland-ra-7.5",
+      "actual": 5,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-31-f-nba-401910229-i-zubac-pr-20.5",
+      "actual": 23,
+      "outcome": "win",
+      "profitAtLimit": 0.5405405405405406
+    },
+    {
+      "pickId": "2026-12-31-f-nba-401910229-o-toppin-ra-4.5",
+      "actual": 7,
+      "outcome": "win",
+      "profitAtLimit": 0.5405405405405406
+    },
+    {
+      "pickId": "2026-12-31-f-nba-401910229-k-porter-points-9.5",
+      "actual": 15,
+      "outcome": "win",
+      "profitAtLimit": 0.5128205128205128
+    },
+    {
+      "pickId": "2026-12-31-f-nba-401910229-w-carter-rebounds-6.5",
+      "actual": 5,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-31-f-nba-401910229-d-bane-pr-20.5",
+      "actual": 24,
+      "outcome": "win",
+      "profitAtLimit": 0.4878048780487805
+    },
+    {
+      "pickId": "2026-12-31-f-nba-401910229-o-toppin-pra-13.5",
+      "actual": 11,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-31-f-nba-401910227-o-okongwu-pra-23.5",
+      "actual": 25,
+      "outcome": "win",
+      "profitAtLimit": 0.4878048780487805
+    },
+    {
+      "pickId": "2026-12-31-f-nba-401910227-z-ejiofor-points-6.5",
+      "actual": 7,
+      "outcome": "win",
+      "profitAtLimit": 0.4761904761904763
+    },
+    {
+      "pickId": "2026-12-31-f-nba-401910229-d-bane-pra-23.5",
+      "actual": 27,
+      "outcome": "win",
+      "profitAtLimit": 0.4545454545454546
+    },
+    {
+      "pickId": "2026-12-31-f-nba-401910229-t-dasilva-ra-4.5",
+      "actual": 3,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-31-f-nba-401910229-o-toppin-pr-11.5",
+      "actual": 8,
       "outcome": "loss",
       "profitAtLimit": -1
     }
