@@ -1,6 +1,6 @@
 {
   "date": "2026-12-31",
-  "gradedAt": "2027-01-01T02:00:52.865Z",
+  "gradedAt": "2027-01-01T02:30:52.733Z",
   "grades": [
     {
       "pickId": "2026-12-31-s-nba-401910226-v-wembanyama-points-24.5",
@@ -1771,6 +1771,54 @@
       "actual": 5,
       "outcome": "loss",
       "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-31-s-nhl-2026020647-l-crouse-sog-0.5",
+      "actual": 2,
+      "outcome": "win",
+      "profitAtLimit": 0.17391304347826075
+    },
+    {
+      "pickId": "2026-12-31-s-nhl-2026020647-b-nelson-sog-1.5",
+      "actual": 4,
+      "outcome": "win",
+      "profitAtLimit": 0.6451612903225805
+    },
+    {
+      "pickId": "2026-12-31-s-nhl-2026020647-c-makar-points-0.5",
+      "actual": 0,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-31-s-nhl-2026020647-d-simashev-sog-1.5",
+      "actual": 2,
+      "outcome": "win",
+      "profitAtLimit": 0.9523809523809523
+    },
+    {
+      "pickId": "2026-12-31-s-nhl-2026020647-t-hughes-sog-1.5",
+      "actual": 4,
+      "outcome": "win",
+      "profitAtLimit": 0.7407407407407407
+    },
+    {
+      "pickId": "2026-12-31-s-nhl-2026020647-v-trocheck-sog-0.5",
+      "actual": 2,
+      "outcome": "win",
+      "profitAtLimit": 0.25
+    },
+    {
+      "pickId": "2026-12-31-s-nhl-2026020647-j-schwartz-sog-0.5",
+      "actual": 0,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-31-s-nhl-2026020647-d-simashev-sog-0.5",
+      "actual": 2,
+      "outcome": "win",
+      "profitAtLimit": 0.3448275862068966
     }
   ]
 }
