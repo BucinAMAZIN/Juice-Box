@@ -5606,12 +5606,12 @@
     {
       "date": "2027-01-01",
       "sport": "nhl",
-      "lockedAt": "2027-01-01T15:04:02.176Z",
+      "lockedAt": "2027-01-01T16:44:34.816Z",
       "rule": 3,
       "legs": [
         {
           "id": "2027-01-01-w-nhl-2026020654-k-letang-sog-0.5",
-          "createdAt": "2027-01-01T15:04:02.176Z",
+          "createdAt": "2027-01-01T16:44:34.816Z",
           "gameStart": "2027-01-01T23:00:00Z",
           "gameId": 2026020654,
           "sport": "nhl",
@@ -5622,10 +5622,10 @@
           "market": "sog",
           "line": 0.5,
           "side": "over",
-          "modelProb": 0.8,
-          "limitOdds": -400,
+          "modelProb": 0.7894736842105263,
+          "limitOdds": -375,
           "mean": 0.5,
-          "price": -400,
+          "price": -375,
           "book": "Hard Rock",
           "sid": "5651459225912738183",
           "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/5651459225912738183",
@@ -5635,7 +5635,7 @@
         },
         {
           "id": "2027-01-01-w-nhl-2026020652-i-moore-sog-0.5",
-          "createdAt": "2027-01-01T15:04:02.176Z",
+          "createdAt": "2027-01-01T16:44:34.816Z",
           "gameStart": "2027-01-01T21:00:00Z",
           "gameId": 2026020652,
           "sport": "nhl",
@@ -5659,7 +5659,7 @@
         },
         {
           "id": "2027-01-01-w-nhl-2026020650-g-forsling-sog-0.5",
-          "createdAt": "2027-01-01T15:04:02.176Z",
+          "createdAt": "2027-01-01T16:44:34.816Z",
           "gameStart": "2027-01-01T19:00:00Z",
           "gameId": 2026020650,
           "sport": "nhl",
