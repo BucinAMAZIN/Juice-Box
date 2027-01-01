@@ -1,6 +1,6 @@
 {
   "date": "2027-01-01",
-  "generatedAt": "2027-01-01T21:31:21.752Z",
+  "generatedAt": "2027-01-01T22:04:23.975Z",
   "picks": [
     {
       "id": "2027-01-01-u-nba-401910240-j-okogie-threes-1.5",
@@ -4291,6 +4291,34 @@
       "overPrice": -125,
       "home": false,
       "note": "Under 32.5: line is above his season average of 27.4."
+    },
+    {
+      "id": "2027-01-01-u-nba-401910240-p-pritchard-points-19.5",
+      "createdAt": "2027-01-01T22:04:23.975Z",
+      "gameStart": "2027-01-02T02:30Z",
+      "gameId": 401910240,
+      "sport": "nba",
+      "kind": "under",
+      "player": "Payton Pritchard",
+      "team": "BOS",
+      "opponent": "UTA",
+      "teamName": "Celtics",
+      "market": "points",
+      "line": 19.5,
+      "side": "under",
+      "price": -125,
+      "limitOdds": -125,
+      "modelProb": 0.5555555555555556,
+      "mean": 19.5,
+      "book": "Hard Rock",
+      "sid": "1245632042786488753",
+      "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/1245632042786488753",
+      "seasonAvg": 14.7,
+      "aboveAvg": true,
+      "recentAvg": 15.15,
+      "overPrice": -125,
+      "home": false,
+      "note": "Under 19.5: line is above his season average of 14.7."
     },
     {
       "id": "2027-01-01-u-nhl-2026020651-d-pastrnak-sog-3.5",

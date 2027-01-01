@@ -8936,6 +8936,40 @@
       "note": "Over 11.5 in 5 straight games.",
       "seasonAvg": 13.2,
       "watch": "hot"
+    },
+    {
+      "id": "2027-01-01-s-nba-401910239-t-eason-points-9",
+      "createdAt": "2027-01-01T22:00:56.062Z",
+      "gameStart": "2027-01-02T01:30Z",
+      "gameId": 401910239,
+      "sport": "nba",
+      "kind": "streak",
+      "player": "Tari Eason",
+      "team": "HOU",
+      "opponent": "DAL",
+      "market": "points",
+      "line": 9,
+      "side": "over",
+      "modelProb": 0.5780590717299579,
+      "limitOdds": -137,
+      "mean": 9,
+      "price": -137,
+      "book": "Prizepicks",
+      "streak": 8,
+      "home": true,
+      "alt": false,
+      "h2h": {
+        "games": 6,
+        "hits": 5
+      },
+      "split": {
+        "games": 5,
+        "hits": 4
+      },
+      "avg": 12.88,
+      "teamName": "Rockets",
+      "note": "Over 9 in 8 straight games.",
+      "seasonAvg": 10.8
     }
   ],
   "tickets": [],
