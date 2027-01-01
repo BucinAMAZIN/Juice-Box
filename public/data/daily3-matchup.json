@@ -5368,6 +5368,237 @@
           "seasonAvg": 3
         }
       ]
+    },
+    {
+      "date": "2027-01-01",
+      "lockedAt": "2027-01-01T14:03:49.347Z",
+      "rule": 4,
+      "legs": [
+        {
+          "id": "2027-01-01-s-nba-401910236-a-black-rebounds-2.5",
+          "createdAt": "2027-01-01T14:00:59.280Z",
+          "gameStart": "2027-01-02T00:30Z",
+          "gameId": 401910236,
+          "sport": "nba",
+          "kind": "streak",
+          "player": "Anthony Black",
+          "team": "ORL",
+          "opponent": "DET",
+          "market": "rebounds",
+          "line": 2.5,
+          "side": "over",
+          "modelProb": 0.7647058823529411,
+          "limitOdds": -325,
+          "mean": 2.5,
+          "price": -325,
+          "book": "Hard Rock",
+          "streak": 14,
+          "home": false,
+          "alt": true,
+          "h2h": {
+            "games": 5,
+            "hits": 4
+          },
+          "split": {
+            "games": 7,
+            "hits": 7
+          },
+          "avg": 5.57,
+          "teamName": "Magic",
+          "sid": "328978005540077959",
+          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/328978005540077959",
+          "note": "Over 2.5 in 14 straight games.",
+          "seasonAvg": 5.1
+        },
+        {
+          "id": "2027-01-01-s-nba-401910235-t-young-assists-5.5",
+          "createdAt": "2027-01-01T14:00:59.280Z",
+          "gameStart": "2027-01-01T22:00Z",
+          "gameId": 401910235,
+          "sport": "nba",
+          "kind": "streak",
+          "player": "Trae Young",
+          "team": "WAS",
+          "opponent": "SAS",
+          "market": "assists",
+          "line": 5.5,
+          "side": "over",
+          "modelProb": 0.8098859315589353,
+          "limitOdds": -426,
+          "mean": 5.5,
+          "price": -426,
+          "book": "Hard Rock",
+          "streak": 9,
+          "home": true,
+          "alt": true,
+          "h2h": {
+            "games": 2,
+            "hits": 2
+          },
+          "split": {
+            "games": 4,
+            "hits": 4
+          },
+          "avg": 9.56,
+          "teamName": "Wizards",
+          "sid": "8517692592587145646",
+          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/8517692592587145646",
+          "note": "Over 5.5 in 9 straight games.",
+          "seasonAvg": 9.1
+        },
+        {
+          "id": "2027-01-01-s-nba-401910236-t-dasilva-threes-1.5",
+          "createdAt": "2027-01-01T14:00:59.280Z",
+          "gameStart": "2027-01-02T00:30Z",
+          "gameId": 401910236,
+          "sport": "nba",
+          "kind": "streak",
+          "player": "Tristan da Silva",
+          "team": "ORL",
+          "opponent": "DET",
+          "market": "threes",
+          "line": 1.5,
+          "side": "over",
+          "modelProb": 0.7647058823529411,
+          "limitOdds": -325,
+          "mean": 1.5,
+          "price": -325,
+          "book": "Hard Rock",
+          "streak": 8,
+          "home": false,
+          "alt": true,
+          "h2h": {
+            "games": 4,
+            "hits": 3
+          },
+          "split": {
+            "games": 17,
+            "hits": 17
+          },
+          "avg": 2.63,
+          "teamName": "Magic",
+          "sid": "5450268003228844419",
+          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/5450268003228844419",
+          "note": "Over 1.5 in 8 straight games.",
+          "seasonAvg": 3.2
+        }
+      ]
+    },
+    {
+      "date": "2027-01-01",
+      "sport": "multi",
+      "lockedAt": "2027-01-01T14:03:49.347Z",
+      "rule": 4,
+      "legs": [
+        {
+          "id": "2027-01-01-s-nba-401910236-a-black-rebounds-2.5",
+          "createdAt": "2027-01-01T14:00:59.280Z",
+          "gameStart": "2027-01-02T00:30Z",
+          "gameId": 401910236,
+          "sport": "nba",
+          "kind": "streak",
+          "player": "Anthony Black",
+          "team": "ORL",
+          "opponent": "DET",
+          "market": "rebounds",
+          "line": 2.5,
+          "side": "over",
+          "modelProb": 0.7647058823529411,
+          "limitOdds": -325,
+          "mean": 2.5,
+          "price": -325,
+          "book": "Hard Rock",
+          "streak": 14,
+          "home": false,
+          "alt": true,
+          "h2h": {
+            "games": 5,
+            "hits": 4
+          },
+          "split": {
+            "games": 7,
+            "hits": 7
+          },
+          "avg": 5.57,
+          "teamName": "Magic",
+          "sid": "328978005540077959",
+          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/328978005540077959",
+          "note": "Over 2.5 in 14 straight games.",
+          "seasonAvg": 5.1
+        },
+        {
+          "id": "2027-01-01-s-nba-401910235-t-young-assists-5.5",
+          "createdAt": "2027-01-01T14:00:59.280Z",
+          "gameStart": "2027-01-01T22:00Z",
+          "gameId": 401910235,
+          "sport": "nba",
+          "kind": "streak",
+          "player": "Trae Young",
+          "team": "WAS",
+          "opponent": "SAS",
+          "market": "assists",
+          "line": 5.5,
+          "side": "over",
+          "modelProb": 0.8098859315589353,
+          "limitOdds": -426,
+          "mean": 5.5,
+          "price": -426,
+          "book": "Hard Rock",
+          "streak": 9,
+          "home": true,
+          "alt": true,
+          "h2h": {
+            "games": 2,
+            "hits": 2
+          },
+          "split": {
+            "games": 4,
+            "hits": 4
+          },
+          "avg": 9.56,
+          "teamName": "Wizards",
+          "sid": "8517692592587145646",
+          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/8517692592587145646",
+          "note": "Over 5.5 in 9 straight games.",
+          "seasonAvg": 9.1
+        },
+        {
+          "id": "2027-01-01-s-nba-401910236-t-dasilva-threes-1.5",
+          "createdAt": "2027-01-01T14:00:59.280Z",
+          "gameStart": "2027-01-02T00:30Z",
+          "gameId": 401910236,
+          "sport": "nba",
+          "kind": "streak",
+          "player": "Tristan da Silva",
+          "team": "ORL",
+          "opponent": "DET",
+          "market": "threes",
+          "line": 1.5,
+          "side": "over",
+          "modelProb": 0.7647058823529411,
+          "limitOdds": -325,
+          "mean": 1.5,
+          "price": -325,
+          "book": "Hard Rock",
+          "streak": 8,
+          "home": false,
+          "alt": true,
+          "h2h": {
+            "games": 4,
+            "hits": 3
+          },
+          "split": {
+            "games": 17,
+            "hits": 17
+          },
+          "avg": 2.63,
+          "teamName": "Magic",
+          "sid": "5450268003228844419",
+          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/5450268003228844419",
+          "note": "Over 1.5 in 8 straight games.",
+          "seasonAvg": 3.2
+        }
+      ]
     }
   ]
 }
