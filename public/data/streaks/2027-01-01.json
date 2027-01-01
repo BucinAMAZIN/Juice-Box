@@ -748,7 +748,11 @@
       "avg": 9.5,
       "teamName": "Clippers",
       "note": "Over 6.5 in 10 straight games.",
-      "seasonAvg": 7.9
+      "seasonAvg": 7.9,
+      "h2h": {
+        "games": 4,
+        "hits": 1
+      }
     },
     {
       "id": "2027-01-01-s-nba-401910239-t-eason-points-5.5",
@@ -1333,7 +1337,8 @@
       "sid": "8544624449157202315",
       "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/8544624449157202315",
       "note": "Over 9.5 in 8 straight games.",
-      "seasonAvg": 10.8
+      "seasonAvg": 10.8,
+      "underPrice": -130
     },
     {
       "id": "2027-01-01-s-nba-401910239-t-eason-points-8.5",
@@ -1543,7 +1548,11 @@
       "teamName": "Raptors",
       "note": "Over 19.5 in 8 straight games.",
       "seasonAvg": 17.7,
-      "watch": "hot"
+      "watch": "hot",
+      "h2h": {
+        "games": 3,
+        "hits": 1
+      }
     },
     {
       "id": "2027-01-01-s-nba-401910236-t-dasilva-points-9.5",
@@ -2303,7 +2312,11 @@
       "teamName": "Raptors",
       "note": "Over 8.5 in 7 straight games.",
       "seasonAvg": 8.2,
-      "watch": "hot"
+      "watch": "hot",
+      "h2h": {
+        "games": 3,
+        "hits": 0
+      }
     },
     {
       "id": "2027-01-01-s-nba-401910238-k-ware-pr-21.5",
@@ -2637,7 +2650,11 @@
       "teamName": "Raptors",
       "note": "Over 21.5 in 7 straight games.",
       "seasonAvg": 19.9,
-      "watch": "hot"
+      "watch": "hot",
+      "h2h": {
+        "games": 3,
+        "hits": 1
+      }
     },
     {
       "id": "2027-01-01-s-nba-401910235-d-harper-ra-8.5",
@@ -2805,7 +2822,8 @@
       "avg": 21.67,
       "teamName": "Rockets",
       "note": "Over 16.5 in 6 straight games.",
-      "seasonAvg": 18.2
+      "seasonAvg": 18.2,
+      "underPrice": -125
     },
     {
       "id": "2027-01-01-s-nba-401910239-t-eason-pr-14.5",
@@ -7603,7 +7621,11 @@
       "teamName": "Raptors",
       "note": "Over 20.5 in 8 straight games.",
       "seasonAvg": 19.9,
-      "watch": "hot"
+      "watch": "hot",
+      "h2h": {
+        "games": 3,
+        "hits": 1
+      }
     },
     {
       "id": "2027-01-01-s-nba-401910235-s-castle-threes-0.5",
@@ -8970,6 +8992,40 @@
       "teamName": "Rockets",
       "note": "Over 9 in 8 straight games.",
       "seasonAvg": 10.8
+    },
+    {
+      "id": "2027-01-01-s-nba-401910236-a-thompson-points-6.5",
+      "createdAt": "2027-01-01T22:49:11.000Z",
+      "gameStart": "2027-01-02T00:30Z",
+      "gameId": 401910236,
+      "sport": "nba",
+      "kind": "streak",
+      "player": "Ausar Thompson",
+      "team": "DET",
+      "opponent": "ORL",
+      "market": "points",
+      "line": 6.5,
+      "side": "over",
+      "modelProb": 0.8,
+      "limitOdds": -400,
+      "mean": 6.5,
+      "price": -400,
+      "book": "Neds",
+      "streak": 16,
+      "home": true,
+      "alt": true,
+      "h2h": {
+        "games": 15,
+        "hits": 10
+      },
+      "split": {
+        "games": 16,
+        "hits": 16
+      },
+      "avg": 11.75,
+      "teamName": "Pistons",
+      "note": "Over 6.5 in 16 straight games.",
+      "seasonAvg": 11.3
     }
   ],
   "tickets": [],
