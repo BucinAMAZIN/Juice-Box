@@ -5567,7 +5567,7 @@
     {
       "date": "2027-01-01",
       "sport": "multi",
-      "lockedAt": "2027-01-01T20:32:49.895Z",
+      "lockedAt": "2027-01-01T21:02:46.902Z",
       "rule": 4,
       "legs": [
         {
@@ -5622,7 +5622,7 @@
           "modelProb": 0.8,
           "limitOdds": -400,
           "mean": 0.5,
-          "price": -400,
+          "price": -450,
           "book": "Hard Rock",
           "streak": 15,
           "home": false,
