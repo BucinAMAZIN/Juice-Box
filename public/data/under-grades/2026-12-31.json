@@ -1,6 +1,6 @@
 {
   "date": "2026-12-31",
-  "gradedAt": "2026-12-31T23:04:36.393Z",
+  "gradedAt": "2027-01-01T00:01:35.682Z",
   "grades": [
     {
       "pickId": "2026-12-31-u-nba-401910226-c-bryant-pr-8.5",
@@ -1267,6 +1267,366 @@
       "actual": 1,
       "outcome": "win",
       "profitAtLimit": 1.2999999999999998
+    },
+    {
+      "pickId": "2026-12-31-u-nba-401910230-a-dosunmu-points-18.5",
+      "actual": 17,
+      "outcome": "win",
+      "profitAtLimit": 0.8
+    },
+    {
+      "pickId": "2026-12-31-u-nba-401910230-t-lyles-points-9.5",
+      "actual": 5,
+      "outcome": "win",
+      "profitAtLimit": 0.8
+    },
+    {
+      "pickId": "2026-12-31-u-nba-401910230-c-braun-ra-7.5",
+      "actual": 8,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-31-u-nba-401910230-c-braun-rebounds-4.5",
+      "actual": 6,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-31-u-nba-401910230-r-gobert-pra-27.5",
+      "actual": 40,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-31-u-nba-401910230-r-gobert-rebounds-11.5",
+      "actual": 16,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-31-u-nba-401910230-c-johnson-assists-2.5",
+      "actual": 6,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-31-u-nba-401910230-t-lyles-rebounds-5.5",
+      "actual": 3,
+      "outcome": "win",
+      "profitAtLimit": 0.6666666666666665
+    },
+    {
+      "pickId": "2026-12-31-u-nba-401910230-m-bagley-rebounds-4.5",
+      "actual": 6,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-31-u-nba-401910230-a-dosunmu-rebounds-4.5",
+      "actual": 7,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-31-u-nba-401910230-j-murray-ra-10.5",
+      "actual": 12,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-31-u-nba-401910230-j-murray-rebounds-4.5",
+      "actual": 4,
+      "outcome": "win",
+      "profitAtLimit": 0.7692307692307692
+    },
+    {
+      "pickId": "2026-12-31-u-nba-401910230-k-dunn-points-7.5",
+      "actual": 4,
+      "outcome": "win",
+      "profitAtLimit": 0.7692307692307692
+    },
+    {
+      "pickId": "2026-12-31-u-nba-401910230-n-jokic-ra-19.5",
+      "actual": 13,
+      "outcome": "win",
+      "profitAtLimit": 0.7692307692307692
+    },
+    {
+      "pickId": "2026-12-31-u-nba-401910230-a-dosunmu-pra-27.5",
+      "actual": 27,
+      "outcome": "win",
+      "profitAtLimit": 0.8
+    },
+    {
+      "pickId": "2026-12-31-u-nba-401910230-a-dosunmu-ra-8.5",
+      "actual": 10,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-31-u-nba-401910230-c-braun-pra-19.5",
+      "actual": 24,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-31-u-nba-401910230-k-dunn-pr-11.5",
+      "actual": 8,
+      "outcome": "win",
+      "profitAtLimit": 0.8
+    },
+    {
+      "pickId": "2026-12-31-u-nba-401910230-k-dunn-pra-15.5",
+      "actual": 15,
+      "outcome": "win",
+      "profitAtLimit": 0.8
+    },
+    {
+      "pickId": "2026-12-31-u-nba-401910230-l-ball-assists-7.5",
+      "actual": 4,
+      "outcome": "win",
+      "profitAtLimit": 0.8
+    },
+    {
+      "pickId": "2026-12-31-u-nba-401910230-l-ball-points-21.5",
+      "actual": 23,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-31-u-nba-401910230-n-jokic-points-27.5",
+      "actual": 19,
+      "outcome": "win",
+      "profitAtLimit": 0.8
+    },
+    {
+      "pickId": "2026-12-31-u-nba-401910230-n-jokic-rebounds-10.5",
+      "actual": 10,
+      "outcome": "win",
+      "profitAtLimit": 0.8
+    },
+    {
+      "pickId": "2026-12-31-u-nba-401910230-j-mcdaniels-points-19.5",
+      "actual": 16,
+      "outcome": "win",
+      "profitAtLimit": 0.8333333333333335
+    },
+    {
+      "pickId": "2026-12-31-u-nba-401910230-j-mcdaniels-pr-25.5",
+      "actual": 20,
+      "outcome": "win",
+      "profitAtLimit": 0.8333333333333335
+    },
+    {
+      "pickId": "2026-12-31-u-nba-401910230-j-murray-points-26.5",
+      "actual": 32,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-31-u-nba-401910230-l-ball-pr-26.5",
+      "actual": 26,
+      "outcome": "win",
+      "profitAtLimit": 0.8333333333333335
+    },
+    {
+      "pickId": "2026-12-31-u-nba-401910230-l-ball-threes-3.5",
+      "actual": 4,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-31-u-nba-401910230-m-bagley-pr-11.5",
+      "actual": 12,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-31-u-nba-401910230-n-jokic-points-26.5",
+      "actual": 19,
+      "outcome": "win",
+      "profitAtLimit": 0.8333333333333335
+    },
+    {
+      "pickId": "2026-12-31-u-nba-401910230-n-jokic-pr-37.5",
+      "actual": 29,
+      "outcome": "win",
+      "profitAtLimit": 0.8333333333333335
+    },
+    {
+      "pickId": "2026-12-31-u-nba-401910230-n-jokic-pra-45.5",
+      "actual": 32,
+      "outcome": "win",
+      "profitAtLimit": 0.8333333333333335
+    },
+    {
+      "pickId": "2026-12-31-u-nba-401910230-r-gobert-points-12.5",
+      "actual": 20,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-31-u-nba-401910230-t-lyles-pr-14.5",
+      "actual": 8,
+      "outcome": "win",
+      "profitAtLimit": 0.8333333333333335
+    },
+    {
+      "pickId": "2026-12-31-u-nba-401910230-a-dosunmu-pr-22.5",
+      "actual": 24,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-31-u-nba-401910230-a-dosunmu-pra-26.5",
+      "actual": 27,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-31-u-nba-401910230-c-johnson-points-12.5",
+      "actual": 27,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-31-u-nba-401910230-c-johnson-pr-16.5",
+      "actual": 32,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-31-u-nba-401910230-j-mcdaniels-pra-28.5",
+      "actual": 25,
+      "outcome": "win",
+      "profitAtLimit": 0.8695652173913042
+    },
+    {
+      "pickId": "2026-12-31-u-nba-401910230-j-murray-pra-36.5",
+      "actual": 44,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-31-u-nba-401910230-k-dunn-pra-14.5",
+      "actual": 15,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-31-u-nba-401910230-l-ball-ra-12.5",
+      "actual": 7,
+      "outcome": "win",
+      "profitAtLimit": 0.8695652173913042
+    },
+    {
+      "pickId": "2026-12-31-u-nba-401910230-n-jokic-pr-36.5",
+      "actual": 29,
+      "outcome": "win",
+      "profitAtLimit": 0.8695652173913042
+    },
+    {
+      "pickId": "2026-12-31-u-nba-401910230-n-jokic-threes-1.5",
+      "actual": 0,
+      "outcome": "win",
+      "profitAtLimit": 0.8695652173913042
+    },
+    {
+      "pickId": "2026-12-31-u-nba-401910230-r-gobert-assists-2.5",
+      "actual": 4,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-31-u-nba-401910230-r-gobert-pr-24.5",
+      "actual": 36,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-31-u-nba-401910230-t-lyles-threes-1.5",
+      "actual": 1,
+      "outcome": "win",
+      "profitAtLimit": 0.8695652173913042
+    },
+    {
+      "pickId": "2026-12-31-u-nba-401910230-c-johnson-pra-18.5",
+      "actual": 38,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-31-u-nba-401910230-k-dunn-pr-10.5",
+      "actual": 8,
+      "outcome": "win",
+      "profitAtLimit": 0.9090909090909092
+    },
+    {
+      "pickId": "2026-12-31-u-nba-401910230-k-dunn-ra-7.5",
+      "actual": 11,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-31-u-nba-401910230-r-gobert-ra-14.5",
+      "actual": 20,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-31-u-nba-401910230-t-lyles-ra-6.5",
+      "actual": 5,
+      "outcome": "win",
+      "profitAtLimit": 0.9090909090909092
+    },
+    {
+      "pickId": "2026-12-31-u-nba-401910230-c-johnson-rebounds-3.5",
+      "actual": 5,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-31-u-nba-401910230-k-dunn-points-6.5",
+      "actual": 4,
+      "outcome": "win",
+      "profitAtLimit": 0.9523809523809523
+    },
+    {
+      "pickId": "2026-12-31-u-nba-401910230-l-ball-points-20.5",
+      "actual": 23,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-31-u-nba-401910230-l-ball-pra-33.5",
+      "actual": 30,
+      "outcome": "win",
+      "profitAtLimit": 0.9523809523809523
+    },
+    {
+      "pickId": "2026-12-31-u-nba-401910230-m-bagley-points-6.5",
+      "actual": 6,
+      "outcome": "win",
+      "profitAtLimit": 0.9523809523809523
+    },
+    {
+      "pickId": "2026-12-31-u-nba-401910230-m-bagley-pr-10.5",
+      "actual": 12,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-31-u-nba-401910230-t-lyles-points-8.5",
+      "actual": 5,
+      "outcome": "win",
+      "profitAtLimit": 1
+    },
+    {
+      "pickId": "2026-12-31-u-nba-401910230-l-ball-rebounds-4.5",
+      "actual": 3,
+      "outcome": "win",
+      "profitAtLimit": 1.15
     }
   ]
 }

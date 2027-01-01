@@ -14600,6 +14600,36 @@
       "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/3428382832062497198",
       "note": "Over 0.5 in 5 straight games.",
       "watch": "nhl"
+    },
+    {
+      "id": "2026-12-31-s-nba-401910233-a-mara-pr-15.5",
+      "createdAt": "2026-12-31T23:54:17.129Z",
+      "gameStart": "2027-01-01T01:00Z",
+      "gameId": 401910233,
+      "sport": "nba",
+      "kind": "streak",
+      "player": "Aday Mara",
+      "team": "OKC",
+      "opponent": "MIA",
+      "market": "pr",
+      "line": 15.5,
+      "side": "over",
+      "modelProb": 0.8,
+      "limitOdds": -400,
+      "mean": 15.5,
+      "price": -400,
+      "book": "Fanatics",
+      "streak": 6,
+      "home": true,
+      "alt": true,
+      "split": {
+        "games": 9,
+        "hits": 9
+      },
+      "avg": 23.33,
+      "teamName": "Thunder",
+      "note": "Over 15.5 in 6 straight games.",
+      "seasonAvg": 19.7
     }
   ],
   "tickets": [],
