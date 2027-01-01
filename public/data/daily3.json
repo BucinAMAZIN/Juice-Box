@@ -7354,241 +7354,6 @@
     },
     {
       "date": "2027-01-01",
-      "lockedAt": "2027-01-01T17:03:05.843Z",
-      "rule": 4,
-      "legs": [
-        {
-          "id": "2027-01-01-s-nba-401910235-t-young-assists-5.5",
-          "createdAt": "2027-01-01T14:00:59.280Z",
-          "gameStart": "2027-01-01T22:00Z",
-          "gameId": 401910235,
-          "sport": "nba",
-          "kind": "streak",
-          "player": "Trae Young",
-          "team": "WAS",
-          "opponent": "SAS",
-          "market": "assists",
-          "line": 5.5,
-          "side": "over",
-          "modelProb": 0.8098859315589353,
-          "limitOdds": -426,
-          "mean": 5.5,
-          "price": -426,
-          "book": "Hard Rock",
-          "streak": 9,
-          "home": true,
-          "alt": true,
-          "h2h": {
-            "games": 2,
-            "hits": 2
-          },
-          "split": {
-            "games": 4,
-            "hits": 4
-          },
-          "avg": 9.56,
-          "teamName": "Wizards",
-          "sid": "8517692592587145646",
-          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/8517692592587145646",
-          "note": "Over 5.5 in 9 straight games.",
-          "seasonAvg": 9.1
-        },
-        {
-          "id": "2027-01-01-s-nba-401910240-k-george-assists-5.5",
-          "createdAt": "2027-01-01T14:00:59.280Z",
-          "gameStart": "2027-01-02T02:30Z",
-          "gameId": 401910240,
-          "sport": "nba",
-          "kind": "streak",
-          "player": "Keyonte George",
-          "team": "UTA",
-          "opponent": "BOS",
-          "market": "assists",
-          "line": 5.5,
-          "side": "over",
-          "modelProb": 0.8257839721254355,
-          "limitOdds": -474,
-          "mean": 5.5,
-          "price": -400,
-          "book": "Hard Rock",
-          "streak": 5,
-          "home": true,
-          "alt": true,
-          "h2h": {
-            "games": 4,
-            "hits": 2
-          },
-          "split": {
-            "games": 5,
-            "hits": 5
-          },
-          "avg": 12.4,
-          "teamName": "Jazz",
-          "sid": "8041795546729546124",
-          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/8041795546729546124",
-          "note": "Over 5.5 in 5 straight games.",
-          "seasonAvg": 7.4,
-          "watch": "hot"
-        },
-        {
-          "id": "2027-01-01-s-nba-401910236-d-jenkins-assists-3.5",
-          "createdAt": "2027-01-01T14:00:59.280Z",
-          "gameStart": "2027-01-02T00:30Z",
-          "gameId": 401910236,
-          "sport": "nba",
-          "kind": "streak",
-          "player": "Daniss Jenkins",
-          "team": "DET",
-          "opponent": "ORL",
-          "market": "assists",
-          "line": 3.5,
-          "side": "over",
-          "modelProb": 0.7142857142857143,
-          "limitOdds": -250,
-          "mean": 3.5,
-          "price": -260,
-          "book": "Hard Rock",
-          "streak": 8,
-          "home": true,
-          "alt": true,
-          "h2h": {
-            "games": 13,
-            "hits": 5
-          },
-          "split": {
-            "games": 4,
-            "hits": 4
-          },
-          "avg": 6.13,
-          "teamName": "Pistons",
-          "sid": "2965354475866423683",
-          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/2965354475866423683",
-          "note": "Over 3.5 in 8 straight games.",
-          "seasonAvg": 4.8,
-          "watch": "hot"
-        }
-      ]
-    },
-    {
-      "date": "2027-01-01",
-      "sport": "multi",
-      "lockedAt": "2027-01-01T17:03:05.843Z",
-      "rule": 4,
-      "legs": [
-        {
-          "id": "2027-01-01-s-nba-401910235-t-young-assists-5.5",
-          "createdAt": "2027-01-01T14:00:59.280Z",
-          "gameStart": "2027-01-01T22:00Z",
-          "gameId": 401910235,
-          "sport": "nba",
-          "kind": "streak",
-          "player": "Trae Young",
-          "team": "WAS",
-          "opponent": "SAS",
-          "market": "assists",
-          "line": 5.5,
-          "side": "over",
-          "modelProb": 0.8098859315589353,
-          "limitOdds": -426,
-          "mean": 5.5,
-          "price": -426,
-          "book": "Hard Rock",
-          "streak": 9,
-          "home": true,
-          "alt": true,
-          "h2h": {
-            "games": 2,
-            "hits": 2
-          },
-          "split": {
-            "games": 4,
-            "hits": 4
-          },
-          "avg": 9.56,
-          "teamName": "Wizards",
-          "sid": "8517692592587145646",
-          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/8517692592587145646",
-          "note": "Over 5.5 in 9 straight games.",
-          "seasonAvg": 9.1
-        },
-        {
-          "id": "2027-01-01-s-nba-401910240-k-george-assists-5.5",
-          "createdAt": "2027-01-01T14:00:59.280Z",
-          "gameStart": "2027-01-02T02:30Z",
-          "gameId": 401910240,
-          "sport": "nba",
-          "kind": "streak",
-          "player": "Keyonte George",
-          "team": "UTA",
-          "opponent": "BOS",
-          "market": "assists",
-          "line": 5.5,
-          "side": "over",
-          "modelProb": 0.8257839721254355,
-          "limitOdds": -474,
-          "mean": 5.5,
-          "price": -400,
-          "book": "Hard Rock",
-          "streak": 5,
-          "home": true,
-          "alt": true,
-          "h2h": {
-            "games": 4,
-            "hits": 2
-          },
-          "split": {
-            "games": 5,
-            "hits": 5
-          },
-          "avg": 12.4,
-          "teamName": "Jazz",
-          "sid": "8041795546729546124",
-          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/8041795546729546124",
-          "note": "Over 5.5 in 5 straight games.",
-          "seasonAvg": 7.4,
-          "watch": "hot"
-        },
-        {
-          "id": "2027-01-01-s-nba-401910236-d-jenkins-assists-3.5",
-          "createdAt": "2027-01-01T14:00:59.280Z",
-          "gameStart": "2027-01-02T00:30Z",
-          "gameId": 401910236,
-          "sport": "nba",
-          "kind": "streak",
-          "player": "Daniss Jenkins",
-          "team": "DET",
-          "opponent": "ORL",
-          "market": "assists",
-          "line": 3.5,
-          "side": "over",
-          "modelProb": 0.7142857142857143,
-          "limitOdds": -250,
-          "mean": 3.5,
-          "price": -260,
-          "book": "Hard Rock",
-          "streak": 8,
-          "home": true,
-          "alt": true,
-          "h2h": {
-            "games": 13,
-            "hits": 5
-          },
-          "split": {
-            "games": 4,
-            "hits": 4
-          },
-          "avg": 6.13,
-          "teamName": "Pistons",
-          "sid": "2965354475866423683",
-          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/2965354475866423683",
-          "note": "Over 3.5 in 8 straight games.",
-          "seasonAvg": 4.8,
-          "watch": "hot"
-        }
-      ]
-    },
-    {
-      "date": "2027-01-01",
       "sport": "nhl",
       "lockedAt": "2027-01-01T17:03:05.843Z",
       "rule": 2,
@@ -7704,6 +7469,241 @@
       ],
       "swapped": [
         "JJ Peterka 2+ sog"
+      ]
+    },
+    {
+      "date": "2027-01-01",
+      "lockedAt": "2027-01-01T18:26:03.360Z",
+      "rule": 4,
+      "legs": [
+        {
+          "id": "2027-01-01-s-nba-401910235-t-young-assists-5.5",
+          "createdAt": "2027-01-01T14:00:59.280Z",
+          "gameStart": "2027-01-01T22:00Z",
+          "gameId": 401910235,
+          "sport": "nba",
+          "kind": "streak",
+          "player": "Trae Young",
+          "team": "WAS",
+          "opponent": "SAS",
+          "market": "assists",
+          "line": 5.5,
+          "side": "over",
+          "modelProb": 0.8098859315589353,
+          "limitOdds": -426,
+          "mean": 5.5,
+          "price": -426,
+          "book": "Hard Rock",
+          "streak": 9,
+          "home": true,
+          "alt": true,
+          "h2h": {
+            "games": 2,
+            "hits": 2
+          },
+          "split": {
+            "games": 4,
+            "hits": 4
+          },
+          "avg": 9.56,
+          "teamName": "Wizards",
+          "sid": "8517692592587145646",
+          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/8517692592587145646",
+          "note": "Over 5.5 in 9 straight games.",
+          "seasonAvg": 9.1
+        },
+        {
+          "id": "2027-01-01-s-nba-401910240-k-george-assists-5.5",
+          "createdAt": "2027-01-01T14:00:59.280Z",
+          "gameStart": "2027-01-02T02:30Z",
+          "gameId": 401910240,
+          "sport": "nba",
+          "kind": "streak",
+          "player": "Keyonte George",
+          "team": "UTA",
+          "opponent": "BOS",
+          "market": "assists",
+          "line": 5.5,
+          "side": "over",
+          "modelProb": 0.8257839721254355,
+          "limitOdds": -474,
+          "mean": 5.5,
+          "price": -400,
+          "book": "Hard Rock",
+          "streak": 5,
+          "home": true,
+          "alt": true,
+          "h2h": {
+            "games": 4,
+            "hits": 2
+          },
+          "split": {
+            "games": 5,
+            "hits": 5
+          },
+          "avg": 12.4,
+          "teamName": "Jazz",
+          "sid": "8041795546729546124",
+          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/8041795546729546124",
+          "note": "Over 5.5 in 5 straight games.",
+          "seasonAvg": 7.4,
+          "watch": "hot"
+        },
+        {
+          "id": "2027-01-01-s-nba-401910236-d-jenkins-assists-3.5",
+          "createdAt": "2027-01-01T14:00:59.280Z",
+          "gameStart": "2027-01-02T00:30Z",
+          "gameId": 401910236,
+          "sport": "nba",
+          "kind": "streak",
+          "player": "Daniss Jenkins",
+          "team": "DET",
+          "opponent": "ORL",
+          "market": "assists",
+          "line": 3.5,
+          "side": "over",
+          "modelProb": 0.7142857142857143,
+          "limitOdds": -250,
+          "mean": 3.5,
+          "price": -275,
+          "book": "Hard Rock",
+          "streak": 8,
+          "home": true,
+          "alt": true,
+          "h2h": {
+            "games": 13,
+            "hits": 5
+          },
+          "split": {
+            "games": 4,
+            "hits": 4
+          },
+          "avg": 6.13,
+          "teamName": "Pistons",
+          "sid": "2965354475866423683",
+          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/2965354475866423683",
+          "note": "Over 3.5 in 8 straight games.",
+          "seasonAvg": 4.8,
+          "watch": "hot"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-01",
+      "sport": "multi",
+      "lockedAt": "2027-01-01T18:26:03.360Z",
+      "rule": 4,
+      "legs": [
+        {
+          "id": "2027-01-01-s-nba-401910235-t-young-assists-5.5",
+          "createdAt": "2027-01-01T14:00:59.280Z",
+          "gameStart": "2027-01-01T22:00Z",
+          "gameId": 401910235,
+          "sport": "nba",
+          "kind": "streak",
+          "player": "Trae Young",
+          "team": "WAS",
+          "opponent": "SAS",
+          "market": "assists",
+          "line": 5.5,
+          "side": "over",
+          "modelProb": 0.8098859315589353,
+          "limitOdds": -426,
+          "mean": 5.5,
+          "price": -426,
+          "book": "Hard Rock",
+          "streak": 9,
+          "home": true,
+          "alt": true,
+          "h2h": {
+            "games": 2,
+            "hits": 2
+          },
+          "split": {
+            "games": 4,
+            "hits": 4
+          },
+          "avg": 9.56,
+          "teamName": "Wizards",
+          "sid": "8517692592587145646",
+          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/8517692592587145646",
+          "note": "Over 5.5 in 9 straight games.",
+          "seasonAvg": 9.1
+        },
+        {
+          "id": "2027-01-01-s-nba-401910240-k-george-assists-5.5",
+          "createdAt": "2027-01-01T14:00:59.280Z",
+          "gameStart": "2027-01-02T02:30Z",
+          "gameId": 401910240,
+          "sport": "nba",
+          "kind": "streak",
+          "player": "Keyonte George",
+          "team": "UTA",
+          "opponent": "BOS",
+          "market": "assists",
+          "line": 5.5,
+          "side": "over",
+          "modelProb": 0.8257839721254355,
+          "limitOdds": -474,
+          "mean": 5.5,
+          "price": -400,
+          "book": "Hard Rock",
+          "streak": 5,
+          "home": true,
+          "alt": true,
+          "h2h": {
+            "games": 4,
+            "hits": 2
+          },
+          "split": {
+            "games": 5,
+            "hits": 5
+          },
+          "avg": 12.4,
+          "teamName": "Jazz",
+          "sid": "8041795546729546124",
+          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/8041795546729546124",
+          "note": "Over 5.5 in 5 straight games.",
+          "seasonAvg": 7.4,
+          "watch": "hot"
+        },
+        {
+          "id": "2027-01-01-s-nba-401910236-d-jenkins-assists-3.5",
+          "createdAt": "2027-01-01T14:00:59.280Z",
+          "gameStart": "2027-01-02T00:30Z",
+          "gameId": 401910236,
+          "sport": "nba",
+          "kind": "streak",
+          "player": "Daniss Jenkins",
+          "team": "DET",
+          "opponent": "ORL",
+          "market": "assists",
+          "line": 3.5,
+          "side": "over",
+          "modelProb": 0.7142857142857143,
+          "limitOdds": -250,
+          "mean": 3.5,
+          "price": -275,
+          "book": "Hard Rock",
+          "streak": 8,
+          "home": true,
+          "alt": true,
+          "h2h": {
+            "games": 13,
+            "hits": 5
+          },
+          "split": {
+            "games": 4,
+            "hits": 4
+          },
+          "avg": 6.13,
+          "teamName": "Pistons",
+          "sid": "2965354475866423683",
+          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/2965354475866423683",
+          "note": "Over 3.5 in 8 straight games.",
+          "seasonAvg": 4.8,
+          "watch": "hot"
+        }
       ]
     }
   ]
