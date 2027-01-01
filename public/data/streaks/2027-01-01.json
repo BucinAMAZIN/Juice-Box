@@ -3031,7 +3031,15 @@
       "teamName": "Bucks",
       "note": "Over 1.5 in 6 straight games.",
       "seasonAvg": 1.4,
-      "watch": "hot"
+      "watch": "hot",
+      "h2h": {
+        "games": 9,
+        "hits": 4
+      },
+      "split": {
+        "games": 20,
+        "hits": 8
+      }
     },
     {
       "id": "2027-01-01-s-nba-401910238-r-rollins-ra-7.5",
@@ -3823,7 +3831,8 @@
       "avg": 32.2,
       "teamName": "Jazz",
       "note": "Over 27.5 in 5 straight games.",
-      "seasonAvg": 26.8
+      "seasonAvg": 26.8,
+      "underPrice": -110
     },
     {
       "id": "2027-01-01-s-nba-401910238-k-ware-dd-0.5",
@@ -7089,6 +7098,147 @@
       "avg": 1.4,
       "teamName": "Wild",
       "note": "Over 0.5 in 5 straight games.",
+      "watch": "nhl"
+    },
+    {
+      "id": "2027-01-01-s-nba-401910240-l-markkanen-stocks-0.5",
+      "createdAt": "2027-01-01T15:01:01.329Z",
+      "gameStart": "2027-01-02T02:30Z",
+      "gameId": 401910240,
+      "sport": "nba",
+      "kind": "streak",
+      "player": "Lauri Markkanen",
+      "team": "UTA",
+      "opponent": "BOS",
+      "market": "stocks",
+      "line": 0.5,
+      "side": "over",
+      "modelProb": 0.7590361445783133,
+      "limitOdds": -315,
+      "mean": 0.5,
+      "price": -315,
+      "book": "Unibet",
+      "streak": 6,
+      "home": true,
+      "alt": true,
+      "h2h": {
+        "games": 3,
+        "hits": 2
+      },
+      "split": {
+        "games": 5,
+        "hits": 5
+      },
+      "avg": 2,
+      "teamName": "Jazz",
+      "note": "Over 0.5 in 6 straight games.",
+      "seasonAvg": 1.4,
+      "watch": "hot"
+    },
+    {
+      "id": "2027-01-01-s-nba-401910238-j-embiid-pra-27.5",
+      "createdAt": "2027-01-01T15:01:01.329Z",
+      "gameStart": "2027-01-02T01:00Z",
+      "gameId": 401910238,
+      "sport": "nba",
+      "kind": "streak",
+      "player": "Joel Embiid",
+      "team": "PHI",
+      "opponent": "MIL",
+      "market": "pra",
+      "line": 27.5,
+      "side": "over",
+      "modelProb": 0.8,
+      "limitOdds": -400,
+      "mean": 27.5,
+      "price": -400,
+      "book": "Fanatics",
+      "streak": 5,
+      "home": false,
+      "alt": true,
+      "h2h": {
+        "games": 4,
+        "hits": 4
+      },
+      "split": {
+        "games": 8,
+        "hits": 8
+      },
+      "avg": 32.6,
+      "teamName": "76ers",
+      "note": "Over 27.5 in 5 straight games.",
+      "seasonAvg": 33
+    },
+    {
+      "id": "2027-01-01-s-nhl-2026020654-d-yurov-sog-0.5",
+      "createdAt": "2027-01-01T15:01:01.329Z",
+      "gameStart": "2027-01-01T23:00:00Z",
+      "gameId": 2026020654,
+      "sport": "nhl",
+      "kind": "streak",
+      "player": "Danila Yurov",
+      "team": "MIN",
+      "opponent": "PIT",
+      "market": "sog",
+      "line": 0.5,
+      "side": "over",
+      "modelProb": 0.8,
+      "limitOdds": -400,
+      "mean": 0.5,
+      "price": -400,
+      "book": "Hard Rock",
+      "streak": 15,
+      "home": false,
+      "alt": true,
+      "h2h": {
+        "games": 2,
+        "hits": 2
+      },
+      "split": {
+        "games": 5,
+        "hits": 5
+      },
+      "avg": 2.13,
+      "teamName": "Wild",
+      "sid": "866103146854875526",
+      "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/866103146854875526",
+      "note": "Over 0.5 in 15 straight games.",
+      "watch": "nhl"
+    },
+    {
+      "id": "2027-01-01-s-nhl-2026020653-j-trouba-sog-0.5",
+      "createdAt": "2027-01-01T15:01:01.329Z",
+      "gameStart": "2027-01-01T21:00:00Z",
+      "gameId": 2026020653,
+      "sport": "nhl",
+      "kind": "streak",
+      "player": "Jacob Trouba",
+      "team": "SJS",
+      "opponent": "PHI",
+      "market": "sog",
+      "line": 0.5,
+      "side": "over",
+      "modelProb": 0.8,
+      "limitOdds": -400,
+      "mean": 0.5,
+      "price": -400,
+      "book": "Hard Rock",
+      "streak": 10,
+      "home": true,
+      "alt": true,
+      "h2h": {
+        "games": 5,
+        "hits": 5
+      },
+      "split": {
+        "games": 8,
+        "hits": 8
+      },
+      "avg": 1.5,
+      "teamName": "Sharks",
+      "sid": "8817489763954196898",
+      "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/8817489763954196898",
+      "note": "Over 0.5 in 10 straight games.",
       "watch": "nhl"
     }
   ],
