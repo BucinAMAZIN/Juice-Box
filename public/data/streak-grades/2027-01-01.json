@@ -1,6 +1,6 @@
 {
   "date": "2027-01-01",
-  "gradedAt": "2027-01-01T22:30:50.168Z",
+  "gradedAt": "2027-01-01T23:01:00.173Z",
   "grades": [
     {
       "pickId": "2027-01-01-s-nhl-2026020650-f-forsberg-sog-1.5",
@@ -55,6 +55,18 @@
       "actual": 3,
       "outcome": "win",
       "profitAtLimit": 0.2666666666666666
+    },
+    {
+      "pickId": "2027-01-01-s-nhl-2026020651-j-peterka-sog-1.5",
+      "actual": 2,
+      "outcome": "win",
+      "profitAtLimit": 0.33333333333333326
+    },
+    {
+      "pickId": "2027-01-01-s-nhl-2026020651-r-donato-sog-0.5",
+      "actual": 4,
+      "outcome": "win",
+      "profitAtLimit": 0.17391304347826075
     }
   ]
 }

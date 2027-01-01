@@ -1,6 +1,6 @@
 {
   "date": "2027-01-01",
-  "gradedAt": "2027-01-01T22:33:02.619Z",
+  "gradedAt": "2027-01-01T23:03:17.434Z",
   "grades": [
     {
       "pickId": "2027-01-01-u-nhl-2026020650-s-bennett-sog-2.5",
@@ -53,6 +53,54 @@
     {
       "pickId": "2027-01-01-u-nhl-2026020650-b-tkachuk-sog-2.5",
       "actual": 6,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2027-01-01-u-nhl-2026020651-m-geekie-sog-2.5",
+      "actual": 2,
+      "outcome": "win",
+      "profitAtLimit": 0.5882352941176472
+    },
+    {
+      "pickId": "2027-01-01-u-nhl-2026020651-d-pastrnak-points-1.5",
+      "actual": 1,
+      "outcome": "win",
+      "profitAtLimit": 0.3999999999999999
+    },
+    {
+      "pickId": "2027-01-01-u-nhl-2026020651-s-rinzel-sog-2.5",
+      "actual": 1,
+      "outcome": "win",
+      "profitAtLimit": 0.5263157894736841
+    },
+    {
+      "pickId": "2027-01-01-u-nhl-2026020651-a-frondell-sog-2.5",
+      "actual": 2,
+      "outcome": "win",
+      "profitAtLimit": 0.5405405405405406
+    },
+    {
+      "pickId": "2027-01-01-u-nhl-2026020651-f-nazar-sog-2.5",
+      "actual": 1,
+      "outcome": "win",
+      "profitAtLimit": 0.606060606060606
+    },
+    {
+      "pickId": "2027-01-01-u-nhl-2026020651-p-kane-sog-2.5",
+      "actual": 4,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2027-01-01-u-nhl-2026020651-j-peterka-sog-2.5",
+      "actual": 2,
+      "outcome": "win",
+      "profitAtLimit": 0.7692307692307692
+    },
+    {
+      "pickId": "2027-01-01-u-nhl-2026020651-d-pastrnak-sog-3.5",
+      "actual": 7,
       "outcome": "loss",
       "profitAtLimit": -1
     }
