@@ -1,6 +1,6 @@
 {
   "date": "2026-12-31",
-  "gradedAt": "2027-01-01T02:02:40.305Z",
+  "gradedAt": "2027-01-01T02:10:21.226Z",
   "grades": [
     {
       "pickId": "2026-12-31-u-nba-401910226-c-bryant-pr-8.5",
@@ -1783,6 +1783,66 @@
       "actual": 5,
       "outcome": "win",
       "profitAtLimit": 1.0499999999999998
+    },
+    {
+      "pickId": "2026-12-31-u-nhl-2026020647-m-sergachev-sog-2.5",
+      "actual": 2,
+      "outcome": "win",
+      "profitAtLimit": 0.3846153846153846
+    },
+    {
+      "pickId": "2026-12-31-u-nhl-2026020647-l-cooley-sog-2.5",
+      "actual": 1,
+      "outcome": "win",
+      "profitAtLimit": 0.3846153846153846
+    },
+    {
+      "pickId": "2026-12-31-u-nhl-2026020647-c-keller-sog-2.5",
+      "actual": 4,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-31-u-nhl-2026020647-m-necas-sog-2.5",
+      "actual": 0,
+      "outcome": "win",
+      "profitAtLimit": 0.606060606060606
+    },
+    {
+      "pickId": "2026-12-31-u-nhl-2026020647-n-kadri-sog-2.5",
+      "actual": 1,
+      "outcome": "win",
+      "profitAtLimit": 0.3999999999999999
+    },
+    {
+      "pickId": "2026-12-31-u-nhl-2026020647-n-schmaltz-sog-2.5",
+      "actual": 2,
+      "outcome": "win",
+      "profitAtLimit": 0.5405405405405406
+    },
+    {
+      "pickId": "2026-12-31-u-nhl-2026020647-n-mackinnon-points-1.5",
+      "actual": 1,
+      "outcome": "win",
+      "profitAtLimit": 0.606060606060606
+    },
+    {
+      "pickId": "2026-12-31-u-nhl-2026020647-n-mackinnon-sog-3.5",
+      "actual": 2,
+      "outcome": "win",
+      "profitAtLimit": 0.6666666666666665
+    },
+    {
+      "pickId": "2026-12-31-u-nhl-2026020647-c-makar-sog-2.5",
+      "actual": 5,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2026-12-31-u-nhl-2026020647-d-guenther-sog-2.5",
+      "actual": 7,
+      "outcome": "loss",
+      "profitAtLimit": -1
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "date": "2026-12-31",
-  "gradedAt": "2026-12-31T22:06:33.094Z",
+  "gradedAt": "2027-01-01T02:08:47.905Z",
   "grades": [
     {
       "pickId": "2026-12-31-w-nhl-2026020643-s-walker-sog-0.5",
@@ -13,6 +13,18 @@
       "actual": 3,
       "outcome": "win",
       "profitAtLimit": 0.19999999999999996
+    },
+    {
+      "pickId": "2026-12-31-w-nhl-2026020647-d-toews-sog-0.5",
+      "actual": 1,
+      "outcome": "win",
+      "profitAtLimit": 0.18214936247723124
+    },
+    {
+      "pickId": "2026-12-31-w-nhl-2026020647-m-weegar-sog-0.5",
+      "actual": 1,
+      "outcome": "win",
+      "profitAtLimit": 0.23474178403755874
     }
   ]
 }
