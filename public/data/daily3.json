@@ -7354,123 +7354,7 @@
     },
     {
       "date": "2027-01-01",
-      "sport": "nhl",
-      "lockedAt": "2027-01-01T15:04:02.176Z",
-      "rule": 2,
-      "legs": [
-        {
-          "id": "2027-01-01-s-nhl-2026020651-j-peterka-sog-1.5",
-          "createdAt": "2027-01-01T14:00:59.280Z",
-          "gameStart": "2027-01-01T20:00:00Z",
-          "gameId": 2026020651,
-          "sport": "nhl",
-          "kind": "streak",
-          "player": "JJ Peterka",
-          "team": "BOS",
-          "opponent": "CHI",
-          "market": "sog",
-          "line": 1.5,
-          "side": "over",
-          "modelProb": 0.75,
-          "limitOdds": -300,
-          "mean": 1.5,
-          "price": -300,
-          "book": "Hard Rock",
-          "streak": 12,
-          "home": false,
-          "alt": true,
-          "h2h": {
-            "games": 4,
-            "hits": 4
-          },
-          "split": {
-            "games": 7,
-            "hits": 7
-          },
-          "avg": 2.67,
-          "teamName": "Bruins",
-          "sid": "5409564812913017237",
-          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/5409564812913017237",
-          "note": "Over 1.5 in 12 straight games.",
-          "watch": "nhl"
-        },
-        {
-          "id": "2027-01-01-s-nhl-2026020652-b-sennecke-sog-1.5",
-          "createdAt": "2027-01-01T14:00:59.280Z",
-          "gameStart": "2027-01-01T21:00:00Z",
-          "gameId": 2026020652,
-          "sport": "nhl",
-          "kind": "streak",
-          "player": "Beckett Sennecke",
-          "team": "ANA",
-          "opponent": "NJD",
-          "market": "sog",
-          "line": 1.5,
-          "side": "over",
-          "modelProb": 0.7777777777777779,
-          "limitOdds": -350,
-          "mean": 1.5,
-          "price": -375,
-          "book": "Hard Rock",
-          "streak": 9,
-          "home": true,
-          "alt": true,
-          "h2h": {
-            "games": 3,
-            "hits": 2
-          },
-          "split": {
-            "games": 7,
-            "hits": 7
-          },
-          "avg": 3.89,
-          "teamName": "Ducks",
-          "sid": "5670458718658101656",
-          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/5670458718658101656",
-          "note": "Over 1.5 in 9 straight games.",
-          "watch": "nhl"
-        },
-        {
-          "id": "2027-01-01-s-nhl-2026020650-m-tkachuk-sog-1.5",
-          "createdAt": "2027-01-01T14:00:59.280Z",
-          "gameStart": "2027-01-01T19:00:00Z",
-          "gameId": 2026020650,
-          "sport": "nhl",
-          "kind": "streak",
-          "player": "Matthew Tkachuk",
-          "team": "FLA",
-          "opponent": "NSH",
-          "market": "sog",
-          "line": 1.5,
-          "side": "over",
-          "modelProb": 0.7333333333333333,
-          "limitOdds": -275,
-          "mean": 1.5,
-          "price": -275,
-          "book": "Hard Rock",
-          "streak": 5,
-          "home": false,
-          "alt": true,
-          "h2h": {
-            "games": 2,
-            "hits": 2
-          },
-          "split": {
-            "games": 7,
-            "hits": 6
-          },
-          "avg": 3.4,
-          "teamName": "Panthers",
-          "sid": "7769485824070123932",
-          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/7769485824070123932",
-          "note": "Over 1.5 in 5 straight games.",
-          "watch": "nhl"
-        }
-      ]
-    },
-    {
-      "date": "2027-01-01",
-      "lockedAt": "2027-01-01T16:44:34.816Z",
+      "lockedAt": "2027-01-01T17:03:05.843Z",
       "rule": 4,
       "legs": [
         {
@@ -7525,7 +7409,7 @@
           "modelProb": 0.8257839721254355,
           "limitOdds": -474,
           "mean": 5.5,
-          "price": -426,
+          "price": -400,
           "book": "Hard Rock",
           "streak": 5,
           "home": true,
@@ -7588,7 +7472,7 @@
     {
       "date": "2027-01-01",
       "sport": "multi",
-      "lockedAt": "2027-01-01T16:44:34.816Z",
+      "lockedAt": "2027-01-01T17:03:05.843Z",
       "rule": 4,
       "legs": [
         {
@@ -7643,7 +7527,7 @@
           "modelProb": 0.8257839721254355,
           "limitOdds": -474,
           "mean": 5.5,
-          "price": -426,
+          "price": -400,
           "book": "Hard Rock",
           "streak": 5,
           "home": true,
@@ -7701,6 +7585,125 @@
           "seasonAvg": 4.8,
           "watch": "hot"
         }
+      ]
+    },
+    {
+      "date": "2027-01-01",
+      "sport": "nhl",
+      "lockedAt": "2027-01-01T17:03:05.843Z",
+      "rule": 2,
+      "legs": [
+        {
+          "id": "2027-01-01-s-nhl-2026020652-b-sennecke-sog-1.5",
+          "createdAt": "2027-01-01T14:00:59.280Z",
+          "gameStart": "2027-01-01T21:00:00Z",
+          "gameId": 2026020652,
+          "sport": "nhl",
+          "kind": "streak",
+          "player": "Beckett Sennecke",
+          "team": "ANA",
+          "opponent": "NJD",
+          "market": "sog",
+          "line": 1.5,
+          "side": "over",
+          "modelProb": 0.7777777777777779,
+          "limitOdds": -350,
+          "mean": 1.5,
+          "price": -350,
+          "book": "Hard Rock",
+          "streak": 9,
+          "home": true,
+          "alt": true,
+          "h2h": {
+            "games": 3,
+            "hits": 2
+          },
+          "split": {
+            "games": 7,
+            "hits": 7
+          },
+          "avg": 3.89,
+          "teamName": "Ducks",
+          "sid": "5670458718658101656",
+          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/5670458718658101656",
+          "note": "Over 1.5 in 9 straight games.",
+          "watch": "nhl"
+        },
+        {
+          "id": "2027-01-01-s-nhl-2026020650-m-tkachuk-sog-1.5",
+          "createdAt": "2027-01-01T14:00:59.280Z",
+          "gameStart": "2027-01-01T19:00:00Z",
+          "gameId": 2026020650,
+          "sport": "nhl",
+          "kind": "streak",
+          "player": "Matthew Tkachuk",
+          "team": "FLA",
+          "opponent": "NSH",
+          "market": "sog",
+          "line": 1.5,
+          "side": "over",
+          "modelProb": 0.7333333333333333,
+          "limitOdds": -275,
+          "mean": 1.5,
+          "price": -300,
+          "book": "Hard Rock",
+          "streak": 5,
+          "home": false,
+          "alt": true,
+          "h2h": {
+            "games": 2,
+            "hits": 2
+          },
+          "split": {
+            "games": 7,
+            "hits": 6
+          },
+          "avg": 3.4,
+          "teamName": "Panthers",
+          "sid": "7769485824070123932",
+          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/7769485824070123932",
+          "note": "Over 1.5 in 5 straight games.",
+          "watch": "nhl"
+        },
+        {
+          "id": "2027-01-01-s-nhl-2026020654-d-yurov-sog-0.5",
+          "createdAt": "2027-01-01T15:01:01.329Z",
+          "gameStart": "2027-01-01T23:00:00Z",
+          "gameId": 2026020654,
+          "sport": "nhl",
+          "kind": "streak",
+          "player": "Danila Yurov",
+          "team": "MIN",
+          "opponent": "PIT",
+          "market": "sog",
+          "line": 0.5,
+          "side": "over",
+          "modelProb": 0.8,
+          "limitOdds": -400,
+          "mean": 0.5,
+          "price": -400,
+          "book": "Hard Rock",
+          "streak": 15,
+          "home": false,
+          "alt": true,
+          "h2h": {
+            "games": 2,
+            "hits": 2
+          },
+          "split": {
+            "games": 5,
+            "hits": 5
+          },
+          "avg": 2.13,
+          "teamName": "Wild",
+          "sid": "866103146854875526",
+          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/866103146854875526",
+          "note": "Over 0.5 in 15 straight games.",
+          "watch": "nhl"
+        }
+      ],
+      "swapped": [
+        "JJ Peterka 2+ sog"
       ]
     }
   ]
