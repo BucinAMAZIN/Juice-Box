@@ -1,0 +1,12 @@
+{
+  "date": "2027-01-01",
+  "gradedAt": "2027-01-01T22:33:01.390Z",
+  "grades": [
+    {
+      "pickId": "2027-01-01-w-nhl-2026020650-g-forsling-sog-0.5",
+      "actual": 3,
+      "outcome": "win",
+      "profitAtLimit": 0.19999999999999996
+    }
+  ]
+}

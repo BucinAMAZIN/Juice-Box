@@ -1,0 +1,60 @@
+{
+  "date": "2027-01-01",
+  "gradedAt": "2027-01-01T22:33:02.619Z",
+  "grades": [
+    {
+      "pickId": "2027-01-01-u-nhl-2026020650-s-bennett-sog-2.5",
+      "actual": 1,
+      "outcome": "win",
+      "profitAtLimit": 0.625
+    },
+    {
+      "pickId": "2027-01-01-u-nhl-2026020650-c-verhaeghe-sog-2.5",
+      "actual": 6,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2027-01-01-u-nhl-2026020650-s-stamkos-sog-2.5",
+      "actual": 1,
+      "outcome": "win",
+      "profitAtLimit": 0.6896551724137931
+    },
+    {
+      "pickId": "2027-01-01-u-nhl-2026020650-j-marchessault-sog-2.5",
+      "actual": 5,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2027-01-01-u-nhl-2026020650-m-tkachuk-sog-2.5",
+      "actual": 2,
+      "outcome": "win",
+      "profitAtLimit": 0.7407407407407407
+    },
+    {
+      "pickId": "2027-01-01-u-nhl-2026020650-f-forsberg-sog-3.5",
+      "actual": 1,
+      "outcome": "win",
+      "profitAtLimit": 0.7692307692307692
+    },
+    {
+      "pickId": "2027-01-01-u-nhl-2026020650-r-josi-sog-2.5",
+      "actual": 2,
+      "outcome": "win",
+      "profitAtLimit": 1.25
+    },
+    {
+      "pickId": "2027-01-01-u-nhl-2026020650-s-reinhart-sog-2.5",
+      "actual": 1,
+      "outcome": "win",
+      "profitAtLimit": 0.9523809523809523
+    },
+    {
+      "pickId": "2027-01-01-u-nhl-2026020650-b-tkachuk-sog-2.5",
+      "actual": 6,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    }
+  ]
+}
