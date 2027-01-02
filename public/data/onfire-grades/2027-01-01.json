@@ -1,6 +1,6 @@
 {
   "date": "2027-01-01",
-  "gradedAt": "2027-01-02T04:03:05.713Z",
+  "gradedAt": "2027-01-02T04:32:48.526Z",
   "grades": [
     {
       "pickId": "2027-01-01-f-nhl-2026020650-r-josi-sog-2.5",
@@ -2185,6 +2185,480 @@
       "actual": 3,
       "outcome": "win",
       "profitAtLimit": 0.25
+    },
+    {
+      "pickId": "2027-01-01-f-nba-401910239-t-eason-points-10.5",
+      "actual": 15,
+      "outcome": "win",
+      "profitAtLimit": 1.5499999999999998
+    },
+    {
+      "pickId": "2027-01-01-f-nba-401910239-t-eason-pra-17.5",
+      "actual": 23,
+      "outcome": "win",
+      "profitAtLimit": 1.5
+    },
+    {
+      "pickId": "2027-01-01-f-nba-401910239-t-eason-pr-15.5",
+      "actual": 21,
+      "outcome": "win",
+      "profitAtLimit": 1.4
+    },
+    {
+      "pickId": "2027-01-01-f-nba-401910239-t-eason-pra-16.5",
+      "actual": 23,
+      "outcome": "win",
+      "profitAtLimit": 1.2000000000000002
+    },
+    {
+      "pickId": "2027-01-01-f-nba-401910239-t-eason-points-9.5",
+      "actual": 15,
+      "outcome": "win",
+      "profitAtLimit": 1.1
+    },
+    {
+      "pickId": "2027-01-01-f-nba-401910239-t-eason-pr-14.5",
+      "actual": 21,
+      "outcome": "win",
+      "profitAtLimit": 0.9523809523809523
+    },
+    {
+      "pickId": "2027-01-01-f-nba-401910239-t-eason-pra-15.5",
+      "actual": 23,
+      "outcome": "win",
+      "profitAtLimit": 0.9090909090909092
+    },
+    {
+      "pickId": "2027-01-01-f-nba-401910239-t-eason-points-8.5",
+      "actual": 15,
+      "outcome": "win",
+      "profitAtLimit": 0.8333333333333335
+    },
+    {
+      "pickId": "2027-01-01-f-nba-401910239-t-eason-pr-13.5",
+      "actual": 21,
+      "outcome": "win",
+      "profitAtLimit": 0.8
+    },
+    {
+      "pickId": "2027-01-01-f-nba-401910239-t-eason-pa-10.5",
+      "actual": 17,
+      "outcome": "win",
+      "profitAtLimit": 0.78125
+    },
+    {
+      "pickId": "2027-01-01-f-nba-401910239-t-eason-pra-14.5",
+      "actual": 23,
+      "outcome": "win",
+      "profitAtLimit": 0.6896551724137931
+    },
+    {
+      "pickId": "2027-01-01-f-nba-401910239-t-eason-points-7.5",
+      "actual": 15,
+      "outcome": "win",
+      "profitAtLimit": 0.5988023952095807
+    },
+    {
+      "pickId": "2027-01-01-f-nba-401910239-a-sengun-pra-35.5",
+      "actual": 31,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2027-01-01-f-nba-401910239-t-eason-pr-12.5",
+      "actual": 21,
+      "outcome": "win",
+      "profitAtLimit": 0.5882352941176472
+    },
+    {
+      "pickId": "2027-01-01-f-nba-401910239-a-sengun-pra-34.5",
+      "actual": 31,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2027-01-01-f-nba-401910239-t-eason-pra-13.5",
+      "actual": 23,
+      "outcome": "win",
+      "profitAtLimit": 0.5
+    },
+    {
+      "pickId": "2027-01-01-f-nba-401910239-a-sengun-rebounds-7.5",
+      "actual": 7,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2027-01-01-f-nba-401910239-t-eason-pr-11.5",
+      "actual": 21,
+      "outcome": "win",
+      "profitAtLimit": 0.4444444444444444
+    },
+    {
+      "pickId": "2027-01-01-f-nba-401910239-a-sengun-ra-13.5",
+      "actual": 10,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2027-01-01-f-nba-401910239-t-eason-points-6.5",
+      "actual": 15,
+      "outcome": "win",
+      "profitAtLimit": 0.4201680672268908
+    },
+    {
+      "pickId": "2027-01-01-f-nba-401910239-a-sengun-pra-33.5",
+      "actual": 31,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2027-01-01-f-nba-401910239-a-sengun-pr-26.5",
+      "actual": 28,
+      "outcome": "win",
+      "profitAtLimit": 0.36363636363636376
+    },
+    {
+      "pickId": "2027-01-01-f-nba-401910239-t-eason-pra-12.5",
+      "actual": 23,
+      "outcome": "win",
+      "profitAtLimit": 0.3571428571428572
+    },
+    {
+      "pickId": "2027-01-01-f-nba-401910239-a-sengun-pra-32.5",
+      "actual": 31,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2027-01-01-f-nba-401910239-k-durant-points-15.5",
+      "actual": 18,
+      "outcome": "win",
+      "profitAtLimit": 0.29940119760479034
+    },
+    {
+      "pickId": "2027-01-01-f-nba-401910239-t-eason-points-5.5",
+      "actual": 15,
+      "outcome": "win",
+      "profitAtLimit": 0.28985507246376807
+    },
+    {
+      "pickId": "2027-01-01-f-nba-401910239-a-sengun-pr-25.5",
+      "actual": 28,
+      "outcome": "win",
+      "profitAtLimit": 0.2857142857142856
+    },
+    {
+      "pickId": "2027-01-01-f-nba-401910239-t-eason-pr-10.5",
+      "actual": 21,
+      "outcome": "win",
+      "profitAtLimit": 0.2857142857142856
+    },
+    {
+      "pickId": "2027-01-01-f-nba-401910239-a-sengun-ra-12.5",
+      "actual": 10,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2027-01-01-f-nba-401910239-t-eason-ra-4.5",
+      "actual": 8,
+      "outcome": "win",
+      "profitAtLimit": 0.28011204481792706
+    },
+    {
+      "pickId": "2027-01-01-f-nba-401910239-a-sengun-rebounds-6.5",
+      "actual": 7,
+      "outcome": "win",
+      "profitAtLimit": 0.2666666666666666
+    },
+    {
+      "pickId": "2027-01-01-f-nba-401910239-a-sengun-pr-24.5",
+      "actual": 28,
+      "outcome": "win",
+      "profitAtLimit": 0.25773195876288657
+    },
+    {
+      "pickId": "2027-01-01-f-nba-401910239-t-eason-pr-9.5",
+      "actual": 21,
+      "outcome": "win",
+      "profitAtLimit": 0.25
+    },
+    {
+      "pickId": "2027-01-01-f-nba-401910239-t-eason-pra-11.5",
+      "actual": 23,
+      "outcome": "win",
+      "profitAtLimit": 0.25
+    },
+    {
+      "pickId": "2027-01-01-f-nba-401910239-t-eason-assists-0.5",
+      "actual": 2,
+      "outcome": "win",
+      "profitAtLimit": 0.23809523809523814
+    },
+    {
+      "pickId": "2027-01-01-f-nba-401910239-k-durant-points-14.5",
+      "actual": 18,
+      "outcome": "win",
+      "profitAtLimit": 0.19999999999999996
+    },
+    {
+      "pickId": "2027-01-01-f-nba-401910239-t-eason-points-4.5",
+      "actual": 15,
+      "outcome": "win",
+      "profitAtLimit": 0.19999999999999996
+    },
+    {
+      "pickId": "2027-01-01-f-nba-401910239-k-durant-assists-2.5",
+      "actual": 6,
+      "outcome": "win",
+      "profitAtLimit": 0.4347826086956521
+    },
+    {
+      "pickId": "2027-01-01-f-nba-401910239-t-eason-rebounds-3.5",
+      "actual": 6,
+      "outcome": "win",
+      "profitAtLimit": 0.33333333333333326
+    },
+    {
+      "pickId": "2027-01-01-f-nba-401910239-j-smith-pr-15.5",
+      "actual": 22,
+      "outcome": "win",
+      "profitAtLimit": 0.33333333333333326
+    },
+    {
+      "pickId": "2027-01-01-f-nba-401910239-j-smith-pra-16.5",
+      "actual": 26,
+      "outcome": "win",
+      "profitAtLimit": 0.2941176470588236
+    },
+    {
+      "pickId": "2027-01-01-f-nba-401910239-j-smith-pr-14.5",
+      "actual": 22,
+      "outcome": "win",
+      "profitAtLimit": 0.25
+    },
+    {
+      "pickId": "2027-01-01-f-nba-401910239-a-thompson-pr-17.5",
+      "actual": 24,
+      "outcome": "win",
+      "profitAtLimit": 0.25
+    },
+    {
+      "pickId": "2027-01-01-f-nba-401910239-a-sengun-assists-4.5",
+      "actual": 3,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2027-01-01-f-nba-401910239-j-smith-pra-15.5",
+      "actual": 26,
+      "outcome": "win",
+      "profitAtLimit": 0.22222222222222232
+    },
+    {
+      "pickId": "2027-01-01-f-nba-401910239-j-smith-assists-0.5",
+      "actual": 4,
+      "outcome": "win",
+      "profitAtLimit": 0.2197802197802199
+    },
+    {
+      "pickId": "2027-01-01-f-nba-401910239-a-thompson-pr-19.5",
+      "actual": 24,
+      "outcome": "win",
+      "profitAtLimit": 0.44052863436123335
+    },
+    {
+      "pickId": "2027-01-01-f-nba-401910239-j-smith-pra-17.5",
+      "actual": 26,
+      "outcome": "win",
+      "profitAtLimit": 0.37735849056603765
+    },
+    {
+      "pickId": "2027-01-01-f-nba-401910239-f-vanvleet-points-7.5",
+      "actual": 2,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2027-01-01-f-nba-401910239-a-thompson-pr-18.5",
+      "actual": 24,
+      "outcome": "win",
+      "profitAtLimit": 0.33333333333333326
+    },
+    {
+      "pickId": "2027-01-01-f-nba-401910239-a-sengun-points-17.5",
+      "actual": 21,
+      "outcome": "win",
+      "profitAtLimit": 0.3236245954692556
+    },
+    {
+      "pickId": "2027-01-01-f-nba-401910239-a-sengun-pa-28.5",
+      "actual": 24,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2027-01-01-f-nba-401910239-a-sengun-pra-36.5",
+      "actual": 31,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2027-01-01-f-nba-401910239-j-smith-points-12.5",
+      "actual": 18,
+      "outcome": "win",
+      "profitAtLimit": 0.6802721088435373
+    },
+    {
+      "pickId": "2027-01-01-f-nba-401910239-t-eason-rebounds-4.5",
+      "actual": 6,
+      "outcome": "win",
+      "profitAtLimit": 0.6666666666666665
+    },
+    {
+      "pickId": "2027-01-01-f-nba-401910239-j-smith-pr-17.5",
+      "actual": 22,
+      "outcome": "win",
+      "profitAtLimit": 0.5882352941176472
+    },
+    {
+      "pickId": "2027-01-01-f-nba-401910239-j-smith-points-11.5",
+      "actual": 18,
+      "outcome": "win",
+      "profitAtLimit": 0.53475935828877
+    },
+    {
+      "pickId": "2027-01-01-f-nba-401910239-a-sengun-assists-5.5",
+      "actual": 3,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2027-01-01-f-nba-401910239-f-vanvleet-threes-1.5",
+      "actual": 0,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2027-01-01-f-nba-401910239-j-smith-pr-16.5",
+      "actual": 22,
+      "outcome": "win",
+      "profitAtLimit": 0.4545454545454546
+    },
+    {
+      "pickId": "2027-01-01-f-nba-401910239-t-eason-ra-5.5",
+      "actual": 8,
+      "outcome": "win",
+      "profitAtLimit": 0.4545454545454546
+    },
+    {
+      "pickId": "2027-01-01-f-nba-401910239-j-smith-points-10.5",
+      "actual": 18,
+      "outcome": "win",
+      "profitAtLimit": 0.36363636363636376
+    },
+    {
+      "pickId": "2027-01-01-f-nba-401910239-a-sengun-points-18.5",
+      "actual": 21,
+      "outcome": "win",
+      "profitAtLimit": 0.3584229390681004
+    },
+    {
+      "pickId": "2027-01-01-f-nba-401910239-f-vanvleet-pr-9.5",
+      "actual": 3,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2027-01-01-f-nba-401910239-a-thompson-ra-8.5",
+      "actual": 15,
+      "outcome": "win",
+      "profitAtLimit": 0.3134796238244515
+    },
+    {
+      "pickId": "2027-01-01-f-nba-401910239-a-thompson-points-11.5",
+      "actual": 16,
+      "outcome": "win",
+      "profitAtLimit": 0.3003003003003002
+    },
+    {
+      "pickId": "2027-01-01-f-nba-401910239-j-smith-points-9.5",
+      "actual": 18,
+      "outcome": "win",
+      "profitAtLimit": 0.2857142857142856
+    },
+    {
+      "pickId": "2027-01-01-f-nba-401910239-a-thompson-pra-21.5",
+      "actual": 31,
+      "outcome": "win",
+      "profitAtLimit": 0.2857142857142856
+    },
+    {
+      "pickId": "2027-01-01-f-nba-401910239-k-durant-pra-23.5",
+      "actual": 28,
+      "outcome": "win",
+      "profitAtLimit": 0.2857142857142856
+    },
+    {
+      "pickId": "2027-01-01-f-nba-401910239-z-risacher-threes-0.5",
+      "actual": 0,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2027-01-01-f-nba-401910239-a-thompson-rebounds-4.5",
+      "actual": 8,
+      "outcome": "win",
+      "profitAtLimit": 0.19999999999999996
+    },
+    {
+      "pickId": "2027-01-01-f-nba-401910239-t-eason-pra-10.5",
+      "actual": 23,
+      "outcome": "win",
+      "profitAtLimit": 0.303030303030303
+    },
+    {
+      "pickId": "2027-01-01-f-nba-401910239-t-eason-pr-8.5",
+      "actual": 21,
+      "outcome": "win",
+      "profitAtLimit": 0.25
+    },
+    {
+      "pickId": "2027-01-01-f-nba-401910239-t-eason-pra-9.5",
+      "actual": 23,
+      "outcome": "win",
+      "profitAtLimit": 0.25
+    },
+    {
+      "pickId": "2027-01-01-f-nba-401910239-s-aldama-assists-1.5",
+      "actual": 5,
+      "outcome": "win",
+      "profitAtLimit": 0.22222222222222232
+    },
+    {
+      "pickId": "2027-01-01-f-nba-401910239-t-eason-ra-3.5",
+      "actual": 8,
+      "outcome": "win",
+      "profitAtLimit": 0.21097046413502119
+    },
+    {
+      "pickId": "2027-01-01-f-nba-401910239-j-smith-rebounds-3.5",
+      "actual": 4,
+      "outcome": "win",
+      "profitAtLimit": 0.19999999999999996
+    },
+    {
+      "pickId": "2027-01-01-f-nba-401910239-m-christie-rebounds-1.5",
+      "actual": 2,
+      "outcome": "win",
+      "profitAtLimit": 0.22222222222222232
+    },
+    {
+      "pickId": "2027-01-01-f-nba-401910239-t-eason-points-9",
+      "actual": 15,
+      "outcome": "win",
+      "profitAtLimit": 0.7299270072992701
     }
   ]
 }
