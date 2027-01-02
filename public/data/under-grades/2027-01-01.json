@@ -1,6 +1,6 @@
 {
   "date": "2027-01-01",
-  "gradedAt": "2027-01-02T04:32:41.000Z",
+  "gradedAt": "2027-01-02T05:58:18.773Z",
   "grades": [
     {
       "pickId": "2027-01-01-u-nhl-2026020650-s-bennett-sog-2.5",
@@ -1699,6 +1699,504 @@
       "actual": 2,
       "outcome": "win",
       "profitAtLimit": 1.25
+    },
+    {
+      "pickId": "2027-01-01-u-nba-401910240-j-okogie-threes-1.5",
+      "actual": 2,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2027-01-01-u-nba-401910240-p-pritchard-ra-8.5",
+      "actual": 10,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2027-01-01-u-nba-401910240-j-okogie-assists-1.5",
+      "actual": 3,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2027-01-01-u-nba-401910240-k-george-threes-2.5",
+      "actual": 3,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2027-01-01-u-nba-401910240-b-sensabaugh-rebounds-4.5",
+      "actual": 6,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2027-01-01-u-nba-401910240-b-sensabaugh-ra-6.5",
+      "actual": 9,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2027-01-01-u-nba-401910240-s-hauser-rebounds-3.5",
+      "actual": 1,
+      "outcome": "win",
+      "profitAtLimit": 0.9090909090909092
+    },
+    {
+      "pickId": "2027-01-01-u-nba-401910240-s-hauser-points-9.5",
+      "actual": 0,
+      "outcome": "win",
+      "profitAtLimit": 0.7692307692307692
+    },
+    {
+      "pickId": "2027-01-01-u-nba-401910240-s-hauser-pr-13.5",
+      "actual": 1,
+      "outcome": "win",
+      "profitAtLimit": 0.7692307692307692
+    },
+    {
+      "pickId": "2027-01-01-u-nba-401910240-j-okogie-pra-11.5",
+      "actual": 15,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2027-01-01-u-nba-401910240-s-hauser-threes-2.5",
+      "actual": 0,
+      "outcome": "win",
+      "profitAtLimit": 0.8
+    },
+    {
+      "pickId": "2027-01-01-u-nba-401910240-j-okogie-pr-9.5",
+      "actual": 12,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2027-01-01-u-nba-401910240-j-okogie-pra-10.5",
+      "actual": 15,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2027-01-01-u-nba-401910240-j-okogie-points-5.5",
+      "actual": 8,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2027-01-01-u-nba-401910240-l-markkanen-pr-26.5",
+      "actual": 14,
+      "outcome": "win",
+      "profitAtLimit": 0.8333333333333335
+    },
+    {
+      "pickId": "2027-01-01-u-nba-401910240-l-markkanen-pra-28.5",
+      "actual": 16,
+      "outcome": "win",
+      "profitAtLimit": 0.8333333333333335
+    },
+    {
+      "pickId": "2027-01-01-u-nba-401910240-l-markkanen-pra-27.5",
+      "actual": 16,
+      "outcome": "win",
+      "profitAtLimit": 0.9090909090909092
+    },
+    {
+      "pickId": "2027-01-01-u-nba-401910240-k-george-assists-7.5",
+      "actual": 5,
+      "outcome": "win",
+      "profitAtLimit": 1.1
+    },
+    {
+      "pickId": "2027-01-01-u-nba-401910240-n-queta-threes-0.5",
+      "actual": 0,
+      "outcome": "win",
+      "profitAtLimit": 0.33333333333333326
+    },
+    {
+      "pickId": "2027-01-01-u-nba-401910240-j-walsh-threes-1.5",
+      "actual": 2,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2027-01-01-u-nba-401910240-b-sensabaugh-assists-2.5",
+      "actual": 3,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2027-01-01-u-nba-401910240-s-mykhailiuk-threes-2.5",
+      "actual": 4,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2027-01-01-u-nba-401910240-s-mykhailiuk-assists-2.5",
+      "actual": 4,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2027-01-01-u-nba-401910240-b-sensabaugh-threes-2.5",
+      "actual": 1,
+      "outcome": "win",
+      "profitAtLimit": 0.5714285714285714
+    },
+    {
+      "pickId": "2027-01-01-u-nba-401910240-d-white-rebounds-4.5",
+      "actual": 9,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2027-01-01-u-nba-401910240-n-queta-assists-2.5",
+      "actual": 1,
+      "outcome": "win",
+      "profitAtLimit": 0.6451612903225805
+    },
+    {
+      "pickId": "2027-01-01-u-nba-401910240-s-mykhailiuk-ra-5.5",
+      "actual": 8,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2027-01-01-u-nba-401910240-p-george-rebounds-5.5",
+      "actual": 8,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2027-01-01-u-nba-401910240-d-white-ra-10.5",
+      "actual": 16,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2027-01-01-u-nba-401910240-n-queta-ra-11.5",
+      "actual": 6,
+      "outcome": "win",
+      "profitAtLimit": 0.7142857142857144
+    },
+    {
+      "pickId": "2027-01-01-u-nba-401910240-p-pritchard-rebounds-3.5",
+      "actual": 4,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2027-01-01-u-nba-401910240-p-george-threes-3.5",
+      "actual": 4,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2027-01-01-u-nba-401910240-j-walsh-rebounds-3.5",
+      "actual": 3,
+      "outcome": "win",
+      "profitAtLimit": 0.7692307692307692
+    },
+    {
+      "pickId": "2027-01-01-u-nba-401910240-n-queta-points-12.5",
+      "actual": 4,
+      "outcome": "win",
+      "profitAtLimit": 0.7692307692307692
+    },
+    {
+      "pickId": "2027-01-01-u-nba-401910240-p-pritchard-assists-5.5",
+      "actual": 6,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2027-01-01-u-nba-401910240-b-scheierman-points-9.5",
+      "actual": 4,
+      "outcome": "win",
+      "profitAtLimit": 0.8
+    },
+    {
+      "pickId": "2027-01-01-u-nba-401910240-b-scheierman-pr-15.5",
+      "actual": 9,
+      "outcome": "win",
+      "profitAtLimit": 0.8
+    },
+    {
+      "pickId": "2027-01-01-u-nba-401910240-n-queta-pra-24.5",
+      "actual": 10,
+      "outcome": "win",
+      "profitAtLimit": 0.8
+    },
+    {
+      "pickId": "2027-01-01-u-nba-401910240-p-george-assists-4.5",
+      "actual": 4,
+      "outcome": "win",
+      "profitAtLimit": 0.8
+    },
+    {
+      "pickId": "2027-01-01-u-nba-401910240-p-george-points-22.5",
+      "actual": 33,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2027-01-01-u-nba-401910240-p-george-pra-32.5",
+      "actual": 45,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2027-01-01-u-nba-401910240-p-pritchard-points-19.5",
+      "actual": 10,
+      "outcome": "win",
+      "profitAtLimit": 0.8
+    },
+    {
+      "pickId": "2027-01-01-u-nba-401910240-n-queta-pra-23.5",
+      "actual": 10,
+      "outcome": "win",
+      "profitAtLimit": 0.8333333333333335
+    },
+    {
+      "pickId": "2027-01-01-u-nba-401910240-p-pritchard-pra-28.5",
+      "actual": 20,
+      "outcome": "win",
+      "profitAtLimit": 0.8333333333333335
+    },
+    {
+      "pickId": "2027-01-01-u-nba-401910240-s-mykhailiuk-pr-11.5",
+      "actual": 18,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2027-01-01-u-nba-401910240-b-scheierman-rebounds-5.5",
+      "actual": 5,
+      "outcome": "win",
+      "profitAtLimit": 0.8695652173913042
+    },
+    {
+      "pickId": "2027-01-01-u-nba-401910240-b-sensabaugh-points-12.5",
+      "actual": 9,
+      "outcome": "win",
+      "profitAtLimit": 0.8695652173913042
+    },
+    {
+      "pickId": "2027-01-01-u-nba-401910240-d-white-points-17.5",
+      "actual": 28,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2027-01-01-u-nba-401910240-d-white-threes-2.5",
+      "actual": 3,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2027-01-01-u-nba-401910240-j-walsh-pr-9.5",
+      "actual": 15,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2027-01-01-u-nba-401910240-l-markkanen-points-19.5",
+      "actual": 12,
+      "outcome": "win",
+      "profitAtLimit": 0.8695652173913042
+    },
+    {
+      "pickId": "2027-01-01-u-nba-401910240-l-markkanen-ra-8.5",
+      "actual": 4,
+      "outcome": "win",
+      "profitAtLimit": 0.8695652173913042
+    },
+    {
+      "pickId": "2027-01-01-u-nba-401910240-n-queta-pr-21.5",
+      "actual": 9,
+      "outcome": "win",
+      "profitAtLimit": 0.8695652173913042
+    },
+    {
+      "pickId": "2027-01-01-u-nba-401910240-n-queta-rebounds-8.5",
+      "actual": 5,
+      "outcome": "win",
+      "profitAtLimit": 0.8695652173913042
+    },
+    {
+      "pickId": "2027-01-01-u-nba-401910240-p-george-pr-27.5",
+      "actual": 41,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2027-01-01-u-nba-401910240-p-pritchard-pr-22.5",
+      "actual": 14,
+      "outcome": "win",
+      "profitAtLimit": 0.8695652173913042
+    },
+    {
+      "pickId": "2027-01-01-u-nba-401910240-s-mykhailiuk-points-8.5",
+      "actual": 14,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2027-01-01-u-nba-401910240-b-sensabaugh-pr-16.5",
+      "actual": 15,
+      "outcome": "win",
+      "profitAtLimit": 0.9090909090909092
+    },
+    {
+      "pickId": "2027-01-01-u-nba-401910240-d-white-pr-21.5",
+      "actual": 37,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2027-01-01-u-nba-401910240-d-white-pra-27.5",
+      "actual": 44,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2027-01-01-u-nba-401910240-j-okogie-pr-8.5",
+      "actual": 12,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2027-01-01-u-nba-401910240-l-markkanen-rebounds-6.5",
+      "actual": 2,
+      "outcome": "win",
+      "profitAtLimit": 0.9090909090909092
+    },
+    {
+      "pickId": "2027-01-01-u-nba-401910240-n-queta-pr-20.5",
+      "actual": 9,
+      "outcome": "win",
+      "profitAtLimit": 0.9090909090909092
+    },
+    {
+      "pickId": "2027-01-01-u-nba-401910240-p-george-pra-31.5",
+      "actual": 45,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2027-01-01-u-nba-401910240-p-pritchard-points-18.5",
+      "actual": 10,
+      "outcome": "win",
+      "profitAtLimit": 0.9090909090909092
+    },
+    {
+      "pickId": "2027-01-01-u-nba-401910240-p-pritchard-pra-27.5",
+      "actual": 20,
+      "outcome": "win",
+      "profitAtLimit": 0.9090909090909092
+    },
+    {
+      "pickId": "2027-01-01-u-nba-401910240-s-mykhailiuk-pra-13.5",
+      "actual": 22,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2027-01-01-u-nba-401910240-b-sensabaugh-pra-18.5",
+      "actual": 18,
+      "outcome": "win",
+      "profitAtLimit": 0.9523809523809523
+    },
+    {
+      "pickId": "2027-01-01-u-nba-401910240-d-white-assists-5.5",
+      "actual": 7,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2027-01-01-u-nba-401910240-d-white-points-16.5",
+      "actual": 28,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2027-01-01-u-nba-401910240-j-okogie-rebounds-3.5",
+      "actual": 4,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2027-01-01-u-nba-401910240-k-george-ra-11.5",
+      "actual": 8,
+      "outcome": "win",
+      "profitAtLimit": 0.9523809523809523
+    },
+    {
+      "pickId": "2027-01-01-u-nba-401910240-n-queta-points-11.5",
+      "actual": 4,
+      "outcome": "win",
+      "profitAtLimit": 0.9523809523809523
+    },
+    {
+      "pickId": "2027-01-01-u-nba-401910240-n-queta-pra-22.5",
+      "actual": 10,
+      "outcome": "win",
+      "profitAtLimit": 0.9523809523809523
+    },
+    {
+      "pickId": "2027-01-01-u-nba-401910240-p-george-points-21.5",
+      "actual": 33,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2027-01-01-u-nba-401910240-p-george-ra-9.5",
+      "actual": 12,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2027-01-01-u-nba-401910240-p-pritchard-pr-21.5",
+      "actual": 14,
+      "outcome": "win",
+      "profitAtLimit": 0.9523809523809523
+    },
+    {
+      "pickId": "2027-01-01-u-nba-401910240-b-scheierman-pr-14.5",
+      "actual": 9,
+      "outcome": "win",
+      "profitAtLimit": 1
+    },
+    {
+      "pickId": "2027-01-01-u-nba-401910240-b-scheierman-threes-1.5",
+      "actual": 0,
+      "outcome": "win",
+      "profitAtLimit": 1
+    },
+    {
+      "pickId": "2027-01-01-u-nba-401910240-d-white-ra-9.5",
+      "actual": 16,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2027-01-01-u-nba-401910240-n-queta-ra-10.5",
+      "actual": 6,
+      "outcome": "win",
+      "profitAtLimit": 1.0499999999999998
+    },
+    {
+      "pickId": "2027-01-01-u-nba-401910240-s-mykhailiuk-rebounds-2.5",
+      "actual": 4,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2027-01-01-u-nba-401910240-s-mykhailiuk-ra-4.5",
+      "actual": 8,
+      "outcome": "loss",
+      "profitAtLimit": -1
     }
   ]
 }
