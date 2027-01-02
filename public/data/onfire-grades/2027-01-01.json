@@ -1,6 +1,6 @@
 {
   "date": "2027-01-01",
-  "gradedAt": "2027-01-01T23:03:25.377Z",
+  "gradedAt": "2027-01-02T00:03:16.376Z",
   "grades": [
     {
       "pickId": "2027-01-01-f-nhl-2026020650-r-josi-sog-2.5",
@@ -139,6 +139,126 @@
       "actual": 3,
       "outcome": "win",
       "profitAtLimit": 0.25
+    },
+    {
+      "pickId": "2027-01-01-f-nhl-2026020653-w-smith-points-0.5",
+      "actual": 0,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2027-01-01-f-nhl-2026020653-m-celebrini-assists-0.5",
+      "actual": 0,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2027-01-01-f-nhl-2026020652-l-carlsson-sog-1.5",
+      "actual": 3,
+      "outcome": "win",
+      "profitAtLimit": 0.5
+    },
+    {
+      "pickId": "2027-01-01-f-nhl-2026020653-m-celebrini-points-0.5",
+      "actual": 0,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2027-01-01-f-nhl-2026020652-b-sennecke-sog-1.5",
+      "actual": 0,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2027-01-01-f-nhl-2026020653-i-stenberg-points-0.5",
+      "actual": 0,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2027-01-01-f-nhl-2026020653-d-nurse-sog-0.5",
+      "actual": 0,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2027-01-01-f-nhl-2026020653-w-smith-goals-0.5",
+      "actual": 0,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2027-01-01-f-nhl-2026020652-a-gritsyuk-points-0.5",
+      "actual": 0,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2027-01-01-f-nhl-2026020652-l-hughes-sog-1.5",
+      "actual": 4,
+      "outcome": "win",
+      "profitAtLimit": 0.3846153846153846
+    },
+    {
+      "pickId": "2027-01-01-f-nhl-2026020653-w-smith-sog-1.5",
+      "actual": 1,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2027-01-01-f-nhl-2026020652-c-gauthier-sog-2.5",
+      "actual": 1,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2027-01-01-f-nhl-2026020652-a-killorn-sog-0.5",
+      "actual": 0,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2027-01-01-f-nhl-2026020653-j-trouba-sog-0.5",
+      "actual": 1,
+      "outcome": "win",
+      "profitAtLimit": 0.25
+    },
+    {
+      "pickId": "2027-01-01-f-nhl-2026020652-i-moore-sog-0.5",
+      "actual": 2,
+      "outcome": "win",
+      "profitAtLimit": 0.23474178403755874
+    },
+    {
+      "pickId": "2027-01-01-f-nhl-2026020653-s-couturier-sog-0.5",
+      "actual": 0,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2027-01-01-f-nhl-2026020652-d-hamilton-sog-1.5",
+      "actual": 1,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2027-01-01-f-nhl-2026020653-j-drysdale-sog-0.5",
+      "actual": 2,
+      "outcome": "win",
+      "profitAtLimit": 0.22222222222222232
+    },
+    {
+      "pickId": "2027-01-01-f-nhl-2026020653-m-misa-sog-0.5",
+      "actual": 1,
+      "outcome": "win",
+      "profitAtLimit": 0.23474178403755874
+    },
+    {
+      "pickId": "2027-01-01-f-nhl-2026020653-t-sanheim-sog-0.5",
+      "actual": 1,
+      "outcome": "win",
+      "profitAtLimit": 0.23474178403755874
     }
   ]
 }

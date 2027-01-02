@@ -1,6 +1,6 @@
 {
   "date": "2027-01-01",
-  "gradedAt": "2027-01-01T23:03:17.434Z",
+  "gradedAt": "2027-01-02T00:03:07.631Z",
   "grades": [
     {
       "pickId": "2027-01-01-u-nhl-2026020650-s-bennett-sog-2.5",
@@ -103,6 +103,72 @@
       "actual": 7,
       "outcome": "loss",
       "profitAtLimit": -1
+    },
+    {
+      "pickId": "2027-01-01-u-nhl-2026020652-j-hughes-points-1.5",
+      "actual": 1,
+      "outcome": "win",
+      "profitAtLimit": 0.5555555555555556
+    },
+    {
+      "pickId": "2027-01-01-u-nhl-2026020652-l-carlsson-sog-2.5",
+      "actual": 3,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2027-01-01-u-nhl-2026020653-m-celebrini-points-1.5",
+      "actual": 0,
+      "outcome": "win",
+      "profitAtLimit": 0.5263157894736841
+    },
+    {
+      "pickId": "2027-01-01-u-nhl-2026020652-l-hughes-sog-2.5",
+      "actual": 4,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2027-01-01-u-nhl-2026020652-a-gritsyuk-sog-2.5",
+      "actual": 2,
+      "outcome": "win",
+      "profitAtLimit": 0.6896551724137931
+    },
+    {
+      "pickId": "2027-01-01-u-nhl-2026020653-w-smith-sog-2.5",
+      "actual": 1,
+      "outcome": "win",
+      "profitAtLimit": 0.7142857142857144
+    },
+    {
+      "pickId": "2027-01-01-u-nhl-2026020652-j-hughes-sog-3.5",
+      "actual": 2,
+      "outcome": "win",
+      "profitAtLimit": 0.7407407407407407
+    },
+    {
+      "pickId": "2027-01-01-u-nhl-2026020653-m-celebrini-sog-3.5",
+      "actual": 2,
+      "outcome": "win",
+      "profitAtLimit": 0.7407407407407407
+    },
+    {
+      "pickId": "2027-01-01-u-nhl-2026020652-b-sennecke-sog-2.5",
+      "actual": 0,
+      "outcome": "win",
+      "profitAtLimit": 0.9090909090909092
+    },
+    {
+      "pickId": "2027-01-01-u-nhl-2026020652-t-meier-sog-2.5",
+      "actual": 5,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2027-01-01-u-nhl-2026020652-c-gauthier-sog-3.5",
+      "actual": 1,
+      "outcome": "win",
+      "profitAtLimit": 1.15
     }
   ]
 }
