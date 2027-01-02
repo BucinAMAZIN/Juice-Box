@@ -1,0 +1,348 @@
+{
+  "date": "2027-01-02",
+  "gradedAt": "2027-01-02T21:06:20.592Z",
+  "grades": [
+    {
+      "pickId": "2027-01-02-u-nba-401910241-d-mitchell-rebounds-4.5",
+      "actual": 3,
+      "outcome": "win",
+      "profitAtLimit": 0.6666666666666665
+    },
+    {
+      "pickId": "2027-01-02-u-nba-401910241-p-watson-threes-1.5",
+      "actual": 1,
+      "outcome": "win",
+      "profitAtLimit": 0.4545454545454546
+    },
+    {
+      "pickId": "2027-01-02-u-nhl-2026020656-s-jones-sog-2.5",
+      "actual": 1,
+      "outcome": "win",
+      "profitAtLimit": 0.4761904761904763
+    },
+    {
+      "pickId": "2027-01-02-u-nba-401910241-c-anderson-rebounds-2.5",
+      "actual": 2,
+      "outcome": "win",
+      "profitAtLimit": 0.5555555555555556
+    },
+    {
+      "pickId": "2027-01-02-u-nhl-2026020656-n-suzuki-sog-2.5",
+      "actual": 3,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2027-01-02-u-nba-401910241-d-schroder-threes-1.5",
+      "actual": 1,
+      "outcome": "win",
+      "profitAtLimit": 0.5714285714285714
+    },
+    {
+      "pickId": "2027-01-02-u-nba-401910241-m-diabate-assists-2.5",
+      "actual": 6,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2027-01-02-u-nba-401910241-s-merrill-assists-2.5",
+      "actual": 3,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2027-01-02-u-nba-401910241-s-merrill-rebounds-3.5",
+      "actual": 7,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2027-01-02-u-nba-401910241-s-merrill-threes-2.5",
+      "actual": 4,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2027-01-02-u-nhl-2026020656-b-tkachuk-sog-3.5",
+      "actual": 4,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2027-01-02-u-nhl-2026020656-s-bennett-sog-2.5",
+      "actual": 1,
+      "outcome": "win",
+      "profitAtLimit": 0.606060606060606
+    },
+    {
+      "pickId": "2027-01-02-u-nba-401910241-g-allen-rebounds-3.5",
+      "actual": 6,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2027-01-02-u-nhl-2026020656-c-verhaeghe-sog-2.5",
+      "actual": 2,
+      "outcome": "win",
+      "profitAtLimit": 0.6666666666666665
+    },
+    {
+      "pickId": "2027-01-02-u-nba-401910241-g-allen-ra-6.5",
+      "actual": 6,
+      "outcome": "win",
+      "profitAtLimit": 0.6896551724137931
+    },
+    {
+      "pickId": "2027-01-02-u-nba-401910241-e-mobley-assists-3.5",
+      "actual": 3,
+      "outcome": "win",
+      "profitAtLimit": 0.7142857142857144
+    },
+    {
+      "pickId": "2027-01-02-u-nba-401910241-p-watson-rebounds-4.5",
+      "actual": 2,
+      "outcome": "win",
+      "profitAtLimit": 0.7142857142857144
+    },
+    {
+      "pickId": "2027-01-02-u-nba-401910241-b-miller-assists-3.5",
+      "actual": 2,
+      "outcome": "win",
+      "profitAtLimit": 0.7407407407407407
+    },
+    {
+      "pickId": "2027-01-02-u-nba-401910241-e-mobley-rebounds-8.5",
+      "actual": 7,
+      "outcome": "win",
+      "profitAtLimit": 0.7407407407407407
+    },
+    {
+      "pickId": "2027-01-02-u-nba-401910241-s-merrill-ra-5.5",
+      "actual": 10,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2027-01-02-u-nhl-2026020656-m-tkachuk-sog-2.5",
+      "actual": 2,
+      "outcome": "win",
+      "profitAtLimit": 0.7407407407407407
+    },
+    {
+      "pickId": "2027-01-02-u-nba-401910241-d-schroder-assists-5.5",
+      "actual": 8,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2027-01-02-u-nba-401910241-p-watson-points-11.5",
+      "actual": 11,
+      "outcome": "win",
+      "profitAtLimit": 0.7692307692307692
+    },
+    {
+      "pickId": "2027-01-02-u-nba-401910241-b-miller-pra-30.5",
+      "actual": 43,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2027-01-02-u-nba-401910241-b-miller-ra-8.5",
+      "actual": 8,
+      "outcome": "win",
+      "profitAtLimit": 0.8
+    },
+    {
+      "pickId": "2027-01-02-u-nba-401910241-d-schroder-ra-8.5",
+      "actual": 13,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2027-01-02-u-nba-401910241-g-allen-pr-18.5",
+      "actual": 22,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2027-01-02-u-nba-401910241-g-allen-pra-21.5",
+      "actual": 22,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2027-01-02-u-nba-401910241-p-watson-pra-17.5",
+      "actual": 16,
+      "outcome": "win",
+      "profitAtLimit": 0.8
+    },
+    {
+      "pickId": "2027-01-02-u-nba-401910241-s-merrill-pra-15.5",
+      "actual": 22,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2027-01-02-u-nba-401910241-b-miller-points-21.5",
+      "actual": 35,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2027-01-02-u-nba-401910241-d-schroder-pra-20.5",
+      "actual": 22,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2027-01-02-u-nba-401910241-n-reid-pra-30.5",
+      "actual": 33,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2027-01-02-u-nba-401910241-n-reid-threes-2.5",
+      "actual": 5,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2027-01-02-u-nba-401910241-p-watson-pr-16.5",
+      "actual": 13,
+      "outcome": "win",
+      "profitAtLimit": 0.8333333333333335
+    },
+    {
+      "pickId": "2027-01-02-u-nba-401910241-b-miller-pr-26.5",
+      "actual": 41,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2027-01-02-u-nba-401910241-d-schroder-pr-14.5",
+      "actual": 14,
+      "outcome": "win",
+      "profitAtLimit": 0.8695652173913042
+    },
+    {
+      "pickId": "2027-01-02-u-nba-401910241-g-allen-points-14.5",
+      "actual": 16,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2027-01-02-u-nba-401910241-n-reid-points-18.5",
+      "actual": 24,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2027-01-02-u-nba-401910241-n-reid-pr-27.5",
+      "actual": 30,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2027-01-02-u-nba-401910241-n-reid-ra-11.5",
+      "actual": 9,
+      "outcome": "win",
+      "profitAtLimit": 0.8695652173913042
+    },
+    {
+      "pickId": "2027-01-02-u-nba-401910241-p-watson-pr-15.5",
+      "actual": 13,
+      "outcome": "win",
+      "profitAtLimit": 0.8695652173913042
+    },
+    {
+      "pickId": "2027-01-02-u-nba-401910241-s-merrill-points-9.5",
+      "actual": 12,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2027-01-02-u-nba-401910241-d-schroder-points-11.5",
+      "actual": 9,
+      "outcome": "win",
+      "profitAtLimit": 0.9090909090909092
+    },
+    {
+      "pickId": "2027-01-02-u-nba-401910241-d-schroder-pra-19.5",
+      "actual": 22,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2027-01-02-u-nba-401910241-e-mobley-ra-11.5",
+      "actual": 10,
+      "outcome": "win",
+      "profitAtLimit": 0.9090909090909092
+    },
+    {
+      "pickId": "2027-01-02-u-nba-401910241-s-merrill-pr-12.5",
+      "actual": 19,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2027-01-02-u-nba-401910241-b-miller-pra-29.5",
+      "actual": 43,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2027-01-02-u-nba-401910241-c-anderson-points-8.5",
+      "actual": 0,
+      "outcome": "win",
+      "profitAtLimit": 0.9523809523809523
+    },
+    {
+      "pickId": "2027-01-02-u-nba-401910241-c-anderson-pr-10.5",
+      "actual": 2,
+      "outcome": "win",
+      "profitAtLimit": 0.9523809523809523
+    },
+    {
+      "pickId": "2027-01-02-u-nba-401910241-c-anderson-pra-13.5",
+      "actual": 7,
+      "outcome": "win",
+      "profitAtLimit": 0.9523809523809523
+    },
+    {
+      "pickId": "2027-01-02-u-nba-401910241-e-mobley-pra-28.5",
+      "actual": 23,
+      "outcome": "win",
+      "profitAtLimit": 0.9523809523809523
+    },
+    {
+      "pickId": "2027-01-02-u-nba-401910241-c-anderson-ra-4.5",
+      "actual": 7,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2027-01-02-u-nhl-2026020656-n-dobson-sog-2.5",
+      "actual": 0,
+      "outcome": "win",
+      "profitAtLimit": 0.3846153846153846
+    },
+    {
+      "pickId": "2027-01-02-u-nhl-2026020656-a-barkov-sog-2.5",
+      "actual": 3,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2027-01-02-u-nhl-2026020656-s-reinhart-sog-2.5",
+      "actual": 3,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2027-01-02-u-nhl-2026020656-c-caufield-sog-2.5",
+      "actual": 6,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    }
+  ]
+}

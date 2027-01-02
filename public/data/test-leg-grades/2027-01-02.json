@@ -1,0 +1,12 @@
+{
+  "date": "2027-01-02",
+  "gradedAt": "2027-01-02T21:06:19.392Z",
+  "grades": [
+    {
+      "pickId": "2027-01-02-w-nhl-2026020656-m-matheson-sog-0.5",
+      "actual": 1,
+      "outcome": "win",
+      "profitAtLimit": 0.25
+    }
+  ]
+}
