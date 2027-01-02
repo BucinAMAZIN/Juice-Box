@@ -1,6 +1,6 @@
 {
   "date": "2027-01-01",
-  "gradedAt": "2027-01-02T03:30:55.303Z",
+  "gradedAt": "2027-01-02T04:00:57.540Z",
   "grades": [
     {
       "pickId": "2027-01-01-s-nhl-2026020650-f-forsberg-sog-1.5",
@@ -679,6 +679,282 @@
       "actual": 2,
       "outcome": "win",
       "profitAtLimit": 0.5405405405405406
+    },
+    {
+      "pickId": "2027-01-01-s-nba-401910238-d-barlow-stocks-0.5",
+      "actual": 1,
+      "outcome": "win",
+      "profitAtLimit": 0.2857142857142856
+    },
+    {
+      "pickId": "2027-01-01-s-nba-401910238-l-james-points-11.5",
+      "actual": 17,
+      "outcome": "win",
+      "profitAtLimit": 0.25
+    },
+    {
+      "pickId": "2027-01-01-s-nba-401910238-k-ware-pr-21.5",
+      "actual": 28,
+      "outcome": "win",
+      "profitAtLimit": 0.33333333333333326
+    },
+    {
+      "pickId": "2027-01-01-s-nba-401910238-k-ware-points-11.5",
+      "actual": 17,
+      "outcome": "win",
+      "profitAtLimit": 0.28490028490028485
+    },
+    {
+      "pickId": "2027-01-01-s-nba-401910238-k-ware-pr-20.5",
+      "actual": 28,
+      "outcome": "win",
+      "profitAtLimit": 0.2666666666666666
+    },
+    {
+      "pickId": "2027-01-01-s-nba-401910238-l-james-threes-1.5",
+      "actual": 1,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2027-01-01-s-nba-401910238-k-ware-assists-1.5",
+      "actual": 1,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2027-01-01-s-nba-401910238-t-maxey-stocks-1.5",
+      "actual": 3,
+      "outcome": "win",
+      "profitAtLimit": 0.5291005291005291
+    },
+    {
+      "pickId": "2027-01-01-s-nba-401910238-l-james-points-13.5",
+      "actual": 17,
+      "outcome": "win",
+      "profitAtLimit": 0.44052863436123335
+    },
+    {
+      "pickId": "2027-01-01-s-nba-401910238-l-james-points-12.5",
+      "actual": 17,
+      "outcome": "win",
+      "profitAtLimit": 0.33333333333333326
+    },
+    {
+      "pickId": "2027-01-01-s-nba-401910238-a-simons-points-4.5",
+      "actual": 0,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2027-01-01-s-nba-401910238-a-simons-points-3.5",
+      "actual": 0,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2027-01-01-s-nba-401910238-l-james-assists-4.5",
+      "actual": 11,
+      "outcome": "win",
+      "profitAtLimit": 0.2666666666666666
+    },
+    {
+      "pickId": "2027-01-01-s-nba-401910238-k-ware-dd-0.5",
+      "actual": 1,
+      "outcome": "win",
+      "profitAtLimit": 0.9523809523809523
+    },
+    {
+      "pickId": "2027-01-01-s-nba-401910238-k-ware-ra-11.5",
+      "actual": 12,
+      "outcome": "win",
+      "profitAtLimit": 0.900900900900901
+    },
+    {
+      "pickId": "2027-01-01-s-nba-401910238-t-maxey-ra-7.5",
+      "actual": 9,
+      "outcome": "win",
+      "profitAtLimit": 0.8620689655172413
+    },
+    {
+      "pickId": "2027-01-01-s-nba-401910238-k-ware-rebounds-9.5",
+      "actual": 11,
+      "outcome": "win",
+      "profitAtLimit": 0.7407407407407407
+    },
+    {
+      "pickId": "2027-01-01-s-nba-401910238-a-simons-ra-2.5",
+      "actual": 2,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2027-01-01-s-nba-401910238-l-james-assists-5.5",
+      "actual": 11,
+      "outcome": "win",
+      "profitAtLimit": 0.5555555555555556
+    },
+    {
+      "pickId": "2027-01-01-s-nba-401910238-a-simons-pra-9.5",
+      "actual": 2,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2027-01-01-s-nba-401910238-l-james-steals-0.5",
+      "actual": 0,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2027-01-01-s-nba-401910238-j-embiid-pra-29.5",
+      "actual": 35,
+      "outcome": "win",
+      "profitAtLimit": 0.45871559633027514
+    },
+    {
+      "pickId": "2027-01-01-s-nba-401910238-k-ware-rebounds-8.5",
+      "actual": 11,
+      "outcome": "win",
+      "profitAtLimit": 0.4545454545454546
+    },
+    {
+      "pickId": "2027-01-01-s-nba-401910238-k-ware-ra-10.5",
+      "actual": 12,
+      "outcome": "win",
+      "profitAtLimit": 0.44052863436123335
+    },
+    {
+      "pickId": "2027-01-01-s-nba-401910238-j-brown-steals-0.5",
+      "actual": 1,
+      "outcome": "win",
+      "profitAtLimit": 0.3999999999999999
+    },
+    {
+      "pickId": "2027-01-01-s-nba-401910238-t-maxey-steals-0.5",
+      "actual": 2,
+      "outcome": "win",
+      "profitAtLimit": 0.3846153846153846
+    },
+    {
+      "pickId": "2027-01-01-s-nba-401910238-a-simons-pra-8.5",
+      "actual": 2,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2027-01-01-s-nba-401910238-t-maxey-ra-6.5",
+      "actual": 9,
+      "outcome": "win",
+      "profitAtLimit": 0.37735849056603765
+    },
+    {
+      "pickId": "2027-01-01-s-nba-401910238-j-embiid-pr-24.5",
+      "actual": 34,
+      "outcome": "win",
+      "profitAtLimit": 0.31746031746031744
+    },
+    {
+      "pickId": "2027-01-01-s-nba-401910238-k-ware-ra-9.5",
+      "actual": 12,
+      "outcome": "win",
+      "profitAtLimit": 0.3076923076923077
+    },
+    {
+      "pickId": "2027-01-01-s-nba-401910238-j-embiid-pra-28.5",
+      "actual": 35,
+      "outcome": "win",
+      "profitAtLimit": 0.303030303030303
+    },
+    {
+      "pickId": "2027-01-01-s-nba-401910238-a-green-threes-1.5",
+      "actual": 3,
+      "outcome": "win",
+      "profitAtLimit": 0.3003003003003002
+    },
+    {
+      "pickId": "2027-01-01-s-nba-401910238-k-ware-rebounds-7.5",
+      "actual": 11,
+      "outcome": "win",
+      "profitAtLimit": 0.2857142857142856
+    },
+    {
+      "pickId": "2027-01-01-s-nba-401910238-j-embiid-pra-27.5",
+      "actual": 35,
+      "outcome": "win",
+      "profitAtLimit": 0.25
+    },
+    {
+      "pickId": "2027-01-01-s-nba-401910238-j-embiid-pr-23.5",
+      "actual": 34,
+      "outcome": "win",
+      "profitAtLimit": 0.25
+    },
+    {
+      "pickId": "2027-01-01-s-nba-401910238-k-ware-pra-23.5",
+      "actual": 29,
+      "outcome": "win",
+      "profitAtLimit": 0.33333333333333326
+    },
+    {
+      "pickId": "2027-01-01-s-nba-401910238-k-ware-pra-22.5",
+      "actual": 29,
+      "outcome": "win",
+      "profitAtLimit": 0.2666666666666666
+    },
+    {
+      "pickId": "2027-01-01-s-nba-401910238-b-burries-points-14.5",
+      "actual": 8,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2027-01-01-s-nba-401910238-b-burries-points-13.5",
+      "actual": 8,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2027-01-01-s-nba-401910238-b-burries-points-12.5",
+      "actual": 8,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2027-01-01-s-nba-401910238-b-burries-pr-17.5",
+      "actual": 17,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2027-01-01-s-nba-401910238-b-burries-points-11.5",
+      "actual": 8,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2027-01-01-s-nba-401910238-k-jakucionis-rebounds-2.5",
+      "actual": 3,
+      "outcome": "win",
+      "profitAtLimit": 0.6896551724137931
+    },
+    {
+      "pickId": "2027-01-01-s-nba-401910238-o-dieng-assists-3.5",
+      "actual": 3,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2027-01-01-s-nba-401910238-o-dieng-assists-2.5",
+      "actual": 3,
+      "outcome": "win",
+      "profitAtLimit": 0.2666666666666666
+    },
+    {
+      "pickId": "2027-01-01-s-nba-401910238-k-jakucionis-rebounds-1.5",
+      "actual": 3,
+      "outcome": "win",
+      "profitAtLimit": 0.25
     }
   ]
 }
