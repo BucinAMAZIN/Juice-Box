@@ -5685,122 +5685,6 @@
     },
     {
       "date": "2027-01-02",
-      "lockedAt": "2027-01-02T14:04:40.737Z",
-      "rule": 4,
-      "legs": [
-        {
-          "id": "2027-01-02-s-nba-401910250-t-camara-threes-1.5",
-          "createdAt": "2027-01-02T14:00:58.643Z",
-          "gameStart": "2027-01-03T03:00Z",
-          "gameId": 401910250,
-          "sport": "nba",
-          "kind": "streak",
-          "player": "Toumani Camara",
-          "team": "POR",
-          "opponent": "BOS",
-          "market": "threes",
-          "line": 1.5,
-          "side": "over",
-          "modelProb": 0.7777777777777779,
-          "limitOdds": -350,
-          "mean": 1.5,
-          "price": -350,
-          "book": "Hard Rock",
-          "streak": 10,
-          "home": true,
-          "alt": true,
-          "h2h": {
-            "games": 5,
-            "hits": 5
-          },
-          "split": {
-            "games": 6,
-            "hits": 5
-          },
-          "avg": 4.3,
-          "teamName": "Trail Blazers",
-          "sid": "2167378790796362115",
-          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/2167378790796362115",
-          "note": "Over 1.5 in 10 straight games.",
-          "seasonAvg": 3.1,
-          "watch": "hot"
-        },
-        {
-          "id": "2027-01-02-s-nba-401910246-q-grimes-assists-1.5",
-          "createdAt": "2027-01-02T14:00:58.643Z",
-          "gameStart": "2027-01-03T01:00Z",
-          "gameId": 401910246,
-          "sport": "nba",
-          "kind": "streak",
-          "player": "Quentin Grimes",
-          "team": "LAL",
-          "opponent": "CHI",
-          "market": "assists",
-          "line": 1.5,
-          "side": "over",
-          "modelProb": 0.7333333333333333,
-          "limitOdds": -275,
-          "mean": 1.5,
-          "price": -275,
-          "book": "Hard Rock",
-          "streak": 5,
-          "home": false,
-          "alt": true,
-          "h2h": {
-            "games": 4,
-            "hits": 4
-          },
-          "split": {
-            "games": 7,
-            "hits": 6
-          },
-          "avg": 3.6,
-          "teamName": "Lakers",
-          "sid": "923563657808445870",
-          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/923563657808445870",
-          "note": "Over 1.5 in 5 straight games.",
-          "seasonAvg": 3.1
-        },
-        {
-          "id": "2027-01-02-s-nba-401910242-c-braun-threes-0.5",
-          "createdAt": "2027-01-02T14:00:58.643Z",
-          "gameStart": "2027-01-02T22:00Z",
-          "gameId": 401910242,
-          "sport": "nba",
-          "kind": "streak",
-          "player": "Christian Braun",
-          "team": "DEN",
-          "opponent": "NYK",
-          "market": "threes",
-          "line": 0.5,
-          "side": "over",
-          "modelProb": 0.7777777777777779,
-          "limitOdds": -350,
-          "mean": 0.5,
-          "price": -350,
-          "book": "Hard Rock",
-          "streak": 5,
-          "home": true,
-          "alt": true,
-          "h2h": {
-            "games": 4,
-            "hits": 2
-          },
-          "split": {
-            "games": 12,
-            "hits": 11
-          },
-          "avg": 1.6,
-          "teamName": "Nuggets",
-          "sid": "4453684919346004364",
-          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/4453684919346004364",
-          "note": "Over 0.5 in 5 straight games.",
-          "seasonAvg": 1.5
-        }
-      ]
-    },
-    {
-      "date": "2027-01-02",
       "sport": "nhl",
       "lockedAt": "2027-01-02T15:04:40.543Z",
       "rule": 3,
@@ -6005,8 +5889,124 @@
     },
     {
       "date": "2027-01-02",
+      "lockedAt": "2027-01-02T20:02:52.393Z",
+      "rule": 4,
+      "legs": [
+        {
+          "id": "2027-01-02-s-nba-401910250-t-camara-threes-1.5",
+          "createdAt": "2027-01-02T14:00:58.643Z",
+          "gameStart": "2027-01-03T03:00Z",
+          "gameId": 401910250,
+          "sport": "nba",
+          "kind": "streak",
+          "player": "Toumani Camara",
+          "team": "POR",
+          "opponent": "BOS",
+          "market": "threes",
+          "line": 1.5,
+          "side": "over",
+          "modelProb": 0.7777777777777779,
+          "limitOdds": -350,
+          "mean": 1.5,
+          "price": -350,
+          "book": "Hard Rock",
+          "streak": 10,
+          "home": true,
+          "alt": true,
+          "h2h": {
+            "games": 5,
+            "hits": 5
+          },
+          "split": {
+            "games": 6,
+            "hits": 5
+          },
+          "avg": 4.3,
+          "teamName": "Trail Blazers",
+          "sid": "2167378790796362115",
+          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/2167378790796362115",
+          "note": "Over 1.5 in 10 straight games.",
+          "seasonAvg": 3.1,
+          "watch": "hot"
+        },
+        {
+          "id": "2027-01-02-s-nba-401910246-q-grimes-assists-1.5",
+          "createdAt": "2027-01-02T14:00:58.643Z",
+          "gameStart": "2027-01-03T01:00Z",
+          "gameId": 401910246,
+          "sport": "nba",
+          "kind": "streak",
+          "player": "Quentin Grimes",
+          "team": "LAL",
+          "opponent": "CHI",
+          "market": "assists",
+          "line": 1.5,
+          "side": "over",
+          "modelProb": 0.7333333333333333,
+          "limitOdds": -275,
+          "mean": 1.5,
+          "price": -260,
+          "book": "Hard Rock",
+          "streak": 5,
+          "home": false,
+          "alt": true,
+          "h2h": {
+            "games": 4,
+            "hits": 4
+          },
+          "split": {
+            "games": 7,
+            "hits": 6
+          },
+          "avg": 3.6,
+          "teamName": "Lakers",
+          "sid": "923563657808445870",
+          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/923563657808445870",
+          "note": "Over 1.5 in 5 straight games.",
+          "seasonAvg": 3.1
+        },
+        {
+          "id": "2027-01-02-s-nba-401910242-c-braun-threes-0.5",
+          "createdAt": "2027-01-02T14:00:58.643Z",
+          "gameStart": "2027-01-02T22:00Z",
+          "gameId": 401910242,
+          "sport": "nba",
+          "kind": "streak",
+          "player": "Christian Braun",
+          "team": "DEN",
+          "opponent": "NYK",
+          "market": "threes",
+          "line": 0.5,
+          "side": "over",
+          "modelProb": 0.7777777777777779,
+          "limitOdds": -350,
+          "mean": 0.5,
+          "price": -350,
+          "book": "Hard Rock",
+          "streak": 5,
+          "home": true,
+          "alt": true,
+          "h2h": {
+            "games": 4,
+            "hits": 2
+          },
+          "split": {
+            "games": 12,
+            "hits": 11
+          },
+          "avg": 1.6,
+          "teamName": "Nuggets",
+          "sid": "4453684919346004364",
+          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/4453684919346004364",
+          "note": "Over 0.5 in 5 straight games.",
+          "seasonAvg": 1.5
+        }
+      ]
+    },
+    {
+      "date": "2027-01-02",
       "sport": "multi",
-      "lockedAt": "2027-01-02T17:34:23.335Z",
+      "lockedAt": "2027-01-02T20:02:52.393Z",
       "rule": 4,
       "legs": [
         {
@@ -6025,7 +6025,7 @@
           "modelProb": 0.840255591054313,
           "limitOdds": -526,
           "mean": 0.5,
-          "price": -500,
+          "price": -474,
           "book": "Hard Rock",
           "streak": 9,
           "home": false,
