@@ -7708,115 +7708,6 @@
     },
     {
       "date": "2027-01-02",
-      "sport": "nfl",
-      "lockedAt": "2027-01-02T14:04:40.737Z",
-      "rule": 4,
-      "legs": [
-        {
-          "id": "2027-01-02-s-nfl-401873158-o-hampton-rushYds-39.5",
-          "createdAt": "2027-01-02T14:00:58.643Z",
-          "gameStart": "2027-01-03T01:00Z",
-          "gameId": 401873158,
-          "sport": "nfl",
-          "kind": "streak",
-          "player": "Omarion Hampton",
-          "team": "LAC",
-          "opponent": "KC",
-          "market": "rushYds",
-          "line": 39.5,
-          "side": "over",
-          "modelProb": 0.7333333333333333,
-          "limitOdds": -275,
-          "mean": 39.5,
-          "price": -275,
-          "book": "Hard Rock",
-          "streak": 8,
-          "home": true,
-          "alt": true,
-          "h2h": {
-            "games": 3,
-            "hits": 2
-          },
-          "split": {
-            "games": 4,
-            "hits": 4
-          },
-          "avg": 71.5,
-          "teamName": "Chargers",
-          "sid": "5523440677681234311",
-          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/5523440677681234311",
-          "note": "Over 39.5 in 8 straight games."
-        },
-        {
-          "id": "2027-01-02-s-nfl-401873160-t-lawrence-rushAtt-1.5",
-          "createdAt": "2027-01-02T14:00:58.643Z",
-          "gameStart": "2027-01-02T21:30Z",
-          "gameId": 401873160,
-          "sport": "nfl",
-          "kind": "streak",
-          "player": "Trevor Lawrence",
-          "team": "JAX",
-          "opponent": "WAS",
-          "market": "rushAtt",
-          "line": 1.5,
-          "side": "over",
-          "modelProb": 0.7647058823529411,
-          "limitOdds": -325,
-          "mean": 1.5,
-          "price": -325,
-          "book": "Hard Rock",
-          "streak": 6,
-          "home": true,
-          "alt": true,
-          "split": {
-            "games": 17,
-            "hits": 17
-          },
-          "avg": 4.17,
-          "teamName": "Jaguars",
-          "sid": "3904743432867938736",
-          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/3904743432867938736",
-          "note": "Over 1.5 in 6 straight games."
-        },
-        {
-          "id": "2027-01-02-s-nfl-401873158-p-mahomes-rushAtt-1.5",
-          "createdAt": "2027-01-02T14:00:58.643Z",
-          "gameStart": "2027-01-03T01:00Z",
-          "gameId": 401873158,
-          "sport": "nfl",
-          "kind": "streak",
-          "player": "Patrick Mahomes",
-          "team": "KC",
-          "opponent": "LAC",
-          "market": "rushAtt",
-          "line": 1.5,
-          "side": "over",
-          "modelProb": 0.8,
-          "limitOdds": -400,
-          "mean": 1.5,
-          "price": -400,
-          "book": "Hard Rock",
-          "streak": 5,
-          "home": false,
-          "alt": true,
-          "h2h": {
-            "games": 5,
-            "hits": 5
-          },
-          "split": {
-            "games": 7,
-            "hits": 7
-          },
-          "avg": 4,
-          "teamName": "Chiefs",
-          "sid": "8092172101833851270",
-          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/8092172101833851270",
-          "note": "Over 1.5 in 5 straight games."
-        }
-      ]
-    },
-    {
-      "date": "2027-01-02",
       "sport": "nhl",
       "lockedAt": "2027-01-02T16:13:08.656Z",
       "rule": 2,
@@ -8162,6 +8053,115 @@
           "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/4597636799880364438",
           "note": "Over 4.5 in 11 straight games.",
           "seasonAvg": 7.1
+        }
+      ]
+    },
+    {
+      "date": "2027-01-02",
+      "sport": "nfl",
+      "lockedAt": "2027-01-02T17:34:23.335Z",
+      "rule": 4,
+      "legs": [
+        {
+          "id": "2027-01-02-s-nfl-401873158-o-hampton-rushYds-39.5",
+          "createdAt": "2027-01-02T14:00:58.643Z",
+          "gameStart": "2027-01-03T01:00Z",
+          "gameId": 401873158,
+          "sport": "nfl",
+          "kind": "streak",
+          "player": "Omarion Hampton",
+          "team": "LAC",
+          "opponent": "KC",
+          "market": "rushYds",
+          "line": 39.5,
+          "side": "over",
+          "modelProb": 0.7333333333333333,
+          "limitOdds": -275,
+          "mean": 39.5,
+          "price": -275,
+          "book": "Hard Rock",
+          "streak": 8,
+          "home": true,
+          "alt": true,
+          "h2h": {
+            "games": 3,
+            "hits": 2
+          },
+          "split": {
+            "games": 4,
+            "hits": 4
+          },
+          "avg": 71.5,
+          "teamName": "Chargers",
+          "sid": "5523440677681234311",
+          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/5523440677681234311",
+          "note": "Over 39.5 in 8 straight games."
+        },
+        {
+          "id": "2027-01-02-s-nfl-401873160-t-lawrence-rushAtt-1.5",
+          "createdAt": "2027-01-02T14:00:58.643Z",
+          "gameStart": "2027-01-02T21:30Z",
+          "gameId": 401873160,
+          "sport": "nfl",
+          "kind": "streak",
+          "player": "Trevor Lawrence",
+          "team": "JAX",
+          "opponent": "WAS",
+          "market": "rushAtt",
+          "line": 1.5,
+          "side": "over",
+          "modelProb": 0.7647058823529411,
+          "limitOdds": -325,
+          "mean": 1.5,
+          "price": -350,
+          "book": "Hard Rock",
+          "streak": 6,
+          "home": true,
+          "alt": true,
+          "split": {
+            "games": 17,
+            "hits": 17
+          },
+          "avg": 4.17,
+          "teamName": "Jaguars",
+          "sid": "3904743432867938736",
+          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/3904743432867938736",
+          "note": "Over 1.5 in 6 straight games."
+        },
+        {
+          "id": "2027-01-02-s-nfl-401873158-p-mahomes-rushAtt-1.5",
+          "createdAt": "2027-01-02T14:00:58.643Z",
+          "gameStart": "2027-01-03T01:00Z",
+          "gameId": 401873158,
+          "sport": "nfl",
+          "kind": "streak",
+          "player": "Patrick Mahomes",
+          "team": "KC",
+          "opponent": "LAC",
+          "market": "rushAtt",
+          "line": 1.5,
+          "side": "over",
+          "modelProb": 0.8,
+          "limitOdds": -400,
+          "mean": 1.5,
+          "price": -400,
+          "book": "Hard Rock",
+          "streak": 5,
+          "home": false,
+          "alt": true,
+          "h2h": {
+            "games": 5,
+            "hits": 5
+          },
+          "split": {
+            "games": 7,
+            "hits": 7
+          },
+          "avg": 4,
+          "teamName": "Chiefs",
+          "sid": "8092172101833851270",
+          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/8092172101833851270",
+          "note": "Over 1.5 in 5 straight games."
         }
       ]
     }
