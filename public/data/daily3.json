@@ -7708,121 +7708,6 @@
     },
     {
       "date": "2027-01-02",
-      "lockedAt": "2027-01-02T14:04:40.737Z",
-      "rule": 4,
-      "legs": [
-        {
-          "id": "2027-01-02-s-nba-401910241-d-mitchell-assists-3.5",
-          "createdAt": "2027-01-02T14:00:58.643Z",
-          "gameStart": "2027-01-02T18:00Z",
-          "gameId": 401910241,
-          "sport": "nba",
-          "kind": "streak",
-          "player": "Donovan Mitchell",
-          "team": "CLE",
-          "opponent": "CHA",
-          "market": "assists",
-          "line": 3.5,
-          "side": "over",
-          "modelProb": 0.7222222222222222,
-          "limitOdds": -260,
-          "mean": 3.5,
-          "price": -260,
-          "book": "Hard Rock",
-          "streak": 6,
-          "home": false,
-          "alt": true,
-          "h2h": {
-            "games": 5,
-            "hits": 5
-          },
-          "split": {
-            "games": 12,
-            "hits": 10
-          },
-          "avg": 6,
-          "teamName": "Cavaliers",
-          "sid": "3586079037105242510",
-          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/3586079037105242510",
-          "note": "Over 3.5 in 6 straight games.",
-          "seasonAvg": 5.3
-        },
-        {
-          "id": "2027-01-02-s-nba-401910246-a-reaves-assists-3.5",
-          "createdAt": "2027-01-02T14:00:58.643Z",
-          "gameStart": "2027-01-03T01:00Z",
-          "gameId": 401910246,
-          "sport": "nba",
-          "kind": "streak",
-          "player": "Austin Reaves",
-          "team": "LAL",
-          "opponent": "CHI",
-          "market": "assists",
-          "line": 3.5,
-          "side": "over",
-          "modelProb": 0.8181818181818181,
-          "limitOdds": -450,
-          "mean": 3.5,
-          "price": -450,
-          "book": "Hard Rock",
-          "streak": 15,
-          "home": false,
-          "alt": true,
-          "h2h": {
-            "games": 3,
-            "hits": 2
-          },
-          "split": {
-            "games": 8,
-            "hits": 8
-          },
-          "avg": 6.47,
-          "teamName": "Lakers",
-          "sid": "1372388420992762286",
-          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/1372388420992762286",
-          "note": "Over 3.5 in 15 straight games.",
-          "seasonAvg": 5.5
-        },
-        {
-          "id": "2027-01-02-s-nba-401910249-d-acuff-assists-4.5",
-          "createdAt": "2027-01-02T14:00:58.643Z",
-          "gameStart": "2027-01-03T02:00Z",
-          "gameId": 401910249,
-          "sport": "nba",
-          "kind": "streak",
-          "player": "Darius Acuff",
-          "team": "SAC",
-          "opponent": "PHX",
-          "market": "assists",
-          "line": 4.5,
-          "side": "over",
-          "modelProb": 0.8,
-          "limitOdds": -400,
-          "mean": 4.5,
-          "price": -400,
-          "book": "Hard Rock",
-          "streak": 11,
-          "home": false,
-          "alt": true,
-          "h2h": {
-            "games": 2,
-            "hits": 1
-          },
-          "split": {
-            "games": 5,
-            "hits": 5
-          },
-          "avg": 7.27,
-          "teamName": "Kings",
-          "sid": "4597636799880364438",
-          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/4597636799880364438",
-          "note": "Over 4.5 in 11 straight games.",
-          "seasonAvg": 7.1
-        }
-      ]
-    },
-    {
-      "date": "2027-01-02",
       "sport": "nfl",
       "lockedAt": "2027-01-02T14:04:40.737Z",
       "rule": 4,
@@ -7927,122 +7812,6 @@
           "sid": "8092172101833851270",
           "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/8092172101833851270",
           "note": "Over 1.5 in 5 straight games."
-        }
-      ]
-    },
-    {
-      "date": "2027-01-02",
-      "sport": "multi",
-      "lockedAt": "2027-01-02T14:04:40.737Z",
-      "rule": 4,
-      "legs": [
-        {
-          "id": "2027-01-02-s-nba-401910241-d-mitchell-assists-3.5",
-          "createdAt": "2027-01-02T14:00:58.643Z",
-          "gameStart": "2027-01-02T18:00Z",
-          "gameId": 401910241,
-          "sport": "nba",
-          "kind": "streak",
-          "player": "Donovan Mitchell",
-          "team": "CLE",
-          "opponent": "CHA",
-          "market": "assists",
-          "line": 3.5,
-          "side": "over",
-          "modelProb": 0.7222222222222222,
-          "limitOdds": -260,
-          "mean": 3.5,
-          "price": -260,
-          "book": "Hard Rock",
-          "streak": 6,
-          "home": false,
-          "alt": true,
-          "h2h": {
-            "games": 5,
-            "hits": 5
-          },
-          "split": {
-            "games": 12,
-            "hits": 10
-          },
-          "avg": 6,
-          "teamName": "Cavaliers",
-          "sid": "3586079037105242510",
-          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/3586079037105242510",
-          "note": "Over 3.5 in 6 straight games.",
-          "seasonAvg": 5.3
-        },
-        {
-          "id": "2027-01-02-s-nba-401910246-a-reaves-assists-3.5",
-          "createdAt": "2027-01-02T14:00:58.643Z",
-          "gameStart": "2027-01-03T01:00Z",
-          "gameId": 401910246,
-          "sport": "nba",
-          "kind": "streak",
-          "player": "Austin Reaves",
-          "team": "LAL",
-          "opponent": "CHI",
-          "market": "assists",
-          "line": 3.5,
-          "side": "over",
-          "modelProb": 0.8181818181818181,
-          "limitOdds": -450,
-          "mean": 3.5,
-          "price": -450,
-          "book": "Hard Rock",
-          "streak": 15,
-          "home": false,
-          "alt": true,
-          "h2h": {
-            "games": 3,
-            "hits": 2
-          },
-          "split": {
-            "games": 8,
-            "hits": 8
-          },
-          "avg": 6.47,
-          "teamName": "Lakers",
-          "sid": "1372388420992762286",
-          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/1372388420992762286",
-          "note": "Over 3.5 in 15 straight games.",
-          "seasonAvg": 5.5
-        },
-        {
-          "id": "2027-01-02-s-nba-401910249-d-acuff-assists-4.5",
-          "createdAt": "2027-01-02T14:00:58.643Z",
-          "gameStart": "2027-01-03T02:00Z",
-          "gameId": 401910249,
-          "sport": "nba",
-          "kind": "streak",
-          "player": "Darius Acuff",
-          "team": "SAC",
-          "opponent": "PHX",
-          "market": "assists",
-          "line": 4.5,
-          "side": "over",
-          "modelProb": 0.8,
-          "limitOdds": -400,
-          "mean": 4.5,
-          "price": -400,
-          "book": "Hard Rock",
-          "streak": 11,
-          "home": false,
-          "alt": true,
-          "h2h": {
-            "games": 2,
-            "hits": 1
-          },
-          "split": {
-            "games": 5,
-            "hits": 5
-          },
-          "avg": 7.27,
-          "teamName": "Kings",
-          "sid": "4597636799880364438",
-          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/4597636799880364438",
-          "note": "Over 4.5 in 11 straight games.",
-          "seasonAvg": 7.1
         }
       ]
     },
@@ -8163,6 +7932,237 @@
       ],
       "swapped": [
         "Damon Severson 1+ sog"
+      ]
+    },
+    {
+      "date": "2027-01-02",
+      "lockedAt": "2027-01-02T17:01:54.596Z",
+      "rule": 4,
+      "legs": [
+        {
+          "id": "2027-01-02-s-nba-401910241-d-mitchell-assists-3.5",
+          "createdAt": "2027-01-02T14:00:58.643Z",
+          "gameStart": "2027-01-02T18:00Z",
+          "gameId": 401910241,
+          "sport": "nba",
+          "kind": "streak",
+          "player": "Donovan Mitchell",
+          "team": "CLE",
+          "opponent": "CHA",
+          "market": "assists",
+          "line": 3.5,
+          "side": "over",
+          "modelProb": 0.7222222222222222,
+          "limitOdds": -260,
+          "mean": 3.5,
+          "price": -260,
+          "book": "Hard Rock",
+          "streak": 6,
+          "home": false,
+          "alt": true,
+          "h2h": {
+            "games": 5,
+            "hits": 5
+          },
+          "split": {
+            "games": 12,
+            "hits": 10
+          },
+          "avg": 6,
+          "teamName": "Cavaliers",
+          "sid": "3586079037105242510",
+          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/3586079037105242510",
+          "note": "Over 3.5 in 6 straight games.",
+          "seasonAvg": 5.3
+        },
+        {
+          "id": "2027-01-02-s-nba-401910246-a-reaves-assists-3.5",
+          "createdAt": "2027-01-02T14:00:58.643Z",
+          "gameStart": "2027-01-03T01:00Z",
+          "gameId": 401910246,
+          "sport": "nba",
+          "kind": "streak",
+          "player": "Austin Reaves",
+          "team": "LAL",
+          "opponent": "CHI",
+          "market": "assists",
+          "line": 3.5,
+          "side": "over",
+          "modelProb": 0.8181818181818181,
+          "limitOdds": -450,
+          "mean": 3.5,
+          "price": -474,
+          "book": "Hard Rock",
+          "streak": 15,
+          "home": false,
+          "alt": true,
+          "h2h": {
+            "games": 3,
+            "hits": 2
+          },
+          "split": {
+            "games": 8,
+            "hits": 8
+          },
+          "avg": 6.47,
+          "teamName": "Lakers",
+          "sid": "1372388420992762286",
+          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/1372388420992762286",
+          "note": "Over 3.5 in 15 straight games.",
+          "seasonAvg": 5.5
+        },
+        {
+          "id": "2027-01-02-s-nba-401910249-d-acuff-assists-4.5",
+          "createdAt": "2027-01-02T14:00:58.643Z",
+          "gameStart": "2027-01-03T02:00Z",
+          "gameId": 401910249,
+          "sport": "nba",
+          "kind": "streak",
+          "player": "Darius Acuff",
+          "team": "SAC",
+          "opponent": "PHX",
+          "market": "assists",
+          "line": 4.5,
+          "side": "over",
+          "modelProb": 0.8,
+          "limitOdds": -400,
+          "mean": 4.5,
+          "price": -400,
+          "book": "Hard Rock",
+          "streak": 11,
+          "home": false,
+          "alt": true,
+          "h2h": {
+            "games": 2,
+            "hits": 1
+          },
+          "split": {
+            "games": 5,
+            "hits": 5
+          },
+          "avg": 7.27,
+          "teamName": "Kings",
+          "sid": "4597636799880364438",
+          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/4597636799880364438",
+          "note": "Over 4.5 in 11 straight games.",
+          "seasonAvg": 7.1
+        }
+      ]
+    },
+    {
+      "date": "2027-01-02",
+      "sport": "multi",
+      "lockedAt": "2027-01-02T17:01:54.596Z",
+      "rule": 4,
+      "legs": [
+        {
+          "id": "2027-01-02-s-nba-401910241-d-mitchell-assists-3.5",
+          "createdAt": "2027-01-02T14:00:58.643Z",
+          "gameStart": "2027-01-02T18:00Z",
+          "gameId": 401910241,
+          "sport": "nba",
+          "kind": "streak",
+          "player": "Donovan Mitchell",
+          "team": "CLE",
+          "opponent": "CHA",
+          "market": "assists",
+          "line": 3.5,
+          "side": "over",
+          "modelProb": 0.7222222222222222,
+          "limitOdds": -260,
+          "mean": 3.5,
+          "price": -260,
+          "book": "Hard Rock",
+          "streak": 6,
+          "home": false,
+          "alt": true,
+          "h2h": {
+            "games": 5,
+            "hits": 5
+          },
+          "split": {
+            "games": 12,
+            "hits": 10
+          },
+          "avg": 6,
+          "teamName": "Cavaliers",
+          "sid": "3586079037105242510",
+          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/3586079037105242510",
+          "note": "Over 3.5 in 6 straight games.",
+          "seasonAvg": 5.3
+        },
+        {
+          "id": "2027-01-02-s-nba-401910246-a-reaves-assists-3.5",
+          "createdAt": "2027-01-02T14:00:58.643Z",
+          "gameStart": "2027-01-03T01:00Z",
+          "gameId": 401910246,
+          "sport": "nba",
+          "kind": "streak",
+          "player": "Austin Reaves",
+          "team": "LAL",
+          "opponent": "CHI",
+          "market": "assists",
+          "line": 3.5,
+          "side": "over",
+          "modelProb": 0.8181818181818181,
+          "limitOdds": -450,
+          "mean": 3.5,
+          "price": -474,
+          "book": "Hard Rock",
+          "streak": 15,
+          "home": false,
+          "alt": true,
+          "h2h": {
+            "games": 3,
+            "hits": 2
+          },
+          "split": {
+            "games": 8,
+            "hits": 8
+          },
+          "avg": 6.47,
+          "teamName": "Lakers",
+          "sid": "1372388420992762286",
+          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/1372388420992762286",
+          "note": "Over 3.5 in 15 straight games.",
+          "seasonAvg": 5.5
+        },
+        {
+          "id": "2027-01-02-s-nba-401910249-d-acuff-assists-4.5",
+          "createdAt": "2027-01-02T14:00:58.643Z",
+          "gameStart": "2027-01-03T02:00Z",
+          "gameId": 401910249,
+          "sport": "nba",
+          "kind": "streak",
+          "player": "Darius Acuff",
+          "team": "SAC",
+          "opponent": "PHX",
+          "market": "assists",
+          "line": 4.5,
+          "side": "over",
+          "modelProb": 0.8,
+          "limitOdds": -400,
+          "mean": 4.5,
+          "price": -400,
+          "book": "Hard Rock",
+          "streak": 11,
+          "home": false,
+          "alt": true,
+          "h2h": {
+            "games": 2,
+            "hits": 1
+          },
+          "split": {
+            "games": 5,
+            "hits": 5
+          },
+          "avg": 7.27,
+          "teamName": "Kings",
+          "sid": "4597636799880364438",
+          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/4597636799880364438",
+          "note": "Over 4.5 in 11 straight games.",
+          "seasonAvg": 7.1
+        }
       ]
     }
   ]
