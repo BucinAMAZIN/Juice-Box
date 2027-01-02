@@ -1,6 +1,6 @@
 {
   "date": "2027-01-01",
-  "gradedAt": "2027-01-02T01:01:01.823Z",
+  "gradedAt": "2027-01-02T02:00:58.851Z",
   "grades": [
     {
       "pickId": "2027-01-01-s-nhl-2026020650-f-forsberg-sog-1.5",
@@ -295,6 +295,42 @@
       "actual": 20,
       "outcome": "win",
       "profitAtLimit": 0.2762430939226519
+    },
+    {
+      "pickId": "2027-01-01-s-nhl-2026020654-q-hughes-points-0.5",
+      "actual": 3,
+      "outcome": "win",
+      "profitAtLimit": 0.7194244604316546
+    },
+    {
+      "pickId": "2027-01-01-s-nhl-2026020654-v-koivunen-assists-0.5",
+      "actual": 0,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2027-01-01-s-nhl-2026020654-r-mcgroarty-points-0.5",
+      "actual": 0,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2027-01-01-s-nhl-2026020654-v-koivunen-points-0.5",
+      "actual": 0,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2027-01-01-s-nhl-2026020654-k-kaprizov-points-0.5",
+      "actual": 2,
+      "outcome": "win",
+      "profitAtLimit": 0.3134796238244515
+    },
+    {
+      "pickId": "2027-01-01-s-nhl-2026020654-d-yurov-sog-0.5",
+      "actual": 2,
+      "outcome": "win",
+      "profitAtLimit": 0.25
     }
   ]
 }

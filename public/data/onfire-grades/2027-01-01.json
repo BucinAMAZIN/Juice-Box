@@ -1,6 +1,6 @@
 {
   "date": "2027-01-01",
-  "gradedAt": "2027-01-02T01:03:34.793Z",
+  "gradedAt": "2027-01-02T02:03:30.826Z",
   "grades": [
     {
       "pickId": "2027-01-01-f-nhl-2026020650-r-josi-sog-2.5",
@@ -673,6 +673,78 @@
       "actual": 14,
       "outcome": "win",
       "profitAtLimit": 0.25
+    },
+    {
+      "pickId": "2027-01-01-f-nhl-2026020654-v-koivunen-assists-0.5",
+      "actual": 0,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2027-01-01-f-nhl-2026020654-r-mcgroarty-points-0.5",
+      "actual": 0,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2027-01-01-f-nhl-2026020654-v-koivunen-points-0.5",
+      "actual": 0,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2027-01-01-f-nhl-2026020654-q-hughes-points-0.5",
+      "actual": 3,
+      "outcome": "win",
+      "profitAtLimit": 0.7194244604316546
+    },
+    {
+      "pickId": "2027-01-01-f-nhl-2026020654-k-kaprizov-points-0.5",
+      "actual": 2,
+      "outcome": "win",
+      "profitAtLimit": 0.3134796238244515
+    },
+    {
+      "pickId": "2027-01-01-f-nhl-2026020654-j-erikssonek-sog-1.5",
+      "actual": 4,
+      "outcome": "win",
+      "profitAtLimit": 0.25
+    },
+    {
+      "pickId": "2027-01-01-f-nhl-2026020654-b-faber-sog-1.5",
+      "actual": 1,
+      "outcome": "loss",
+      "profitAtLimit": -1
+    },
+    {
+      "pickId": "2027-01-01-f-nhl-2026020654-q-hughes-sog-1.5",
+      "actual": 5,
+      "outcome": "win",
+      "profitAtLimit": 0.33333333333333326
+    },
+    {
+      "pickId": "2027-01-01-f-nhl-2026020654-d-yurov-sog-0.5",
+      "actual": 2,
+      "outcome": "win",
+      "profitAtLimit": 0.25
+    },
+    {
+      "pickId": "2027-01-01-f-nhl-2026020654-k-letang-sog-0.5",
+      "actual": 1,
+      "outcome": "win",
+      "profitAtLimit": 0.25
+    },
+    {
+      "pickId": "2027-01-01-f-nhl-2026020654-b-brink-sog-0.5",
+      "actual": 3,
+      "outcome": "win",
+      "profitAtLimit": 0.2857142857142856
+    },
+    {
+      "pickId": "2027-01-01-f-nhl-2026020654-t-novak-sog-0.5",
+      "actual": 2,
+      "outcome": "win",
+      "profitAtLimit": 0.19999999999999996
     }
   ]
 }
