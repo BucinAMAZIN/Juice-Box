@@ -5911,7 +5911,7 @@
     {
       "date": "2027-01-02",
       "sport": "multi",
-      "lockedAt": "2027-01-02T14:04:40.737Z",
+      "lockedAt": "2027-01-02T15:04:40.543Z",
       "rule": 4,
       "legs": [
         {
@@ -5930,7 +5930,7 @@
           "modelProb": 0.840255591054313,
           "limitOdds": -526,
           "mean": 0.5,
-          "price": -526,
+          "price": -500,
           "book": "Hard Rock",
           "streak": 9,
           "home": false,
@@ -6023,12 +6023,48 @@
     {
       "date": "2027-01-02",
       "sport": "nhl",
-      "lockedAt": "2027-01-02T14:04:40.737Z",
+      "lockedAt": "2027-01-02T15:04:40.543Z",
       "rule": 3,
       "legs": [
         {
+          "id": "2027-01-02-s-nhl-2026020667-d-toews-sog-0.5",
+          "createdAt": "2027-01-02T14:00:58.643Z",
+          "gameStart": "2027-01-03T03:00:00Z",
+          "gameId": 2026020667,
+          "sport": "nhl",
+          "kind": "streak",
+          "player": "Devon Toews",
+          "team": "COL",
+          "opponent": "VGK",
+          "market": "sog",
+          "line": 0.5,
+          "side": "over",
+          "modelProb": 0.840255591054313,
+          "limitOdds": -526,
+          "mean": 0.5,
+          "price": -500,
+          "book": "Hard Rock",
+          "streak": 9,
+          "home": false,
+          "alt": true,
+          "h2h": {
+            "games": 6,
+            "hits": 6
+          },
+          "split": {
+            "games": 20,
+            "hits": 18
+          },
+          "avg": 2.11,
+          "teamName": "Avalanche",
+          "sid": "5917946595342680489",
+          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/5917946595342680489",
+          "note": "Over 0.5 in 9 straight games.",
+          "watch": "nhl"
+        },
+        {
           "id": "2027-01-02-w-nhl-2026020656-m-matheson-sog-0.5",
-          "createdAt": "2027-01-02T14:04:40.737Z",
+          "createdAt": "2027-01-02T15:04:40.543Z",
           "gameStart": "2027-01-02T18:00:00Z",
           "gameId": 2026020656,
           "sport": "nhl",
@@ -6052,7 +6088,7 @@
         },
         {
           "id": "2027-01-02-w-nhl-2026020662-s-nemec-sog-0.5",
-          "createdAt": "2027-01-02T14:04:40.737Z",
+          "createdAt": "2027-01-02T15:04:40.543Z",
           "gameStart": "2027-01-03T00:00:00Z",
           "gameId": 2026020662,
           "sport": "nhl",
@@ -6073,42 +6109,6 @@
           "teamName": "Flames",
           "home": false,
           "note": "Hard Rock line from the wider NHL pool (not on a streak list)."
-        },
-        {
-          "id": "2027-01-02-s-nhl-2026020667-d-toews-sog-0.5",
-          "createdAt": "2027-01-02T14:00:58.643Z",
-          "gameStart": "2027-01-03T03:00:00Z",
-          "gameId": 2026020667,
-          "sport": "nhl",
-          "kind": "streak",
-          "player": "Devon Toews",
-          "team": "COL",
-          "opponent": "VGK",
-          "market": "sog",
-          "line": 0.5,
-          "side": "over",
-          "modelProb": 0.840255591054313,
-          "limitOdds": -526,
-          "mean": 0.5,
-          "price": -526,
-          "book": "Hard Rock",
-          "streak": 9,
-          "home": false,
-          "alt": true,
-          "h2h": {
-            "games": 6,
-            "hits": 6
-          },
-          "split": {
-            "games": 20,
-            "hits": 18
-          },
-          "avg": 2.11,
-          "teamName": "Avalanche",
-          "sid": "5917946595342680489",
-          "url": "https://share.hardrock.bet/Pt0T/bet?deep_link_value=hardrock://betslip/5917946595342680489",
-          "note": "Over 0.5 in 9 straight games.",
-          "watch": "nhl"
         }
       ],
       "swapped": [
